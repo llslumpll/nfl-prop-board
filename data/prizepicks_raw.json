@@ -90,7 +90,7 @@
       "receiving_yards": 21.5
     },
     "Anthony Gould": {
-      "receiving_yards": 17.5,
+      "receiving_yards": 18.5,
       "receptions": 2
     },
     "Darnell Mooney": {
@@ -124,11 +124,12 @@
     },
     "Chris Rodriguez Jr.": {
       "rushing_yards": 76.5,
-      "receiving_yards": 6.5
+      "receiving_yards": 8.5
     },
     "Tony Pollard": {
       "rushing_yards": 52.5,
-      "receiving_yards": 16.5
+      "receiving_yards": 16.5,
+      "receptions": 3.5
     },
     "Carnell Tate": {
       "receiving_yards": 51.5,
@@ -158,7 +159,8 @@
     },
     "Ameer Abdullah": {
       "rushing_yards": 18.5,
-      "receptions": 0.5
+      "receptions": 0.5,
+      "receiving_yards": 0.5
     },
     "Travis Hunter": {
       "receiving_yards": 13.5
@@ -172,16 +174,16 @@
     "Daniel Bellinger": {
       "receiving_yards": 6.5
     },
-    "Jakobi Meyers": {
-      "receptions": 5
+    "Xavier Restrepo": {
+      "receiving_yards": 5.5,
+      "receptions": 0.5
     },
     "LeQuint Allen Jr.": {
-      "receiving_yards": 4.5,
-      "rushing_yards": 4.5
+      "rushing_yards": 5.5,
+      "receiving_yards": 4.5
     },
-    "Xavier Restrepo": {
-      "receiving_yards": 1.5,
-      "receptions": 0.5
+    "Jakobi Meyers": {
+      "receptions": 5
     },
     "Geno Smith": {
       "passing_yards": 203.5,
@@ -215,7 +217,7 @@
       "receiving_yards": 38.5
     },
     "Malik Washington": {
-      "receiving_yards": 26.5
+      "receiving_yards": 27.5
     },
     "Greg Dulcich": {
       "receiving_yards": 24.5,
@@ -323,7 +325,7 @@
       "rushing_yards": 18.5
     },
     "Ja'Marr Chase": {
-      "receiving_yards": 91.5,
+      "receiving_yards": 92.5,
       "receptions": 7.5
     },
     "Chris Olave": {
@@ -467,16 +469,16 @@
     "AJ Barner": {
       "receiving_yards": 21.5
     },
+    "Deebo Samuel Sr.": {
+      "receiving_yards": 21.5,
+      "rushing_yards": 9.5,
+      "receptions": 2.5
+    },
     "Cooper Kupp": {
       "receiving_yards": 20.5
     },
     "Kaelon Black": {
       "rushing_yards": 20.5
-    },
-    "Deebo Samuel Sr.": {
-      "receiving_yards": 20.5,
-      "rushing_yards": 9.5,
-      "receptions": 2.5
     },
     "Rashid Shaheed": {
       "receiving_yards": 17.5
@@ -511,7 +513,7 @@
       "receptions": 4
     },
     "Chig Okonkwo": {
-      "receiving_yards": 38.5,
+      "receiving_yards": 37.5,
       "receptions": 4
     },
     "Bam Knight": {
@@ -519,8 +521,7 @@
       "receiving_yards": 6.5
     },
     "Harrison Wallace III": {
-      "receiving_yards": 27.5,
-      "receptions": 2.5
+      "receiving_yards": 27.5
     },
     "Tyler Allgeier": {
       "rushing_yards": 26.5,
@@ -530,7 +531,7 @@
       "receiving_yards": 25.5
     },
     "Austin Ekeler": {
-      "rushing_yards": 22.5,
+      "rushing_yards": 21.5,
       "receiving_yards": 9.5,
       "receptions": 1.5
     },
@@ -538,12 +539,12 @@
       "receiving_yards": 18.5,
       "receptions": 2
     },
-    "Rachaad White": {
-      "rushing_yards": 13.5,
-      "receiving_yards": 6.5
-    },
     "Zay Jones": {
       "receiving_yards": 12.5
+    },
+    "Rachaad White": {
+      "rushing_yards": 11.5,
+      "receiving_yards": 6.5
     },
     "Elijah Higgins": {
       "receiving_yards": 9.5
@@ -559,7 +560,7 @@
       "receptions": 0.5
     },
     "Deshaun Watson": {
-      "passing_yards": 209.5,
+      "passing_yards": 206.5,
       "rushing_yards": 24.5
     },
     "Fernando Mendoza": {
@@ -671,9 +672,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 6505,
-    "matched_props": 306,
-    "excluded_goblin_demon_lines": 5213,
+    "total_projections_returned": 6504,
+    "matched_props": 307,
+    "excluded_goblin_demon_lines": 5210,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -712,5 +713,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-28T19:40:35.176430+00:00"
+  "fetched_at": "2026-11-28T20:00:42.140751+00:00"
 }
