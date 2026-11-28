@@ -42983,10 +42983,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Josh Jacobs|rushing_yards|12": {
     "player": "Josh Jacobs",
@@ -43200,7 +43197,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Matthew Golden|receptions|12": {
     "player": "Matthew Golden",
@@ -46817,7 +46816,10 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "J.J. McCarthy|passing_yards|12": {
     "player": "J.J. McCarthy",
@@ -47724,5 +47726,87 @@
     "actual": null,
     "hit": null,
     "graded_at": null
+  },
+  "Konata Mumpfield|receiving_yards|13": {
+    "player": "Konata Mumpfield",
+    "team": "LA",
+    "opponent": "KC",
+    "week": 13,
+    "stat": "receiving_yards",
+    "projected": 13.8,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 48.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -34.7,
+    "model_prob": 0.01,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-11-28 21:00 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Blake Corum|rushing_yards|13": {
+    "player": "Blake Corum",
+    "team": "LA",
+    "opponent": "KC",
+    "week": 13,
+    "stat": "rushing_yards",
+    "projected": 38.3,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 74.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -36.2,
+    "model_prob": 0.0974,
+    "signals": {
+      "opponent_recent_form": "worse",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-11-28 21:00 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Kyren Williams|rushing_yards|13": {
+    "player": "Kyren Williams",
+    "team": "LA",
+    "opponent": "KC",
+    "week": 13,
+    "stat": "rushing_yards",
+    "projected": 76.3,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 42.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 33.8,
+    "model_prob": 0.8844,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "worse"
+    },
+    "frozen_at": "2026-11-28 21:00 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   }
 }
