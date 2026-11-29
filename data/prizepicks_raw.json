@@ -192,12 +192,12 @@
       "rushing_yards": 7.5
     },
     "Ollie Gordon II": {
-      "rushing_yards": 68.5,
+      "rushing_yards": 69.5,
       "receiving_yards": 10.5
     },
     "Breece Hall": {
       "rushing_yards": 62.5,
-      "receiving_yards": 20.5
+      "receiving_yards": 19.5
     },
     "Garrett Wilson": {
       "receiving_yards": 57.5,
@@ -270,7 +270,7 @@
       "receptions": 1.5
     },
     "Tank Dell": {
-      "receiving_yards": 34.5
+      "receiving_yards": 35.5
     },
     "Rashod Bateman": {
       "receiving_yards": 32.5
@@ -387,14 +387,14 @@
       "receiving_yards": 15.5
     },
     "Ladd McConkey": {
-      "receiving_yards": 35.5
-    },
-    "Mack Hollins": {
-      "receiving_yards": 28.5,
-      "receptions": 2.5
+      "receiving_yards": 36.5
     },
     "Corey Kiner": {
       "rushing_yards": 27.5
+    },
+    "Mack Hollins": {
+      "receiving_yards": 26.5,
+      "receptions": 2.5
     },
     "DeMario Douglas": {
       "receiving_yards": 25.5
@@ -440,7 +440,7 @@
       "receptions": 7.5
     },
     "Christian McCaffrey": {
-      "rushing_yards": 57.5,
+      "rushing_yards": 55.5,
       "receiving_yards": 30.5,
       "receptions": 4
     },
@@ -482,7 +482,8 @@
       "receiving_yards": 17.5
     },
     "Tory Horton": {
-      "receiving_yards": 3.5
+      "receiving_yards": 3.5,
+      "receptions": 0.5
     },
     "Kyle Juszczyk": {
       "receiving_yards": 0.5
@@ -576,7 +577,7 @@
     "KC Concepcion Jr.": {
       "receiving_yards": 51.5,
       "receptions": 4.5,
-      "rushing_yards": 2.5
+      "rushing_yards": 3.5
     },
     "Harold Fannin Jr.": {
       "receiving_yards": 50.5
@@ -702,9 +703,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7155,
-    "matched_props": 319,
-    "excluded_goblin_demon_lines": 5786,
+    "total_projections_returned": 7185,
+    "matched_props": 320,
+    "excluded_goblin_demon_lines": 5813,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -743,5 +744,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-29T02:20:37.989284+00:00"
+  "fetched_at": "2026-11-29T02:40:39.715398+00:00"
 }
