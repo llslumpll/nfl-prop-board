@@ -14,7 +14,7 @@
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 48.5,
-      "receiving_yards": 15.5,
+      "receiving_yards": 14.5,
       "receptions": 2.5
     },
     "Ladd McConkey": {
@@ -27,15 +27,14 @@
       "rushing_yards": 28.5
     },
     "DeMario Douglas": {
-      "receiving_yards": 26.5,
-      "receptions": 2.5
+      "receiving_yards": 26.5
     },
     "Tre' Harris": {
-      "receiving_yards": 25.5
+      "receiving_yards": 25.5,
+      "receptions": 2.5
     },
     "Hunter Henry": {
-      "receiving_yards": 23.5,
-      "receptions": 2.5
+      "receiving_yards": 24.5
     },
     "Kimani Vidal": {
       "rushing_yards": 22.5,
@@ -56,8 +55,11 @@
       "receiving_yards": 11.5
     },
     "Charlie Kolar": {
-      "receiving_yards": 10.5,
+      "receiving_yards": 11.5,
       "receptions": 1.5
+    },
+    "David Njoku": {
+      "receiving_yards": 11.5
     },
     "Sam Darnold": {
       "passing_yards": 224.5,
@@ -96,7 +98,7 @@
     },
     "Deebo Samuel Sr.": {
       "receiving_yards": 21.5,
-      "rushing_yards": 8.5,
+      "rushing_yards": 9.5,
       "receptions": 2.5
     },
     "Cooper Kupp": {
@@ -132,7 +134,7 @@
       "receptions": 7
     },
     "Jacory Croskey-Merritt": {
-      "rushing_yards": 54.5,
+      "rushing_yards": 55.5,
       "receiving_yards": 5.5
     },
     "Stefon Diggs": {
@@ -220,7 +222,7 @@
       "rushing_yards": 31.5
     },
     "Tre Tucker": {
-      "receiving_yards": 30.5
+      "receiving_yards": 31.5
     },
     "Jerry Jeudy": {
       "receiving_yards": 28.5,
@@ -348,9 +350,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 3434,
+    "total_projections_returned": 3452,
     "matched_props": 157,
-    "excluded_goblin_demon_lines": 2779,
+    "excluded_goblin_demon_lines": 2795,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -389,5 +391,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-29T20:40:41.662275+00:00"
+  "fetched_at": "2026-11-29T21:00:20.220183+00:00"
 }
