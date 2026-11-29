@@ -56,7 +56,7 @@
       "rushing_yards": 7.5
     },
     "J.J. McCarthy": {
-      "passing_yards": 217.5,
+      "passing_yards": 214.5,
       "rushing_yards": 18.5
     },
     "Anthony Richardson Sr.": {
@@ -69,7 +69,7 @@
     },
     "Jonathan Taylor": {
       "rushing_yards": 69.5,
-      "receiving_yards": 14.5
+      "receiving_yards": 13.5
     },
     "Malik Nabers": {
       "receiving_yards": 65.5,
@@ -244,7 +244,7 @@
       "receptions": 0.5
     },
     "C.J. Stroud": {
-      "passing_yards": 258.5,
+      "passing_yards": 257.5,
       "rushing_yards": 11.5
     },
     "Jacoby Brissett": {
@@ -384,7 +384,7 @@
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 48.5,
-      "receiving_yards": 15.5
+      "receiving_yards": 13.5
     },
     "Ladd McConkey": {
       "receiving_yards": 36.5
@@ -643,12 +643,13 @@
       "receiving_yards": 24.5,
       "receptions": 2.5
     },
-    "Chris Godwin Jr.": {
-      "receiving_yards": 24.5
-    },
     "Kenny Gainwell": {
       "rushing_yards": 22.5,
       "receiving_yards": 16.5
+    },
+    "Chris Godwin Jr.": {
+      "receiving_yards": 22.5,
+      "receptions": 2.5
     },
     "Tommy Tremble": {
       "receiving_yards": 20.5
@@ -703,9 +704,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7187,
-    "matched_props": 320,
-    "excluded_goblin_demon_lines": 5817,
+    "total_projections_returned": 7184,
+    "matched_props": 321,
+    "excluded_goblin_demon_lines": 5812,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -744,5 +745,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-29T03:00:45.630656+00:00"
+  "fetched_at": "2026-11-29T03:20:37.856729+00:00"
 }
