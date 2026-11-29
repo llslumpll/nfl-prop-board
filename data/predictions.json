@@ -47854,5 +47854,53 @@
     "best5_tags": [
       "highest_confidence"
     ]
+  },
+  "Travis Kelce|receiving_yards|13": {
+    "player": "Travis Kelce",
+    "team": "KC",
+    "opponent": "LA",
+    "week": 13,
+    "stat": "receiving_yards",
+    "projected": 56.2,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 47.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 8.7,
+    "model_prob": 0.5985,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-11-29 18:20 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
+    ]
+  },
+  "Ashton Jeanty|receiving_yards|12": {
+    "player": "Ashton Jeanty",
+    "team": "LV",
+    "opponent": "CLE",
+    "week": 12,
+    "stat": "receiving_yards",
+    "projected": 23.8,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 31.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -7.7,
+    "model_prob": 0.3506,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-11-29 18:20 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
