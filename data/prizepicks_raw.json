@@ -18,7 +18,8 @@
       "receptions": 3
     },
     "Drake London": {
-      "receiving_yards": 71.5
+      "receiving_yards": 71.5,
+      "receptions": 5.5
     },
     "Jordan Mason": {
       "rushing_yards": 57.5,
@@ -113,11 +114,8 @@
     "Jameis Winston": {
       "rushing_yards": 3.5
     },
-    "Drew Ogletree": {
-      "receptions": 0.5
-    },
     "Trevor Lawrence": {
-      "passing_yards": 253.5,
+      "passing_yards": 255.5,
       "rushing_yards": 8.5
     },
     "Cam Ward": {
@@ -134,7 +132,7 @@
       "receptions": 3
     },
     "Carnell Tate": {
-      "receiving_yards": 52.5,
+      "receiving_yards": 51.5,
       "receptions": 4.5
     },
     "Josh Cameron": {
@@ -159,14 +157,14 @@
       "receptions": 3
     },
     "Ameer Abdullah": {
-      "rushing_yards": 19.5,
+      "rushing_yards": 18.5,
       "receptions": 0.5
     },
     "Travis Hunter": {
       "receiving_yards": 13.5
     },
     "Calvin Ridley": {
-      "receiving_yards": 12.5
+      "receiving_yards": 11.5
     },
     "Nate Boerkircher": {
       "receiving_yards": 10.5
@@ -175,8 +173,8 @@
       "receiving_yards": 7.5
     },
     "LeQuint Allen Jr.": {
-      "receiving_yards": 5.5,
-      "rushing_yards": 5.5
+      "rushing_yards": 5.5,
+      "receiving_yards": 4.5
     },
     "Jakobi Meyers": {
       "receptions": 5
@@ -186,7 +184,7 @@
       "receptions": 0.5
     },
     "Geno Smith": {
-      "passing_yards": 203.5,
+      "passing_yards": 201.5,
       "rushing_yards": 3.5
     },
     "Kyle McCord": {
@@ -263,7 +261,7 @@
     },
     "Derrick Henry": {
       "rushing_yards": 54.5,
-      "receiving_yards": 8.5,
+      "receiving_yards": 9.5,
       "receptions": 2
     },
     "David Montgomery": {
@@ -292,12 +290,12 @@
     "Dalton Schultz": {
       "receiving_yards": 26.5
     },
-    "Ja'Kobi Lane": {
-      "receiving_yards": 23.5,
-      "receptions": 2
-    },
     "Mark Andrews": {
       "receiving_yards": 22.5
+    },
+    "Ja'Kobi Lane": {
+      "receiving_yards": 22.5,
+      "receptions": 2
     },
     "Justice Hill": {
       "receiving_yards": 18.5,
@@ -325,7 +323,7 @@
       "rushing_yards": 19.5
     },
     "Ja'Marr Chase": {
-      "receiving_yards": 90.5,
+      "receiving_yards": 92.5,
       "receptions": 7.5
     },
     "Chris Olave": {
@@ -510,7 +508,7 @@
       "receptions": 4
     },
     "Stefon Diggs": {
-      "receiving_yards": 42.5,
+      "receiving_yards": 43.5,
       "receptions": 4
     },
     "Chig Okonkwo": {
@@ -561,7 +559,7 @@
       "receptions": 0.5
     },
     "Deshaun Watson": {
-      "passing_yards": 208.5,
+      "passing_yards": 207.5,
       "rushing_yards": 24.5
     },
     "Fernando Mendoza": {
@@ -597,10 +595,10 @@
     },
     "Dylan Sampson": {
       "receiving_yards": 22.5,
-      "rushing_yards": 18.5
+      "rushing_yards": 19.5
     },
     "Jalen Nailor": {
-      "receiving_yards": 12.5
+      "receiving_yards": 13.5
     },
     "Blake Whiteheart": {
       "receiving_yards": 0.5
@@ -706,9 +704,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7089,
+    "total_projections_returned": 7106,
     "matched_props": 321,
-    "excluded_goblin_demon_lines": 5726,
+    "excluded_goblin_demon_lines": 5746,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -747,5 +745,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-29T00:40:44.294695+00:00"
+  "fetched_at": "2026-11-29T01:00:50.118951+00:00"
 }
