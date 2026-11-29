@@ -1,66 +1,5 @@
 {
   "props": {
-    "Tommy DeVito": {
-      "passing_yards": 171.5,
-      "rushing_yards": 20.5
-    },
-    "DJ Uiagalelei": {
-      "passing_yards": 152.5,
-      "rushing_yards": 13.5
-    },
-    "Omarion Hampton": {
-      "rushing_yards": 63.5,
-      "receiving_yards": 6.5
-    },
-    "Rhamondre Stevenson": {
-      "rushing_yards": 48.5,
-      "receiving_yards": 13.5,
-      "receptions": 2.5
-    },
-    "Ladd McConkey": {
-      "receiving_yards": 36.5
-    },
-    "Mack Hollins": {
-      "receiving_yards": 31.5
-    },
-    "Corey Kiner": {
-      "rushing_yards": 28.5
-    },
-    "DeMario Douglas": {
-      "receiving_yards": 26.5
-    },
-    "Tre' Harris": {
-      "receiving_yards": 25.5,
-      "receptions": 2.5
-    },
-    "Hunter Henry": {
-      "receiving_yards": 24.5
-    },
-    "Kimani Vidal": {
-      "rushing_yards": 22.5,
-      "receiving_yards": 9.5
-    },
-    "Quentin Johnston": {
-      "receiving_yards": 17.5,
-      "receptions": 1.5
-    },
-    "Eli Raridon": {
-      "receiving_yards": 15.5
-    },
-    "Efton Chism III": {
-      "receiving_yards": 13.5,
-      "receptions": 1.5
-    },
-    "Kyle Williams": {
-      "receiving_yards": 11.5
-    },
-    "Charlie Kolar": {
-      "receiving_yards": 11.5,
-      "receptions": 1.5
-    },
-    "David Njoku": {
-      "receiving_yards": 11.5
-    },
     "Sam Darnold": {
       "passing_yards": 224.5,
       "rushing_yards": 5.5
@@ -78,13 +17,13 @@
       "receiving_yards": 29.5,
       "receptions": 4
     },
-    "Zach Charbonnet": {
-      "rushing_yards": 52.5,
-      "receiving_yards": 8.5
-    },
     "Mike Evans": {
       "receiving_yards": 51.5,
       "receptions": 4
+    },
+    "Zach Charbonnet": {
+      "rushing_yards": 51.5,
+      "receiving_yards": 8.5
     },
     "George Kittle": {
       "receiving_yards": 45.5
@@ -98,7 +37,7 @@
     },
     "Deebo Samuel Sr.": {
       "receiving_yards": 21.5,
-      "rushing_yards": 9.5,
+      "rushing_yards": 8.5,
       "receptions": 2.5
     },
     "Cooper Kupp": {
@@ -122,7 +61,7 @@
       "receptions": 0.5
     },
     "Jayden Daniels": {
-      "passing_yards": 233.5,
+      "passing_yards": 232.5,
       "rushing_yards": 31.5
     },
     "Josh Johnson": {
@@ -134,19 +73,19 @@
       "receptions": 7
     },
     "Jacory Croskey-Merritt": {
-      "rushing_yards": 55.5,
+      "rushing_yards": 54.5,
       "receiving_yards": 5.5
     },
-    "Stefon Diggs": {
-      "receiving_yards": 43.5,
+    "Antonio Williams": {
+      "receiving_yards": 44.5,
       "receptions": 4
     },
-    "Antonio Williams": {
-      "receiving_yards": 43.5,
+    "Stefon Diggs": {
+      "receiving_yards": 42.5,
       "receptions": 4
     },
     "Chig Okonkwo": {
-      "receiving_yards": 37.5,
+      "receiving_yards": 36.5,
       "receptions": 4
     },
     "Bam Knight": {
@@ -202,7 +141,7 @@
       "rushing_yards": 16.5
     },
     "Quinshon Judkins": {
-      "rushing_yards": 60.5,
+      "rushing_yards": 61.5,
       "receiving_yards": 7.5
     },
     "Harold Fannin Jr.": {
@@ -350,9 +289,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 3452,
-    "matched_props": 157,
-    "excluded_goblin_demon_lines": 2795,
+    "total_projections_returned": 2821,
+    "matched_props": 130,
+    "excluded_goblin_demon_lines": 2282,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -391,5 +330,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-29T21:01:10.962853+00:00"
+  "fetched_at": "2026-11-29T21:20:31.722804+00:00"
 }
