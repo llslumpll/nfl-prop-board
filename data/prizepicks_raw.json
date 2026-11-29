@@ -14,7 +14,8 @@
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 48.5,
-      "receiving_yards": 15.5
+      "receiving_yards": 14.5,
+      "receptions": 2.5
     },
     "Ladd McConkey": {
       "receiving_yards": 36.5
@@ -34,8 +35,7 @@
       "receptions": 2.5
     },
     "Tre' Harris": {
-      "receiving_yards": 25.5,
-      "receptions": 2.5
+      "receiving_yards": 25.5
     },
     "Kimani Vidal": {
       "rushing_yards": 22.5,
@@ -94,13 +94,13 @@
       "rushing_yards": 25.5,
       "receiving_yards": 8.5
     },
-    "Cooper Kupp": {
-      "receiving_yards": 21.5
-    },
     "Deebo Samuel Sr.": {
       "receiving_yards": 21.5,
       "rushing_yards": 8.5,
       "receptions": 2.5
+    },
+    "Cooper Kupp": {
+      "receiving_yards": 20.5
     },
     "Kaelon Black": {
       "rushing_yards": 20.5
@@ -128,7 +128,7 @@
       "rushing_yards": 12.5
     },
     "Trey McBride": {
-      "receiving_yards": 63.5,
+      "receiving_yards": 60.5,
       "receptions": 7
     },
     "Jacory Croskey-Merritt": {
@@ -185,7 +185,7 @@
       "receiving_yards": 5.5
     },
     "Hunter Long": {
-      "receiving_yards": 2.5
+      "receiving_yards": 1.5
     },
     "Ben Sinnott": {
       "receiving_yards": 0.5,
@@ -213,7 +213,7 @@
     },
     "Ashton Jeanty": {
       "rushing_yards": 43.5,
-      "receiving_yards": 31.5,
+      "receiving_yards": 30.5,
       "receptions": 3.5
     },
     "Mike Washington Jr.": {
@@ -233,7 +233,7 @@
       "receiving_yards": 26.5
     },
     "Dylan Sampson": {
-      "receiving_yards": 22.5,
+      "receiving_yards": 23.5,
       "rushing_yards": 19.5
     },
     "Jalen Nailor": {
@@ -289,7 +289,7 @@
     },
     "Kenny Gainwell": {
       "rushing_yards": 22.5,
-      "receiving_yards": 16.5
+      "receiving_yards": 15.5
     },
     "Chris Godwin Jr.": {
       "receiving_yards": 22.5,
@@ -302,7 +302,7 @@
       "receiving_yards": 11.5
     },
     "Mitchell Evans": {
-      "receiving_yards": 9.5
+      "receiving_yards": 10.5
     },
     "John Metchie III": {
       "receiving_yards": 7.5
@@ -348,9 +348,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 3438,
+    "total_projections_returned": 3433,
     "matched_props": 157,
-    "excluded_goblin_demon_lines": 2785,
+    "excluded_goblin_demon_lines": 2781,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -389,5 +389,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-29T19:20:36.539835+00:00"
+  "fetched_at": "2026-11-29T19:40:39.629599+00:00"
 }
