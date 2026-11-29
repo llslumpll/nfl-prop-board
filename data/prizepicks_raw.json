@@ -129,7 +129,7 @@
       "receptions": 4.5
     },
     "Tony Pollard": {
-      "rushing_yards": 52.5,
+      "rushing_yards": 51.5,
       "receiving_yards": 16.5,
       "receptions": 3
     },
@@ -144,7 +144,8 @@
       "receptions": 2.5
     },
     "Elic Ayomanor": {
-      "receiving_yards": 28.5
+      "receiving_yards": 28.5,
+      "receptions": 2.5
     },
     "Chimere Dike": {
       "receiving_yards": 27.5,
@@ -184,14 +185,14 @@
     },
     "Kyle McCord": {
       "passing_yards": 168.5,
-      "rushing_yards": 7.5
+      "rushing_yards": 8.5
     },
     "Ollie Gordon II": {
       "rushing_yards": 71.5,
       "receiving_yards": 10.5
     },
     "Breece Hall": {
-      "rushing_yards": 63.5,
+      "rushing_yards": 64.5,
       "receiving_yards": 19.5,
       "receptions": 2.5
     },
@@ -218,7 +219,7 @@
       "receptions": 2.5
     },
     "Kenyon Sadiq": {
-      "receiving_yards": 19.5,
+      "receiving_yards": 20.5,
       "receptions": 2
     },
     "Mason Taylor": {
@@ -232,7 +233,7 @@
       "rushing_yards": 11.5
     },
     "Isaiah Williams": {
-      "receiving_yards": 11.5
+      "receiving_yards": 10.5
     },
     "Will Kacmarek": {
       "receiving_yards": 1.5,
@@ -248,7 +249,7 @@
     },
     "Zay Flowers": {
       "receiving_yards": 74.5,
-      "receptions": 6
+      "receptions": 6.5
     },
     "Nico Collins": {
       "receiving_yards": 62.5,
@@ -265,7 +266,7 @@
       "receptions": 1.5
     },
     "Tank Dell": {
-      "receiving_yards": 34.5
+      "receiving_yards": 35.5
     },
     "Rashod Bateman": {
       "receiving_yards": 32.5
@@ -302,7 +303,7 @@
       "receiving_yards": 10.5
     },
     "Matt Hibner": {
-      "receiving_yards": 5.5
+      "receiving_yards": 4.5
     },
     "Foster Moreau": {
       "receiving_yards": 3.5
@@ -312,7 +313,7 @@
       "receptions": 0.5
     },
     "Joe Burrow": {
-      "passing_yards": 275.5,
+      "passing_yards": 273.5,
       "rushing_yards": 6.5
     },
     "Tyler Shough": {
@@ -325,10 +326,6 @@
     "Chris Olave": {
       "receiving_yards": 61.5
     },
-    "Chase Brown": {
-      "rushing_yards": 45.5,
-      "receiving_yards": 25.5
-    },
     "Jordyn Tyson": {
       "receiving_yards": 44.5
     },
@@ -336,6 +333,10 @@
       "rushing_yards": 42.5,
       "receiving_yards": 11.5,
       "receptions": 2
+    },
+    "Chase Brown": {
+      "rushing_yards": 42.5,
+      "receiving_yards": 25.5
     },
     "Mike Gesicki": {
       "receiving_yards": 39.5
@@ -450,7 +451,7 @@
       "receptions": 4
     },
     "Zach Charbonnet": {
-      "rushing_yards": 52.5,
+      "rushing_yards": 51.5,
       "receiving_yards": 8.5,
       "receptions": 1.5
     },
@@ -713,9 +714,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7278,
-    "matched_props": 326,
-    "excluded_goblin_demon_lines": 5890,
+    "total_projections_returned": 7286,
+    "matched_props": 327,
+    "excluded_goblin_demon_lines": 5896,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -754,5 +755,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-29T17:20:39.380336+00:00"
+  "fetched_at": "2026-11-29T17:23:36.307780+00:00"
 }
