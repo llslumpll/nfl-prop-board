@@ -63,20 +63,20 @@
       "rushing_yards": 4.5
     },
     "Mac Jones": {
-      "passing_yards": 209.5,
+      "passing_yards": 207.5,
       "rushing_yards": 6.5
     },
     "Jaxon Smith-Njigba": {
       "receiving_yards": 97.5,
       "receptions": 7
     },
-    "Christian McCaffrey": {
-      "rushing_yards": 55.5,
-      "receiving_yards": 31.5,
-      "receptions": 4
-    },
     "Mike Evans": {
       "receiving_yards": 53.5,
+      "receptions": 4
+    },
+    "Christian McCaffrey": {
+      "rushing_yards": 52.5,
+      "receiving_yards": 31.5,
       "receptions": 4
     },
     "Zach Charbonnet": {
@@ -113,8 +113,7 @@
       "receiving_yards": 17.5
     },
     "Kyle Juszczyk": {
-      "receiving_yards": 1.5,
-      "receptions": 0.5
+      "receiving_yards": 0.5
     },
     "Tory Horton": {
       "receiving_yards": 0.5,
@@ -349,8 +348,8 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 3439,
-    "matched_props": 158,
+    "total_projections_returned": 3436,
+    "matched_props": 157,
     "excluded_goblin_demon_lines": 2785,
     "sample_stat_types_seen": [
       "anytime tds",
@@ -390,5 +389,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-29T18:40:39.174274+00:00"
+  "fetched_at": "2026-11-29T19:00:45.615368+00:00"
 }
