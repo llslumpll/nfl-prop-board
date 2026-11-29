@@ -21,7 +21,7 @@
       "receptions": 5.5
     },
     "Jordan Mason": {
-      "rushing_yards": 57.5,
+      "rushing_yards": 56.5,
       "receiving_yards": 3.5
     },
     "T.J. Hockenson": {
@@ -107,7 +107,7 @@
     },
     "Devin Singletary": {
       "rushing_yards": 10.5,
-      "receiving_yards": 2.5
+      "receiving_yards": 3.5
     },
     "Theo Johnson": {
       "receiving_yards": 6.5
@@ -137,7 +137,7 @@
       "receptions": 3
     },
     "Carnell Tate": {
-      "receiving_yards": 51.5,
+      "receiving_yards": 52.5,
       "receptions": 4.5
     },
     "Josh Cameron": {
@@ -243,11 +243,11 @@
       "receiving_yards": 13.5
     },
     "Will Kacmarek": {
-      "receiving_yards": 1.5,
+      "receiving_yards": 0.5,
       "receptions": 0.5
     },
     "C.J. Stroud": {
-      "passing_yards": 258.5,
+      "passing_yards": 260.5,
       "rushing_yards": 11.5
     },
     "Jacoby Brissett": {
@@ -263,7 +263,7 @@
       "receptions": 4.5
     },
     "Derrick Henry": {
-      "rushing_yards": 54.5,
+      "rushing_yards": 53.5,
       "receiving_yards": 9.5,
       "receptions": 2
     },
@@ -294,12 +294,12 @@
     "Marvin Harrison Jr.": {
       "receiving_yards": 26.5
     },
-    "Mark Andrews": {
-      "receiving_yards": 23.5
-    },
     "Ja'Kobi Lane": {
       "receiving_yards": 23.5,
       "receptions": 2
+    },
+    "Mark Andrews": {
+      "receiving_yards": 22.5
     },
     "Justice Hill": {
       "receiving_yards": 18.5,
@@ -310,10 +310,10 @@
       "receiving_yards": 10.5
     },
     "Matt Hibner": {
-      "receiving_yards": 4.5
+      "receiving_yards": 5.5
     },
     "Foster Moreau": {
-      "receiving_yards": 2.5
+      "receiving_yards": 3.5
     },
     "Marlin Klein": {
       "receiving_yards": 0.5,
@@ -383,11 +383,11 @@
     },
     "Omarion Hampton": {
       "rushing_yards": 63.5,
-      "receiving_yards": 7.5
+      "receiving_yards": 6.5
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 48.5,
-      "receiving_yards": 13.5
+      "receiving_yards": 15.5
     },
     "Ladd McConkey": {
       "receiving_yards": 36.5
@@ -418,7 +418,8 @@
       "receptions": 2
     },
     "Quentin Johnston": {
-      "receiving_yards": 17.5
+      "receiving_yards": 17.5,
+      "receptions": 1.5
     },
     "Efton Chism III": {
       "receiving_yards": 13.5,
@@ -500,18 +501,18 @@
       "rushing_yards": 12.5
     },
     "Trey McBride": {
-      "receiving_yards": 60.5
+      "receiving_yards": 62.5
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 52.5,
       "receiving_yards": 5.5
     },
-    "Stefon Diggs": {
-      "receiving_yards": 43.5,
+    "Antonio Williams": {
+      "receiving_yards": 44.5,
       "receptions": 4
     },
-    "Antonio Williams": {
-      "receiving_yards": 43.5,
+    "Stefon Diggs": {
+      "receiving_yards": 42.5,
       "receptions": 4
     },
     "Chig Okonkwo": {
@@ -538,7 +539,7 @@
       "receptions": 1.5
     },
     "Simi Fehoko": {
-      "receiving_yards": 18.5,
+      "receiving_yards": 19.5,
       "receptions": 2
     },
     "Rachaad White": {
@@ -646,13 +647,13 @@
       "receiving_yards": 23.5,
       "receptions": 2
     },
-    "Kenny Gainwell": {
-      "rushing_yards": 22.5,
-      "receiving_yards": 15.5
-    },
     "Chris Godwin Jr.": {
       "receiving_yards": 22.5,
       "receptions": 2.5
+    },
+    "Kenny Gainwell": {
+      "rushing_yards": 21.5,
+      "receiving_yards": 15.5
     },
     "Tommy Tremble": {
       "receiving_yards": 20.5
@@ -671,7 +672,7 @@
       "rushing_yards": 7.5
     },
     "Matthew Stafford": {
-      "passing_yards": 198.5,
+      "passing_yards": 197.5,
       "rushing_yards": 0.5
     },
     "Blake Corum": {
@@ -680,13 +681,13 @@
       "receptions": 2.5
     },
     "Konata Mumpfield": {
-      "receiving_yards": 48.5
+      "receiving_yards": 49.5
     },
     "Travis Kelce": {
-      "receiving_yards": 47.5
+      "receiving_yards": 46.5
     },
     "Rashee Rice": {
-      "receiving_yards": 45.5
+      "receiving_yards": 46.5
     },
     "Kyren Williams": {
       "rushing_yards": 42.5,
@@ -697,19 +698,19 @@
       "receiving_yards": 30.5
     },
     "Xavier Worthy": {
-      "receiving_yards": 22.5
+      "receiving_yards": 23.5
     },
     "Noah Gray": {
-      "receiving_yards": 17.5
+      "receiving_yards": 16.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7240,
-    "matched_props": 324,
-    "excluded_goblin_demon_lines": 5842,
+    "total_projections_returned": 7232,
+    "matched_props": 325,
+    "excluded_goblin_demon_lines": 5834,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -748,5 +749,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-29T06:40:41.058716+00:00"
+  "fetched_at": "2026-11-29T07:00:41.994377+00:00"
 }
