@@ -10,11 +10,11 @@
     },
     "Omarion Hampton": {
       "rushing_yards": 63.5,
-      "receiving_yards": 6.5
+      "receiving_yards": 7.5
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 48.5,
-      "receiving_yards": 14.5,
+      "receiving_yards": 15.5,
       "receptions": 2.5
     },
     "Ladd McConkey": {
@@ -52,15 +52,16 @@
       "receiving_yards": 13.5,
       "receptions": 1.5
     },
-    "Charlie Kolar": {
-      "receiving_yards": 13.5
-    },
     "Kyle Williams": {
       "receiving_yards": 11.5
     },
+    "Charlie Kolar": {
+      "receiving_yards": 10.5,
+      "receptions": 1.5
+    },
     "Sam Darnold": {
       "passing_yards": 224.5,
-      "rushing_yards": 4.5
+      "rushing_yards": 5.5
     },
     "Mac Jones": {
       "passing_yards": 207.5,
@@ -80,19 +81,18 @@
       "receptions": 4
     },
     "Zach Charbonnet": {
-      "rushing_yards": 51.5,
-      "receiving_yards": 8.5,
-      "receptions": 1.5
+      "rushing_yards": 52.5,
+      "receiving_yards": 8.5
     },
     "George Kittle": {
       "receiving_yards": 45.5
     },
+    "Jadarian Price": {
+      "rushing_yards": 26.5,
+      "receiving_yards": 8.5
+    },
     "Keenan Allen": {
       "receiving_yards": 25.5
-    },
-    "Jadarian Price": {
-      "rushing_yards": 25.5,
-      "receiving_yards": 8.5
     },
     "Deebo Samuel Sr.": {
       "receiving_yards": 21.5,
@@ -162,14 +162,14 @@
     "Treylon Burks": {
       "receiving_yards": 25.5
     },
-    "Simi Fehoko": {
-      "receiving_yards": 20.5,
-      "receptions": 2
-    },
     "Austin Ekeler": {
       "rushing_yards": 20.5,
       "receiving_yards": 9.5,
       "receptions": 1.5
+    },
+    "Simi Fehoko": {
+      "receiving_yards": 18.5,
+      "receptions": 2
     },
     "Zay Jones": {
       "receiving_yards": 12.5
@@ -348,9 +348,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 3433,
+    "total_projections_returned": 3440,
     "matched_props": 157,
-    "excluded_goblin_demon_lines": 2781,
+    "excluded_goblin_demon_lines": 2787,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -389,5 +389,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-29T19:40:39.629599+00:00"
+  "fetched_at": "2026-11-29T20:00:41.221181+00:00"
 }
