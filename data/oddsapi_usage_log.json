@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "call": "event-odds:a7e7efb75a9792ac63480ae6328dca18",
-      "requests_remaining": 449,
-      "requests_used": 51,
-      "requests_last": 4,
-      "logged_at": "2026-10-01 19:14 UTC"
-    },
-    {
       "call": "event-odds:e0cbd266dcf997089203a1b33ba0333d",
       "requests_remaining": 445,
       "requests_used": 55,
@@ -1399,6 +1392,13 @@
       "requests_used": 296,
       "requests_last": 3,
       "logged_at": "2026-11-28 21:26 UTC"
+    },
+    {
+      "call": "moneylines[bookmakers]",
+      "requests_remaining": 201,
+      "requests_used": 299,
+      "requests_last": 3,
+      "logged_at": "2026-11-29 21:29 UTC"
     }
   ]
 }
