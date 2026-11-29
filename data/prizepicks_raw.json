@@ -61,7 +61,7 @@
       "rushing_yards": 39.5
     },
     "Cam Skattebo": {
-      "rushing_yards": 74.5,
+      "rushing_yards": 75.5,
       "receiving_yards": 15.5
     },
     "Jonathan Taylor": {
@@ -91,7 +91,7 @@
       "receptions": 2
     },
     "Darnell Mooney": {
-      "receiving_yards": 17.5,
+      "receiving_yards": 18.5,
       "receptions": 1.5
     },
     "Ashton Dulin": {
@@ -102,14 +102,18 @@
       "receptions": 1.5
     },
     "Devin Singletary": {
-      "rushing_yards": 11.5,
+      "rushing_yards": 10.5,
       "receiving_yards": 2.5
     },
     "Theo Johnson": {
-      "receiving_yards": 4.5
+      "receiving_yards": 3.5,
+      "receptions": 0.5
     },
     "Jameis Winston": {
       "rushing_yards": 2.5
+    },
+    "Drew Ogletree": {
+      "receptions": 0.5
     },
     "Trevor Lawrence": {
       "passing_yards": 255.5,
@@ -120,7 +124,7 @@
       "rushing_yards": 8.5
     },
     "Chris Rodriguez Jr.": {
-      "rushing_yards": 77.5,
+      "rushing_yards": 76.5,
       "receiving_yards": 7.5
     },
     "Jakobi Meyers": {
@@ -147,28 +151,28 @@
       "receptions": 2.5
     },
     "Chimere Dike": {
-      "receiving_yards": 28.5,
+      "receiving_yards": 29.5,
       "receptions": 3
     },
     "Elic Ayomanor": {
-      "receiving_yards": 25.5
+      "receiving_yards": 28.5
     },
     "Gunnar Helm": {
       "receiving_yards": 21.5,
       "receptions": 3
     },
     "Ameer Abdullah": {
-      "rushing_yards": 18.5,
+      "rushing_yards": 17.5,
       "receptions": 0.5
     },
     "Travis Hunter": {
       "receiving_yards": 13.5,
       "receptions": 1.5
     },
-    "Nate Boerkircher": {
-      "receiving_yards": 10.5
-    },
     "Calvin Ridley": {
+      "receiving_yards": 11.5
+    },
+    "Nate Boerkircher": {
       "receiving_yards": 10.5
     },
     "Daniel Bellinger": {
@@ -285,7 +289,7 @@
       "receptions": 1.5
     },
     "Dalton Schultz": {
-      "receiving_yards": 26.5,
+      "receiving_yards": 25.5,
       "receptions": 3
     },
     "Mark Andrews": {
@@ -330,7 +334,7 @@
       "receptions": 5.5
     },
     "Tee Higgins": {
-      "receiving_yards": 62.5
+      "receiving_yards": 63.5
     },
     "Travis Etienne Jr.": {
       "rushing_yards": 48.5,
@@ -372,7 +376,7 @@
       "rushing_yards": 20.5
     },
     "DJ Uiagalelei": {
-      "passing_yards": 151.5,
+      "passing_yards": 148.5,
       "rushing_yards": 12.5
     },
     "Omarion Hampton": {
@@ -386,41 +390,39 @@
     "Ladd McConkey": {
       "receiving_yards": 35.5
     },
-    "Mack Hollins": {
-      "receiving_yards": 28.5
-    },
     "Corey Kiner": {
       "rushing_yards": 28.5
     },
     "DeMario Douglas": {
-      "receiving_yards": 26.5,
-      "receptions": 2.5
+      "receiving_yards": 27.5
     },
     "Hunter Henry": {
       "receiving_yards": 26.5,
       "receptions": 2.5
     },
+    "Mack Hollins": {
+      "receiving_yards": 26.5
+    },
+    "Tre' Harris": {
+      "receiving_yards": 23.5
+    },
     "Kimani Vidal": {
       "rushing_yards": 22.5,
       "receiving_yards": 9.5
-    },
-    "Tre' Harris": {
-      "receiving_yards": 22.5
     },
     "Quentin Johnston": {
       "receiving_yards": 18.5,
       "receptions": 1.5
     },
     "Eli Raridon": {
-      "receiving_yards": 14.5,
-      "receptions": 2
-    },
-    "Efton Chism III": {
-      "receiving_yards": 13.5,
-      "receptions": 1.5
+      "receiving_yards": 14.5
     },
     "Charlie Kolar": {
       "receiving_yards": 13.5
+    },
+    "Efton Chism III": {
+      "receiving_yards": 12.5,
+      "receptions": 1.5
     },
     "Kyle Williams": {
       "receiving_yards": 10.5
@@ -476,7 +478,7 @@
       "rushing_yards": 20.5
     },
     "Rashid Shaheed": {
-      "receiving_yards": 17.5
+      "receiving_yards": 18.5
     },
     "Kyle Juszczyk": {
       "receiving_yards": 0.5,
@@ -702,9 +704,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7243,
+    "total_projections_returned": 7238,
     "matched_props": 321,
-    "excluded_goblin_demon_lines": 5847,
+    "excluded_goblin_demon_lines": 5842,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -743,5 +745,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-29T13:40:38.400152+00:00"
+  "fetched_at": "2026-11-29T14:00:43.151070+00:00"
 }
