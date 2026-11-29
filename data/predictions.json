@@ -43196,9 +43196,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Matthew Golden|receptions|12": {
     "player": "Matthew Golden",
@@ -47830,5 +47828,31 @@
     "actual": null,
     "hit": null,
     "graded_at": null
+  },
+  "Jack Bech|receiving_yards|12": {
+    "player": "Jack Bech",
+    "team": "LV",
+    "opponent": "CLE",
+    "week": 12,
+    "stat": "receiving_yards",
+    "projected": 16.3,
+    "tier_at_freeze": "Moderate 2026 sample",
+    "market_line": 27.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -11.2,
+    "model_prob": 0.2451,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-11-29 17:20 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "highest_confidence"
+    ]
   }
 }
