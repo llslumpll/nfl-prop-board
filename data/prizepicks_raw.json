@@ -21,7 +21,7 @@
       "receiving_yards": 56.5
     },
     "Jalen Coker": {
-      "receiving_yards": 45.5,
+      "receiving_yards": 44.5,
       "receptions": 3.5
     },
     "Emeka Egbuka": {
@@ -35,13 +35,13 @@
     "Cade Otton": {
       "receiving_yards": 25.5
     },
+    "Ted Hurst III": {
+      "receiving_yards": 23.5,
+      "receptions": 2
+    },
     "Chris Godwin Jr.": {
       "receiving_yards": 23.5,
       "receptions": 2.5
-    },
-    "Ted Hurst III": {
-      "receiving_yards": 22.5,
-      "receptions": 2
     },
     "Kenny Gainwell": {
       "rushing_yards": 21.5,
@@ -155,7 +155,7 @@
     },
     "D'Andre Swift": {
       "rushing_yards": 47.5,
-      "receiving_yards": 17.5
+      "receiving_yards": 18.5
     },
     "Kyle Monangai": {
       "rushing_yards": 34.5,
@@ -403,18 +403,30 @@
     "Pat Freiermuth": {
       "receiving_yards": 25.5
     },
+    "Dak Prescott": {
+      "passing_yards": 268.5,
+      "rushing_yards": 8.5
+    },
+    "Sam Darnold": {
+      "passing_yards": 245.5,
+      "rushing_yards": 6.5
+    },
     "Jaxon Smith-Njigba": {
       "receiving_yards": 105.5,
       "receptions": 7.5
     },
     "CeeDee Lamb": {
-      "receiving_yards": 85.5
+      "receiving_yards": 82.5
     },
     "Zach Charbonnet": {
       "rushing_yards": 68.5
     },
     "George Pickens": {
       "receiving_yards": 65.5
+    },
+    "Javonte Williams": {
+      "rushing_yards": 64.5,
+      "receiving_yards": 10.5
     },
     "Jadarian Price": {
       "rushing_yards": 30.5
@@ -430,18 +442,15 @@
     },
     "Rashid Shaheed": {
       "receiving_yards": 21.5
-    },
-    "Javonte Williams": {
-      "receiving_yards": 10.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 2304,
-    "matched_props": 186,
-    "excluded_goblin_demon_lines": 1884,
+    "total_projections_returned": 2331,
+    "matched_props": 191,
+    "excluded_goblin_demon_lines": 1899,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -451,11 +460,14 @@
       "fg made",
       "fg made (combo)",
       "field goal yards (combo)",
+      "first fg distance (combo)",
       "halves with 100+ pass yards",
       "halves with 25+ receiving yards",
       "halves with 25+ rush yards",
       "int",
       "kicking points",
+      "kicking points (combo)",
+      "last fg distance (combo)",
       "longest completion",
       "longest fg made yds (combo)",
       "longest reception",
@@ -468,11 +480,8 @@
       "pass+rush yds",
       "pass+rush+rec tds",
       "passer rating",
-      "punt touchbacks (combo)",
-      "punts",
-      "punts (combo)",
-      "punts inside 20",
-      "quarters with 1+ reception"
+      "pat made (combo)",
+      "punt touchbacks (combo)"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -480,5 +489,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-30T22:20:31.377919+00:00"
+  "fetched_at": "2026-11-30T22:40:33.713461+00:00"
 }
