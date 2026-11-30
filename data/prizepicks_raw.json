@@ -14,7 +14,7 @@
       "receptions": 3
     },
     "Chuba Hubbard": {
-      "rushing_yards": 65.5,
+      "rushing_yards": 64.5,
       "receiving_yards": 18.5
     },
     "Tetairoa McMillan": {
@@ -60,19 +60,24 @@
       "receiving_yards": 8.5
     },
     "Trevor Etienne": {
-      "rushing_yards": 8.5,
-      "receptions": 0.5
+      "rushing_yards": 6.5,
+      "receptions": 0.5,
+      "receiving_yards": 0.5
     },
     "Patrick Mahomes": {
       "passing_yards": 250.5,
-      "rushing_yards": 10.5
+      "rushing_yards": 9.5
     },
     "Matthew Stafford": {
       "passing_yards": 207.5
     },
     "Blake Corum": {
-      "rushing_yards": 72.5,
+      "rushing_yards": 73.5,
       "receiving_yards": 14.5
+    },
+    "Kenneth Walker III": {
+      "rushing_yards": 68.5,
+      "receiving_yards": 20.5
     },
     "Travis Kelce": {
       "receiving_yards": 52.5
@@ -94,14 +99,14 @@
     "Xavier Worthy": {
       "receiving_yards": 19.5
     },
+    "Tutu Atwell": {
+      "receiving_yards": 14.5
+    },
     "CJ Daniels": {
       "receiving_yards": 14.5,
       "receptions": 1.5
     },
     "Noah Gray": {
-      "receiving_yards": 13.5
-    },
-    "Tutu Atwell": {
       "receiving_yards": 13.5
     },
     "Jayden Daniels": {
@@ -422,9 +427,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 2098,
-    "matched_props": 177,
-    "excluded_goblin_demon_lines": 1713,
+    "total_projections_returned": 2121,
+    "matched_props": 180,
+    "excluded_goblin_demon_lines": 1729,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -463,5 +468,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-30T21:40:31.465019+00:00"
+  "fetched_at": "2026-11-30T22:00:40.995907+00:00"
 }
