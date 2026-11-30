@@ -18,7 +18,7 @@
       "receiving_yards": 18.5
     },
     "Tetairoa McMillan": {
-      "receiving_yards": 55.5
+      "receiving_yards": 56.5
     },
     "Jalen Coker": {
       "receiving_yards": 44.5,
@@ -74,7 +74,7 @@
       "receiving_yards": 52.5
     },
     "Konata Mumpfield": {
-      "receiving_yards": 47.5
+      "receiving_yards": 50.5
     },
     "Rashee Rice": {
       "receiving_yards": 44.5
@@ -100,20 +100,131 @@
       "receiving_yards": 14.5,
       "receptions": 1.5
     },
+    "Jayden Daniels": {
+      "passing_yards": 226.5,
+      "rushing_yards": 30.5
+    },
+    "Cam Ward": {
+      "passing_yards": 212.5,
+      "rushing_yards": 12.5
+    },
+    "Tony Pollard": {
+      "rushing_yards": 68.5
+    },
+    "Jacory Croskey-Merritt": {
+      "rushing_yards": 55.5
+    },
+    "Trevor Lawrence": {
+      "passing_yards": 248.5,
+      "rushing_yards": 8.5
+    },
+    "Caleb Williams": {
+      "passing_yards": 240.5,
+      "rushing_yards": 17.5
+    },
+    "D'Andre Swift": {
+      "rushing_yards": 47.5
+    },
+    "Luther Burden III": {
+      "rushing_yards": 0.5
+    },
+    "Jordan Love": {
+      "passing_yards": 271.5,
+      "rushing_yards": 3.5
+    },
+    "Tyler Shough": {
+      "passing_yards": 244.5,
+      "rushing_yards": 18.5
+    },
+    "Travis Etienne Jr.": {
+      "rushing_yards": 40.5
+    },
+    "Justin Herbert": {
+      "passing_yards": 196.5,
+      "rushing_yards": 20.5
+    },
+    "Omarion Hampton": {
+      "rushing_yards": 58.5
+    },
+    "Joe Burrow": {
+      "passing_yards": 277.5,
+      "rushing_yards": 8.5
+    },
+    "Shedeur Sanders": {
+      "passing_yards": 194.5,
+      "rushing_yards": 17.5
+    },
+    "Quinshon Judkins": {
+      "rushing_yards": 48.5
+    },
+    "J.J. McCarthy": {
+      "passing_yards": 214.5,
+      "rushing_yards": 16.5
+    },
+    "Christian McCaffrey": {
+      "rushing_yards": 60.5
+    },
+    "Jared Goff": {
+      "passing_yards": 274.5,
+      "rushing_yards": 0.5
+    },
+    "Michael Penix Jr.": {
+      "passing_yards": 220.5,
+      "rushing_yards": 9.5
+    },
+    "Jahmyr Gibbs": {
+      "rushing_yards": 98.5
+    },
+    "Bijan Robinson": {
+      "rushing_yards": 82.5
+    },
+    "Joe Milton III": {
+      "passing_yards": 202.5,
+      "rushing_yards": 23.5
+    },
+    "Bo Nix": {
+      "passing_yards": 215.5,
+      "rushing_yards": 7.5
+    },
+    "Kyle McCord": {
+      "passing_yards": 166.5,
+      "rushing_yards": 8.5
+    },
+    "Jonah Coleman": {
+      "rushing_yards": 80.5
+    },
+    "Ollie Gordon II": {
+      "rushing_yards": 58.5
+    },
+    "Kirk Cousins": {
+      "passing_yards": 242.5,
+      "rushing_yards": 0.5
+    },
+    "Aaron Jones Sr.": {
+      "rushing_yards": 34.5
+    },
+    "Josh Allen": {
+      "passing_yards": 226.5,
+      "rushing_yards": 26.5
+    },
+    "Tommy DeVito": {
+      "passing_yards": 169.5,
+      "rushing_yards": 21.5
+    },
     "James Cook III": {
-      "rushing_yards": 85.5,
-      "receiving_yards": 10.5
+      "rushing_yards": 86.5
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 51.5,
-      "receiving_yards": 18.5
+      "receiving_yards": 17.5
     },
     "DJ Moore": {
-      "receiving_yards": 47.5,
-      "receptions": 3.5
+      "receiving_yards": 48.5,
+      "receptions": 3.5,
+      "rushing_yards": 0.5
     },
     "Khalil Shakir": {
-      "receiving_yards": 30.5
+      "receiving_yards": 31.5
     },
     "Dalton Kincaid": {
       "receiving_yards": 29.5
@@ -122,13 +233,10 @@
       "receiving_yards": 24.5,
       "receptions": 2.5
     },
-    "Corey Kiner": {
-      "rushing_yards": 22.5
-    },
     "Keon Coleman": {
       "receiving_yards": 22.5
     },
-    "Tommy DeVito": {
+    "Corey Kiner": {
       "rushing_yards": 21.5
     },
     "Eli Raridon": {
@@ -141,15 +249,25 @@
     "Dawson Knox": {
       "receiving_yards": 12.5,
       "receptions": 1.5
+    },
+    "C.J. Stroud": {
+      "passing_yards": 248.5,
+      "rushing_yards": 12.5
+    },
+    "Mason Rudolph": {
+      "passing_yards": 182.5
+    },
+    "Jaylen Warren": {
+      "rushing_yards": 62.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 1618,
-    "matched_props": 62,
-    "excluded_goblin_demon_lines": 1386,
+    "total_projections_returned": 1670,
+    "matched_props": 114,
+    "excluded_goblin_demon_lines": 1387,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -188,5 +306,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-30T18:00:53.605918+00:00"
+  "fetched_at": "2026-11-30T18:20:32.714699+00:00"
 }
