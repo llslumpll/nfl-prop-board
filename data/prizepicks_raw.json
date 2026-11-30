@@ -60,16 +60,15 @@
       "receiving_yards": 7.5
     },
     "Patrick Mahomes": {
-      "passing_yards": 242.5,
+      "passing_yards": 250.5,
       "rushing_yards": 8.5
     },
     "Matthew Stafford": {
       "passing_yards": 207.5
     },
     "Blake Corum": {
-      "rushing_yards": 74.5,
-      "receiving_yards": 16.5,
-      "receptions": 2.5
+      "rushing_yards": 73.5,
+      "receiving_yards": 15.5
     },
     "Konata Mumpfield": {
       "receiving_yards": 49.5
@@ -81,8 +80,8 @@
       "receiving_yards": 45.5
     },
     "Kyren Williams": {
-      "rushing_yards": 42.5,
-      "receiving_yards": 19.5,
+      "rushing_yards": 39.5,
+      "receiving_yards": 18.5,
       "receptions": 3.5
     },
     "Josh Downs": {
@@ -99,9 +98,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 888,
-    "matched_props": 42,
-    "excluded_goblin_demon_lines": 725,
+    "total_projections_returned": 921,
+    "matched_props": 41,
+    "excluded_goblin_demon_lines": 756,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -109,6 +108,8 @@
       "consecutive pass completions",
       "fantasy score",
       "fg made",
+      "halves with 100+ pass yards",
+      "halves with 25+ receiving yards",
       "halves with 25+ rush yards",
       "int",
       "kicking points",
@@ -126,13 +127,11 @@
       "punt touchbacks (combo)",
       "punts",
       "punts (combo)",
+      "quarters with 1+ reception",
       "quarters with 10+ rush yards",
-      "quarters with 5+ rush yards",
-      "rec targets",
-      "rec tds",
-      "receiving yards",
-      "receptions",
-      "rush attempts"
+      "quarters with 25+ pass yards",
+      "quarters with 5+ receiving yards",
+      "quarters with 5+ rush yards"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -140,5 +139,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-30T03:20:35.091551+00:00"
+  "fetched_at": "2026-11-30T03:40:36.001684+00:00"
 }
