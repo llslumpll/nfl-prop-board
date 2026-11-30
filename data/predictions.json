@@ -47883,10 +47883,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Ashton Jeanty|receiving_yards|12": {
     "player": "Ashton Jeanty",
@@ -48078,6 +48075,59 @@
     "graded_at": null,
     "best5_tags": [
       "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Christian Watson|receiving_yards|13": {
+    "player": "Christian Watson",
+    "team": "GB",
+    "opponent": "NO",
+    "week": 13,
+    "stat": "receiving_yards",
+    "projected": 56.1,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 70.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -14.4,
+    "model_prob": 0.3487,
+    "signals": {
+      "injury_flagged": "Limited Participation in Practice",
+      "opponent_recent_form": "better",
+      "usage_trend": "down"
+    },
+    "frozen_at": "2026-11-30 18:40 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "D'Andre Swift|receiving_yards|13": {
+    "player": "D'Andre Swift",
+    "team": "CHI",
+    "opponent": "JAX",
+    "week": 13,
+    "stat": "receiving_yards",
+    "projected": 21.3,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 14.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 6.8,
+    "model_prob": 0.6537,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-11-30 18:40 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
       "highest_confidence"
     ]
   }
