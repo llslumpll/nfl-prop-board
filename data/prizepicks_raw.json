@@ -224,10 +224,18 @@
       "receiving_yards": 46.5
     },
     "Isaiah Likely": {
-      "receiving_yards": 46.5
+      "receiving_yards": 46.5,
+      "receptions": 4.5
+    },
+    "Malachi Fields": {
+      "receiving_yards": 36.5
     },
     "Keenan Allen": {
       "receiving_yards": 26.5
+    },
+    "Darnell Mooney": {
+      "receiving_yards": 15.5,
+      "receptions": 1.5
     },
     "Jared Goff": {
       "passing_yards": 274.5,
@@ -409,9 +417,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 1957,
-    "matched_props": 170,
-    "excluded_goblin_demon_lines": 1591,
+    "total_projections_returned": 2065,
+    "matched_props": 174,
+    "excluded_goblin_demon_lines": 1684,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -450,5 +458,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-30T20:20:32.375625+00:00"
+  "fetched_at": "2026-11-30T20:40:32.012042+00:00"
 }
