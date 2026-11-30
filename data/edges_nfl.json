@@ -489,6 +489,7 @@
    "fair": 0.4057,
    "first_ev": 0.0232,
    "first_seen": "2026-11-29 02:00 UTC",
+   "hit": false,
    "home": "LAC",
    "kalshi": "YES LAC at 38%",
    "kickoff": "2026-11-29T21:05:00+00:00",
@@ -500,7 +501,8 @@
    "model_agrees": true,
    "ref": "FanDuel -158/+134",
    "side": "LAC ML",
-   "status": "pending",
+   "status": "graded",
+   "units": -1.0,
    "week": 12
   },
   "moneyline|SEA @ SF: SF wins": {
@@ -511,6 +513,7 @@
    "fair": 0.5558,
    "first_ev": 0.074,
    "first_seen": "2026-11-27 22:23 UTC",
+   "hit": true,
    "home": "SF",
    "kalshi": "YES SF at 49%",
    "kickoff": "2026-11-29T21:25:00+00:00",
@@ -522,7 +525,8 @@
    "model_agrees": true,
    "ref": "FanDuel +116/-134",
    "side": "SF ML",
-   "status": "pending",
+   "status": "graded",
+   "units": 0.9704,
    "week": 12
   },
   "spread|DEN @ PIT: PIT +2.5": {
@@ -557,6 +561,7 @@
    "fair": 0.4884,
    "first_ev": 0.023,
    "first_seen": "2026-11-28 23:40 UTC",
+   "hit": true,
    "home": "CLE",
    "kalshi": "NO CLE by over 4.5 at 46%",
    "kickoff": "2026-11-30T01:20:00+00:00",
@@ -568,7 +573,8 @@
    "model_agrees": true,
    "ref": "FanDuel LV +4.5",
    "side": "LV +4.5",
-   "status": "pending",
+   "status": "graded",
+   "units": 1.0947,
    "week": 12
   },
   "spread|SEA @ SF: SF -2.5": {
@@ -579,6 +585,7 @@
    "fair": 0.5,
    "first_ev": 0.0473,
    "first_seen": "2026-11-27 22:23 UTC",
+   "hit": true,
    "home": "SF",
    "kalshi": "YES SF by over 2.5 at 43%",
    "kickoff": "2026-11-29T21:25:00+00:00",
@@ -590,7 +597,8 @@
    "model_agrees": true,
    "ref": "FanDuel SF -2.5",
    "side": "SF -2.5",
-   "status": "pending",
+   "status": "graded",
+   "units": 1.2361,
    "week": 12
   },
   "total|DEN @ PIT: OVER 37.5": {
@@ -625,6 +633,7 @@
    "fair": 0.4768,
    "first_ev": 0.0203,
    "first_seen": "2026-11-29 23:20 UTC",
+   "hit": false,
    "home": "CLE",
    "kalshi": "YES over 38.5 at 44%",
    "kickoff": "2026-11-30T01:20:00+00:00",
@@ -636,7 +645,8 @@
    "model_agrees": true,
    "ref": "FanDuel 38.5 (+100/-120)",
    "side": "OVER 38.5",
-   "status": "pending",
+   "status": "graded",
+   "units": -1.0,
    "week": 12
   },
   "total|SEA @ SF: OVER 44.5": {
@@ -647,6 +657,7 @@
    "fair": 0.4768,
    "first_ev": 0.0428,
    "first_seen": "2026-11-27 22:23 UTC",
+   "hit": false,
    "home": "SF",
    "kalshi": "YES over 44.5 at 42%",
    "kickoff": "2026-11-29T21:25:00+00:00",
@@ -658,7 +669,8 @@
    "model_agrees": true,
    "ref": "FanDuel 44.5 (+100/-120)",
    "side": "OVER 44.5",
-   "status": "pending",
+   "status": "graded",
+   "units": -1.0,
    "week": 12
   }
  }
