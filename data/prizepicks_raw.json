@@ -57,7 +57,7 @@
       "receiving_yards": 10.5
     },
     "John Metchie III": {
-      "receiving_yards": 8.5
+      "receiving_yards": 7.5
     },
     "Trevor Etienne": {
       "rushing_yards": 7.5,
@@ -65,7 +65,7 @@
     },
     "Patrick Mahomes": {
       "passing_yards": 250.5,
-      "rushing_yards": 9.5
+      "rushing_yards": 10.5
     },
     "Matthew Stafford": {
       "passing_yards": 207.5
@@ -432,7 +432,7 @@
       "receiving_yards": 25.5
     },
     "Dak Prescott": {
-      "passing_yards": 268.5,
+      "passing_yards": 261.5,
       "rushing_yards": 8.5
     },
     "Sam Darnold": {
@@ -440,7 +440,7 @@
       "rushing_yards": 6.5
     },
     "Jaxon Smith-Njigba": {
-      "receiving_yards": 105.5
+      "receiving_yards": 109.5
     },
     "CeeDee Lamb": {
       "receiving_yards": 82.5
@@ -452,7 +452,7 @@
       "receiving_yards": 65.5
     },
     "Javonte Williams": {
-      "rushing_yards": 64.5,
+      "rushing_yards": 59.5,
       "receiving_yards": 10.5
     },
     "Jadarian Price": {
@@ -468,16 +468,16 @@
       "receiving_yards": 22.5
     },
     "Rashid Shaheed": {
-      "receiving_yards": 21.5
+      "receiving_yards": 20.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 2566,
+    "total_projections_returned": 2693,
     "matched_props": 204,
-    "excluded_goblin_demon_lines": 2089,
+    "excluded_goblin_demon_lines": 2209,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -516,5 +516,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-30T23:20:32.937050+00:00"
+  "fetched_at": "2026-11-30T23:40:33.340205+00:00"
 }
