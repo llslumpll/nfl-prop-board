@@ -18,7 +18,7 @@
       "receiving_yards": 18.5
     },
     "Tetairoa McMillan": {
-      "receiving_yards": 56.5
+      "receiving_yards": 55.5
     },
     "Jalen Coker": {
       "receiving_yards": 44.5,
@@ -45,7 +45,7 @@
     },
     "Kenny Gainwell": {
       "rushing_yards": 22.5,
-      "receiving_yards": 16.5
+      "receiving_yards": 17.5
     },
     "Tommy Tremble": {
       "receiving_yards": 21.5
@@ -71,7 +71,7 @@
       "passing_yards": 207.5
     },
     "Blake Corum": {
-      "rushing_yards": 73.5,
+      "rushing_yards": 71.5,
       "receiving_yards": 14.5
     },
     "Kenneth Walker III": {
@@ -86,7 +86,7 @@
       "receiving_yards": 51.5
     },
     "Rashee Rice": {
-      "receiving_yards": 47.5
+      "receiving_yards": 46.5
     },
     "Kyren Williams": {
       "rushing_yards": 41.5,
@@ -96,12 +96,12 @@
       "receiving_yards": 35.5,
       "receptions": 3
     },
-    "Xavier Worthy": {
-      "receiving_yards": 19.5
-    },
     "Emmett Johnson": {
       "rushing_yards": 19.5,
       "receiving_yards": 14.5
+    },
+    "Xavier Worthy": {
+      "receiving_yards": 18.5
     },
     "Tutu Atwell": {
       "receiving_yards": 14.5
@@ -111,7 +111,7 @@
       "receptions": 1.5
     },
     "Noah Gray": {
-      "receiving_yards": 13.5
+      "receiving_yards": 12.5
     },
     "Jayden Daniels": {
       "passing_yards": 226.5,
@@ -288,7 +288,7 @@
       "receptions": 1.5
     },
     "Jared Goff": {
-      "passing_yards": 274.5,
+      "passing_yards": 269.5,
       "rushing_yards": 0.5
     },
     "Michael Penix Jr.": {
@@ -296,7 +296,7 @@
       "rushing_yards": 9.5
     },
     "Jahmyr Gibbs": {
-      "rushing_yards": 98.5,
+      "rushing_yards": 100.5,
       "receiving_yards": 34.5
     },
     "Bijan Robinson": {
@@ -307,10 +307,12 @@
       "receiving_yards": 80.5
     },
     "Drake London": {
-      "receiving_yards": 74.5
+      "receiving_yards": 74.5,
+      "receptions": 6.5
     },
     "Jameson Williams": {
-      "receiving_yards": 57.5
+      "receiving_yards": 57.5,
+      "receptions": 3.5
     },
     "Sam LaPorta": {
       "receiving_yards": 43.5
@@ -475,9 +477,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 2693,
-    "matched_props": 204,
-    "excluded_goblin_demon_lines": 2209,
+    "total_projections_returned": 2877,
+    "matched_props": 206,
+    "excluded_goblin_demon_lines": 2371,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -516,5 +518,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-11-30T23:40:33.340205+00:00"
+  "fetched_at": "2026-12-01T00:00:48.447158+00:00"
 }

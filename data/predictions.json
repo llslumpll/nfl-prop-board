@@ -45837,10 +45837,10 @@
     "stat": "receptions",
     "projected": 3.7,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 3.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 0.2,
     "model_prob": null,
     "signals": {
       "target_share_trend": "up"
@@ -45849,7 +45849,13 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ],
+    "line_attached_at": "2026-12-01 00:04 UTC",
+    "line_attach_note": "Projection frozen 2026-11-26 22:32 UTC; this prizepicks line was first seen 2026-12-01 00:04 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Rome Odunze|receptions|13": {
     "player": "Rome Odunze",
@@ -48765,10 +48771,10 @@
     "stat": "receptions",
     "projected": 5.1,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 6.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -1.4,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Limited Participation in Practice",
@@ -48778,7 +48784,13 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ],
+    "line_attached_at": "2026-12-01 00:04 UTC",
+    "line_attach_note": "Projection frozen 2026-11-30 20:52 UTC; this prizepicks line was first seen 2026-12-01 00:04 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Trey McBride|receptions|13": {
     "player": "Trey McBride",
