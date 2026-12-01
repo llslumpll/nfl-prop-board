@@ -20,7 +20,8 @@
       "receiving_yards": 49.5
     },
     "Konata Mumpfield": {
-      "receiving_yards": 46.5
+      "receiving_yards": 45.5,
+      "receptions": 3.5
     },
     "Rashee Rice": {
       "receiving_yards": 44.5
@@ -53,7 +54,7 @@
       "receptions": 1.5
     },
     "CJ Daniels": {
-      "receiving_yards": 10.5
+      "receiving_yards": 11.5
     },
     "Tutu Atwell": {
       "receiving_yards": 9.5
@@ -97,7 +98,8 @@
       "receiving_yards": 33.5
     },
     "Gunnar Helm": {
-      "receiving_yards": 18.5
+      "receiving_yards": 19.5,
+      "receptions": 2.5
     },
     "Trevor Lawrence": {
       "passing_yards": 252.5,
@@ -295,7 +297,7 @@
     },
     "Jahmyr Gibbs": {
       "rushing_yards": 104.5,
-      "receiving_yards": 32.5
+      "receiving_yards": 33.5
     },
     "Bijan Robinson": {
       "rushing_yards": 91.5,
@@ -333,14 +335,14 @@
       "receptions": 6.5
     },
     "Saquon Barkley": {
-      "rushing_yards": 54.5,
+      "rushing_yards": 57.5,
       "receiving_yards": 9.5
     },
     "Makai Lemon": {
       "receiving_yards": 39.5
     },
     "Darius Cooper": {
-      "receiving_yards": 30.5,
+      "receiving_yards": 29.5,
       "receptions": 2.5
     },
     "Simi Fehoko": {
@@ -512,7 +514,7 @@
     },
     "Woody Marks": {
       "rushing_yards": 21.5,
-      "receiving_yards": 15.5
+      "receiving_yards": 14.5
     },
     "Dak Prescott": {
       "passing_yards": 259.5,
@@ -529,7 +531,7 @@
       "receiving_yards": 82.5
     },
     "Zach Charbonnet": {
-      "rushing_yards": 68.5,
+      "rushing_yards": 69.5,
       "receiving_yards": 10.5
     },
     "George Pickens": {
@@ -543,14 +545,14 @@
       "rushing_yards": 28.5,
       "receiving_yards": 8.5
     },
+    "AJ Barner": {
+      "receiving_yards": 26.5
+    },
     "Cooper Kupp": {
       "receiving_yards": 25.5
     },
-    "AJ Barner": {
-      "receiving_yards": 24.5
-    },
     "Ryan Flournoy": {
-      "receiving_yards": 22.5
+      "receiving_yards": 21.5
     },
     "Rashid Shaheed": {
       "receiving_yards": 21.5
@@ -560,9 +562,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 3964,
-    "matched_props": 250,
-    "excluded_goblin_demon_lines": 3302,
+    "total_projections_returned": 3978,
+    "matched_props": 252,
+    "excluded_goblin_demon_lines": 3301,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -580,6 +582,7 @@
       "pass yards",
       "pass yards (combo)",
       "pass+rush yds",
+      "rec targets",
       "rec tds",
       "receiving yards",
       "receiving yards (combo)",
@@ -600,5 +603,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-01T21:40:48.807054+00:00"
+  "fetched_at": "2026-12-01T22:00:48.065663+00:00"
 }

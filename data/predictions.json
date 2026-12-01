@@ -45914,7 +45914,6 @@
     "graded_at": null,
     "td_rule": "scoring",
     "best5_tags": [
-      "best_value",
       "highest_confidence"
     ]
   },
@@ -46512,7 +46511,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "td_rule": "scoring"
+    "td_rule": "scoring",
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "Kenneth Walker III|any_td|13": {
     "player": "Kenneth Walker III",
@@ -48148,7 +48150,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "D'Andre Swift|receiving_yards|13": {
     "player": "D'Andre Swift",
@@ -48348,7 +48352,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "Carnell Tate|receiving_yards|13": {
     "player": "Carnell Tate",
@@ -48495,7 +48501,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Omar Cooper Jr.|receptions|14": {
     "player": "Omar Cooper Jr.",
@@ -49688,9 +49696,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Tyler Shough|passing_yards|13": {
     "player": "Tyler Shough",
@@ -49737,9 +49743,6 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   }
 }
