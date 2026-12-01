@@ -23,7 +23,7 @@
       "receiving_yards": 50.5
     },
     "Rashee Rice": {
-      "receiving_yards": 45.5
+      "receiving_yards": 44.5
     },
     "Kyren Williams": {
       "rushing_yards": 38.5,
@@ -53,7 +53,7 @@
       "receiving_yards": 12.5
     },
     "Jayden Daniels": {
-      "passing_yards": 216.5,
+      "passing_yards": 225.5,
       "rushing_yards": 30.5
     },
     "Cam Ward": {
@@ -68,7 +68,9 @@
       "receiving_yards": 62.5
     },
     "Jacory Croskey-Merritt": {
-      "rushing_yards": 55.5
+      "rushing_yards": 55.5,
+      "receiving_yards": 9.5,
+      "receptions": 1.5
     },
     "Stefon Diggs": {
       "receiving_yards": 49.5
@@ -81,7 +83,7 @@
       "rushing_yards": 10.5
     },
     "Caleb Williams": {
-      "passing_yards": 236.5,
+      "passing_yards": 237.5,
       "rushing_yards": 18.5
     },
     "Luther Burden III": {
@@ -90,11 +92,10 @@
       "rushing_yards": 0.5
     },
     "Jakobi Meyers": {
-      "receiving_yards": 64.5
+      "receiving_yards": 63.5
     },
     "Rome Odunze": {
-      "receiving_yards": 56.5,
-      "receptions": 3.5
+      "receiving_yards": 56.5
     },
     "D'Andre Swift": {
       "rushing_yards": 44.5,
@@ -109,7 +110,7 @@
       "receiving_yards": 25.5
     },
     "Kalif Raymond": {
-      "receiving_yards": 23.5,
+      "receiving_yards": 22.5,
       "receptions": 2.5
     },
     "Stephen Carlson": {
@@ -174,10 +175,11 @@
       "rushing_yards": 19.5
     },
     "Ja'Marr Chase": {
-      "receiving_yards": 90.5
+      "receiving_yards": 90.5,
+      "receptions": 7.5
     },
     "Tee Higgins": {
-      "receiving_yards": 69.5
+      "receiving_yards": 71.5
     },
     "Quinshon Judkins": {
       "rushing_yards": 48.5,
@@ -188,7 +190,7 @@
     },
     "Chase Brown": {
       "rushing_yards": 46.5,
-      "receiving_yards": 21.5,
+      "receiving_yards": 22.5,
       "receptions": 3.5
     },
     "Harold Fannin Jr.": {
@@ -393,12 +395,12 @@
       "receptions": 1.5
     },
     "C.J. Stroud": {
-      "passing_yards": 234.5,
+      "passing_yards": 233.5,
       "rushing_yards": 12.5
     },
     "Mason Rudolph": {
       "passing_yards": 186.5,
-      "rushing_yards": 7.5
+      "rushing_yards": 6.5
     },
     "Nico Collins": {
       "receiving_yards": 65.5
@@ -416,7 +418,7 @@
       "receiving_yards": 35.5
     },
     "Rico Dowdle": {
-      "rushing_yards": 31.5,
+      "rushing_yards": 32.5,
       "receiving_yards": 9.5
     },
     "Tank Dell": {
@@ -476,9 +478,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 3144,
-    "matched_props": 209,
-    "excluded_goblin_demon_lines": 2627,
+    "total_projections_returned": 3252,
+    "matched_props": 211,
+    "excluded_goblin_demon_lines": 2711,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -516,5 +518,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-01T16:00:43.126225+00:00"
+  "fetched_at": "2026-12-01T16:20:42.396040+00:00"
 }
