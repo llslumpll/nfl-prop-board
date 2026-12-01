@@ -1,68 +1,5 @@
 {
   "props": {
-    "Bryce Young": {
-      "passing_yards": 235.5,
-      "rushing_yards": 5.5
-    },
-    "Baker Mayfield": {
-      "passing_yards": 203.5,
-      "rushing_yards": 15.5
-    },
-    "Bucky Irving": {
-      "rushing_yards": 82.5,
-      "receiving_yards": 17.5,
-      "receptions": 3
-    },
-    "Chuba Hubbard": {
-      "rushing_yards": 65.5,
-      "receiving_yards": 18.5
-    },
-    "Tetairoa McMillan": {
-      "receiving_yards": 55.5
-    },
-    "Jalen Coker": {
-      "receiving_yards": 44.5,
-      "receptions": 3.5
-    },
-    "Emeka Egbuka": {
-      "receiving_yards": 39.5,
-      "receptions": 3.5
-    },
-    "Darren Waller": {
-      "receiving_yards": 28.5,
-      "receptions": 2.5
-    },
-    "Cade Otton": {
-      "receiving_yards": 25.5
-    },
-    "Ted Hurst III": {
-      "receiving_yards": 24.5,
-      "receptions": 2
-    },
-    "Chris Godwin Jr.": {
-      "receiving_yards": 23.5,
-      "receptions": 2.5
-    },
-    "Kenny Gainwell": {
-      "rushing_yards": 22.5,
-      "receiving_yards": 16.5
-    },
-    "Tommy Tremble": {
-      "receiving_yards": 21.5
-    },
-    "Tez Johnson": {
-      "receiving_yards": 10.5
-    },
-    "Mitchell Evans": {
-      "receiving_yards": 10.5
-    },
-    "John Metchie III": {
-      "receiving_yards": 8.5
-    },
-    "Trevor Etienne": {
-      "rushing_yards": 7.5,
-      "receptions": 0.5
-    },
     "Patrick Mahomes": {
       "passing_yards": 250.5,
       "rushing_yards": 10.5
@@ -71,7 +8,7 @@
       "passing_yards": 207.5
     },
     "Blake Corum": {
-      "rushing_yards": 71.5,
+      "rushing_yards": 72.5,
       "receiving_yards": 14.5
     },
     "Kenneth Walker III": {
@@ -230,7 +167,7 @@
       "rushing_yards": 8.5
     },
     "Shedeur Sanders": {
-      "passing_yards": 200.5,
+      "passing_yards": 202.5,
       "rushing_yards": 19.5
     },
     "Ja'Marr Chase": {
@@ -291,7 +228,7 @@
       "receiving_yards": 26.5
     },
     "Darnell Mooney": {
-      "receiving_yards": 15.5,
+      "receiving_yards": 16.5,
       "receptions": 1.5
     },
     "Jared Goff": {
@@ -484,40 +421,32 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 2934,
-    "matched_props": 209,
-    "excluded_goblin_demon_lines": 2423,
+    "total_projections_returned": 2227,
+    "matched_props": 180,
+    "excluded_goblin_demon_lines": 1856,
     "sample_stat_types_seen": [
       "anytime tds",
-      "completion percentage",
-      "completions in first 10 pass attempts",
-      "consecutive pass completions",
       "fantasy score",
       "fg made",
-      "fg made (combo)",
-      "field goal yards (combo)",
-      "first fg distance (combo)",
-      "halves with 100+ pass yards",
-      "halves with 25+ receiving yards",
-      "halves with 25+ rush yards",
       "int",
       "kicking points",
-      "kicking points (combo)",
-      "last fg distance (combo)",
       "longest completion",
-      "longest fg made yds (combo)",
       "longest reception",
       "longest rush",
       "pass attempts",
       "pass completions",
       "pass tds",
       "pass yards",
-      "pass yards (combo)",
       "pass+rush yds",
-      "pass+rush+rec tds",
-      "passer rating",
-      "pat made (combo)",
-      "punt touchbacks (combo)"
+      "rec tds",
+      "receiving yards",
+      "receptions",
+      "rush attempts",
+      "rush tds",
+      "rush yards",
+      "rush+rec yds",
+      "sacks",
+      "tackles+ast"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -525,5 +454,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-01T01:00:37.811161+00:00"
+  "fetched_at": "2026-12-01T01:20:38.152973+00:00"
 }
