@@ -48336,9 +48336,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "Carnell Tate|receiving_yards|13": {
     "player": "Carnell Tate",
@@ -49679,6 +49677,31 @@
       "opponent_recent_form": "better"
     },
     "frozen_at": "2026-12-01 05:24 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
+    ]
+  },
+  "Stefon Diggs|receiving_yards|13": {
+    "player": "Stefon Diggs",
+    "team": "WAS",
+    "opponent": "TEN",
+    "week": 13,
+    "stat": "receiving_yards",
+    "projected": 63.7,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 49.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 14.2,
+    "model_prob": 0.6534,
+    "signals": {
+      "injury_flagged": "Did Not Participate In Practice"
+    },
+    "frozen_at": "2026-12-01 15:23 UTC",
     "graded": false,
     "actual": null,
     "hit": null,
