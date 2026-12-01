@@ -424,11 +424,11 @@
     "Tai Felton": {
       "receiving_yards": 21.5
     },
+    "Myles Price": {
+      "receiving_yards": 17.5
+    },
     "Tommy Tremble": {
       "receiving_yards": 16.5
-    },
-    "Myles Price": {
-      "receiving_yards": 12.5
     },
     "Mitchell Evans": {
       "receiving_yards": 9.5
@@ -439,11 +439,12 @@
     },
     "Tommy DeVito": {
       "passing_yards": 172.5,
-      "rushing_yards": 21.5
+      "rushing_yards": 18.5
     },
     "James Cook III": {
       "rushing_yards": 87.5,
-      "receiving_yards": 9.5
+      "receiving_yards": 9.5,
+      "receptions": 1.5
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 51.5,
@@ -467,19 +468,18 @@
     "Corey Kiner": {
       "rushing_yards": 22.5
     },
-    "Keon Coleman": {
-      "receiving_yards": 22.5
-    },
     "Eli Raridon": {
       "receiving_yards": 21.5
+    },
+    "Keon Coleman": {
+      "receiving_yards": 19.5
     },
     "Ty Johnson": {
       "receiving_yards": 15.5,
       "rushing_yards": 4.5
     },
     "Dawson Knox": {
-      "receiving_yards": 12.5,
-      "receptions": 1.5
+      "receiving_yards": 9.5
     },
     "C.J. Stroud": {
       "passing_yards": 233.5,
@@ -568,9 +568,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4129,
+    "total_projections_returned": 4219,
     "matched_props": 254,
-    "excluded_goblin_demon_lines": 3444,
+    "excluded_goblin_demon_lines": 3532,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -609,5 +609,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-01T23:20:40.830674+00:00"
+  "fetched_at": "2026-12-01T23:40:42.619938+00:00"
 }
