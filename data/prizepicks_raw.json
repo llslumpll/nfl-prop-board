@@ -26,7 +26,7 @@
       "receiving_yards": 45.5
     },
     "Kyren Williams": {
-      "rushing_yards": 39.5,
+      "rushing_yards": 38.5,
       "receiving_yards": 18.5
     },
     "Josh Downs": {
@@ -39,11 +39,11 @@
     "Xavier Worthy": {
       "receiving_yards": 18.5
     },
-    "Noah Gray": {
-      "receiving_yards": 14.5
-    },
     "CJ Daniels": {
       "receiving_yards": 14.5
+    },
+    "Noah Gray": {
+      "receiving_yards": 13.5
     },
     "Cyrus Allen": {
       "receiving_yards": 13.5
@@ -64,7 +64,7 @@
       "receiving_yards": 17.5
     },
     "Jacory Croskey-Merritt": {
-      "rushing_yards": 55.5,
+      "rushing_yards": 57.5,
       "receiving_yards": 9.5
     },
     "Carnell Tate": {
@@ -129,41 +129,14 @@
       "passing_yards": 271.5,
       "rushing_yards": 3.5
     },
-    "Tyler Shough": {
-      "passing_yards": 238.5,
-      "rushing_yards": 18.5
-    },
     "Matthew Golden": {
-      "receiving_yards": 73.5,
-      "receptions": 5.5
+      "receiving_yards": 73.5
     },
     "Christian Watson": {
-      "receiving_yards": 70.5,
-      "receptions": 4.5
-    },
-    "Chris Olave": {
-      "receiving_yards": 66.5
-    },
-    "Jordyn Tyson": {
-      "receiving_yards": 44.5
-    },
-    "Travis Etienne Jr.": {
-      "rushing_yards": 39.5,
-      "receiving_yards": 10.5
+      "receiving_yards": 70.5
     },
     "Tucker Kraft": {
       "receiving_yards": 39.5
-    },
-    "Devaughn Vele": {
-      "receiving_yards": 32.5,
-      "receptions": 3.5
-    },
-    "Alvin Kamara": {
-      "receiving_yards": 13.5,
-      "rushing_yards": 3.5
-    },
-    "Savion Williams": {
-      "rushing_yards": 6.5
     },
     "Baker Mayfield": {
       "passing_yards": 211.5,
@@ -371,21 +344,26 @@
       "rushing_yards": 0.5
     },
     "Bryce Young": {
-      "passing_yards": 221.5,
+      "passing_yards": 219.5,
       "rushing_yards": 2.5
     },
     "Justin Jefferson": {
       "receiving_yards": 83.5
     },
+    "Chuba Hubbard": {
+      "rushing_yards": 65.5,
+      "receiving_yards": 15.5,
+      "receptions": 2.5
+    },
     "Tetairoa McMillan": {
-      "receiving_yards": 60.5
+      "receiving_yards": 59.5
     },
     "Jordan Mason": {
       "rushing_yards": 57.5,
       "receiving_yards": 6.5
     },
     "Jalen Coker": {
-      "receiving_yards": 48.5
+      "receiving_yards": 47.5
     },
     "T.J. Hockenson": {
       "receiving_yards": 45.5,
@@ -393,7 +371,7 @@
     },
     "Aaron Jones Sr.": {
       "rushing_yards": 34.5,
-      "receiving_yards": 8.5,
+      "receiving_yards": 7.5,
       "receptions": 1.5
     },
     "Darren Waller": {
@@ -454,7 +432,7 @@
       "receptions": 1.5
     },
     "C.J. Stroud": {
-      "passing_yards": 232.5,
+      "passing_yards": 233.5,
       "rushing_yards": 13.5
     },
     "Mason Rudolph": {
@@ -477,7 +455,7 @@
       "receiving_yards": 35.5
     },
     "Rico Dowdle": {
-      "rushing_yards": 32.5,
+      "rushing_yards": 31.5,
       "receiving_yards": 9.5
     },
     "Tank Dell": {
@@ -539,9 +517,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 3777,
-    "matched_props": 240,
-    "excluded_goblin_demon_lines": 3140,
+    "total_projections_returned": 3633,
+    "matched_props": 230,
+    "excluded_goblin_demon_lines": 3026,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -579,5 +557,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-01T18:40:39.115628+00:00"
+  "fetched_at": "2026-12-01T19:00:45.606338+00:00"
 }
