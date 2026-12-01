@@ -9,7 +9,7 @@
     },
     "Blake Corum": {
       "rushing_yards": 71.5,
-      "receiving_yards": 15.5
+      "receiving_yards": 14.5
     },
     "Kenneth Walker III": {
       "rushing_yards": 64.5,
@@ -20,7 +20,7 @@
       "receiving_yards": 52.5
     },
     "Konata Mumpfield": {
-      "receiving_yards": 50.5
+      "receiving_yards": 46.5
     },
     "Rashee Rice": {
       "receiving_yards": 45.5
@@ -42,11 +42,11 @@
     "CJ Daniels": {
       "receiving_yards": 14.5
     },
-    "Noah Gray": {
-      "receiving_yards": 13.5
-    },
     "Cyrus Allen": {
       "receiving_yards": 13.5
+    },
+    "Noah Gray": {
+      "receiving_yards": 12.5
     },
     "Tutu Atwell": {
       "receiving_yards": 12.5
@@ -65,7 +65,7 @@
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 57.5,
-      "receiving_yards": 9.5
+      "receiving_yards": 11.5
     },
     "Carnell Tate": {
       "receiving_yards": 52.5,
@@ -129,14 +129,32 @@
       "passing_yards": 271.5,
       "rushing_yards": 3.5
     },
+    "Spencer Rattler": {
+      "passing_yards": 194.5,
+      "rushing_yards": 17.5
+    },
     "Matthew Golden": {
-      "receiving_yards": 73.5
+      "receiving_yards": 73.5,
+      "receptions": 5.5
     },
     "Christian Watson": {
-      "receiving_yards": 70.5
+      "receiving_yards": 70.5,
+      "receptions": 4.5
     },
     "Tucker Kraft": {
       "receiving_yards": 39.5
+    },
+    "Savion Williams": {
+      "rushing_yards": 6.5
+    },
+    "Alvin Kamara": {
+      "rushing_yards": 4.5
+    },
+    "Chris Olave": {
+      "receptions": 4.5
+    },
+    "Jordyn Tyson": {
+      "receptions": 3.5
     },
     "Baker Mayfield": {
       "passing_yards": 211.5,
@@ -351,8 +369,8 @@
       "receiving_yards": 83.5
     },
     "Chuba Hubbard": {
-      "rushing_yards": 65.5,
-      "receiving_yards": 15.5,
+      "rushing_yards": 64.5,
+      "receiving_yards": 14.5,
       "receptions": 2.5
     },
     "Tetairoa McMillan": {
@@ -517,9 +535,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 3633,
-    "matched_props": 230,
-    "excluded_goblin_demon_lines": 3026,
+    "total_projections_returned": 3826,
+    "matched_props": 238,
+    "excluded_goblin_demon_lines": 3186,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -557,5 +575,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-01T19:00:45.606338+00:00"
+  "fetched_at": "2026-12-01T19:17:36.838062+00:00"
 }
