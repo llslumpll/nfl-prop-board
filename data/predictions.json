@@ -45937,7 +45937,9 @@
     "hit": null,
     "graded_at": null,
     "td_rule": "scoring",
-    "best5_tags": []
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "Trevor Lawrence|passing_yards|12": {
     "player": "Trevor Lawrence",
@@ -48327,7 +48329,6 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
       "highest_confidence"
     ]
   },
@@ -49109,8 +49110,7 @@
     "graded_at": null,
     "td_rule": "scoring",
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Justin Herbert|any_td|13": {
@@ -49763,6 +49763,34 @@
       "injury_flagged": "Full Participation in Practice"
     },
     "frozen_at": "2026-12-02 03:22 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
+    ]
+  },
+  "Marvin Harrison Jr.|receiving_yards|13": {
+    "player": "Marvin Harrison Jr.",
+    "team": "HOU",
+    "opponent": "PIT",
+    "week": 13,
+    "stat": "receiving_yards",
+    "projected": 47.6,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 28.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 19.1,
+    "model_prob": 0.7217,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better",
+      "usage_trend": "up",
+      "opportunity_signal": true
+    },
+    "frozen_at": "2026-12-02 04:40 UTC",
     "graded": false,
     "actual": null,
     "hit": null,
