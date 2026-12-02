@@ -10,7 +10,7 @@
       "rushing_yards": 10.5
     },
     "Matthew Stafford": {
-      "passing_yards": 210.5
+      "passing_yards": 212.5
     },
     "Blake Corum": {
       "rushing_yards": 71.5,
@@ -66,7 +66,7 @@
       "receiving_yards": 4.5
     },
     "Jayden Daniels": {
-      "passing_yards": 208.5,
+      "passing_yards": 207.5,
       "rushing_yards": 30.5
     },
     "Cam Ward": {
@@ -298,7 +298,7 @@
       "receiving_yards": 33.5
     },
     "Bijan Robinson": {
-      "rushing_yards": 91.5,
+      "rushing_yards": 87.5,
       "receiving_yards": 30.5
     },
     "Drake London": {
@@ -352,7 +352,7 @@
     },
     "Jonah Coleman": {
       "rushing_yards": 80.5,
-      "receiving_yards": 26.5,
+      "receiving_yards": 30.5,
       "receptions": 3.5
     },
     "Ollie Gordon II": {
@@ -371,11 +371,11 @@
       "receiving_yards": 29.5,
       "receptions": 2.5
     },
+    "Pat Bryant": {
+      "receiving_yards": 28.5
+    },
     "Greg Dulcich": {
       "receiving_yards": 23.5
-    },
-    "Pat Bryant": {
-      "receiving_yards": 22.5
     },
     "Chris Bell": {
       "receiving_yards": 20.5
@@ -384,7 +384,7 @@
       "receiving_yards": 9.5
     },
     "Kirk Cousins": {
-      "passing_yards": 233.5,
+      "passing_yards": 229.5,
       "rushing_yards": 0.5
     },
     "Bryce Young": {
@@ -395,7 +395,7 @@
       "receiving_yards": 83.5
     },
     "Chuba Hubbard": {
-      "rushing_yards": 71.5,
+      "rushing_yards": 70.5,
       "receiving_yards": 18.5
     },
     "Tetairoa McMillan": {
@@ -405,13 +405,13 @@
       "rushing_yards": 53.5,
       "receiving_yards": 2.5
     },
-    "Jalen Coker": {
-      "receiving_yards": 46.5,
-      "receptions": 3.5
-    },
     "T.J. Hockenson": {
       "receiving_yards": 45.5,
       "receptions": 4.5
+    },
+    "Jalen Coker": {
+      "receiving_yards": 44.5,
+      "receptions": 3.5
     },
     "Aaron Jones Sr.": {
       "rushing_yards": 34.5,
@@ -425,7 +425,7 @@
       "receiving_yards": 21.5
     },
     "Myles Price": {
-      "receiving_yards": 17.5
+      "receiving_yards": 16.5
     },
     "Tommy Tremble": {
       "receiving_yards": 15.5
@@ -438,7 +438,7 @@
       "rushing_yards": 26.5
     },
     "Tommy DeVito": {
-      "passing_yards": 172.5,
+      "passing_yards": 167.5,
       "rushing_yards": 18.5
     },
     "James Cook III": {
@@ -568,9 +568,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4255,
+    "total_projections_returned": 4277,
     "matched_props": 254,
-    "excluded_goblin_demon_lines": 3560,
+    "excluded_goblin_demon_lines": 3580,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -609,5 +609,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-02T01:00:46.551577+00:00"
+  "fetched_at": "2026-12-02T01:20:39.891481+00:00"
 }
