@@ -24,7 +24,7 @@
       "receptions": 3.5
     },
     "Rashee Rice": {
-      "receiving_yards": 43.5
+      "receiving_yards": 44.5
     },
     "Kyren Williams": {
       "rushing_yards": 39.5,
@@ -105,7 +105,7 @@
       "rushing_yards": 10.5
     },
     "Caleb Williams": {
-      "passing_yards": 235.5,
+      "passing_yards": 234.5,
       "rushing_yards": 18.5
     },
     "Luther Burden III": {
@@ -114,7 +114,7 @@
       "rushing_yards": 0.5
     },
     "Jakobi Meyers": {
-      "receiving_yards": 63.5
+      "receiving_yards": 61.5
     },
     "Rome Odunze": {
       "receiving_yards": 56.5
@@ -160,7 +160,7 @@
     },
     "Travis Etienne Jr.": {
       "rushing_yards": 40.5,
-      "receiving_yards": 8.5
+      "receiving_yards": 10.5
     },
     "Tucker Kraft": {
       "receiving_yards": 39.5
@@ -169,7 +169,8 @@
       "receiving_yards": 37.5
     },
     "Devaughn Vele": {
-      "receiving_yards": 28.5
+      "receiving_yards": 28.5,
+      "receptions": 3.5
     },
     "Alvin Kamara": {
       "receiving_yards": 12.5,
@@ -228,31 +229,29 @@
       "receptions": 7.5
     },
     "Tee Higgins": {
-      "receiving_yards": 71.5
+      "receiving_yards": 69.5
     },
     "Quinshon Judkins": {
       "rushing_yards": 48.5,
       "receiving_yards": 8.5
     },
     "KC Concepcion Jr.": {
-      "receiving_yards": 48.5
+      "receiving_yards": 46.5
     },
     "Chase Brown": {
-      "rushing_yards": 46.5,
-      "receiving_yards": 21.5,
-      "receptions": 3.5
+      "rushing_yards": 43.5,
+      "receiving_yards": 20.5
     },
     "Harold Fannin Jr.": {
       "receiving_yards": 38.5
     },
     "Samaje Perine": {
-      "rushing_yards": 30.5,
-      "receiving_yards": 8.5,
-      "receptions": 1.5
+      "rushing_yards": 32.5,
+      "receiving_yards": 9.5
     },
     "Dylan Sampson": {
       "receiving_yards": 21.5,
-      "rushing_yards": 12.5
+      "rushing_yards": 13.5
     },
     "J.J. McCarthy": {
       "passing_yards": 212.5,
@@ -483,7 +482,7 @@
       "receiving_yards": 9.5
     },
     "C.J. Stroud": {
-      "passing_yards": 230.5,
+      "passing_yards": 229.5,
       "rushing_yards": 13.5
     },
     "Mason Rudolph": {
@@ -506,7 +505,7 @@
       "receiving_yards": 35.5
     },
     "Rico Dowdle": {
-      "rushing_yards": 32.5,
+      "rushing_yards": 33.5,
       "receiving_yards": 8.5,
       "receptions": 1.5
     },
@@ -569,9 +568,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4315,
-    "matched_props": 255,
-    "excluded_goblin_demon_lines": 3606,
+    "total_projections_returned": 4326,
+    "matched_props": 254,
+    "excluded_goblin_demon_lines": 3616,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -610,5 +609,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-02T02:40:39.411486+00:00"
+  "fetched_at": "2026-12-02T03:00:45.652633+00:00"
 }
