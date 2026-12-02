@@ -44,7 +44,7 @@
       "receiving_yards": 15.5
     },
     "Xavier Worthy": {
-      "receiving_yards": 17.5
+      "receiving_yards": 18.5
     },
     "Cyrus Allen": {
       "receiving_yards": 13.5
@@ -70,7 +70,7 @@
       "rushing_yards": 30.5
     },
     "Cam Ward": {
-      "passing_yards": 199.5,
+      "passing_yards": 204.5,
       "rushing_yards": 14.5
     },
     "Tony Pollard": {
@@ -343,7 +343,7 @@
       "receiving_yards": 26.5
     },
     "Bo Nix": {
-      "passing_yards": 215.5,
+      "passing_yards": 201.5,
       "rushing_yards": 7.5
     },
     "Kyle McCord": {
@@ -384,7 +384,7 @@
       "receiving_yards": 9.5
     },
     "Kirk Cousins": {
-      "passing_yards": 234.5,
+      "passing_yards": 233.5,
       "rushing_yards": 0.5
     },
     "Bryce Young": {
@@ -395,8 +395,8 @@
       "receiving_yards": 83.5
     },
     "Chuba Hubbard": {
-      "rushing_yards": 64.5,
-      "receiving_yards": 14.5
+      "rushing_yards": 71.5,
+      "receiving_yards": 18.5
     },
     "Tetairoa McMillan": {
       "receiving_yards": 60.5
@@ -568,13 +568,14 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4219,
+    "total_projections_returned": 4252,
     "matched_props": 254,
-    "excluded_goblin_demon_lines": 3532,
+    "excluded_goblin_demon_lines": 3558,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
       "completions in first 10 pass attempts",
+      "consecutive pass completions",
       "fantasy score",
       "fg made",
       "int",
@@ -588,6 +589,7 @@
       "pass yards",
       "pass yards (combo)",
       "pass+rush yds",
+      "passer rating",
       "rec targets",
       "rec tds",
       "receiving yards",
@@ -599,9 +601,7 @@
       "rush yards (combo)",
       "rush yards in first 5 attempts",
       "rush yards per carry",
-      "rush+rec yds",
-      "sacks",
-      "tackles+ast"
+      "rush+rec yds"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -609,5 +609,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-01T23:40:42.619938+00:00"
+  "fetched_at": "2026-12-02T00:00:48.248519+00:00"
 }
