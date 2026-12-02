@@ -105,7 +105,7 @@
       "rushing_yards": 10.5
     },
     "Caleb Williams": {
-      "passing_yards": 234.5,
+      "passing_yards": 235.5,
       "rushing_yards": 18.5
     },
     "Luther Burden III": {
@@ -114,7 +114,7 @@
       "rushing_yards": 0.5
     },
     "Jakobi Meyers": {
-      "receiving_yards": 64.5
+      "receiving_yards": 63.5
     },
     "Rome Odunze": {
       "receiving_yards": 56.5
@@ -144,7 +144,7 @@
     },
     "Spencer Rattler": {
       "passing_yards": 200.5,
-      "rushing_yards": 18.5
+      "rushing_yards": 16.5
     },
     "Matthew Golden": {
       "receiving_yards": 73.5,
@@ -156,7 +156,7 @@
     },
     "Chris Olave": {
       "receiving_yards": 55.5,
-      "receptions": 4.5
+      "receptions": 5
     },
     "Travis Etienne Jr.": {
       "rushing_yards": 40.5,
@@ -169,7 +169,7 @@
       "receiving_yards": 37.5
     },
     "Devaughn Vele": {
-      "receiving_yards": 30.5
+      "receiving_yards": 28.5
     },
     "Alvin Kamara": {
       "receiving_yards": 12.5,
@@ -299,7 +299,8 @@
     },
     "Bijan Robinson": {
       "rushing_yards": 87.5,
-      "receiving_yards": 30.5
+      "receiving_yards": 30.5,
+      "receptions": 3.5
     },
     "Drake London": {
       "receiving_yards": 86.5,
@@ -442,7 +443,7 @@
       "rushing_yards": 18.5
     },
     "James Cook III": {
-      "rushing_yards": 86.5,
+      "rushing_yards": 87.5,
       "receiving_yards": 9.5,
       "receptions": 1.5
     },
@@ -568,9 +569,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4287,
-    "matched_props": 254,
-    "excluded_goblin_demon_lines": 3581,
+    "total_projections_returned": 4315,
+    "matched_props": 255,
+    "excluded_goblin_demon_lines": 3606,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -609,5 +610,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-02T02:20:42.194454+00:00"
+  "fetched_at": "2026-12-02T02:40:39.411486+00:00"
 }
