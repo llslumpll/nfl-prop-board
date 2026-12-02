@@ -48495,7 +48495,6 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
       "best_value"
     ]
   },
@@ -49113,8 +49112,7 @@
     "graded_at": null,
     "td_rule": "scoring",
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Justin Herbert|any_td|13": {
@@ -49380,7 +49378,8 @@
     "graded_at": null,
     "td_rule": "scoring",
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "Cam Ward|any_td|13": {
@@ -49696,7 +49695,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Tyler Shough|passing_yards|13": {
     "player": "Tyler Shough",
