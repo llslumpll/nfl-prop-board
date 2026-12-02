@@ -31,7 +31,8 @@
       "receiving_yards": 18.5
     },
     "Josh Downs": {
-      "receiving_yards": 36.5
+      "receiving_yards": 36.5,
+      "receptions": 3.5
     },
     "Tyler Higbee": {
       "receiving_yards": 29.5
@@ -71,7 +72,7 @@
     },
     "Cam Ward": {
       "passing_yards": 205.5,
-      "rushing_yards": 16.5
+      "rushing_yards": 15.5
     },
     "Tony Pollard": {
       "rushing_yards": 69.5,
@@ -140,8 +141,8 @@
       "receiving_yards": 9.5
     },
     "Jordan Love": {
-      "passing_yards": 256.5,
-      "rushing_yards": 3.5
+      "passing_yards": 263.5,
+      "rushing_yards": 2.5
     },
     "Spencer Rattler": {
       "passing_yards": 200.5,
@@ -232,17 +233,19 @@
       "rushing_yards": 19.5
     },
     "Ja'Marr Chase": {
-      "receiving_yards": 90.5
+      "receiving_yards": 87.5
     },
     "Tee Higgins": {
       "receiving_yards": 63.5
     },
+    "KC Concepcion Jr.": {
+      "receiving_yards": 51.5,
+      "receptions": 4.5
+    },
     "Quinshon Judkins": {
       "rushing_yards": 48.5,
-      "receiving_yards": 8.5
-    },
-    "KC Concepcion Jr.": {
-      "receiving_yards": 45.5
+      "receiving_yards": 9.5,
+      "receptions": 1.5
     },
     "Chase Brown": {
       "rushing_yards": 42.5,
@@ -254,10 +257,10 @@
     },
     "Samaje Perine": {
       "rushing_yards": 32.5,
-      "receiving_yards": 10.5
+      "receiving_yards": 9.5
     },
     "Dylan Sampson": {
-      "receiving_yards": 21.5,
+      "receiving_yards": 22.5,
       "rushing_yards": 12.5
     },
     "J.J. McCarthy": {
@@ -318,7 +321,7 @@
       "receptions": 6
     },
     "Amon-Ra St. Brown": {
-      "receiving_yards": 79.5,
+      "receiving_yards": 77.5,
       "receptions": 6.5
     },
     "Jameson Williams": {
@@ -594,9 +597,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4843,
-    "matched_props": 264,
-    "excluded_goblin_demon_lines": 4087,
+    "total_projections_returned": 4846,
+    "matched_props": 267,
+    "excluded_goblin_demon_lines": 4084,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -607,6 +610,7 @@
       "fg made (combo)",
       "field goal yards (combo)",
       "first fg distance (combo)",
+      "halves with 25+ rush yards",
       "int",
       "kicking points",
       "kicking points (combo)",
@@ -626,8 +630,7 @@
       "punt touchbacks (combo)",
       "punts",
       "punts (combo)",
-      "punts inside 20",
-      "rec targets"
+      "punts inside 20"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -635,5 +638,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-02T17:00:53.745381+00:00"
+  "fetched_at": "2026-12-02T17:20:39.650578+00:00"
 }
