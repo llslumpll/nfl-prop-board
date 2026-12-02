@@ -1986,8 +1986,8 @@
  "13": {
   "ml-2": {
    "chance": 0.7193,
-   "decimal": 1.241,
-   "ev": -0.107,
+   "decimal": 1.225,
+   "ev": -0.119,
    "family": "ml",
    "good": false,
    "id": "ml-2",
@@ -1996,28 +1996,28 @@
      "away": "MIA",
      "call": "HOME",
      "chance": 0.874,
-     "decimal": 1.062,
+     "decimal": 1.05,
      "game": "MIA@DEN",
      "good": false,
      "home": "DEN",
      "kickoff": "2026-12-06T21:05:00+00:00",
      "kind": "ml",
      "label": "DEN to win",
-     "price": -1600,
+     "price": -2000,
      "team": "DEN"
     },
     {
      "away": "BUF",
      "call": "AWAY",
      "chance": 0.823,
-     "decimal": 1.169,
+     "decimal": 1.167,
      "game": "BUF@NE",
      "good": false,
      "home": "NE",
      "kickoff": "2026-12-06T21:25:00+00:00",
      "kind": "ml",
      "label": "BUF to win",
-     "price": -590,
+     "price": -600,
      "team": "BUF"
     }
    ],
@@ -2025,13 +2025,13 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-02 12:01 UTC",
+   "updated": "2026-12-02 12:02 UTC",
    "week": 13
   },
   "ml-3": {
    "chance": 0.3475,
-   "decimal": null,
-   "ev": null,
+   "decimal": 2.347,
+   "ev": -0.184,
    "family": "ml",
    "good": false,
    "id": "ml-3",
@@ -2040,42 +2040,42 @@
      "away": "LAC",
      "call": "HOME",
      "chance": 0.724,
-     "decimal": null,
+     "decimal": 1.286,
      "game": "LAC@TB",
      "good": false,
      "home": "TB",
      "kickoff": "2026-12-06T18:00:00+00:00",
      "kind": "ml",
      "label": "TB to win",
-     "price": null,
+     "price": -350,
      "team": "TB"
     },
     {
      "away": "SF",
      "call": "AWAY",
      "chance": 0.709,
-     "decimal": 1.37,
+     "decimal": 1.357,
      "game": "SF@NYG",
      "good": false,
      "home": "NYG",
      "kickoff": "2026-12-06T18:00:00+00:00",
      "kind": "ml",
      "label": "SF to win",
-     "price": -270,
+     "price": -280,
      "team": "SF"
     },
     {
      "away": "CIN",
      "call": "AWAY",
      "chance": 0.677,
-     "decimal": 1.278,
+     "decimal": 1.345,
      "game": "CIN@CLE",
      "good": false,
      "home": "CLE",
      "kickoff": "2026-12-06T18:00:00+00:00",
      "kind": "ml",
      "label": "CIN to win",
-     "price": -360,
+     "price": -290,
      "team": "CIN"
     }
    ],
@@ -2083,13 +2083,13 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-02 12:01 UTC",
+   "updated": "2026-12-02 12:02 UTC",
    "week": 13
   },
   "ml-4": {
    "chance": 0.1869,
-   "decimal": null,
-   "ev": null,
+   "decimal": 3.379,
+   "ev": -0.368,
    "family": "ml",
    "good": false,
    "id": "ml-4",
@@ -2112,42 +2112,42 @@
      "away": "CAR",
      "call": "HOME",
      "chance": 0.669,
-     "decimal": null,
+     "decimal": 1.345,
      "game": "CAR@MIN",
      "good": false,
      "home": "MIN",
      "kickoff": "2026-12-06T21:25:00+00:00",
      "kind": "ml",
      "label": "MIN to win",
-     "price": null,
+     "price": -290,
      "team": "MIN"
     },
     {
      "away": "DET",
      "call": "AWAY",
      "chance": 0.649,
-     "decimal": 1.408,
+     "decimal": 1.385,
      "game": "DET@ATL",
      "good": false,
      "home": "ATL",
      "kickoff": "2026-12-06T18:00:00+00:00",
      "kind": "ml",
      "label": "DET to win",
-     "price": -245,
+     "price": -260,
      "team": "DET"
     },
     {
      "away": "WAS",
      "call": "AWAY",
      "chance": 0.636,
-     "decimal": 1.345,
+     "decimal": 1.392,
      "game": "WAS@TEN",
      "good": false,
      "home": "TEN",
      "kickoff": "2026-12-06T18:00:00+00:00",
      "kind": "ml",
      "label": "WAS to win",
-     "price": -290,
+     "price": -255,
      "team": "WAS"
     }
    ],
@@ -2155,7 +2155,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-02 12:01 UTC",
+   "updated": "2026-12-02 12:02 UTC",
    "week": 13
   },
   "props-2": {
@@ -2201,7 +2201,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-02 12:01 UTC",
+   "updated": "2026-12-02 12:02 UTC",
    "week": 13
   },
   "props-3": {
@@ -2262,7 +2262,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-02 12:01 UTC",
+   "updated": "2026-12-02 12:02 UTC",
    "week": 13
   },
   "props-4": {
@@ -2338,27 +2338,27 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-02 12:01 UTC",
+   "updated": "2026-12-02 12:02 UTC",
    "week": 13
   },
   "td-1": {
    "chance": 0.699,
-   "decimal": 1.538,
-   "ev": 0.075,
+   "decimal": 1.667,
+   "ev": 0.165,
    "family": "td",
    "good": true,
    "id": "td-1",
    "legs": [
     {
      "chance": 0.699,
-     "decimal": 1.538,
+     "decimal": 1.667,
      "game": "NYG@SF",
      "good": true,
      "kickoff": "2026-12-06T18:00:00+00:00",
      "kind": "td",
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
-     "price": 0.65,
+     "price": 0.6,
      "team": "SF"
     }
    ],
@@ -2366,27 +2366,27 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-02 12:01 UTC",
+   "updated": "2026-12-02 12:02 UTC",
    "week": 13
   },
   "td-2": {
    "chance": 0.4145,
-   "decimal": 2.902,
-   "ev": 0.203,
+   "decimal": 3.146,
+   "ev": 0.304,
    "family": "td",
    "good": true,
    "id": "td-2",
    "legs": [
     {
      "chance": 0.699,
-     "decimal": 1.538,
+     "decimal": 1.667,
      "game": "NYG@SF",
      "good": true,
      "kickoff": "2026-12-06T18:00:00+00:00",
      "kind": "td",
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
-     "price": 0.65,
+     "price": 0.6,
      "team": "SF"
     },
     {
@@ -2406,27 +2406,27 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-02 12:01 UTC",
+   "updated": "2026-12-02 12:02 UTC",
    "week": 13
   },
   "td-3": {
    "chance": 0.2458,
-   "decimal": 7.441,
-   "ev": 0.829,
+   "decimal": 8.065,
+   "ev": 0.982,
    "family": "td",
    "good": true,
    "id": "td-3",
    "legs": [
     {
      "chance": 0.699,
-     "decimal": 1.538,
+     "decimal": 1.667,
      "game": "NYG@SF",
      "good": true,
      "kickoff": "2026-12-06T18:00:00+00:00",
      "kind": "td",
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
-     "price": 0.65,
+     "price": 0.6,
      "team": "SF"
     },
     {
@@ -2458,27 +2458,27 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-02 12:01 UTC",
+   "updated": "2026-12-02 12:02 UTC",
    "week": 13
   },
   "td-4": {
    "chance": 0.1236,
-   "decimal": 16.177,
-   "ev": 1.0,
+   "decimal": 17.534,
+   "ev": 1.168,
    "family": "td",
    "good": true,
    "id": "td-4",
    "legs": [
     {
      "chance": 0.699,
-     "decimal": 1.538,
+     "decimal": 1.667,
      "game": "NYG@SF",
      "good": true,
      "kickoff": "2026-12-06T18:00:00+00:00",
      "kind": "td",
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
-     "price": 0.65,
+     "price": 0.6,
      "team": "SF"
     },
     {
@@ -2522,7 +2522,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-02 12:01 UTC",
+   "updated": "2026-12-02 12:02 UTC",
    "week": 13
   },
   "value-3": {
@@ -2583,7 +2583,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-02 12:01 UTC",
+   "updated": "2026-12-02 12:02 UTC",
    "week": 13
   }
  },

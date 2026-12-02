@@ -673,5 +673,49 @@
    "units": -1.0,
    "week": 12
   }
+ },
+ "13": {
+  "moneyline|MIA @ DEN: DEN wins": {
+   "ask": 0.92,
+   "away": "MIA",
+   "cost": 0.9252,
+   "ev": 0.0202,
+   "fair": 0.9439,
+   "first_ev": 0.0202,
+   "first_seen": "2026-12-02 12:01 UTC",
+   "home": "DEN",
+   "kalshi": "YES DEN at 92%",
+   "kickoff": "2026-12-06T21:05:00+00:00",
+   "kind": "moneyline",
+   "label": "MIA @ DEN: DEN wins",
+   "line": null,
+   "model": 0.874,
+   "model_agrees": false,
+   "ref": "FanDuel +1040/-2000",
+   "side": "DEN ML",
+   "status": "pending",
+   "week": 13
+  },
+  "total|HOU @ PIT: OVER 39.5": {
+   "ask": 0.48,
+   "away": "HOU",
+   "cost": 0.4975,
+   "ev": 0.0284,
+   "fair": 0.5116,
+   "first_ev": 0.0284,
+   "first_seen": "2026-12-02 12:01 UTC",
+   "home": "PIT",
+   "kalshi": "YES over 39.5 at 48%",
+   "kickoff": "2026-12-07T01:20:00+00:00",
+   "kind": "total",
+   "label": "HOU @ PIT: OVER 39.5",
+   "line": 39.5,
+   "model": 0.6583,
+   "model_agrees": true,
+   "ref": "FanDuel 39.5 (-115/-105)",
+   "side": "OVER 39.5",
+   "status": "pending",
+   "week": 13
+  }
  }
 }
