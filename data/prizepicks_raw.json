@@ -56,11 +56,11 @@
     "CJ Daniels": {
       "receiving_yards": 11.5
     },
-    "Tutu Atwell": {
-      "receiving_yards": 9.5
-    },
     "Xavier Smith": {
       "receiving_yards": 9.5
+    },
+    "Tutu Atwell": {
+      "receiving_yards": 8.5
     },
     "Max Klare": {
       "receiving_yards": 6.5
@@ -355,11 +355,11 @@
       "receiving_yards": 25.5
     },
     "Bo Nix": {
-      "passing_yards": 204.5,
+      "passing_yards": 203.5,
       "rushing_yards": 7.5
     },
     "Kyle McCord": {
-      "passing_yards": 149.5,
+      "passing_yards": 146.5,
       "rushing_yards": 8.5
     },
     "Jonah Coleman": {
@@ -429,8 +429,7 @@
       "receptions": 3.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 45.5,
-      "receptions": 4.5
+      "receiving_yards": 45.5
     },
     "Aaron Jones Sr.": {
       "rushing_yards": 34.5,
@@ -598,9 +597,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4719,
-    "matched_props": 270,
-    "excluded_goblin_demon_lines": 3977,
+    "total_projections_returned": 4717,
+    "matched_props": 269,
+    "excluded_goblin_demon_lines": 3976,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -639,5 +638,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-02T08:00:47.354916+00:00"
+  "fetched_at": "2026-12-02T08:20:45.796430+00:00"
 }
