@@ -7,7 +7,7 @@
     },
     "Patrick Mahomes": {
       "passing_yards": 245.5,
-      "rushing_yards": 10.5
+      "rushing_yards": 9.5
     },
     "Matthew Stafford": {
       "passing_yards": 212.5
@@ -38,7 +38,7 @@
       "receiving_yards": 29.5
     },
     "Emmett Johnson": {
-      "rushing_yards": 23.5,
+      "rushing_yards": 22.5,
       "receiving_yards": 15.5
     },
     "Colby Parkinson": {
@@ -67,7 +67,7 @@
       "receiving_yards": 6.5
     },
     "Jayden Daniels": {
-      "passing_yards": 205.5,
+      "passing_yards": 206.5,
       "rushing_yards": 29.5
     },
     "Cam Ward": {
@@ -246,7 +246,7 @@
     },
     "Chase Brown": {
       "rushing_yards": 42.5,
-      "receiving_yards": 19.5,
+      "receiving_yards": 20.5,
       "receptions": 3.5
     },
     "Harold Fannin Jr.": {
@@ -355,11 +355,11 @@
       "receiving_yards": 25.5
     },
     "Bo Nix": {
-      "passing_yards": 205.5,
+      "passing_yards": 204.5,
       "rushing_yards": 7.5
     },
     "Kyle McCord": {
-      "passing_yards": 144.5,
+      "passing_yards": 145.5,
       "rushing_yards": 8.5
     },
     "Jonah Coleman": {
@@ -369,16 +369,14 @@
     },
     "Ollie Gordon II": {
       "rushing_yards": 50.5,
-      "receiving_yards": 12.5,
-      "receptions": 2.5
+      "receiving_yards": 14.5
     },
     "Jaylen Waddle": {
       "receiving_yards": 48.5,
       "receptions": 3.5
     },
     "Caleb Douglas": {
-      "receiving_yards": 39.5,
-      "receptions": 3.5
+      "receiving_yards": 39.5
     },
     "Pat Bryant": {
       "receiving_yards": 28.5,
@@ -388,8 +386,8 @@
       "receiving_yards": 24.5
     },
     "Greg Dulcich": {
-      "receiving_yards": 21.5,
-      "receptions": 2.5
+      "receiving_yards": 24.5,
+      "receptions": 3
     },
     "Chris Bell": {
       "receiving_yards": 18.5
@@ -398,10 +396,11 @@
       "receiving_yards": 16.5
     },
     "Kevin Coleman Jr.": {
-      "receiving_yards": 9.5
+      "receiving_yards": 12.5,
+      "receptions": 1.5
     },
     "Kirk Cousins": {
-      "passing_yards": 236.5,
+      "passing_yards": 231.5,
       "rushing_yards": 0.5
     },
     "Bryce Young": {
@@ -427,7 +426,8 @@
       "receiving_yards": 47.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 45.5
+      "receiving_yards": 45.5,
+      "receptions": 4.5
     },
     "Aaron Jones Sr.": {
       "rushing_yards": 36.5,
@@ -496,7 +496,7 @@
       "receiving_yards": 10.5
     },
     "C.J. Stroud": {
-      "passing_yards": 238.5,
+      "passing_yards": 237.5,
       "rushing_yards": 13.5
     },
     "Mason Rudolph": {
@@ -543,10 +543,10 @@
       "receiving_yards": 22.5,
       "receptions": 2.5
     },
-    "Michael Pittman Jr.": {
-      "receiving_yards": 18.5
-    },
     "Pat Freiermuth": {
+      "receiving_yards": 17.5
+    },
+    "Michael Pittman Jr.": {
       "receiving_yards": 17.5
     },
     "Dak Prescott": {
@@ -595,9 +595,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4853,
+    "total_projections_returned": 4857,
     "matched_props": 267,
-    "excluded_goblin_demon_lines": 4096,
+    "excluded_goblin_demon_lines": 4100,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -636,5 +636,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-02T18:00:50.692185+00:00"
+  "fetched_at": "2026-12-02T18:20:49.323514+00:00"
 }
