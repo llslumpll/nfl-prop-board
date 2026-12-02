@@ -48152,9 +48152,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "D'Andre Swift|receiving_yards|13": {
     "player": "D'Andre Swift",
@@ -48354,9 +48352,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "Carnell Tate|receiving_yards|13": {
     "player": "Carnell Tate",
@@ -49746,5 +49742,31 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": []
+  },
+  "Malik Nabers|receiving_yards|13": {
+    "player": "Malik Nabers",
+    "team": "NYG",
+    "opponent": "SF",
+    "week": 13,
+    "stat": "receiving_yards",
+    "projected": 76.7,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 59.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 17.2,
+    "model_prob": 0.6601,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-02 03:22 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   }
 }
