@@ -1,20 +1,20 @@
 {
   "props": {
     "Kenneth Walker III": {
-      "rushing_yards": 62.5,
+      "rushing_yards": 61.5,
       "receiving_yards": 14.5,
       "receptions": 2.5
     },
     "Patrick Mahomes": {
       "passing_yards": 245.5,
-      "rushing_yards": 10.5
+      "rushing_yards": 9.5
     },
     "Matthew Stafford": {
       "passing_yards": 212.5
     },
     "Blake Corum": {
       "rushing_yards": 71.5,
-      "receiving_yards": 15.5
+      "receiving_yards": 14.5
     },
     "Travis Kelce": {
       "receiving_yards": 48.5
@@ -24,7 +24,7 @@
       "receptions": 3.5
     },
     "Rashee Rice": {
-      "receiving_yards": 44.5
+      "receiving_yards": 43.5
     },
     "Kyren Williams": {
       "rushing_yards": 39.5,
@@ -61,7 +61,7 @@
       "receiving_yards": 9.5
     },
     "Tutu Atwell": {
-      "receiving_yards": 8.5
+      "receiving_yards": 7.5
     },
     "Max Klare": {
       "receiving_yards": 6.5
@@ -92,7 +92,8 @@
       "receiving_yards": 39.5
     },
     "Elic Ayomanor": {
-      "receiving_yards": 33.5
+      "receiving_yards": 36.5,
+      "receptions": 3.5
     },
     "Chimere Dike": {
       "receiving_yards": 32.5,
@@ -100,9 +101,6 @@
     },
     "Gunnar Helm": {
       "receiving_yards": 21.5
-    },
-    "Calvin Ridley": {
-      "receiving_yards": 7.5
     },
     "Trevor Lawrence": {
       "passing_yards": 252.5,
@@ -141,7 +139,7 @@
       "receiving_yards": 9.5
     },
     "Jordan Love": {
-      "passing_yards": 263.5,
+      "passing_yards": 264.5,
       "rushing_yards": 2.5
     },
     "Spencer Rattler": {
@@ -176,14 +174,14 @@
     },
     "Audric Estime": {
       "rushing_yards": 22.5,
-      "receiving_yards": 2.5
+      "receiving_yards": 1.5
     },
     "Alvin Kamara": {
       "receiving_yards": 10.5,
       "rushing_yards": 4.5
     },
     "Savion Williams": {
-      "rushing_yards": 7.5
+      "rushing_yards": 6.5
     },
     "Baker Mayfield": {
       "passing_yards": 206.5,
@@ -244,8 +242,7 @@
     },
     "Quinshon Judkins": {
       "rushing_yards": 48.5,
-      "receiving_yards": 9.5,
-      "receptions": 1.5
+      "receiving_yards": 9.5
     },
     "Chase Brown": {
       "rushing_yards": 42.5,
@@ -358,7 +355,7 @@
       "receiving_yards": 25.5
     },
     "Bo Nix": {
-      "passing_yards": 204.5,
+      "passing_yards": 205.5,
       "rushing_yards": 7.5
     },
     "Kyle McCord": {
@@ -391,7 +388,7 @@
       "receiving_yards": 24.5
     },
     "Greg Dulcich": {
-      "receiving_yards": 22.5,
+      "receiving_yards": 21.5,
       "receptions": 2.5
     },
     "Chris Bell": {
@@ -511,7 +508,8 @@
     },
     "Jaylen Warren": {
       "rushing_yards": 62.5,
-      "receiving_yards": 16.5
+      "receiving_yards": 16.5,
+      "receptions": 2.5
     },
     "David Montgomery": {
       "rushing_yards": 43.5,
@@ -527,10 +525,10 @@
     "Tank Dell": {
       "receiving_yards": 33.5
     },
-    "Germie Bernard": {
-      "receiving_yards": 28.5
-    },
     "Marvin Harrison Jr.": {
+      "receiving_yards": 27.5
+    },
+    "Germie Bernard": {
       "receiving_yards": 27.5
     },
     "Woody Marks": {
@@ -597,9 +595,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4846,
+    "total_projections_returned": 4829,
     "matched_props": 267,
-    "excluded_goblin_demon_lines": 4084,
+    "excluded_goblin_demon_lines": 4072,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -638,5 +636,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-02T17:20:39.650578+00:00"
+  "fetched_at": "2026-12-02T17:40:51.729379+00:00"
 }
