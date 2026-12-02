@@ -11321,8 +11321,15 @@
     "reason": "Real net-points-per-game model projects a +4.1-point margin and a 46.4 total. CAR's real offensive EPA/play (+0.03) against TB's real defensive EPA/play allowed (-0.12) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. TB enters with a real rest advantage (22 real days for TB vs 15 for CAR). TB's real record over their last games is trending up relative to their season pace. CAR is carrying real, meaningfully more Out/Doubtful designations than TB this week -- a real health edge favoring TB.",
     "frozen_at": "2026-11-17 21:56 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 38,
+      "winner": "AWAY"
+    },
+    "our_correct": false,
+    "market_correct": false
   },
   "CAR@TB|team_spread|12": {
     "away_team": "CAR",
@@ -11346,8 +11353,15 @@
     "reason": "Real net-points-per-game model projects a +4.1-point margin and a 46.4 total. CAR's real offensive EPA/play (+0.03) against TB's real defensive EPA/play allowed (-0.12) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. TB enters with a real rest advantage (22 real days for TB vs 15 for CAR). TB's real record over their last games is trending up relative to their season pace. CAR is carrying real, meaningfully more Out/Doubtful designations than TB this week -- a real health edge favoring TB.",
     "frozen_at": "2026-11-17 21:56 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 38,
+      "actual_margin": -18
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "CAR@TB|team_total|12": {
     "away_team": "CAR",
@@ -11371,8 +11385,15 @@
     "reason": "Real net-points-per-game model projects a +4.1-point margin and a 46.4 total. CAR's real offensive EPA/play (+0.03) against TB's real defensive EPA/play allowed (-0.12) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. TB enters with a real rest advantage (22 real days for TB vs 15 for CAR). TB's real record over their last games is trending up relative to their season pace. CAR is carrying real, meaningfully more Out/Doubtful designations than TB this week -- a real health edge favoring TB.",
     "frozen_at": "2026-11-17 21:56 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 38,
+      "actual_total": 58
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "KC@LA|team_moneyline|13": {
     "away_team": "KC",
