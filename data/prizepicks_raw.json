@@ -134,17 +134,17 @@
       "receptions": 2.5
     },
     "Sam Roush": {
-      "receiving_yards": 23.5
+      "receiving_yards": 22.5
     },
     "Stephen Carlson": {
       "receiving_yards": 9.5
     },
     "Jordan Love": {
-      "passing_yards": 260.5,
+      "passing_yards": 257.5,
       "rushing_yards": 3.5
     },
     "Spencer Rattler": {
-      "passing_yards": 202.5,
+      "passing_yards": 200.5,
       "rushing_yards": 16.5
     },
     "Matthew Golden": {
@@ -185,7 +185,7 @@
       "rushing_yards": 7.5
     },
     "Baker Mayfield": {
-      "passing_yards": 205.5,
+      "passing_yards": 206.5,
       "rushing_yards": 11.5
     },
     "Justin Herbert": {
@@ -232,7 +232,8 @@
       "rushing_yards": 19.5
     },
     "Ja'Marr Chase": {
-      "receiving_yards": 90.5
+      "receiving_yards": 90.5,
+      "receptions": 7.5
     },
     "Tee Higgins": {
       "receiving_yards": 63.5
@@ -254,8 +255,7 @@
     },
     "Samaje Perine": {
       "rushing_yards": 30.5,
-      "receiving_yards": 8.5,
-      "receptions": 1.5
+      "receiving_yards": 8.5
     },
     "Dylan Sampson": {
       "receiving_yards": 21.5,
@@ -393,7 +393,7 @@
       "receptions": 2.5
     },
     "Chris Bell": {
-      "receiving_yards": 18.5
+      "receiving_yards": 19.5
     },
     "Evan Engram": {
       "receiving_yards": 14.5
@@ -506,7 +506,7 @@
       "rushing_yards": 4.5
     },
     "Nico Collins": {
-      "receiving_yards": 63.5
+      "receiving_yards": 64.5
     },
     "Jaylen Warren": {
       "rushing_yards": 62.5,
@@ -526,11 +526,11 @@
     "Tank Dell": {
       "receiving_yards": 33.5
     },
-    "Germie Bernard": {
-      "receiving_yards": 28.5
-    },
     "Marvin Harrison Jr.": {
       "receiving_yards": 27.5
+    },
+    "Germie Bernard": {
+      "receiving_yards": 25.5
     },
     "Woody Marks": {
       "rushing_yards": 24.5,
@@ -598,7 +598,7 @@
     "nfl_league_id": "9",
     "total_projections_returned": 4758,
     "matched_props": 268,
-    "excluded_goblin_demon_lines": 4019,
+    "excluded_goblin_demon_lines": 4018,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -637,5 +637,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-02T13:40:39.003499+00:00"
+  "fetched_at": "2026-12-02T14:00:56.498597+00:00"
 }
