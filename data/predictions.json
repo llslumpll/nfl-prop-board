@@ -49903,10 +49903,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Chris Godwin Jr.|receptions|13": {
     "player": "Chris Godwin Jr.",
@@ -50126,6 +50123,33 @@
       "usage_trend": "up"
     },
     "frozen_at": "2026-12-02 22:01 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Mac Jones|passing_yards|13": {
+    "player": "Mac Jones",
+    "team": "SF",
+    "opponent": "NYG",
+    "week": 13,
+    "stat": "passing_yards",
+    "projected": 159.7,
+    "tier_at_freeze": "Moderate 2026 sample",
+    "market_line": 231.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -71.8,
+    "model_prob": 0.2488,
+    "signals": {
+      "injury_flagged": "Limited Participation in Practice",
+      "opponent_recent_form": "worse"
+    },
+    "frozen_at": "2026-12-03 14:21 UTC",
     "graded": false,
     "actual": null,
     "hit": null,
