@@ -101,14 +101,14 @@
    ]
   },
   "13": {
-   "built": "2026-12-03 19:21 UTC",
+   "built": "2026-12-03 19:40 UTC",
    "legs": [
     {
-     "ask": 0.67,
+     "ask": 0.66,
      "avg5": 0.6,
-     "bid": 0.66,
+     "bid": 0.65,
      "edge": 0.0712,
-     "est": 0.7412,
+     "est": 0.7312,
      "event": "KXNFLTD-26DEC06DETATL",
      "g": 11,
      "game": "DETATL",
@@ -180,11 +180,11 @@
      "week": 13
     },
     {
-     "ask": 0.64,
+     "ask": 0.63,
      "avg5": 0,
-     "bid": 0.54,
+     "bid": 0.58,
      "edge": 0.07,
-     "est": 0.71,
+     "est": 0.7,
      "event": "KXNFLTD-26DEC07DALSEA",
      "g": 4,
      "game": "DALSEA",
@@ -268,9 +268,28 @@
    "quote_est": 3.05
   },
   "13": {
-   "built": "2026-12-03 19:21 UTC",
-   "chance": 0.4054,
+   "built": "2026-12-03 19:40 UTC",
+   "chance": 0.4087,
    "legs": [
+    {
+     "ask": 0.66,
+     "avg5": 0.6,
+     "bid": 0.65,
+     "edge": 0.0712,
+     "est": 0.7312,
+     "event": "KXNFLTD-26DEC06DETATL",
+     "g": 11,
+     "game": "DETATL",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "l5": 0.6,
+     "player": "Bijan Robinson",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC06DETATL-ATLBROBINSON7-1",
+     "week": 13
+    },
     {
      "ask": 0.68,
      "avg5": 31.4,
@@ -288,25 +307,6 @@
      "series": "KXNFLRSHYDS",
      "stat": "rushyd",
      "ticker": "KXNFLRSHYDS-26DEC06CINCLE-CINSPERINE34-25",
-     "week": 13
-    },
-    {
-     "ask": 0.66,
-     "avg5": 1.6,
-     "bid": 0.65,
-     "edge": 0.0654,
-     "est": 0.7254,
-     "event": "KXNFLTD-26DEC06SFNYG",
-     "g": 11,
-     "game": "SFNYG",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "l5": 1.0,
-     "player": "Christian McCaffrey",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-26DEC06SFNYG-SFCMCCAFFREY23-1",
      "week": 13
     },
     {
