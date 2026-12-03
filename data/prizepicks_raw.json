@@ -24,7 +24,7 @@
       "receptions": 3.5
     },
     "Rashee Rice": {
-      "receiving_yards": 44.5,
+      "receiving_yards": 43.5,
       "receptions": 4
     },
     "Kyren Williams": {
@@ -118,7 +118,7 @@
       "rushing_yards": 0.5
     },
     "Rome Odunze": {
-      "receiving_yards": 54.5,
+      "receiving_yards": 52.5,
       "receptions": 3.5
     },
     "D'Andre Swift": {
@@ -300,7 +300,7 @@
       "receiving_yards": 46.5
     },
     "Malachi Fields": {
-      "receiving_yards": 42.5
+      "receiving_yards": 41.5
     },
     "Kaelon Black": {
       "rushing_yards": 31.5
@@ -351,8 +351,8 @@
       "receiving_yards": 14.5
     },
     "Joe Milton III": {
-      "passing_yards": 213.5,
-      "rushing_yards": 25.5
+      "passing_yards": 211.5,
+      "rushing_yards": 26.5
     },
     "Kedon Slovis": {
       "passing_yards": 177.5,
@@ -363,8 +363,9 @@
       "receptions": 6
     },
     "Tyler Allgeier": {
-      "rushing_yards": 58.5,
-      "receiving_yards": 7.5
+      "rushing_yards": 63.5,
+      "receiving_yards": 7.5,
+      "receptions": 1.5
     },
     "Trey McBride": {
       "receiving_yards": 54.5,
@@ -416,7 +417,7 @@
       "receiving_yards": 37.5
     },
     "Pat Bryant": {
-      "receiving_yards": 28.5,
+      "receiving_yards": 27.5,
       "receptions": 2.5
     },
     "Courtland Sutton": {
@@ -501,7 +502,7 @@
       "rushing_yards": 8.5
     },
     "Josh Allen": {
-      "passing_yards": 227.5,
+      "passing_yards": 228.5,
       "rushing_yards": 26.5
     },
     "Tommy DeVito": {
@@ -521,14 +522,14 @@
       "rushing_yards": 0.5
     },
     "Dalton Kincaid": {
-      "receiving_yards": 39.5
+      "receiving_yards": 40.5
     },
     "Khalil Shakir": {
       "receiving_yards": 36.5,
       "receptions": 3.5
     },
     "Hunter Henry": {
-      "receiving_yards": 24.5
+      "receiving_yards": 26.5
     },
     "Eli Raridon": {
       "receiving_yards": 21.5
@@ -597,14 +598,14 @@
       "receiving_yards": 20.5,
       "receptions": 2.5
     },
+    "Pat Freiermuth": {
+      "receiving_yards": 15.5
+    },
     "Michael Pittman Jr.": {
       "receiving_yards": 15.5
     },
-    "Pat Freiermuth": {
-      "receiving_yards": 14.5
-    },
     "Darnell Washington": {
-      "receiving_yards": 14.5
+      "receiving_yards": 13.5
     },
     "Dak Prescott": {
       "passing_yards": 256.5,
@@ -653,9 +654,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 6068,
-    "matched_props": 295,
-    "excluded_goblin_demon_lines": 5025,
+    "total_projections_returned": 6060,
+    "matched_props": 296,
+    "excluded_goblin_demon_lines": 5019,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -694,5 +695,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-03T18:20:43.016611+00:00"
+  "fetched_at": "2026-12-03T18:40:43.107597+00:00"
 }
