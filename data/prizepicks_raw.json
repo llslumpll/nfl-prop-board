@@ -7,7 +7,7 @@
     },
     "Patrick Mahomes": {
       "passing_yards": 245.5,
-      "rushing_yards": 9.5
+      "rushing_yards": 10.5
     },
     "Matthew Stafford": {
       "passing_yards": 213.5
@@ -40,13 +40,13 @@
     "Tyler Higbee": {
       "receiving_yards": 29.5
     },
+    "Colby Parkinson": {
+      "receiving_yards": 24.5
+    },
     "Emmett Johnson": {
       "rushing_yards": 22.5,
       "receiving_yards": 15.5,
       "receptions": 2
-    },
-    "Colby Parkinson": {
-      "receiving_yards": 22.5
     },
     "Xavier Worthy": {
       "receiving_yards": 18.5,
@@ -116,7 +116,7 @@
       "rushing_yards": 10.5
     },
     "Caleb Williams": {
-      "passing_yards": 232.5,
+      "passing_yards": 230.5,
       "rushing_yards": 18.5
     },
     "Luther Burden III": {
@@ -128,7 +128,8 @@
       "receiving_yards": 62.5
     },
     "Rome Odunze": {
-      "receiving_yards": 56.5
+      "receiving_yards": 56.5,
+      "receptions": 3.5
     },
     "D'Andre Swift": {
       "rushing_yards": 44.5,
@@ -142,13 +143,14 @@
       "receiving_yards": 25.5
     },
     "Kalif Raymond": {
-      "receiving_yards": 22.5
+      "receiving_yards": 22.5,
+      "receptions": 2.5
     },
     "Stephen Carlson": {
-      "receiving_yards": 9.5
+      "receiving_yards": 8.5
     },
     "Jordan Love": {
-      "passing_yards": 262.5,
+      "passing_yards": 263.5,
       "rushing_yards": 2.5
     },
     "Spencer Rattler": {
@@ -164,7 +166,7 @@
       "receptions": 4.5
     },
     "Josh Jacobs": {
-      "rushing_yards": 60.5,
+      "rushing_yards": 59.5,
       "receiving_yards": 15.5,
       "receptions": 2.5
     },
@@ -183,16 +185,15 @@
       "receiving_yards": 36.5
     },
     "Devaughn Vele": {
-      "receiving_yards": 28.5,
-      "receptions": 3.5
+      "receiving_yards": 27.5
     },
     "Audric Estime": {
       "rushing_yards": 23.5,
-      "receiving_yards": 2.5
+      "receiving_yards": 1.5
     },
     "Savion Williams": {
       "receiving_yards": 18.5,
-      "rushing_yards": 6.5
+      "rushing_yards": 5.5
     },
     "Alvin Kamara": {
       "receiving_yards": 10.5,
@@ -313,7 +314,7 @@
       "receiving_yards": 39.5
     },
     "Kaelon Black": {
-      "rushing_yards": 30.5,
+      "rushing_yards": 31.5,
       "receptions": 0.5
     },
     "Keenan Allen": {
@@ -352,7 +353,7 @@
       "receiving_yards": 58.5
     },
     "Sam LaPorta": {
-      "receiving_yards": 41.5,
+      "receiving_yards": 42.5,
       "receptions": 3.5
     },
     "Kyle Pitts Sr.": {
@@ -416,7 +417,8 @@
     },
     "Jonah Coleman": {
       "rushing_yards": 78.5,
-      "receiving_yards": 20.5
+      "receiving_yards": 20.5,
+      "receptions": 2.5
     },
     "Ollie Gordon II": {
       "rushing_yards": 50.5,
@@ -435,11 +437,11 @@
       "receiving_yards": 24.5
     },
     "Greg Dulcich": {
-      "receiving_yards": 22.5,
+      "receiving_yards": 21.5,
       "receptions": 3
     },
     "RJ Harvey": {
-      "receiving_yards": 20.5,
+      "receiving_yards": 19.5,
       "rushing_yards": 15.5
     },
     "Chris Bell": {
@@ -556,7 +558,7 @@
       "receiving_yards": 9.5
     },
     "C.J. Stroud": {
-      "passing_yards": 222.5,
+      "passing_yards": 221.5,
       "rushing_yards": 14.5
     },
     "Mason Rudolph": {
@@ -647,7 +649,7 @@
       "receiving_yards": 23.5
     },
     "Ryan Flournoy": {
-      "receiving_yards": 22.5
+      "receiving_yards": 21.5
     },
     "Rashid Shaheed": {
       "receiving_yards": 21.5
@@ -657,9 +659,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 5553,
-    "matched_props": 297,
-    "excluded_goblin_demon_lines": 4606,
+    "total_projections_returned": 5567,
+    "matched_props": 299,
+    "excluded_goblin_demon_lines": 4617,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -698,5 +700,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-03T01:40:48.012167+00:00"
+  "fetched_at": "2026-12-03T02:00:59.123105+00:00"
 }
