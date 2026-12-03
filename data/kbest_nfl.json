@@ -101,14 +101,14 @@
    ]
   },
   "13": {
-   "built": "2026-12-03 08:20 UTC",
+   "built": "2026-12-03 08:40 UTC",
    "legs": [
     {
-     "ask": 0.67,
+     "ask": 0.68,
      "avg5": 0.6,
-     "bid": 0.63,
+     "bid": 0.62,
      "edge": 0.0712,
-     "est": 0.7412,
+     "est": 0.7512,
      "event": "KXNFLTD-26DEC06DETATL",
      "g": 11,
      "game": "DETATL",
@@ -123,30 +123,30 @@
      "week": 13
     },
     {
-     "ask": 0.69,
-     "avg5": 31.4,
-     "bid": 0.66,
-     "edge": 0.0676,
-     "est": 0.7576,
-     "event": "KXNFLRSHYDS-26DEC06CINCLE",
+     "ask": 0.68,
+     "avg5": 1.6,
+     "bid": 0.62,
+     "edge": 0.0654,
+     "est": 0.7454,
+     "event": "KXNFLTD-26DEC06SFNYG",
      "g": 11,
-     "game": "CINCLE",
+     "game": "SFNYG",
      "kickoff": "2026-12-06T18:00:00Z",
-     "l5": 0.6,
-     "player": "Samaje Perine",
-     "proj": 17.8,
-     "rung": 24.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC06CINCLE-CINSPERINE34-25",
+     "l5": 1.0,
+     "player": "Christian McCaffrey",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC06SFNYG-SFCMCCAFFREY23-1",
      "week": 13
     },
     {
-     "ask": 0.65,
+     "ask": 0.66,
      "avg5": 1,
-     "bid": 0.63,
+     "bid": 0.62,
      "edge": 0.0712,
-     "est": 0.7212,
+     "est": 0.7312,
      "event": "KXNFLTD-26DEC06MIADEN",
      "g": 7,
      "game": "MIADEN",
@@ -161,11 +161,11 @@
      "week": 13
     },
     {
-     "ask": 0.67,
+     "ask": 0.68,
      "avg5": 66.6,
-     "bid": 0.63,
+     "bid": 0.62,
      "edge": 0.0676,
-     "est": 0.7376,
+     "est": 0.7476,
      "event": "KXNFLRSHYDS-26DEC06HOUPIT",
      "g": 11,
      "game": "HOUPIT",
@@ -180,11 +180,11 @@
      "week": 13
     },
     {
-     "ask": 0.63,
+     "ask": 0.64,
      "avg5": 0,
      "bid": 0.45,
      "edge": 0.07,
-     "est": 0.7,
+     "est": 0.71,
      "event": "KXNFLTD-26DEC07DALSEA",
      "g": 4,
      "game": "DALSEA",
@@ -268,15 +268,15 @@
    "quote_est": 3.05
   },
   "13": {
-   "built": "2026-12-03 08:20 UTC",
-   "chance": 0.405,
+   "built": "2026-12-03 08:40 UTC",
+   "chance": 0.4106,
    "legs": [
     {
-     "ask": 0.67,
+     "ask": 0.68,
      "avg5": 0.6,
-     "bid": 0.63,
+     "bid": 0.62,
      "edge": 0.0712,
-     "est": 0.7412,
+     "est": 0.7512,
      "event": "KXNFLTD-26DEC06DETATL",
      "g": 11,
      "game": "DETATL",
@@ -291,30 +291,11 @@
      "week": 13
     },
     {
-     "ask": 0.69,
-     "avg5": 31.4,
-     "bid": 0.66,
-     "edge": 0.0676,
-     "est": 0.7576,
-     "event": "KXNFLRSHYDS-26DEC06CINCLE",
-     "g": 11,
-     "game": "CINCLE",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "l5": 0.6,
-     "player": "Samaje Perine",
-     "proj": 17.8,
-     "rung": 24.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC06CINCLE-CINSPERINE34-25",
-     "week": 13
-    },
-    {
-     "ask": 0.65,
+     "ask": 0.66,
      "avg5": 1,
-     "bid": 0.63,
+     "bid": 0.62,
      "edge": 0.0712,
-     "est": 0.7212,
+     "est": 0.7312,
      "event": "KXNFLTD-26DEC06MIADEN",
      "g": 7,
      "game": "MIADEN",
@@ -327,10 +308,29 @@
      "stat": "td",
      "ticker": "KXNFLTD-26DEC06MIADEN-DENJCOLEMAN20-1",
      "week": 13
+    },
+    {
+     "ask": 0.68,
+     "avg5": 66.6,
+     "bid": 0.62,
+     "edge": 0.0676,
+     "est": 0.7476,
+     "event": "KXNFLRSHYDS-26DEC06HOUPIT",
+     "g": 11,
+     "game": "HOUPIT",
+     "kickoff": "2026-12-07T01:20:00Z",
+     "l5": 0.4,
+     "player": "Jaylen Warren",
+     "proj": 46.0,
+     "rung": 49.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-50",
+     "week": 13
     }
    ],
-   "pays_k": 3.33,
-   "quote_est": 3.05
+   "pays_k": 3.28,
+   "quote_est": 3.0
   }
  }
 }
