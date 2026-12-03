@@ -2,12 +2,12 @@
   "props": {
     "Kenneth Walker III": {
       "rushing_yards": 61.5,
-      "receiving_yards": 16.5,
+      "receiving_yards": 15.5,
       "receptions": 2.5
     },
     "Patrick Mahomes": {
       "passing_yards": 245.5,
-      "rushing_yards": 10.5
+      "rushing_yards": 9.5
     },
     "Matthew Stafford": {
       "passing_yards": 213.5
@@ -22,7 +22,7 @@
       "receptions": 4
     },
     "Rashee Rice": {
-      "receiving_yards": 44.5,
+      "receiving_yards": 45.5,
       "receptions": 4
     },
     "Konata Mumpfield": {
@@ -80,18 +80,18 @@
       "rushing_yards": 15.5
     },
     "Tony Pollard": {
-      "rushing_yards": 69.5,
+      "rushing_yards": 70.5,
       "receiving_yards": 17.5
     },
     "Jacory Croskey-Merritt": {
-      "rushing_yards": 57.5,
+      "rushing_yards": 56.5,
       "receiving_yards": 10.5
     },
     "Carnell Tate": {
       "receiving_yards": 54.5
     },
     "Stefon Diggs": {
-      "receiving_yards": 51.5,
+      "receiving_yards": 46.5,
       "receptions": 4.5
     },
     "Chig Okonkwo": {
@@ -117,7 +117,7 @@
       "rushing_yards": 10.5
     },
     "Caleb Williams": {
-      "passing_yards": 230.5,
+      "passing_yards": 234.5,
       "rushing_yards": 18.5
     },
     "Luther Burden III": {
@@ -144,7 +144,8 @@
       "receiving_yards": 26.5
     },
     "Kalif Raymond": {
-      "receiving_yards": 23.5
+      "receiving_yards": 23.5,
+      "receptions": 2.5
     },
     "Stephen Carlson": {
       "receiving_yards": 8.5
@@ -289,7 +290,7 @@
     },
     "J.J. McCarthy": {
       "passing_yards": 220.5,
-      "rushing_yards": 14.5
+      "rushing_yards": 13.5
     },
     "Christian McCaffrey": {
       "rushing_yards": 62.5,
@@ -411,7 +412,7 @@
     },
     "Kyle McCord": {
       "passing_yards": 144.5,
-      "rushing_yards": 8.5
+      "rushing_yards": 6.5
     },
     "Jonah Coleman": {
       "rushing_yards": 78.5,
@@ -583,8 +584,7 @@
     },
     "Rico Dowdle": {
       "rushing_yards": 34.5,
-      "receiving_yards": 8.5,
-      "receptions": 1.5
+      "receiving_yards": 8.5
     },
     "Tank Dell": {
       "receiving_yards": 31.5,
@@ -618,7 +618,7 @@
     },
     "Dak Prescott": {
       "passing_yards": 257.5,
-      "rushing_yards": 8.5
+      "rushing_yards": 7.5
     },
     "Sam Darnold": {
       "passing_yards": 245.5,
@@ -647,10 +647,10 @@
       "receiving_yards": 8.5
     },
     "AJ Barner": {
-      "receiving_yards": 26.5
+      "receiving_yards": 24.5
     },
     "Cooper Kupp": {
-      "receiving_yards": 25.5
+      "receiving_yards": 23.5
     },
     "Ryan Flournoy": {
       "receiving_yards": 22.5
@@ -663,9 +663,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 5841,
+    "total_projections_returned": 5847,
     "matched_props": 301,
-    "excluded_goblin_demon_lines": 4877,
+    "excluded_goblin_demon_lines": 4874,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -696,7 +696,7 @@
       "pass yards",
       "pass yards (combo)",
       "pass+rush yds",
-      "passer rating"
+      "pass+rush+rec tds"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -704,5 +704,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-03T13:40:54.179505+00:00"
+  "fetched_at": "2026-12-03T14:00:46.364396+00:00"
 }
