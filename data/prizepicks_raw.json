@@ -22,11 +22,11 @@
       "receptions": 4
     },
     "Konata Mumpfield": {
-      "receiving_yards": 43.5,
+      "receiving_yards": 44.5,
       "receptions": 3.5
     },
     "Rashee Rice": {
-      "receiving_yards": 43.5,
+      "receiving_yards": 44.5,
       "receptions": 4
     },
     "Kyren Williams": {
@@ -410,7 +410,7 @@
       "rushing_yards": 7.5
     },
     "Kyle McCord": {
-      "passing_yards": 144.5,
+      "passing_yards": 143.5,
       "rushing_yards": 8.5
     },
     "Jonah Coleman": {
@@ -656,9 +656,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 5592,
+    "total_projections_returned": 5615,
     "matched_props": 296,
-    "excluded_goblin_demon_lines": 4646,
+    "excluded_goblin_demon_lines": 4669,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -674,6 +674,7 @@
       "halves with 25+ receiving yards",
       "halves with 25+ rush yards",
       "halves with 50+ receiving yards",
+      "halves with 50+ rush yards",
       "int",
       "kicking points",
       "kicking points (combo)",
@@ -688,8 +689,7 @@
       "pass yards",
       "pass yards (combo)",
       "pass+rush yds",
-      "passer rating",
-      "pat made (combo)"
+      "passer rating"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -697,5 +697,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-03T03:00:46.654072+00:00"
+  "fetched_at": "2026-12-03T03:20:40.120798+00:00"
 }
