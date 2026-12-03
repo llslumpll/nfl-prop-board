@@ -14,7 +14,7 @@
     },
     "Blake Corum": {
       "rushing_yards": 70.5,
-      "receiving_yards": 15.5,
+      "receiving_yards": 14.5,
       "receptions": 2
     },
     "Travis Kelce": {
@@ -66,7 +66,7 @@
       "receiving_yards": 9.5
     },
     "Tutu Atwell": {
-      "receiving_yards": 8.5
+      "receiving_yards": 7.5
     },
     "Max Klare": {
       "receiving_yards": 6.5
@@ -109,7 +109,8 @@
       "receiving_yards": 10.5
     },
     "Gunnar Helm": {
-      "receiving_yards": 20.5
+      "receiving_yards": 20.5,
+      "receptions": 2.5
     },
     "Trevor Lawrence": {
       "passing_yards": 248.5,
@@ -405,7 +406,7 @@
       "receiving_yards": 8.5
     },
     "Bo Nix": {
-      "passing_yards": 199.5,
+      "passing_yards": 203.5,
       "rushing_yards": 7.5
     },
     "Kyle McCord": {
@@ -414,7 +415,7 @@
     },
     "Jonah Coleman": {
       "rushing_yards": 78.5,
-      "receiving_yards": 20.5,
+      "receiving_yards": 18.5,
       "receptions": 2.5
     },
     "Ollie Gordon II": {
@@ -632,7 +633,7 @@
     },
     "Zach Charbonnet": {
       "rushing_yards": 68.5,
-      "receiving_yards": 9.5
+      "receiving_yards": 10.5
     },
     "George Pickens": {
       "receiving_yards": 63.5
@@ -662,9 +663,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 5802,
-    "matched_props": 300,
-    "excluded_goblin_demon_lines": 4845,
+    "total_projections_returned": 5841,
+    "matched_props": 301,
+    "excluded_goblin_demon_lines": 4876,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -703,5 +704,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-03T13:00:53.140052+00:00"
+  "fetched_at": "2026-12-03T13:20:57.663248+00:00"
 }
