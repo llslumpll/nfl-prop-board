@@ -42,7 +42,7 @@
     },
     "Emmett Johnson": {
       "rushing_yards": 21.5,
-      "receiving_yards": 15.5,
+      "receiving_yards": 16.5,
       "receptions": 2
     },
     "Colby Parkinson": {
@@ -276,7 +276,7 @@
     },
     "Dylan Sampson": {
       "receiving_yards": 20.5,
-      "rushing_yards": 14.5
+      "rushing_yards": 13.5
     },
     "Mike Gesicki": {
       "receiving_yards": 18.5
@@ -429,7 +429,8 @@
       "receiving_yards": 37.5
     },
     "Pat Bryant": {
-      "receiving_yards": 28.5
+      "receiving_yards": 28.5,
+      "receptions": 2.5
     },
     "Courtland Sutton": {
       "receiving_yards": 24.5
@@ -510,7 +511,7 @@
       "rushing_yards": 8.5
     },
     "Josh Allen": {
-      "passing_yards": 228.5,
+      "passing_yards": 227.5,
       "rushing_yards": 26.5
     },
     "Tommy DeVito": {
@@ -563,7 +564,7 @@
     },
     "Mason Rudolph": {
       "passing_yards": 164.5,
-      "rushing_yards": 4.5
+      "rushing_yards": 5.5
     },
     "Jaylen Warren": {
       "rushing_yards": 62.5,
@@ -571,42 +572,44 @@
       "receptions": 2.5
     },
     "Nico Collins": {
-      "receiving_yards": 61.5
+      "receiving_yards": 58.5,
+      "receptions": 4.5
     },
     "David Montgomery": {
       "rushing_yards": 41.5,
       "receiving_yards": 9.5
     },
-    "DK Metcalf": {
-      "receiving_yards": 37.5
-    },
     "Rico Dowdle": {
-      "rushing_yards": 34.5,
+      "rushing_yards": 33.5,
       "receiving_yards": 8.5
     },
-    "Tank Dell": {
-      "receiving_yards": 31.5,
+    "DK Metcalf": {
+      "receiving_yards": 30.5,
       "receptions": 2.5
     },
-    "Germie Bernard": {
-      "receiving_yards": 26.5
-    },
-    "Marvin Harrison Jr.": {
-      "receiving_yards": 25.5
+    "Tank Dell": {
+      "receiving_yards": 30.5,
+      "receptions": 2.5
     },
     "Woody Marks": {
       "rushing_yards": 23.5,
       "receiving_yards": 11.5
     },
-    "Xavier Hutchinson": {
+    "Marvin Harrison Jr.": {
       "receiving_yards": 23.5
+    },
+    "Germie Bernard": {
+      "receiving_yards": 22.5
+    },
+    "Xavier Hutchinson": {
+      "receiving_yards": 21.5
     },
     "Dalton Schultz": {
       "receiving_yards": 20.5,
       "receptions": 2.5
     },
     "Pat Freiermuth": {
-      "receiving_yards": 17.5
+      "receiving_yards": 16.5
     },
     "Michael Pittman Jr.": {
       "receiving_yards": 15.5
@@ -661,9 +664,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 5864,
-    "matched_props": 299,
-    "excluded_goblin_demon_lines": 4888,
+    "total_projections_returned": 5868,
+    "matched_props": 302,
+    "excluded_goblin_demon_lines": 4890,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -702,5 +705,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-03T15:01:06.673867+00:00"
+  "fetched_at": "2026-12-03T15:20:44.545958+00:00"
 }
