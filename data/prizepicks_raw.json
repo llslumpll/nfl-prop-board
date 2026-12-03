@@ -150,11 +150,11 @@
       "receiving_yards": 8.5
     },
     "Jordan Love": {
-      "passing_yards": 263.5,
+      "passing_yards": 262.5,
       "rushing_yards": 2.5
     },
     "Spencer Rattler": {
-      "passing_yards": 200.5,
+      "passing_yards": 201.5,
       "rushing_yards": 15.5
     },
     "Matthew Golden": {
@@ -544,7 +544,7 @@
       "receiving_yards": 21.5
     },
     "Keon Coleman": {
-      "receiving_yards": 17.5
+      "receiving_yards": 20.5
     },
     "Ty Johnson": {
       "receiving_yards": 16.5,
@@ -579,14 +579,14 @@
     "DK Metcalf": {
       "receiving_yards": 35.5
     },
-    "Tank Dell": {
-      "receiving_yards": 35.5,
-      "receptions": 2.5
-    },
     "Rico Dowdle": {
       "rushing_yards": 34.5,
       "receiving_yards": 8.5,
       "receptions": 1.5
+    },
+    "Tank Dell": {
+      "receiving_yards": 31.5,
+      "receptions": 2.5
     },
     "Germie Bernard": {
       "receiving_yards": 26.5
@@ -661,9 +661,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 5747,
+    "total_projections_returned": 5777,
     "matched_props": 299,
-    "excluded_goblin_demon_lines": 4787,
+    "excluded_goblin_demon_lines": 4815,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -702,5 +702,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-03T10:40:41.443070+00:00"
+  "fetched_at": "2026-12-03T10:55:37.810950+00:00"
 }
