@@ -2,11 +2,11 @@
   "props": {
     "Kenneth Walker III": {
       "rushing_yards": 61.5,
-      "receiving_yards": 16.5
+      "receiving_yards": 15.5
     },
     "Patrick Mahomes": {
       "passing_yards": 245.5,
-      "rushing_yards": 10.5
+      "rushing_yards": 9.5
     },
     "Matthew Stafford": {
       "passing_yards": 213.5
@@ -105,11 +105,11 @@
       "receptions": 2.5
     },
     "Trevor Lawrence": {
-      "passing_yards": 223.5,
+      "passing_yards": 222.5,
       "rushing_yards": 10.5
     },
     "Caleb Williams": {
-      "passing_yards": 221.5,
+      "passing_yards": 222.5,
       "rushing_yards": 18.5
     },
     "Luther Burden III": {
@@ -125,6 +125,9 @@
       "rushing_yards": 44.5,
       "receiving_yards": 17.5
     },
+    "Josh Cameron": {
+      "receiving_yards": 41.5
+    },
     "Kyle Monangai": {
       "rushing_yards": 31.5,
       "receiving_yards": 0.5
@@ -135,6 +138,9 @@
     },
     "Sam Roush": {
       "receiving_yards": 22.5
+    },
+    "Brian Thomas Jr.": {
+      "receiving_yards": 19.5
     },
     "Stephen Carlson": {
       "receiving_yards": 8.5
@@ -175,7 +181,7 @@
       "receiving_yards": 36.5
     },
     "Devaughn Vele": {
-      "receiving_yards": 27.5
+      "receiving_yards": 26.5
     },
     "Audric Estime": {
       "rushing_yards": 22.5,
@@ -242,7 +248,7 @@
       "receiving_yards": 86.5
     },
     "Tee Higgins": {
-      "receiving_yards": 56.5,
+      "receiving_yards": 58.5,
       "receptions": 4.5
     },
     "KC Concepcion Jr.": {
@@ -256,7 +262,7 @@
     },
     "Chase Brown": {
       "rushing_yards": 41.5,
-      "receiving_yards": 20.5,
+      "receiving_yards": 21.5,
       "receptions": 3.5
     },
     "Harold Fannin Jr.": {
@@ -329,7 +335,7 @@
     },
     "Jahmyr Gibbs": {
       "rushing_yards": 104.5,
-      "receiving_yards": 33.5
+      "receiving_yards": 31.5
     },
     "Bijan Robinson": {
       "rushing_yards": 90.5,
@@ -352,7 +358,8 @@
       "receptions": 3.5
     },
     "Kyle Pitts Sr.": {
-      "receiving_yards": 37.5
+      "receiving_yards": 37.5,
+      "receptions": 3.5
     },
     "Isaac TeSlaa": {
       "receiving_yards": 14.5
@@ -453,7 +460,7 @@
       "receiving_yards": 0.5
     },
     "Kirk Cousins": {
-      "passing_yards": 232.5,
+      "passing_yards": 237.5,
       "rushing_yards": 0.5
     },
     "Bryce Young": {
@@ -461,7 +468,7 @@
       "rushing_yards": 2.5
     },
     "Justin Jefferson": {
-      "receiving_yards": 81.5,
+      "receiving_yards": 83.5,
       "receptions": 6.5
     },
     "Chuba Hubbard": {
@@ -477,7 +484,7 @@
       "receiving_yards": 2.5
     },
     "Jalen Coker": {
-      "receiving_yards": 48.5
+      "receiving_yards": 47.5
     },
     "T.J. Hockenson": {
       "receiving_yards": 46.5,
@@ -644,10 +651,10 @@
       "rushing_yards": 30.5,
       "receiving_yards": 8.5
     },
-    "Cooper Kupp": {
-      "receiving_yards": 24.5
-    },
     "AJ Barner": {
+      "receiving_yards": 26.5
+    },
+    "Cooper Kupp": {
       "receiving_yards": 24.5
     },
     "Ryan Flournoy": {
@@ -661,9 +668,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 6090,
-    "matched_props": 299,
-    "excluded_goblin_demon_lines": 5045,
+    "total_projections_returned": 6119,
+    "matched_props": 302,
+    "excluded_goblin_demon_lines": 5071,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -702,5 +709,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-03T19:00:52.003982+00:00"
+  "fetched_at": "2026-12-03T19:20:49.373836+00:00"
 }
