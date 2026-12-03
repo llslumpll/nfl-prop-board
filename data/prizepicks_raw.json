@@ -2,7 +2,7 @@
   "props": {
     "Kenneth Walker III": {
       "rushing_yards": 61.5,
-      "receiving_yards": 15.5,
+      "receiving_yards": 16.5,
       "receptions": 2.5
     },
     "Patrick Mahomes": {
@@ -25,11 +25,11 @@
       "receptions": 3.5
     },
     "Rashee Rice": {
-      "receiving_yards": 44.5,
+      "receiving_yards": 43.5,
       "receptions": 4
     },
     "Kyren Williams": {
-      "rushing_yards": 39.5,
+      "rushing_yards": 38.5,
       "receiving_yards": 21.5,
       "receptions": 3.5
     },
@@ -38,15 +38,15 @@
       "receptions": 3.5
     },
     "Tyler Higbee": {
-      "receiving_yards": 29.5
-    },
-    "Colby Parkinson": {
-      "receiving_yards": 22.5
+      "receiving_yards": 30.5
     },
     "Emmett Johnson": {
-      "rushing_yards": 21.5,
+      "rushing_yards": 22.5,
       "receiving_yards": 16.5,
       "receptions": 2
+    },
+    "Colby Parkinson": {
+      "receiving_yards": 21.5
     },
     "Xavier Worthy": {
       "receiving_yards": 17.5,
@@ -76,7 +76,7 @@
       "rushing_yards": 29.5
     },
     "Cam Ward": {
-      "passing_yards": 179.5,
+      "passing_yards": 178.5,
       "rushing_yards": 15.5
     },
     "Tony Pollard": {
@@ -99,11 +99,11 @@
       "receiving_yards": 38.5
     },
     "Austin Ekeler": {
-      "rushing_yards": 24.5,
+      "rushing_yards": 23.5,
       "receiving_yards": 10.5
     },
     "Gunnar Helm": {
-      "receiving_yards": 19.5,
+      "receiving_yards": 18.5,
       "receptions": 2.5
     },
     "Trevor Lawrence": {
@@ -250,10 +250,10 @@
       "receiving_yards": 80.5
     },
     "Tee Higgins": {
-      "receiving_yards": 55.5
+      "receiving_yards": 52.5
     },
     "KC Concepcion Jr.": {
-      "receiving_yards": 51.5,
+      "receiving_yards": 52.5,
       "receptions": 4.5,
       "rushing_yards": 1.5
     },
@@ -282,7 +282,8 @@
       "rushing_yards": 14.5
     },
     "Jack Endries": {
-      "receiving_yards": 11.5
+      "receiving_yards": 12.5,
+      "receptions": 1.5
     },
     "Brock Purdy": {
       "passing_yards": 250.5
@@ -317,8 +318,7 @@
       "receiving_yards": 41.5
     },
     "Kaelon Black": {
-      "rushing_yards": 31.5,
-      "receptions": 0.5
+      "rushing_yards": 31.5
     },
     "Keenan Allen": {
       "receiving_yards": 26.5
@@ -375,7 +375,7 @@
       "rushing_yards": 3.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 76.5,
+      "receiving_yards": 70.5,
       "receptions": 6
     },
     "Tyler Allgeier": {
@@ -392,8 +392,7 @@
       "receiving_yards": 4.5
     },
     "Makai Lemon": {
-      "receiving_yards": 40.5,
-      "receptions": 3.5
+      "receiving_yards": 40.5
     },
     "Simi Fehoko": {
       "receiving_yards": 32.5
@@ -405,7 +404,7 @@
       "receiving_yards": 26.5
     },
     "Zach Ertz": {
-      "receiving_yards": 15.5
+      "receiving_yards": 16.5
     },
     "Eli Stowers": {
       "receiving_yards": 8.5
@@ -533,7 +532,7 @@
       "receiving_yards": 6.5
     },
     "Rhamondre Stevenson": {
-      "rushing_yards": 57.5,
+      "rushing_yards": 54.5,
       "receiving_yards": 17.5
     },
     "DJ Moore": {
@@ -588,7 +587,7 @@
       "receiving_yards": 9.5
     },
     "Rico Dowdle": {
-      "rushing_yards": 39.5,
+      "rushing_yards": 38.5,
       "receiving_yards": 8.5
     },
     "DK Metcalf": {
@@ -624,7 +623,7 @@
       "receiving_yards": 14.5
     },
     "Darnell Washington": {
-      "receiving_yards": 13.5
+      "receiving_yards": 14.5
     },
     "Dak Prescott": {
       "passing_yards": 256.5,
@@ -660,7 +659,7 @@
       "receiving_yards": 26.5
     },
     "Cooper Kupp": {
-      "receiving_yards": 24.5
+      "receiving_yards": 25.5
     },
     "Ryan Flournoy": {
       "receiving_yards": 22.5
@@ -673,9 +672,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 6290,
-    "matched_props": 305,
-    "excluded_goblin_demon_lines": 5103,
+    "total_projections_returned": 6298,
+    "matched_props": 304,
+    "excluded_goblin_demon_lines": 5115,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -714,5 +713,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-03T20:20:56.178265+00:00"
+  "fetched_at": "2026-12-03T20:40:43.207500+00:00"
 }
