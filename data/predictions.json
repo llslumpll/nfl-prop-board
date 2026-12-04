@@ -50161,5 +50161,28 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": []
+  },
+  "Christian McCaffrey|rushing_yards|13": {
+    "player": "Christian McCaffrey",
+    "team": "SF",
+    "opponent": "NYG",
+    "week": 13,
+    "stat": "rushing_yards",
+    "projected": 79.3,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 61.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 17.8,
+    "model_prob": 0.6981,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-12-04 01:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
