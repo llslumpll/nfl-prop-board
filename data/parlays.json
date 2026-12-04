@@ -2025,7 +2025,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-04 08:29 UTC",
+   "updated": "2026-12-04 08:41 UTC",
    "week": 13
   },
   "ml-3": {
@@ -2083,7 +2083,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-04 08:29 UTC",
+   "updated": "2026-12-04 08:41 UTC",
    "week": 13
   },
   "ml-4": {
@@ -2155,7 +2155,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-04 08:29 UTC",
+   "updated": "2026-12-04 08:41 UTC",
    "week": 13
   },
   "props-2": {
@@ -2201,7 +2201,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-04 08:29 UTC",
+   "updated": "2026-12-04 08:41 UTC",
    "week": 13
   },
   "props-3": {
@@ -2262,7 +2262,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-04 08:29 UTC",
+   "updated": "2026-12-04 08:41 UTC",
    "week": 13
   },
   "props-4": {
@@ -2287,6 +2287,21 @@
      "projected": 1.2,
      "stat": "receptions",
      "team": "DEN"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.553,
+     "conf": 0.5,
+     "game": "ATL@DET",
+     "kickoff": "2026-12-06T18:00:00+00:00",
+     "kind": "prop",
+     "label": "Jahmyr Gibbs UNDER 4.5 REC",
+     "line": 4.5,
+     "n": 150,
+     "player": "Jahmyr Gibbs",
+     "projected": 4.3,
+     "stat": "receptions",
+     "team": "DET"
     },
     {
      "call": "UNDER",
@@ -2317,28 +2332,13 @@
      "projected": 1.6,
      "stat": "receptions",
      "team": "TEN"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.553,
-     "conf": 0.5,
-     "game": "CHI@JAX",
-     "kickoff": "2026-12-06T18:00:00+00:00",
-     "kind": "prop",
-     "label": "Jakobi Meyers UNDER 5.5 REC",
-     "line": 5.5,
-     "n": 150,
-     "player": "Jakobi Meyers",
-     "projected": 4.6,
-     "stat": "receptions",
-     "team": "JAX"
     }
    ],
    "name": "Safest props",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-04 08:29 UTC",
+   "updated": "2026-12-04 08:41 UTC",
    "week": 13
   },
   "td-1": {
@@ -2366,7 +2366,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-04 08:29 UTC",
+   "updated": "2026-12-04 08:41 UTC",
    "week": 13
   },
   "td-2": {
@@ -2406,7 +2406,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-04 08:29 UTC",
+   "updated": "2026-12-04 08:41 UTC",
    "week": 13
   },
   "td-3": {
@@ -2562,6 +2562,21 @@
      "call": "UNDER",
      "chance": 0.553,
      "conf": 0.5,
+     "game": "CHI@JAX",
+     "kickoff": "2026-12-06T18:00:00+00:00",
+     "kind": "prop",
+     "label": "Jakobi Meyers UNDER 5.5 REC",
+     "line": 5.5,
+     "n": 150,
+     "player": "Jakobi Meyers",
+     "projected": 4.6,
+     "stat": "receptions",
+     "team": "JAX"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.553,
+     "conf": 0.5,
      "game": "ATL@DET",
      "kickoff": "2026-12-06T18:00:00+00:00",
      "kind": "prop",
@@ -2572,28 +2587,13 @@
      "projected": 5.1,
      "stat": "receptions",
      "team": "ATL"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.553,
-     "conf": 0.5,
-     "game": "TEN@WAS",
-     "kickoff": "2026-12-06T18:00:00+00:00",
-     "kind": "prop",
-     "label": "Chimere Dike UNDER 3.5 REC",
-     "line": 3.5,
-     "n": 150,
-     "player": "Chimere Dike",
-     "projected": 2.7,
-     "stat": "receptions",
-     "team": "TEN"
     }
    ],
    "name": "Good price",
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-04 08:29 UTC",
+   "updated": "2026-12-04 08:41 UTC",
    "week": 13
   }
  },
