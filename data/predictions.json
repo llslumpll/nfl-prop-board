@@ -51514,5 +51514,28 @@
     "hit": null,
     "graded_at": null,
     "td_rule": "scoring"
+  },
+  "Jerry Jeudy|receiving_yards|13": {
+    "player": "Jerry Jeudy",
+    "team": "CLE",
+    "opponent": "CIN",
+    "week": 13,
+    "stat": "receiving_yards",
+    "projected": 45.7,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 29.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 16.2,
+    "model_prob": 0.6593,
+    "signals": {
+      "injury_flagged": "Limited Participation in Practice",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-04 16:01 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
