@@ -101,7 +101,7 @@
    ]
   },
   "13": {
-   "built": "2026-12-04 04:20 UTC",
+   "built": "2026-12-04 04:40 UTC",
    "legs": [
     {
      "ask": 0.67,
@@ -268,8 +268,8 @@
    "quote_est": 3.05
   },
   "13": {
-   "built": "2026-12-04 04:20 UTC",
-   "chance": 0.4038,
+   "built": "2026-12-04 04:40 UTC",
+   "chance": 0.402,
    "legs": [
     {
      "ask": 0.67,
@@ -291,22 +291,22 @@
      "week": 13
     },
     {
-     "ask": 0.67,
-     "avg5": 74.8,
-     "bid": 0.64,
-     "edge": 0.0588,
-     "est": 0.7288,
-     "event": "KXNFLPASSYDS-26DEC06CINCLE",
-     "g": 4,
-     "game": "CINCLE",
+     "ask": 0.66,
+     "avg5": 1.6,
+     "bid": 0.65,
+     "edge": 0.0654,
+     "est": 0.7254,
+     "event": "KXNFLTD-26DEC06SFNYG",
+     "g": 11,
+     "game": "SFNYG",
      "kickoff": "2026-12-06T18:00:00Z",
-     "l5": 0.25,
-     "player": "Shedeur Sanders",
+     "l5": 1.0,
+     "player": "Christian McCaffrey",
      "proj": null,
-     "rung": 174.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC06CINCLE-CLESSANDERS2-175",
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC06SFNYG-SFCMCCAFFREY23-1",
      "week": 13
     },
     {
@@ -329,8 +329,8 @@
      "week": 13
     }
    ],
-   "pays_k": 3.28,
-   "quote_est": 3.0
+   "pays_k": 3.33,
+   "quote_est": 3.05
   }
  }
 }

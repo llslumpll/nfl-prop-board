@@ -2025,7 +2025,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-04 04:20 UTC",
+   "updated": "2026-12-04 04:40 UTC",
    "week": 13
   },
   "ml-3": {
@@ -2083,7 +2083,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-04 04:20 UTC",
+   "updated": "2026-12-04 04:40 UTC",
    "week": 13
   },
   "ml-4": {
@@ -2155,7 +2155,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-04 04:20 UTC",
+   "updated": "2026-12-04 04:40 UTC",
    "week": 13
   },
   "props-2": {
@@ -2201,7 +2201,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-04 04:20 UTC",
+   "updated": "2026-12-04 04:40 UTC",
    "week": 13
   },
   "props-3": {
@@ -2231,6 +2231,21 @@
      "call": "UNDER",
      "chance": 0.553,
      "conf": 0.5,
+     "game": "DAL@SEA",
+     "kickoff": "2026-12-08T01:15:00+00:00",
+     "kind": "prop",
+     "label": "George Pickens UNDER 5 REC",
+     "line": 5.0,
+     "n": 150,
+     "player": "George Pickens",
+     "projected": 4.9,
+     "stat": "receptions",
+     "team": "DAL"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.553,
+     "conf": 0.5,
      "game": "ARI@PHI",
      "kickoff": "2026-12-06T21:05:00+00:00",
      "kind": "prop",
@@ -2241,7 +2256,23 @@
      "projected": 5.2,
      "stat": "receptions",
      "team": "PHI"
-    },
+    }
+   ],
+   "name": "Safest props",
+   "size": 3,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-04 04:40 UTC",
+   "week": 13
+  },
+  "props-4": {
+   "chance": 0.0935,
+   "decimal": 10.0,
+   "ev": -0.065,
+   "family": "props",
+   "good": false,
+   "id": "props-4",
+   "legs": [
     {
      "call": "UNDER",
      "chance": 0.553,
@@ -2256,23 +2287,7 @@
      "projected": 1.2,
      "stat": "receptions",
      "team": "DEN"
-    }
-   ],
-   "name": "Safest props",
-   "size": 3,
-   "stake": 0.5,
-   "status": "pending",
-   "updated": "2026-12-04 04:20 UTC",
-   "week": 13
-  },
-  "props-4": {
-   "chance": 0.0935,
-   "decimal": 10.0,
-   "ev": -0.065,
-   "family": "props",
-   "good": false,
-   "id": "props-4",
-   "legs": [
+    },
     {
      "call": "UNDER",
      "chance": 0.553,
@@ -2307,21 +2322,6 @@
      "call": "UNDER",
      "chance": 0.553,
      "conf": 0.5,
-     "game": "DEN@MIA",
-     "kickoff": "2026-12-06T21:05:00+00:00",
-     "kind": "prop",
-     "label": "Greg Dulcich UNDER 2.5 REC",
-     "line": 2.5,
-     "n": 150,
-     "player": "Greg Dulcich",
-     "projected": 2.4,
-     "stat": "receptions",
-     "team": "MIA"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.553,
-     "conf": 0.5,
      "game": "CHI@JAX",
      "kickoff": "2026-12-06T18:00:00+00:00",
      "kind": "prop",
@@ -2338,7 +2338,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-04 04:20 UTC",
+   "updated": "2026-12-04 04:40 UTC",
    "week": 13
   },
   "td-1": {
@@ -2366,7 +2366,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-04 04:20 UTC",
+   "updated": "2026-12-04 04:40 UTC",
    "week": 13
   },
   "td-2": {
@@ -2406,7 +2406,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-04 04:20 UTC",
+   "updated": "2026-12-04 04:40 UTC",
    "week": 13
   },
   "td-3": {
@@ -2542,11 +2542,11 @@
      "game": "DEN@MIA",
      "kickoff": "2026-12-06T21:05:00+00:00",
      "kind": "prop",
-     "label": "Ollie Gordon II UNDER 2.5 REC",
+     "label": "Greg Dulcich UNDER 2.5 REC",
      "line": 2.5,
      "n": 150,
-     "player": "Ollie Gordon II",
-     "projected": 0.8,
+     "player": "Greg Dulcich",
+     "projected": 2.4,
      "stat": "receptions",
      "team": "MIA"
     },
@@ -2585,7 +2585,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-04 04:20 UTC",
+   "updated": "2026-12-04 04:40 UTC",
    "week": 13
   }
  },
