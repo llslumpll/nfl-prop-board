@@ -1986,8 +1986,8 @@
  "13": {
   "ml-2": {
    "chance": 0.7193,
-   "decimal": 1.262,
-   "ev": -0.092,
+   "decimal": 1.254,
+   "ev": -0.098,
    "family": "ml",
    "good": false,
    "id": "ml-2",
@@ -2010,14 +2010,14 @@
      "away": "BUF",
      "call": "AWAY",
      "chance": 0.823,
-     "decimal": 1.208,
+     "decimal": 1.2,
      "game": "BUF@NE",
      "good": false,
      "home": "NE",
      "kickoff": "2026-12-06T21:25:00+00:00",
      "kind": "ml",
      "label": "BUF to win",
-     "price": -480,
+     "price": -500,
      "team": "BUF"
     }
    ],
@@ -2025,13 +2025,13 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-04 08:20 UTC",
+   "updated": "2026-12-04 08:29 UTC",
    "week": 13
   },
   "ml-3": {
    "chance": 0.3475,
-   "decimal": 2.215,
-   "ev": -0.23,
+   "decimal": 2.197,
+   "ev": -0.237,
    "family": "ml",
    "good": false,
    "id": "ml-3",
@@ -2040,28 +2040,28 @@
      "away": "LAC",
      "call": "HOME",
      "chance": 0.724,
-     "decimal": 1.323,
+     "decimal": 1.333,
      "game": "LAC@TB",
      "good": false,
      "home": "TB",
      "kickoff": "2026-12-06T18:00:00+00:00",
      "kind": "ml",
      "label": "TB to win",
-     "price": -310,
+     "price": -300,
      "team": "TB"
     },
     {
      "away": "SF",
      "call": "AWAY",
      "chance": 0.709,
-     "decimal": 1.333,
+     "decimal": 1.312,
      "game": "SF@NYG",
      "good": false,
      "home": "NYG",
      "kickoff": "2026-12-06T18:00:00+00:00",
      "kind": "ml",
      "label": "SF to win",
-     "price": -300,
+     "price": -320,
      "team": "SF"
     },
     {
@@ -2083,13 +2083,13 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-04 08:20 UTC",
+   "updated": "2026-12-04 08:29 UTC",
    "week": 13
   },
   "ml-4": {
    "chance": 0.1869,
-   "decimal": 3.482,
-   "ev": -0.349,
+   "decimal": 3.616,
+   "ev": -0.324,
    "family": "ml",
    "good": false,
    "id": "ml-4",
@@ -2098,14 +2098,14 @@
      "away": "DAL",
      "call": "HOME",
      "chance": 0.677,
-     "decimal": 1.312,
+     "decimal": 1.299,
      "game": "DAL@SEA",
      "good": false,
      "home": "SEA",
      "kickoff": "2026-12-08T01:15:00+00:00",
      "kind": "ml",
      "label": "SEA to win",
-     "price": -320,
+     "price": -335,
      "team": "SEA"
     },
     {
@@ -2140,14 +2140,14 @@
      "away": "WAS",
      "call": "AWAY",
      "chance": 0.636,
-     "decimal": 1.455,
+     "decimal": 1.526,
      "game": "WAS@TEN",
      "good": false,
      "home": "TEN",
      "kickoff": "2026-12-06T18:00:00+00:00",
      "kind": "ml",
      "label": "WAS to win",
-     "price": -220,
+     "price": -190,
      "team": "WAS"
     }
    ],
@@ -2155,7 +2155,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-04 08:20 UTC",
+   "updated": "2026-12-04 08:29 UTC",
    "week": 13
   },
   "props-2": {
@@ -2201,7 +2201,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-04 08:20 UTC",
+   "updated": "2026-12-04 08:29 UTC",
    "week": 13
   },
   "props-3": {
@@ -2262,7 +2262,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-04 08:20 UTC",
+   "updated": "2026-12-04 08:29 UTC",
    "week": 13
   },
   "props-4": {
@@ -2338,7 +2338,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-04 08:20 UTC",
+   "updated": "2026-12-04 08:29 UTC",
    "week": 13
   },
   "td-1": {
@@ -2366,13 +2366,13 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-04 08:20 UTC",
+   "updated": "2026-12-04 08:29 UTC",
    "week": 13
   },
   "td-2": {
    "chance": 0.4145,
-   "decimal": 2.806,
-   "ev": 0.163,
+   "decimal": 2.754,
+   "ev": 0.142,
    "family": "td",
    "good": true,
    "id": "td-2",
@@ -2391,14 +2391,14 @@
     },
     {
      "chance": 0.593,
-     "decimal": 1.852,
+     "decimal": 1.818,
      "game": "BUF@NE",
      "good": true,
      "kickoff": "2026-12-06T21:25:00+00:00",
      "kind": "td",
      "label": "Josh Allen anytime TD",
      "player": "Josh Allen",
-     "price": 0.54,
+     "price": 0.55,
      "team": "BUF"
     }
    ],
@@ -2406,7 +2406,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-04 08:20 UTC",
+   "updated": "2026-12-04 08:29 UTC",
    "week": 13
   },
   "td-3": {
@@ -2415,6 +2415,7 @@
    "ev": 0.651,
    "family": "td",
    "good": true,
+   "graded": "2026-12-04 08:29 UTC",
    "id": "td-3",
    "legs": [
     {
@@ -2442,6 +2443,7 @@
      "team": "BUF"
     },
     {
+     "actual": 0,
      "chance": 0.593,
      "decimal": 2.439,
      "game": "KC@LA",
@@ -2451,6 +2453,7 @@
      "label": "Kyren Williams anytime TD",
      "player": "Kyren Williams",
      "price": 0.41,
+     "result": "miss",
      "team": "LA"
     }
    ],
@@ -2458,7 +2461,8 @@
    "name": "Touchdowns",
    "size": 3,
    "stake": 0.5,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.5,
    "updated": "2026-12-04 01:01 UTC",
    "week": 13
   },
@@ -2468,6 +2472,7 @@
    "ev": 0.846,
    "family": "td",
    "good": true,
+   "graded": "2026-12-04 08:29 UTC",
    "id": "td-4",
    "legs": [
     {
@@ -2495,6 +2500,7 @@
      "team": "BUF"
     },
     {
+     "actual": 0,
      "chance": 0.593,
      "decimal": 2.439,
      "game": "KC@LA",
@@ -2504,6 +2510,7 @@
      "label": "Kyren Williams anytime TD",
      "player": "Kyren Williams",
      "price": 0.41,
+     "result": "miss",
      "team": "LA"
     },
     {
@@ -2523,7 +2530,8 @@
    "name": "Touchdowns",
    "size": 4,
    "stake": 0.25,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.25,
    "updated": "2026-12-04 01:01 UTC",
    "week": 13
   },
@@ -2585,7 +2593,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-04 08:20 UTC",
+   "updated": "2026-12-04 08:29 UTC",
    "week": 13
   }
  },
