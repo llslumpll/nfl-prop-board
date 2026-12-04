@@ -1,7 +1,7 @@
 {
   "props": {
     "Jayden Daniels": {
-      "passing_yards": 187.5,
+      "passing_yards": 192.5,
       "rushing_yards": 30.5
     },
     "Cam Ward": {
@@ -84,7 +84,7 @@
       "receiving_yards": 19.5
     },
     "Stephen Carlson": {
-      "receiving_yards": 8.5
+      "receiving_yards": 7.5
     },
     "Jordan Love": {
       "passing_yards": 261.5,
@@ -126,7 +126,7 @@
       "receiving_yards": 24.5
     },
     "Audric Estime": {
-      "rushing_yards": 20.5,
+      "rushing_yards": 21.5,
       "receiving_yards": 2.5
     },
     "Savion Williams": {
@@ -191,7 +191,7 @@
     },
     "Joe Burrow": {
       "passing_yards": 253.5,
-      "rushing_yards": 8.5
+      "rushing_yards": 9.5
     },
     "Shedeur Sanders": {
       "passing_yards": 202.5,
@@ -340,7 +340,7 @@
       "receptions": 6.5
     },
     "Saquon Barkley": {
-      "rushing_yards": 51.5,
+      "rushing_yards": 50.5,
       "receiving_yards": 4.5
     },
     "Makai Lemon": {
@@ -357,7 +357,7 @@
       "receiving_yards": 25.5
     },
     "Zach Ertz": {
-      "receiving_yards": 15.5
+      "receiving_yards": 14.5
     },
     "Eli Stowers": {
       "receiving_yards": 8.5
@@ -475,7 +475,7 @@
       "receiving_yards": 8.5
     },
     "Josh Allen": {
-      "passing_yards": 231.5,
+      "passing_yards": 225.5,
       "rushing_yards": 26.5
     },
     "Tommy DeVito": {
@@ -486,19 +486,19 @@
       "rushing_yards": 90.5,
       "receiving_yards": 6.5
     },
+    "Rhamondre Stevenson": {
+      "rushing_yards": 55.5,
+      "receiving_yards": 20.5
+    },
     "DJ Moore": {
       "receiving_yards": 53.5,
       "rushing_yards": 0.5
-    },
-    "Rhamondre Stevenson": {
-      "rushing_yards": 53.5,
-      "receiving_yards": 20.5
     },
     "Dalton Kincaid": {
       "receiving_yards": 41.5
     },
     "Khalil Shakir": {
-      "receiving_yards": 36.5,
+      "receiving_yards": 37.5,
       "receptions": 3.5
     },
     "Hunter Henry": {
@@ -567,13 +567,14 @@
       "receptions": 2.5
     },
     "Dalton Schultz": {
-      "receiving_yards": 20.5
+      "receiving_yards": 20.5,
+      "receptions": 2.5
+    },
+    "Pat Freiermuth": {
+      "receiving_yards": 15.5
     },
     "Michael Pittman Jr.": {
       "receiving_yards": 15.5
-    },
-    "Pat Freiermuth": {
-      "receiving_yards": 14.5
     },
     "Darnell Washington": {
       "receiving_yards": 13.5
@@ -609,15 +610,15 @@
       "rushing_yards": 30.5,
       "receiving_yards": 8.5
     },
-    "AJ Barner": {
-      "receiving_yards": 26.5,
-      "receptions": 3
-    },
     "Cooper Kupp": {
       "receiving_yards": 25.5
     },
+    "AJ Barner": {
+      "receiving_yards": 25.5,
+      "receptions": 3
+    },
     "Ryan Flournoy": {
-      "receiving_yards": 22.5
+      "receiving_yards": 21.5
     },
     "Rashid Shaheed": {
       "receiving_yards": 21.5
@@ -627,11 +628,12 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 6078,
-    "matched_props": 284,
-    "excluded_goblin_demon_lines": 4934,
+    "total_projections_returned": 6088,
+    "matched_props": 285,
+    "excluded_goblin_demon_lines": 4944,
     "sample_stat_types_seen": [
       "anytime tds",
+      "anytime tds (combo)",
       "completion percentage",
       "consecutive pass completions",
       "fantasy score",
@@ -659,8 +661,7 @@
       "punts (combo)",
       "punts inside 20",
       "quarters with 1+ reception",
-      "quarters with 10+ receiving yards",
-      "quarters with 10+ rush yards"
+      "quarters with 10+ receiving yards"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -668,5 +669,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-04T14:20:42.807072+00:00"
+  "fetched_at": "2026-12-04T14:40:42.626651+00:00"
 }
