@@ -51544,5 +51544,28 @@
       "best_value",
       "highest_confidence"
     ]
+  },
+  "Ameer Abdullah|rushing_yards|13": {
+    "player": "Ameer Abdullah",
+    "team": "JAX",
+    "opponent": "CHI",
+    "week": 13,
+    "stat": "rushing_yards",
+    "projected": 12.1,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 28.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -16.4,
+    "model_prob": 0.2047,
+    "signals": {
+      "opponent_recent_form": "worse",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-12-04 23:41 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }

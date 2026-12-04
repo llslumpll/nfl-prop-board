@@ -51,7 +51,7 @@
       "receiving_yards": 14.5
     },
     "Rachaad White": {
-      "rushing_yards": 14.5,
+      "rushing_yards": 13.5,
       "receiving_yards": 5.5
     },
     "Xavier Restrepo": {
@@ -68,7 +68,7 @@
       "receptions": 0.5
     },
     "Caleb Williams": {
-      "passing_yards": 221.5,
+      "passing_yards": 220.5,
       "rushing_yards": 18.5
     },
     "Trevor Lawrence": {
@@ -89,7 +89,7 @@
       "receptions": 3.5
     },
     "Chris Rodriguez Jr.": {
-      "rushing_yards": 49.5,
+      "rushing_yards": 51.5,
       "receiving_yards": 3.5
     },
     "D'Andre Swift": {
@@ -103,19 +103,19 @@
       "rushing_yards": 31.5,
       "receiving_yards": 4.5
     },
+    "Ameer Abdullah": {
+      "rushing_yards": 28.5,
+      "receiving_yards": 6.5
+    },
     "Kalif Raymond": {
       "receiving_yards": 24.5,
       "receptions": 2.5
-    },
-    "Ameer Abdullah": {
-      "rushing_yards": 22.5,
-      "receiving_yards": 6.5
     },
     "Sam Roush": {
       "receiving_yards": 21.5
     },
     "Nate Boerkircher": {
-      "receiving_yards": 20.5,
+      "receiving_yards": 21.5,
       "receptions": 2
     },
     "Brian Thomas Jr.": {
@@ -352,7 +352,7 @@
       "receiving_yards": 0.5
     },
     "Keenan Allen": {
-      "receiving_yards": 27.5,
+      "receiving_yards": 30.5,
       "receptions": 3
     },
     "Jordan Watkins": {
@@ -678,7 +678,8 @@
       "receptions": 2.5
     },
     "Xavier Hutchinson": {
-      "receiving_yards": 23.5
+      "receiving_yards": 23.5,
+      "receptions": 2.5
     },
     "Germie Bernard": {
       "receiving_yards": 22.5,
@@ -751,9 +752,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7245,
-    "matched_props": 344,
-    "excluded_goblin_demon_lines": 5793,
+    "total_projections_returned": 7253,
+    "matched_props": 345,
+    "excluded_goblin_demon_lines": 5800,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -792,5 +793,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-04T23:20:39.198579+00:00"
+  "fetched_at": "2026-12-04T23:40:41.437319+00:00"
 }
