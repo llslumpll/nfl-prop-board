@@ -77,7 +77,7 @@
       "receiving_yards": 22.5
     },
     "Brian Thomas Jr.": {
-      "receiving_yards": 17.5
+      "receiving_yards": 19.5
     },
     "Stephen Carlson": {
       "receiving_yards": 8.5
@@ -115,7 +115,8 @@
       "receptions": 4
     },
     "Tucker Kraft": {
-      "receiving_yards": 35.5
+      "receiving_yards": 35.5,
+      "receptions": 3.5
     },
     "Devaughn Vele": {
       "receiving_yards": 23.5
@@ -378,7 +379,7 @@
     },
     "Ollie Gordon II": {
       "rushing_yards": 50.5,
-      "receiving_yards": 13.5
+      "receiving_yards": 14.5
     },
     "Jaylen Waddle": {
       "receiving_yards": 40.5
@@ -626,9 +627,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 6054,
-    "matched_props": 281,
-    "excluded_goblin_demon_lines": 4921,
+    "total_projections_returned": 6058,
+    "matched_props": 282,
+    "excluded_goblin_demon_lines": 4923,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -667,5 +668,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-04T10:40:47.125447+00:00"
+  "fetched_at": "2026-12-04T11:00:46.736322+00:00"
 }
