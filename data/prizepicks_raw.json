@@ -341,17 +341,17 @@
       "receiving_yards": 4.5
     },
     "Makai Lemon": {
-      "receiving_yards": 38.5,
+      "receiving_yards": 37.5,
       "receptions": 3.5
     },
     "Simi Fehoko": {
       "receiving_yards": 32.5
     },
-    "Darius Cooper": {
-      "receiving_yards": 27.5
-    },
     "Harrison Wallace III": {
       "receiving_yards": 25.5
+    },
+    "Darius Cooper": {
+      "receiving_yards": 22.5
     },
     "Zach Ertz": {
       "receiving_yards": 15.5
@@ -363,7 +363,7 @@
       "receiving_yards": 8.5
     },
     "Bo Nix": {
-      "passing_yards": 199.5,
+      "passing_yards": 205.5,
       "rushing_yards": 7.5
     },
     "Kyle McCord": {
@@ -372,7 +372,8 @@
     },
     "Jonah Coleman": {
       "rushing_yards": 77.5,
-      "receiving_yards": 17.5
+      "receiving_yards": 17.5,
+      "receptions": 2.5
     },
     "Ollie Gordon II": {
       "rushing_yards": 50.5,
@@ -471,7 +472,7 @@
       "receiving_yards": 8.5
     },
     "Josh Allen": {
-      "passing_yards": 225.5,
+      "passing_yards": 227.5,
       "rushing_yards": 26.5
     },
     "Tommy DeVito": {
@@ -498,7 +499,7 @@
       "receptions": 3.5
     },
     "Hunter Henry": {
-      "receiving_yards": 25.5
+      "receiving_yards": 26.5
     },
     "Eli Raridon": {
       "receiving_yards": 21.5
@@ -530,7 +531,7 @@
       "receptions": 2.5
     },
     "Nico Collins": {
-      "receiving_yards": 59.5,
+      "receiving_yards": 58.5,
       "receptions": 4.5
     },
     "David Montgomery": {
@@ -556,12 +557,12 @@
     "Marvin Harrison Jr.": {
       "receiving_yards": 23.5
     },
+    "Xavier Hutchinson": {
+      "receiving_yards": 22.5
+    },
     "Germie Bernard": {
       "receiving_yards": 22.5,
       "receptions": 2.5
-    },
-    "Xavier Hutchinson": {
-      "receiving_yards": 21.5
     },
     "Dalton Schultz": {
       "receiving_yards": 20.5,
@@ -623,9 +624,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 5868,
-    "matched_props": 280,
-    "excluded_goblin_demon_lines": 4828,
+    "total_projections_returned": 5871,
+    "matched_props": 281,
+    "excluded_goblin_demon_lines": 4830,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -664,5 +665,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-04T02:20:44.073370+00:00"
+  "fetched_at": "2026-12-04T02:40:42.299432+00:00"
 }
