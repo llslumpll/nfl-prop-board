@@ -46088,7 +46088,8 @@
     "graded_at": null,
     "td_rule": "scoring",
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "Jalen Hurts|any_td|13": {
@@ -48261,7 +48262,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "J.J. McCarthy|passing_yards|13": {
     "player": "J.J. McCarthy",
@@ -49919,7 +49922,6 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
       "highest_confidence"
     ]
   },
@@ -50045,8 +50047,7 @@
     "market_prob": 53.0,
     "td_rule": "scoring",
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Bryce Young|any_td|13": {
