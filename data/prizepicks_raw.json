@@ -5,8 +5,8 @@
       "rushing_yards": 30.5
     },
     "Cam Ward": {
-      "passing_yards": 179.5,
-      "rushing_yards": 16.5
+      "passing_yards": 178.5,
+      "rushing_yards": 15.5
     },
     "Tony Pollard": {
       "rushing_yards": 77.5,
@@ -15,7 +15,7 @@
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 57.5,
-      "receiving_yards": 10.5
+      "receiving_yards": 9.5
     },
     "Carnell Tate": {
       "receiving_yards": 51.5,
@@ -29,10 +29,11 @@
     },
     "Austin Ekeler": {
       "rushing_yards": 23.5,
-      "receiving_yards": 11.5
+      "receiving_yards": 12.5
     },
     "Treylon Burks": {
-      "receiving_yards": 23.5
+      "receiving_yards": 23.5,
+      "receptions": 2.5
     },
     "Gunnar Helm": {
       "receiving_yards": 19.5,
@@ -208,10 +209,10 @@
       "receptions": 7
     },
     "Tee Higgins": {
-      "receiving_yards": 53.5
+      "receiving_yards": 55.5
     },
     "KC Concepcion Jr.": {
-      "receiving_yards": 49.5,
+      "receiving_yards": 51.5,
       "rushing_yards": 1.5
     },
     "Quinshon Judkins": {
@@ -219,7 +220,7 @@
       "receiving_yards": 8.5
     },
     "Harold Fannin Jr.": {
-      "receiving_yards": 42.5,
+      "receiving_yards": 43.5,
       "receptions": 4
     },
     "Chase Brown": {
@@ -232,14 +233,13 @@
       "receiving_yards": 8.5
     },
     "Jerry Jeudy": {
-      "receiving_yards": 30.5,
-      "receptions": 2.5
+      "receiving_yards": 31.5
     },
     "Mike Gesicki": {
-      "receiving_yards": 22.5
+      "receiving_yards": 21.5
     },
     "Dylan Sampson": {
-      "receiving_yards": 21.5,
+      "receiving_yards": 20.5,
       "rushing_yards": 14.5
     },
     "Andrei Iosivas": {
@@ -285,14 +285,15 @@
       "receptions": 4.5
     },
     "Malachi Fields": {
-      "receiving_yards": 37.5
+      "receiving_yards": 37.5,
+      "receptions": 3.5
     },
     "Kaelon Black": {
       "rushing_yards": 31.5,
       "receptions": 0.5
     },
     "Thomas Fidone II": {
-      "receiving_yards": 0.5,
+      "receiving_yards": 1.5,
       "receptions": 0.5
     },
     "Jared Goff": {
@@ -322,7 +323,7 @@
       "receptions": 6.5
     },
     "Jameson Williams": {
-      "receiving_yards": 56.5
+      "receiving_yards": 55.5
     },
     "Sam LaPorta": {
       "receiving_yards": 42.5
@@ -339,7 +340,7 @@
     },
     "Kedon Slovis": {
       "passing_yards": 175.5,
-      "rushing_yards": 3.5
+      "rushing_yards": 4.5
     },
     "DeVonta Smith": {
       "receiving_yards": 76.5,
@@ -347,7 +348,7 @@
     },
     "Tyler Allgeier": {
       "rushing_yards": 63.5,
-      "receiving_yards": 8.5
+      "receiving_yards": 9.5
     },
     "Trey McBride": {
       "receiving_yards": 54.5,
@@ -355,7 +356,7 @@
     },
     "Saquon Barkley": {
       "rushing_yards": 51.5,
-      "receiving_yards": 4.5
+      "receiving_yards": 5.5
     },
     "Makai Lemon": {
       "receiving_yards": 37.5,
@@ -538,7 +539,7 @@
       "rushing_yards": 13.5
     },
     "Mason Rudolph": {
-      "passing_yards": 158.5,
+      "passing_yards": 160.5,
       "rushing_yards": 5.5
     },
     "Jaylen Warren": {
@@ -645,9 +646,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 6199,
-    "matched_props": 290,
-    "excluded_goblin_demon_lines": 5046,
+    "total_projections_returned": 6158,
+    "matched_props": 291,
+    "excluded_goblin_demon_lines": 5004,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -686,5 +687,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-04T16:20:41.420390+00:00"
+  "fetched_at": "2026-12-04T16:40:39.333683+00:00"
 }
