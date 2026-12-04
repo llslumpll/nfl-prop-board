@@ -46088,8 +46088,7 @@
     "graded_at": null,
     "td_rule": "scoring",
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Jalen Hurts|any_td|13": {
@@ -49054,10 +49053,10 @@
     "stat": "receptions",
     "projected": 3.6,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 2.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 1.1,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Full Participation in Practice",
@@ -49067,7 +49066,9 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "line_attached_at": "2026-12-04 16:21 UTC",
+    "line_attach_note": "Projection frozen 2026-11-30 20:52 UTC; this prizepicks line was first seen 2026-12-04 16:21 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Travis Etienne|receptions|13": {
     "player": "Travis Etienne",
@@ -49146,7 +49147,8 @@
     "graded_at": null,
     "td_rule": "scoring",
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "Justin Herbert|any_td|13": {
