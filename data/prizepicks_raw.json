@@ -331,7 +331,7 @@
     },
     "DeVonta Smith": {
       "receiving_yards": 78.5,
-      "receptions": 5.5
+      "receptions": 6
     },
     "Tyler Allgeier": {
       "rushing_yards": 63.5,
@@ -429,7 +429,7 @@
       "rushing_yards": 2.5
     },
     "Justin Jefferson": {
-      "receiving_yards": 85.5,
+      "receiving_yards": 84.5,
       "receptions": 7
     },
     "Chuba Hubbard": {
@@ -482,7 +482,7 @@
     },
     "Tommy DeVito": {
       "passing_yards": 166.5,
-      "rushing_yards": 18.5
+      "rushing_yards": 19.5
     },
     "James Cook III": {
       "rushing_yards": 90.5,
@@ -576,7 +576,7 @@
       "receiving_yards": 16.5
     },
     "Michael Pittman Jr.": {
-      "receiving_yards": 15.5
+      "receiving_yards": 16.5
     },
     "Darnell Washington": {
       "receiving_yards": 13.5
@@ -630,9 +630,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 5995,
+    "total_projections_returned": 6028,
     "matched_props": 285,
-    "excluded_goblin_demon_lines": 4870,
+    "excluded_goblin_demon_lines": 4888,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -657,13 +657,13 @@
       "pass+rush yds",
       "pass+rush+rec tds",
       "passer rating",
+      "punt touchbacks (combo)",
       "punts",
+      "punts (combo)",
       "punts inside 20",
       "quarters with 1+ reception",
       "quarters with 10+ receiving yards",
-      "quarters with 10+ rush yards",
-      "quarters with 25+ pass yards",
-      "quarters with 5+ rush yards"
+      "quarters with 10+ rush yards"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -671,5 +671,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-04T05:20:39.369750+00:00"
+  "fetched_at": "2026-12-04T05:40:42.862999+00:00"
 }
