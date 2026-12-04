@@ -101,7 +101,7 @@
    ]
   },
   "13": {
-   "built": "2026-12-04 19:41 UTC",
+   "built": "2026-12-04 20:01 UTC",
    "legs": [
     {
      "ask": 0.65,
@@ -123,11 +123,11 @@
      "week": 13
     },
     {
-     "ask": 0.6,
+     "ask": 0.61,
      "avg5": 43.8,
      "bid": 0.57,
      "edge": 0.0676,
-     "est": 0.6676,
+     "est": 0.6776,
      "event": "KXNFLRSHYDS-26DEC06GBNO",
      "g": 6,
      "game": "GBNO",
@@ -180,11 +180,11 @@
      "week": 13
     },
     {
-     "ask": 0.66,
+     "ask": 0.65,
      "avg5": 66.6,
      "bid": 0.63,
      "edge": 0.0676,
-     "est": 0.7276,
+     "est": 0.7176,
      "event": "KXNFLRSHYDS-26DEC06HOUPIT",
      "g": 11,
      "game": "HOUPIT",
@@ -268,8 +268,8 @@
    "quote_est": 3.05
   },
   "13": {
-   "built": "2026-12-04 19:41 UTC",
-   "chance": 0.4026,
+   "built": "2026-12-04 20:01 UTC",
+   "chance": 0.4013,
    "legs": [
     {
      "ask": 0.69,
@@ -291,6 +291,25 @@
      "week": 13
     },
     {
+     "ask": 0.66,
+     "avg5": 1.6,
+     "bid": 0.65,
+     "edge": 0.0654,
+     "est": 0.7254,
+     "event": "KXNFLTD-26DEC06SFNYG",
+     "g": 11,
+     "game": "SFNYG",
+     "kickoff": "2026-12-06T18:00:00Z",
+     "l5": 1.0,
+     "player": "Christian McCaffrey",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC06SFNYG-SFCMCCAFFREY23-1",
+     "week": 13
+    },
+    {
      "ask": 0.67,
      "avg5": 62.6,
      "bid": 0.64,
@@ -307,25 +326,6 @@
      "series": "KXNFLRSHYDS",
      "stat": "rushyd",
      "ticker": "KXNFLRSHYDS-26DEC06PHIARI-ARITALLGEIER22-50",
-     "week": 13
-    },
-    {
-     "ask": 0.66,
-     "avg5": 66.6,
-     "bid": 0.63,
-     "edge": 0.0676,
-     "est": 0.7276,
-     "event": "KXNFLRSHYDS-26DEC06HOUPIT",
-     "g": 11,
-     "game": "HOUPIT",
-     "kickoff": "2026-12-07T01:20:00Z",
-     "l5": 0.4,
-     "player": "Jaylen Warren",
-     "proj": 46.0,
-     "rung": 49.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-50",
      "week": 13
     }
    ],
