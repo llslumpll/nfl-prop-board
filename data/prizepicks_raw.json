@@ -15,7 +15,7 @@
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 57.5,
-      "receiving_yards": 8.5
+      "receiving_yards": 7.5
     },
     "Carnell Tate": {
       "receiving_yards": 51.5,
@@ -26,7 +26,7 @@
       "receptions": 4
     },
     "Chig Okonkwo": {
-      "receiving_yards": 36.5
+      "receiving_yards": 37.5
     },
     "Elic Ayomanor": {
       "receiving_yards": 25.5
@@ -55,7 +55,7 @@
       "receiving_yards": 5.5
     },
     "Xavier Restrepo": {
-      "receiving_yards": 10.5,
+      "receiving_yards": 12.5,
       "receptions": 1.5
     },
     "Daniel Bellinger": {
@@ -165,12 +165,12 @@
     "Devaughn Vele": {
       "receiving_yards": 24.5
     },
-    "Audric Estime": {
-      "rushing_yards": 21.5,
-      "receiving_yards": 1.5
-    },
     "Juwan Johnson": {
       "receiving_yards": 20.5
+    },
+    "Audric Estime": {
+      "rushing_yards": 19.5,
+      "receiving_yards": 1.5
     },
     "Savion Williams": {
       "receiving_yards": 18.5,
@@ -211,13 +211,13 @@
       "receiving_yards": 32.5,
       "receptions": 3
     },
+    "Ted Hurst III": {
+      "receiving_yards": 25.5,
+      "receptions": 2
+    },
     "Cade Otton": {
       "receiving_yards": 24.5,
       "receptions": 3
-    },
-    "Ted Hurst III": {
-      "receiving_yards": 24.5,
-      "receptions": 2
     },
     "Chris Godwin Jr.": {
       "receiving_yards": 22.5
@@ -227,7 +227,7 @@
       "receptions": 1.5
     },
     "Sean Tucker": {
-      "rushing_yards": 17.5
+      "rushing_yards": 18.5
     },
     "Keaton Mitchell": {
       "rushing_yards": 13.5,
@@ -741,17 +741,16 @@
       "receptions": 2
     },
     "Jadarian Price": {
-      "receiving_yards": 8.5,
-      "receptions": 1.5
+      "receiving_yards": 8.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7342,
-    "matched_props": 346,
-    "excluded_goblin_demon_lines": 5890,
+    "total_projections_returned": 7349,
+    "matched_props": 345,
+    "excluded_goblin_demon_lines": 5897,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -790,5 +789,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-05T03:00:49.812883+00:00"
+  "fetched_at": "2026-12-05T03:20:42.272264+00:00"
 }
