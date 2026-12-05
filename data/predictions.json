@@ -51568,5 +51568,29 @@
     "actual": null,
     "hit": null,
     "graded_at": null
+  },
+  "Emanuel Wilson|rushing_yards|13": {
+    "player": "Emanuel Wilson",
+    "team": "SEA",
+    "opponent": "DAL",
+    "week": 13,
+    "stat": "rushing_yards",
+    "projected": 40.2,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 17.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 22.7,
+    "model_prob": 0.8289,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better",
+      "usage_trend": "down"
+    },
+    "frozen_at": "2026-12-05 20:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
