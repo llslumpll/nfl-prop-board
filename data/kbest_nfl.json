@@ -101,7 +101,7 @@
    ]
   },
   "13": {
-   "built": "2026-12-05 02:01 UTC",
+   "built": "2026-12-05 02:21 UTC",
    "legs": [
     {
      "ask": 0.65,
@@ -142,11 +142,11 @@
      "week": 13
     },
     {
-     "ask": 0.61,
+     "ask": 0.62,
      "avg5": 43.8,
      "bid": 0.57,
      "edge": 0.0676,
-     "est": 0.6776,
+     "est": 0.6876,
      "event": "KXNFLRSHYDS-26DEC06GBNO",
      "g": 6,
      "game": "GBNO",
@@ -180,11 +180,11 @@
      "week": 13
     },
     {
-     "ask": 0.65,
+     "ask": 0.66,
      "avg5": 66.6,
      "bid": 0.64,
      "edge": 0.0676,
-     "est": 0.7176,
+     "est": 0.7276,
      "event": "KXNFLRSHYDS-26DEC06HOUPIT",
      "g": 11,
      "game": "HOUPIT",
@@ -268,69 +268,50 @@
    "quote_est": 3.05
   },
   "13": {
-   "built": "2026-12-05 02:01 UTC",
-   "chance": 0.4013,
+   "built": "2026-12-05 02:21 UTC",
+   "chance": 0.3966,
    "legs": [
     {
-     "ask": 0.66,
-     "avg5": 1.6,
-     "bid": 0.65,
-     "edge": 0.0654,
-     "est": 0.7254,
-     "event": "KXNFLTD-26DEC06SFNYG",
+     "ask": 0.52,
+     "avg5": 248.6,
+     "bid": 0.51,
+     "edge": 0.0761,
+     "est": 0.5961,
+     "event": "KXNFLPASSYDS-26DEC06CARMIN",
      "g": 11,
-     "game": "SFNYG",
-     "kickoff": "2026-12-06T18:00:00Z",
+     "game": "CARMIN",
+     "kickoff": "2026-12-06T21:25:00Z",
+     "l5": 0.6,
+     "player": "Bryce Young",
+     "proj": 193.8,
+     "rung": 224.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC06CARMIN-CARBYOUNG9-225",
+     "week": 13
+    },
+    {
+     "ask": 0.6,
+     "avg5": 1,
+     "bid": 0.59,
+     "edge": 0.0654,
+     "est": 0.6654,
+     "event": "KXNFLTD-26DEC06BUFNE",
+     "g": 11,
+     "game": "BUFNE",
+     "kickoff": "2026-12-06T21:25:00Z",
      "l5": 1.0,
-     "player": "Christian McCaffrey",
+     "player": "James Cook III",
      "proj": null,
      "rung": 0.5,
      "series": "KXNFLTD",
      "stat": "td",
-     "ticker": "KXNFLTD-26DEC06SFNYG-SFCMCCAFFREY23-1",
-     "week": 13
-    },
-    {
-     "ask": 0.67,
-     "avg5": 62.6,
-     "bid": 0.64,
-     "edge": 0.0603,
-     "est": 0.7303,
-     "event": "KXNFLRSHYDS-26DEC06PHIARI",
-     "g": 12,
-     "game": "PHIARI",
-     "kickoff": "2026-12-06T21:05:00Z",
-     "l5": 0.4,
-     "player": "Tyler Allgeier",
-     "proj": 36.7,
-     "rung": 49.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC06PHIARI-ARITALLGEIER22-50",
-     "week": 13
-    },
-    {
-     "ask": 0.69,
-     "avg5": 49.8,
-     "bid": 0.67,
-     "edge": 0.0676,
-     "est": 0.7576,
-     "event": "KXNFLRSHYDS-26DEC06BUFNE",
-     "g": 11,
-     "game": "BUFNE",
-     "kickoff": "2026-12-06T21:25:00Z",
-     "l5": 0.4,
-     "player": "Rhamondre Stevenson",
-     "proj": 40.7,
-     "rung": 39.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-40",
+     "ticker": "KXNFLTD-26DEC06BUFNE-BUFJCOOK4-1",
      "week": 13
     }
    ],
-   "pays_k": 3.28,
-   "quote_est": 3.0
+   "pays_k": 3.21,
+   "quote_est": 3.03
   }
  }
 }
