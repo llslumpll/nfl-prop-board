@@ -101,7 +101,7 @@
    ]
   },
   "13": {
-   "built": "2026-12-05 21:36 UTC",
+   "built": "2026-12-05 21:41 UTC",
    "legs": [
     {
      "ask": 0.66,
@@ -268,26 +268,45 @@
    "quote_est": 3.05
   },
   "13": {
-   "built": "2026-12-05 21:36 UTC",
-   "chance": 0.4064,
+   "built": "2026-12-05 21:41 UTC",
+   "chance": 0.4082,
    "legs": [
     {
-     "ask": 0.68,
-     "avg5": 40.2,
+     "ask": 0.64,
+     "avg5": 1,
+     "bid": 0.63,
+     "edge": 0.0712,
+     "est": 0.7112,
+     "event": "KXNFLTD-26DEC06MIADEN",
+     "g": 7,
+     "game": "MIADEN",
+     "kickoff": "2026-12-06T21:05:00Z",
+     "l5": 0.6,
+     "player": "Jonah Coleman",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC06MIADEN-DENJCOLEMAN20-1",
+     "week": 13
+    },
+    {
+     "ask": 0.69,
+     "avg5": 49.8,
      "bid": 0.67,
      "edge": 0.0676,
-     "est": 0.7476,
-     "event": "KXNFLRSHYDS-26DEC06WASTEN",
-     "g": 7,
-     "game": "WASTEN",
-     "kickoff": "2026-12-06T18:00:00Z",
+     "est": 0.7576,
+     "event": "KXNFLRSHYDS-26DEC06BUFNE",
+     "g": 11,
+     "game": "BUFNE",
+     "kickoff": "2026-12-06T21:25:00Z",
      "l5": 0.4,
-     "player": "Jacory Croskey-Merritt",
-     "proj": 46.3,
+     "player": "Rhamondre Stevenson",
+     "proj": 40.7,
      "rung": 39.5,
      "series": "KXNFLRSHYDS",
      "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC06WASTEN-WASJCROSKEYMERRITT22-40",
+     "ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-40",
      "week": 13
     },
     {
@@ -308,29 +327,10 @@
      "stat": "rushyd",
      "ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINJMASON27-40",
      "week": 13
-    },
-    {
-     "ask": 0.65,
-     "avg5": 66.6,
-     "bid": 0.64,
-     "edge": 0.0676,
-     "est": 0.7176,
-     "event": "KXNFLRSHYDS-26DEC06HOUPIT",
-     "g": 11,
-     "game": "HOUPIT",
-     "kickoff": "2026-12-07T01:20:00Z",
-     "l5": 0.4,
-     "player": "Jaylen Warren",
-     "proj": 46.0,
-     "rung": 49.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-50",
-     "week": 13
     }
    ],
    "pays_k": 3.28,
-   "quote_est": 3.0
+   "quote_est": 3.01
   }
  }
 }
