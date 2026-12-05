@@ -69,7 +69,7 @@
       "rushing_yards": 18.5
     },
     "Trevor Lawrence": {
-      "passing_yards": 216.5,
+      "passing_yards": 219.5,
       "rushing_yards": 11.5
     },
     "Luther Burden III": {
@@ -255,7 +255,7 @@
       "receptions": 6.5
     },
     "Tee Higgins": {
-      "receiving_yards": 51.5,
+      "receiving_yards": 50.5,
       "receptions": 4
     },
     "Quinshon Judkins": {
@@ -410,7 +410,7 @@
       "rushing_yards": 4.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 76.5,
+      "receiving_yards": 75.5,
       "receptions": 6
     },
     "Tyler Allgeier": {
@@ -423,10 +423,11 @@
     },
     "Saquon Barkley": {
       "rushing_yards": 51.5,
-      "receiving_yards": 4.5
+      "receiving_yards": 5.5
     },
     "Makai Lemon": {
-      "receiving_yards": 37.5
+      "receiving_yards": 37.5,
+      "receptions": 3.5
     },
     "Simi Fehoko": {
       "receiving_yards": 32.5,
@@ -445,7 +446,7 @@
       "receiving_yards": 5.5
     },
     "Zach Ertz": {
-      "receiving_yards": 9.5
+      "receiving_yards": 14.5
     },
     "Zay Jones": {
       "receiving_yards": 9.5
@@ -656,7 +657,7 @@
       "receiving_yards": 9.5
     },
     "Rico Dowdle": {
-      "rushing_yards": 38.5,
+      "rushing_yards": 37.5,
       "receiving_yards": 8.5
     },
     "DK Metcalf": {
@@ -676,12 +677,12 @@
       "receiving_yards": 23.5,
       "receptions": 2.5
     },
+    "Xavier Hutchinson": {
+      "receiving_yards": 22.5
+    },
     "Germie Bernard": {
       "receiving_yards": 22.5,
       "receptions": 2.5
-    },
-    "Xavier Hutchinson": {
-      "receiving_yards": 21.5
     },
     "Pat Freiermuth": {
       "receiving_yards": 14.5
@@ -752,9 +753,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7360,
-    "matched_props": 347,
-    "excluded_goblin_demon_lines": 5904,
+    "total_projections_returned": 7359,
+    "matched_props": 348,
+    "excluded_goblin_demon_lines": 5905,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -793,5 +794,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-05T01:20:41.486966+00:00"
+  "fetched_at": "2026-12-05T01:40:44.113463+00:00"
 }
