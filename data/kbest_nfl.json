@@ -101,7 +101,7 @@
    ]
   },
   "13": {
-   "built": "2026-12-05 19:40 UTC",
+   "built": "2026-12-05 20:01 UTC",
    "legs": [
     {
      "ask": 0.66,
@@ -161,11 +161,11 @@
      "week": 13
     },
     {
-     "ask": 0.68,
+     "ask": 0.69,
      "avg5": 49.8,
      "bid": 0.67,
      "edge": 0.0676,
-     "est": 0.7476,
+     "est": 0.7576,
      "event": "KXNFLRSHYDS-26DEC06BUFNE",
      "g": 11,
      "game": "BUFNE",
@@ -268,53 +268,34 @@
    "quote_est": 3.05
   },
   "13": {
-   "built": "2026-12-05 19:40 UTC",
-   "chance": 0.4087,
+   "built": "2026-12-05 20:01 UTC",
+   "chance": 0.4082,
    "legs": [
     {
-     "ask": 0.66,
-     "avg5": 0.6,
-     "bid": 0.65,
+     "ask": 0.64,
+     "avg5": 1,
+     "bid": 0.63,
      "edge": 0.0712,
-     "est": 0.7312,
-     "event": "KXNFLTD-26DEC06DETATL",
-     "g": 11,
-     "game": "DETATL",
-     "kickoff": "2026-12-06T18:00:00Z",
+     "est": 0.7112,
+     "event": "KXNFLTD-26DEC06MIADEN",
+     "g": 7,
+     "game": "MIADEN",
+     "kickoff": "2026-12-06T21:05:00Z",
      "l5": 0.6,
-     "player": "Bijan Robinson",
+     "player": "Jonah Coleman",
      "proj": null,
      "rung": 0.5,
      "series": "KXNFLTD",
      "stat": "td",
-     "ticker": "KXNFLTD-26DEC06DETATL-ATLBROBINSON7-1",
+     "ticker": "KXNFLTD-26DEC06MIADEN-DENJCOLEMAN20-1",
      "week": 13
     },
     {
-     "ask": 0.68,
-     "avg5": 40.2,
-     "bid": 0.67,
-     "edge": 0.0676,
-     "est": 0.7476,
-     "event": "KXNFLRSHYDS-26DEC06WASTEN",
-     "g": 7,
-     "game": "WASTEN",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "l5": 0.4,
-     "player": "Jacory Croskey-Merritt",
-     "proj": 46.3,
-     "rung": 39.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC06WASTEN-WASJCROSKEYMERRITT22-40",
-     "week": 13
-    },
-    {
-     "ask": 0.68,
+     "ask": 0.69,
      "avg5": 49.8,
      "bid": 0.67,
      "edge": 0.0676,
-     "est": 0.7476,
+     "est": 0.7576,
      "event": "KXNFLRSHYDS-26DEC06BUFNE",
      "g": 11,
      "game": "BUFNE",
@@ -327,10 +308,29 @@
      "stat": "rushyd",
      "ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-40",
      "week": 13
+    },
+    {
+     "ask": 0.69,
+     "avg5": 42,
+     "bid": 0.68,
+     "edge": 0.0676,
+     "est": 0.7576,
+     "event": "KXNFLRSHYDS-26DEC06CARMIN",
+     "g": 7,
+     "game": "CARMIN",
+     "kickoff": "2026-12-06T21:25:00Z",
+     "l5": 0.4,
+     "player": "Jordan Mason",
+     "proj": 42.4,
+     "rung": 39.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-26DEC06CARMIN-MINJMASON27-40",
+     "week": 13
     }
    ],
    "pays_k": 3.28,
-   "quote_est": 3.0
+   "quote_est": 3.01
   }
  }
 }
