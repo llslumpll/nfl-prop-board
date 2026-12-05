@@ -1,7 +1,7 @@
 {
   "props": {
     "Jayden Daniels": {
-      "passing_yards": 192.5,
+      "passing_yards": 190.5,
       "rushing_yards": 32.5
     },
     "Cam Ward": {
@@ -26,7 +26,7 @@
       "receptions": 4
     },
     "Chig Okonkwo": {
-      "receiving_yards": 36.5
+      "receiving_yards": 37.5
     },
     "Elic Ayomanor": {
       "receiving_yards": 25.5,
@@ -51,22 +51,22 @@
     "Dyami Brown": {
       "receiving_yards": 13.5
     },
-    "Rachaad White": {
-      "rushing_yards": 11.5,
-      "receiving_yards": 5.5
-    },
     "Xavier Restrepo": {
       "receiving_yards": 10.5,
       "receptions": 1.5
     },
-    "Daniel Bellinger": {
-      "receiving_yards": 8.5
-    },
     "Van Jefferson": {
-      "receiving_yards": 8.5
+      "receiving_yards": 9.5
+    },
+    "Rachaad White": {
+      "rushing_yards": 7.5,
+      "receiving_yards": 5.5
     },
     "Nicholas Singleton": {
       "rushing_yards": 7.5
+    },
+    "Daniel Bellinger": {
+      "receiving_yards": 6.5
     },
     "Trevor Lawrence": {
       "passing_yards": 221.5,
@@ -277,7 +277,7 @@
     },
     "Samaje Perine": {
       "rushing_yards": 39.5,
-      "receiving_yards": 7.5
+      "receiving_yards": 6.5
     },
     "Chase Brown": {
       "rushing_yards": 38.5,
@@ -302,11 +302,11 @@
       "receiving_yards": 12.5,
       "receptions": 1.5
     },
-    "Jack Endries": {
-      "receiving_yards": 11.5
-    },
     "Andrei Iosivas": {
       "receiving_yards": 11.5
+    },
+    "Jack Endries": {
+      "receiving_yards": 10.5
     },
     "Drew Sample": {
       "receiving_yards": 4.5
@@ -320,7 +320,7 @@
     },
     "J.J. McCarthy": {
       "passing_yards": 223.5,
-      "rushing_yards": 13.5
+      "rushing_yards": 14.5
     },
     "Christian McCaffrey": {
       "rushing_yards": 61.5,
@@ -343,7 +343,7 @@
       "receptions": 5
     },
     "Devin Singletary": {
-      "rushing_yards": 47.5,
+      "rushing_yards": 45.5,
       "receiving_yards": 13.5
     },
     "Malachi Fields": {
@@ -710,7 +710,7 @@
       "receiving_yards": 12.5
     },
     "Roman Wilson": {
-      "receiving_yards": 4.5
+      "receiving_yards": 3.5
     },
     "Marvin Harrison Jr.": {
       "receptions": 2
@@ -732,7 +732,7 @@
       "receptions": 7
     },
     "Zach Charbonnet": {
-      "rushing_yards": 70.5,
+      "rushing_yards": 73.5,
       "receiving_yards": 10.5
     },
     "George Pickens": {
@@ -768,7 +768,7 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7548,
+    "total_projections_returned": 7553,
     "matched_props": 353,
     "excluded_goblin_demon_lines": 6047,
     "sample_stat_types_seen": [
@@ -787,7 +787,9 @@
       "halves with 50+ receiving yards",
       "halves with 50+ rush yards",
       "int",
+      "int (combo)",
       "kicking points",
+      "kicking points (combo)",
       "longest completion",
       "longest fg made yds (combo)",
       "longest reception",
@@ -799,9 +801,7 @@
       "pass yards (combo)",
       "pass+rush yds",
       "pass+rush+rec tds",
-      "passer rating",
-      "punt touchbacks (combo)",
-      "punts"
+      "passer rating"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -809,5 +809,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-05T17:00:52.831474+00:00"
+  "fetched_at": "2026-12-05T17:20:40.429712+00:00"
 }
