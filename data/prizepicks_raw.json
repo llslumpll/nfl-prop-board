@@ -26,19 +26,20 @@
       "receptions": 4
     },
     "Chig Okonkwo": {
-      "receiving_yards": 36.5
+      "receiving_yards": 36.5,
+      "receptions": 4
     },
     "Elic Ayomanor": {
       "receiving_yards": 25.5,
       "receptions": 2.5
     },
+    "Treylon Burks": {
+      "receiving_yards": 24.5,
+      "receptions": 2
+    },
     "Austin Ekeler": {
       "rushing_yards": 23.5,
       "receiving_yards": 11.5,
-      "receptions": 2
-    },
-    "Treylon Burks": {
-      "receiving_yards": 23.5,
       "receptions": 2
     },
     "Gunnar Helm": {
@@ -123,7 +124,7 @@
       "receiving_yards": 19.5
     },
     "Travis Hunter": {
-      "receiving_yards": 17.5,
+      "receiving_yards": 16.5,
       "rushing_yards": 5.5
     },
     "Stephen Carlson": {
@@ -134,7 +135,7 @@
       "rushing_yards": 2.5
     },
     "Spencer Rattler": {
-      "passing_yards": 200.5,
+      "passing_yards": 201.5,
       "rushing_yards": 16.5
     },
     "Matthew Golden": {
@@ -155,7 +156,8 @@
     },
     "Travis Etienne Jr.": {
       "rushing_yards": 46.5,
-      "receiving_yards": 10.5
+      "receiving_yards": 10.5,
+      "receptions": 2
     },
     "Jordyn Tyson": {
       "receiving_yards": 37.5,
@@ -166,7 +168,8 @@
       "receptions": 3.5
     },
     "Devaughn Vele": {
-      "receiving_yards": 24.5
+      "receiving_yards": 24.5,
+      "receptions": 3
     },
     "Juwan Johnson": {
       "receiving_yards": 20.5
@@ -251,7 +254,7 @@
       "rushing_yards": 8.5
     },
     "Shedeur Sanders": {
-      "passing_yards": 181.5,
+      "passing_yards": 182.5,
       "rushing_yards": 21.5
     },
     "Ja'Marr Chase": {
@@ -373,7 +376,7 @@
       "rushing_yards": 4.5
     },
     "Kyle Juszczyk": {
-      "receiving_yards": 2.5
+      "receiving_yards": 3.5
     },
     "Thomas Fidone II": {
       "receiving_yards": 0.5,
@@ -431,7 +434,7 @@
       "rushing_yards": 5.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 74.5,
+      "receiving_yards": 72.5,
       "receptions": 5.5
     },
     "Tyler Allgeier": {
@@ -485,7 +488,7 @@
       "rushing_yards": 7.5
     },
     "Kyle McCord": {
-      "passing_yards": 139.5,
+      "passing_yards": 138.5,
       "rushing_yards": 6.5
     },
     "Jonah Coleman": {
@@ -577,7 +580,8 @@
       "receiving_yards": 20.5
     },
     "Tommy Tremble": {
-      "receiving_yards": 17.5
+      "receiving_yards": 17.5,
+      "receptions": 2
     },
     "Myles Price": {
       "receiving_yards": 17.5
@@ -773,9 +777,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 8019,
-    "matched_props": 356,
-    "excluded_goblin_demon_lines": 6419,
+    "total_projections_returned": 8049,
+    "matched_props": 360,
+    "excluded_goblin_demon_lines": 6443,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -814,5 +818,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-05T22:40:50.085844+00:00"
+  "fetched_at": "2026-12-05T23:00:46.863393+00:00"
 }
