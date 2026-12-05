@@ -29,7 +29,8 @@
       "receiving_yards": 36.5
     },
     "Elic Ayomanor": {
-      "receiving_yards": 25.5
+      "receiving_yards": 25.5,
+      "receptions": 2.5
     },
     "Austin Ekeler": {
       "rushing_yards": 23.5,
@@ -58,11 +59,14 @@
       "receiving_yards": 10.5,
       "receptions": 1.5
     },
+    "Van Jefferson": {
+      "receiving_yards": 9.5
+    },
     "Daniel Bellinger": {
       "receiving_yards": 8.5
     },
-    "Van Jefferson": {
-      "receiving_yards": 8.5
+    "Nicholas Singleton": {
+      "rushing_yards": 7.5
     },
     "Caleb Williams": {
       "passing_yards": 221.5,
@@ -104,7 +108,7 @@
       "receiving_yards": 6.5
     },
     "Kalif Raymond": {
-      "receiving_yards": 23.5,
+      "receiving_yards": 22.5,
       "receptions": 2.5
     },
     "Sam Roush": {
@@ -247,7 +251,7 @@
       "rushing_yards": 9.5
     },
     "Shedeur Sanders": {
-      "passing_yards": 184.5,
+      "passing_yards": 180.5,
       "rushing_yards": 21.5
     },
     "Ja'Marr Chase": {
@@ -255,7 +259,7 @@
       "receptions": 6.5
     },
     "Tee Higgins": {
-      "receiving_yards": 52.5,
+      "receiving_yards": 51.5,
       "receptions": 4
     },
     "Quinshon Judkins": {
@@ -263,7 +267,7 @@
       "receiving_yards": 7.5
     },
     "Harold Fannin Jr.": {
-      "receiving_yards": 42.5,
+      "receiving_yards": 40.5,
       "receptions": 4
     },
     "KC Concepcion Jr.": {
@@ -273,22 +277,23 @@
     },
     "Samaje Perine": {
       "rushing_yards": 39.5,
-      "receiving_yards": 6.5
+      "receiving_yards": 7.5
     },
     "Chase Brown": {
       "rushing_yards": 38.5,
-      "receiving_yards": 17.5
+      "receiving_yards": 17.5,
+      "receptions": 3.5
     },
     "Denzel Boston": {
       "receiving_yards": 34.5
+    },
+    "Jerry Jeudy": {
+      "receiving_yards": 21.5
     },
     "Dylan Sampson": {
       "receiving_yards": 20.5,
       "rushing_yards": 14.5,
       "receptions": 3
-    },
-    "Jerry Jeudy": {
-      "receiving_yards": 20.5
     },
     "Mike Gesicki": {
       "receiving_yards": 19.5
@@ -307,7 +312,7 @@
       "receiving_yards": 4.5
     },
     "Dohnte Meyers": {
-      "receiving_yards": 4.5
+      "receiving_yards": 3.5
     },
     "Brock Purdy": {
       "passing_yards": 251.5,
@@ -353,18 +358,25 @@
       "receiving_yards": 30.5,
       "receptions": 3
     },
+    "Jordan Watkins": {
+      "receiving_yards": 19.5
+    },
     "Darnell Mooney": {
       "receiving_yards": 18.5,
       "receptions": 1.5
-    },
-    "Jordan Watkins": {
-      "receiving_yards": 18.5
     },
     "Gregory Desrosiers Jr.": {
       "rushing_yards": 8.5
     },
     "Kyle Juszczyk": {
       "receiving_yards": 5.5
+    },
+    "Jameis Winston": {
+      "rushing_yards": 4.5
+    },
+    "Thomas Fidone II": {
+      "receiving_yards": 1.5,
+      "receptions": 0.5
     },
     "Demarcus Robinson": {
       "receiving_yards": 0.5,
@@ -430,8 +442,7 @@
       "receiving_yards": 4.5
     },
     "Makai Lemon": {
-      "receiving_yards": 35.5,
-      "receptions": 3.5
+      "receiving_yards": 37.5
     },
     "Simi Fehoko": {
       "receiving_yards": 32.5,
@@ -755,9 +766,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7507,
-    "matched_props": 348,
-    "excluded_goblin_demon_lines": 6012,
+    "total_projections_returned": 7528,
+    "matched_props": 353,
+    "excluded_goblin_demon_lines": 6029,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -796,5 +807,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-05T15:20:39.133945+00:00"
+  "fetched_at": "2026-12-05T15:40:42.486893+00:00"
 }
