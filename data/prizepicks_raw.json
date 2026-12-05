@@ -47,15 +47,15 @@
     "Calvin Ridley": {
       "receiving_yards": 17.5
     },
-    "Dyami Brown": {
-      "receiving_yards": 14.5
-    },
     "Rachaad White": {
-      "rushing_yards": 13.5,
-      "receiving_yards": 5.5
+      "rushing_yards": 14.5,
+      "receiving_yards": 4.5
+    },
+    "Dyami Brown": {
+      "receiving_yards": 13.5
     },
     "Xavier Restrepo": {
-      "receiving_yards": 9.5,
+      "receiving_yards": 10.5,
       "receptions": 1.5
     },
     "Daniel Bellinger": {
@@ -63,9 +63,6 @@
     },
     "Van Jefferson": {
       "receiving_yards": 8.5
-    },
-    "Ben Sinnott": {
-      "receptions": 0.5
     },
     "Caleb Williams": {
       "passing_yards": 220.5,
@@ -89,7 +86,7 @@
       "receptions": 3.5
     },
     "Chris Rodriguez Jr.": {
-      "rushing_yards": 51.5,
+      "rushing_yards": 52.5,
       "receiving_yards": 3.5
     },
     "D'Andre Swift": {
@@ -279,7 +276,7 @@
       "receiving_yards": 7.5
     },
     "Chase Brown": {
-      "rushing_yards": 37.5,
+      "rushing_yards": 38.5,
       "receiving_yards": 17.5
     },
     "Denzel Boston": {
@@ -348,8 +345,7 @@
     },
     "Kaelon Black": {
       "rushing_yards": 32.5,
-      "receptions": 0.5,
-      "receiving_yards": 0.5
+      "receptions": 0.5
     },
     "Keenan Allen": {
       "receiving_yards": 30.5,
@@ -420,7 +416,8 @@
       "receiving_yards": 8.5
     },
     "Trey McBride": {
-      "receiving_yards": 54.5
+      "receiving_yards": 54.5,
+      "receptions": 6.5
     },
     "Saquon Barkley": {
       "rushing_yards": 51.5,
@@ -442,7 +439,7 @@
       "receptions": 2.5
     },
     "Will Shipley": {
-      "rushing_yards": 19.5,
+      "rushing_yards": 18.5,
       "receiving_yards": 5.5
     },
     "Zach Ertz": {
@@ -523,7 +520,7 @@
       "rushing_yards": 2.5
     },
     "Justin Jefferson": {
-      "receiving_yards": 82.5,
+      "receiving_yards": 84.5,
       "receptions": 7
     },
     "Chuba Hubbard": {
@@ -575,7 +572,7 @@
       "rushing_yards": 6.5
     },
     "Josh Allen": {
-      "passing_yards": 227.5,
+      "passing_yards": 228.5,
       "rushing_yards": 26.5
     },
     "Tommy DeVito": {
@@ -636,7 +633,7 @@
       "rushing_yards": 6.5
     },
     "C.J. Stroud": {
-      "passing_yards": 219.5,
+      "passing_yards": 217.5,
       "rushing_yards": 13.5
     },
     "Mason Rudolph": {
@@ -657,7 +654,7 @@
       "receiving_yards": 9.5
     },
     "Rico Dowdle": {
-      "rushing_yards": 39.5,
+      "rushing_yards": 38.5,
       "receiving_yards": 8.5
     },
     "DK Metcalf": {
@@ -752,9 +749,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7253,
-    "matched_props": 345,
-    "excluded_goblin_demon_lines": 5800,
+    "total_projections_returned": 7355,
+    "matched_props": 344,
+    "excluded_goblin_demon_lines": 5902,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -793,5 +790,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-04T23:40:41.437319+00:00"
+  "fetched_at": "2026-12-05T00:00:49.967246+00:00"
 }
