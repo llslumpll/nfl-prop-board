@@ -747,9 +747,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7446,
+    "total_projections_returned": 7455,
     "matched_props": 344,
-    "excluded_goblin_demon_lines": 5991,
+    "excluded_goblin_demon_lines": 5992,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -758,6 +758,7 @@
       "consecutive pass completions",
       "fantasy score",
       "fg made",
+      "field goal yards (combo)",
       "halves with 100+ pass yards",
       "halves with 25+ receiving yards",
       "halves with 25+ rush yards",
@@ -766,6 +767,7 @@
       "int",
       "kicking points",
       "longest completion",
+      "longest fg made yds (combo)",
       "longest reception",
       "longest rush",
       "pass attempts",
@@ -778,9 +780,7 @@
       "passer rating",
       "punt touchbacks (combo)",
       "punts",
-      "punts (combo)",
-      "punts inside 20",
-      "quarters with 1+ reception"
+      "punts (combo)"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -788,5 +788,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-05T06:20:38.962168+00:00"
+  "fetched_at": "2026-12-05T06:40:38.883128+00:00"
 }
