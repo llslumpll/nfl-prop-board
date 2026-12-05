@@ -101,7 +101,7 @@
    ]
   },
   "13": {
-   "built": "2026-12-05 18:20 UTC",
+   "built": "2026-12-05 18:41 UTC",
    "legs": [
     {
      "ask": 0.66,
@@ -142,25 +142,6 @@
      "week": 13
     },
     {
-     "ask": 0.68,
-     "avg5": 40.2,
-     "bid": 0.67,
-     "edge": 0.0676,
-     "est": 0.7476,
-     "event": "KXNFLRSHYDS-26DEC06WASTEN",
-     "g": 7,
-     "game": "WASTEN",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "l5": 0.4,
-     "player": "Jacory Croskey-Merritt",
-     "proj": 46.3,
-     "rung": 39.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC06WASTEN-WASJCROSKEYMERRITT22-40",
-     "week": 13
-    },
-    {
      "ask": 0.64,
      "avg5": 1,
      "bid": 0.63,
@@ -177,6 +158,25 @@
      "series": "KXNFLTD",
      "stat": "td",
      "ticker": "KXNFLTD-26DEC06MIADEN-DENJCOLEMAN20-1",
+     "week": 13
+    },
+    {
+     "ask": 0.69,
+     "avg5": 49.8,
+     "bid": 0.67,
+     "edge": 0.0676,
+     "est": 0.7576,
+     "event": "KXNFLRSHYDS-26DEC06BUFNE",
+     "g": 11,
+     "game": "BUFNE",
+     "kickoff": "2026-12-06T21:25:00Z",
+     "l5": 0.4,
+     "player": "Rhamondre Stevenson",
+     "proj": 40.7,
+     "rung": 39.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-40",
      "week": 13
     },
     {
@@ -268,28 +268,9 @@
    "quote_est": 3.05
   },
   "13": {
-   "built": "2026-12-05 18:20 UTC",
-   "chance": 0.3992,
+   "built": "2026-12-05 18:41 UTC",
+   "chance": 0.4064,
    "legs": [
-    {
-     "ask": 0.66,
-     "avg5": 0.6,
-     "bid": 0.65,
-     "edge": 0.0712,
-     "est": 0.7312,
-     "event": "KXNFLTD-26DEC06DETATL",
-     "g": 11,
-     "game": "DETATL",
-     "kickoff": "2026-12-06T18:00:00Z",
-     "l5": 0.6,
-     "player": "Bijan Robinson",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-26DEC06DETATL-ATLBROBINSON7-1",
-     "week": 13
-    },
     {
      "ask": 0.68,
      "avg5": 40.2,
@@ -310,27 +291,46 @@
      "week": 13
     },
     {
-     "ask": 0.67,
-     "avg5": 62.6,
-     "bid": 0.64,
-     "edge": 0.0603,
-     "est": 0.7303,
-     "event": "KXNFLRSHYDS-26DEC06PHIARI",
-     "g": 12,
-     "game": "PHIARI",
-     "kickoff": "2026-12-06T21:05:00Z",
+     "ask": 0.69,
+     "avg5": 49.8,
+     "bid": 0.67,
+     "edge": 0.0676,
+     "est": 0.7576,
+     "event": "KXNFLRSHYDS-26DEC06BUFNE",
+     "g": 11,
+     "game": "BUFNE",
+     "kickoff": "2026-12-06T21:25:00Z",
      "l5": 0.4,
-     "player": "Tyler Allgeier",
-     "proj": 36.7,
+     "player": "Rhamondre Stevenson",
+     "proj": 40.7,
+     "rung": 39.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-26DEC06BUFNE-NERSTEVENSON38-40",
+     "week": 13
+    },
+    {
+     "ask": 0.65,
+     "avg5": 66.6,
+     "bid": 0.64,
+     "edge": 0.0676,
+     "est": 0.7176,
+     "event": "KXNFLRSHYDS-26DEC06HOUPIT",
+     "g": 11,
+     "game": "HOUPIT",
+     "kickoff": "2026-12-07T01:20:00Z",
+     "l5": 0.4,
+     "player": "Jaylen Warren",
+     "proj": 46.0,
      "rung": 49.5,
      "series": "KXNFLRSHYDS",
      "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC06PHIARI-ARITALLGEIER22-50",
+     "ticker": "KXNFLRSHYDS-26DEC06HOUPIT-PITJWARREN30-50",
      "week": 13
     }
    ],
-   "pays_k": 3.33,
-   "quote_est": 3.05
+   "pays_k": 3.28,
+   "quote_est": 3.0
   }
  }
 }
