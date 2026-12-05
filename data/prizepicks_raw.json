@@ -130,7 +130,7 @@
       "rushing_yards": 2.5
     },
     "Spencer Rattler": {
-      "passing_yards": 201.5,
+      "passing_yards": 200.5,
       "rushing_yards": 15.5
     },
     "Matthew Golden": {
@@ -173,7 +173,7 @@
       "receiving_yards": 1.5
     },
     "Savion Williams": {
-      "receiving_yards": 18.5,
+      "receiving_yards": 19.5,
       "rushing_yards": 5.5
     },
     "Alvin Kamara": {
@@ -243,7 +243,7 @@
       "receiving_yards": 10.5
     },
     "Joe Burrow": {
-      "passing_yards": 234.5,
+      "passing_yards": 236.5,
       "rushing_yards": 8.5
     },
     "Shedeur Sanders": {
@@ -746,9 +746,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7465,
+    "total_projections_returned": 7462,
     "matched_props": 343,
-    "excluded_goblin_demon_lines": 5988,
+    "excluded_goblin_demon_lines": 5987,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -757,6 +757,7 @@
       "consecutive pass completions",
       "fantasy score",
       "fg made",
+      "fg made (combo)",
       "field goal yards (combo)",
       "halves with 100+ pass yards",
       "halves with 25+ receiving yards",
@@ -778,8 +779,7 @@
       "pass+rush+rec tds",
       "passer rating",
       "punt touchbacks (combo)",
-      "punts",
-      "punts (combo)"
+      "punts"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -787,5 +787,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-05T07:20:37.803754+00:00"
+  "fetched_at": "2026-12-05T07:40:43.200872+00:00"
 }
