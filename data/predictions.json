@@ -51642,5 +51642,49 @@
     "actual": null,
     "hit": null,
     "graded_at": null
+  },
+  "Dak Prescott|passing_yards|13": {
+    "player": "Dak Prescott",
+    "team": "DAL",
+    "opponent": "SEA",
+    "week": 13,
+    "stat": "passing_yards",
+    "projected": 245.6,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 255.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -9.9,
+    "model_prob": 0.45,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-06 21:20 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Josh Allen|rushing_yards|13": {
+    "player": "Josh Allen",
+    "team": "BUF",
+    "opponent": "NE",
+    "week": 13,
+    "stat": "rushing_yards",
+    "projected": 38.1,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 26.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 11.6,
+    "model_prob": 0.7066,
+    "signals": {
+      "opponent_recent_form": "worse"
+    },
+    "frozen_at": "2026-12-06 21:20 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
