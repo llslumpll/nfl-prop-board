@@ -90,7 +90,7 @@
     },
     "Chris Rodriguez Jr.": {
       "rushing_yards": 46.5,
-      "receiving_yards": 0.5
+      "receiving_yards": 2.5
     },
     "D'Andre Swift": {
       "rushing_yards": 45.5,
@@ -105,7 +105,7 @@
     },
     "Ameer Abdullah": {
       "rushing_yards": 27.5,
-      "receiving_yards": 6.5
+      "receiving_yards": 7.5
     },
     "Kalif Raymond": {
       "receiving_yards": 23.5,
@@ -385,7 +385,7 @@
       "receptions": 0.5
     },
     "Jared Goff": {
-      "passing_yards": 256.5,
+      "passing_yards": 257.5,
       "rushing_yards": 1.5
     },
     "Jahmyr Gibbs": {
@@ -468,15 +468,15 @@
       "receiving_yards": 5.5
     },
     "Zach Ertz": {
-      "receiving_yards": 10.5
-    },
-    "Elijah Moore": {
-      "receiving_yards": 9.5
+      "receiving_yards": 11.5
     },
     "Eli Stowers": {
       "receiving_yards": 8.5
     },
     "Elijah Higgins": {
+      "receiving_yards": 8.5
+    },
+    "Elijah Moore": {
       "receiving_yards": 8.5
     },
     "Evan Hull": {
@@ -747,7 +747,7 @@
       "receiving_yards": 10.5
     },
     "Cooper Kupp": {
-      "receiving_yards": 26.5,
+      "receiving_yards": 25.5,
       "receptions": 2.5
     },
     "AJ Barner": {
@@ -775,9 +775,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 8139,
+    "total_projections_returned": 8137,
     "matched_props": 360,
-    "excluded_goblin_demon_lines": 6522,
+    "excluded_goblin_demon_lines": 6520,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -816,5 +816,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-06T08:20:40.486945+00:00"
+  "fetched_at": "2026-12-06T08:40:41.490319+00:00"
 }
