@@ -168,7 +168,7 @@
       "receptions": 3.5
     },
     "Devaughn Vele": {
-      "receiving_yards": 24.5,
+      "receiving_yards": 25.5,
       "receptions": 3
     },
     "Juwan Johnson": {
@@ -280,7 +280,7 @@
     },
     "Chase Brown": {
       "rushing_yards": 38.5,
-      "receiving_yards": 17.5
+      "receiving_yards": 18.5
     },
     "Samaje Perine": {
       "rushing_yards": 36.5,
@@ -305,18 +305,19 @@
       "receiving_yards": 12.5,
       "receptions": 1.5
     },
+    "Andrei Iosivas": {
+      "receiving_yards": 12.5
+    },
     "Tylan Wallace": {
       "receiving_yards": 12.5,
       "receptions": 1.5
-    },
-    "Andrei Iosivas": {
-      "receiving_yards": 11.5
     },
     "Drew Sample": {
       "receiving_yards": 4.5
     },
     "Dohnte Meyers": {
-      "receiving_yards": 3.5
+      "receiving_yards": 0.5,
+      "receptions": 0.5
     },
     "Brock Purdy": {
       "passing_yards": 251.5,
@@ -416,12 +417,12 @@
       "receiving_yards": 34.5,
       "receptions": 3.5
     },
-    "Isaac TeSlaa": {
-      "receiving_yards": 14.5
-    },
     "Sione Vaki": {
       "rushing_yards": 14.5,
       "receiving_yards": 2.5
+    },
+    "Isaac TeSlaa": {
+      "receiving_yards": 13.5
     },
     "Joe Milton III": {
       "passing_yards": 210.5,
@@ -613,7 +614,7 @@
       "receiving_yards": 21.5
     },
     "Khalil Shakir": {
-      "receiving_yards": 38.5,
+      "receiving_yards": 39.5,
       "receptions": 3.5
     },
     "Dalton Kincaid": {
@@ -653,7 +654,7 @@
       "rushing_yards": 6.5
     },
     "C.J. Stroud": {
-      "passing_yards": 217.5,
+      "passing_yards": 215.5,
       "rushing_yards": 12.5
     },
     "Mason Rudolph": {
@@ -683,7 +684,7 @@
       "receptions": 2.5
     },
     "Tank Dell": {
-      "receiving_yards": 28.5,
+      "receiving_yards": 29.5,
       "receptions": 2.5
     },
     "Woody Marks": {
@@ -775,9 +776,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 8116,
-    "matched_props": 360,
-    "excluded_goblin_demon_lines": 6506,
+    "total_projections_returned": 8121,
+    "matched_props": 361,
+    "excluded_goblin_demon_lines": 6505,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -816,5 +817,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-06T02:40:40.724199+00:00"
+  "fetched_at": "2026-12-06T03:00:45.253514+00:00"
 }
