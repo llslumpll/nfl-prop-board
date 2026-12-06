@@ -12,7 +12,7 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>Games — Prop Edge Board</title>
-  <link rel="stylesheet" href="static/style.css?v=1796534422">
+  <link rel="stylesheet" href="static/style.css?v=1796535621">
 </head>
 <body>
   <header class="site-head">
@@ -78,7 +78,7 @@
   <button class="pk-stat-btn" data-gt="moneyline">MONEYLINE</button>
   <button class="pk-stat-btn" data-gt="spread">SPREAD</button>
   <button class="pk-stat-btn" data-gt="total">TOTAL</button>
-  <button class="pk-stat-btn" data-gt="edges">EDGES (1)</button>
+  <button class="pk-stat-btn" data-gt="edges">EDGES</button>
   <button class="pk-stat-btn" data-gt="all">ALL GAMES</button>
   <button class="pk-stat-btn gm-live-btn" data-gt="live"><i class="live-dot"></i>LIVE</button>
 </div>
@@ -473,29 +473,14 @@
   
 
   <h3>+EV on Kalshi</h3>
-  
-  <div class="table-wrap"><div class="table-scroll"><table class="stat-table">
-    <thead><tr><th>Bet</th><th class="num">Better than fair</th><th class="num">Real chance</th><th class="hide-sm">Our model</th><th class="hide-sm">Fair from</th></tr></thead>
-    <tbody><tr>
-      <td><b>MIA @ DEN: DEN wins</b> <span class="gp-chip">GOOD PRICE</span><div class="small dim">Kalshi: YES DEN at 92%</div></td>
-      <td class="num stat-good"><b>about 3%</b></td>
-      <td class="num">95%</td>
-      <td class="hide-sm small"><span class="stat-bad">87% disagrees</span></td>
-      <td class="hide-sm small dim">FanDuel +1200/-2500</td></tr></tbody>
-  </table></div></div>
-  <p class="small dim">Checked 64 Kalshi bets that FanDuel also prices. Listed: Kalshi's price, fee included, at least 2% cheaper than the bet is really worth. <b>Real chance</b> = FanDuel's odds with their cut removed. <b>Better than fair</b> = roughly what each unit returns on average over many bets.</p>
-  
+  <p class="notice compact">No +EV prices right now. 13 games skipped because FanDuel's price is over 8 hours old. Refreshes every 20 minutes.</p>
 
   
 
   <h3>Arbitrage</h3>
-  <p class="small dim">None right now. Closest: 0.2% short of a sure profit.</p>
+  <p class="small dim">None right now.</p>
 
-  <h3>Middles</h3>
-  <div class="table-wrap"><div class="table-scroll"><table class="stat-table">
-    <thead><tr><th>Two bets</th><th class="num">Both win if</th><th class="num">Chance both win</th><th class="num">Edge (1U each)</th></tr></thead>
-    <tbody><tr><td><b>HOU @ PIT: FanDuel OVER 37.5 + Kalshi NO over 62.5</b></td><td class="num">37.5 to 62.5</td><td class="num">47.3%</td><td class="num stat-good">+0.0%</td></tr></tbody>
-  </table></div></div>
+  
 
   <details class="info-collapse"><summary>Recorded edges (33 most recent)</summary>
   <div class="table-wrap"><div class="table-scroll"><table class="stat-table">
@@ -2470,16 +2455,6 @@
     </div>
     
     <div class="gm-prop">
-      <a href="picks.html#passing">Kyle McCord</a> <span class="dim">MIA</span>
-      <span class="gm-b5">BEST 5</span>
-      
-      <span class="gm-call stat-good">OVER 166.5 PASS YDS</span>
-      <span class="dim">proj 215.1</span>
-      
-      <span class="lv" hidden data-lv="MIA|Kyle McCord|passing_yards|166.5|OVER|215.1"></span>
-    </div>
-    
-    <div class="gm-prop">
       <a href="picks.html#receptions">Greg Dulcich</a> <span class="dim">MIA</span>
       <span class="gm-b5">BEST 5</span>
       <span class="pk-tag pk-proven">&#9733; PROVEN</span>
@@ -2517,6 +2492,16 @@
       <span class="dim">proj 57.9</span>
       
       <span class="lv" hidden data-lv="DEN|Jaylen Waddle|receiving_yards|40.5|OVER|57.9"></span>
+    </div>
+    
+    <div class="gm-prop">
+      <a href="picks.html#passing">Kyle McCord</a> <span class="dim">MIA</span>
+      
+      
+      <span class="gm-call stat-good">OVER 166.5 PASS YDS</span>
+      <span class="dim">proj 215.1</span>
+      
+      <span class="lv" hidden data-lv="MIA|Kyle McCord|passing_yards|166.5|OVER|215.1"></span>
     </div>
     
     <div class="gm-prop">
@@ -3449,7 +3434,7 @@
     </div>
     
     <div class="foot-row foot-dim">
-      BUILD: 2026-12-06 05:20 UTC &middot; BATCH: AUTO &middot; via GitHub Actions
+      BUILD: 2026-12-06 05:40 UTC &middot; BATCH: AUTO &middot; via GitHub Actions
     </div>
   </footer>
 </body>
