@@ -74,8 +74,8 @@
       "rushing_yards": 11.5
     },
     "Caleb Williams": {
-      "passing_yards": 218.5,
-      "rushing_yards": 18.5
+      "passing_yards": 214.5,
+      "rushing_yards": 19.5
     },
     "Luther Burden III": {
       "receiving_yards": 60.5,
@@ -202,7 +202,7 @@
       "receiving_yards": 18.5
     },
     "Omarion Hampton": {
-      "rushing_yards": 66.5,
+      "rushing_yards": 65.5,
       "receiving_yards": 9.5
     },
     "Ladd McConkey": {
@@ -288,7 +288,8 @@
       "receiving_yards": 7.5
     },
     "Denzel Boston": {
-      "receiving_yards": 34.5
+      "receiving_yards": 34.5,
+      "receptions": 2.5
     },
     "Jerry Jeudy": {
       "receiving_yards": 21.5,
@@ -302,9 +303,6 @@
     "Mike Gesicki": {
       "receiving_yards": 19.5
     },
-    "Andrei Iosivas": {
-      "receiving_yards": 12.5
-    },
     "Tylan Wallace": {
       "receiving_yards": 12.5,
       "receptions": 1.5
@@ -312,6 +310,9 @@
     "Jack Endries": {
       "receiving_yards": 11.5,
       "receptions": 1.5
+    },
+    "Andrei Iosivas": {
+      "receiving_yards": 11.5
     },
     "Drew Sample": {
       "receiving_yards": 4.5
@@ -611,7 +612,7 @@
       "rushing_yards": 0.5
     },
     "Rhamondre Stevenson": {
-      "rushing_yards": 53.5,
+      "rushing_yards": 52.5,
       "receiving_yards": 20.5
     },
     "Khalil Shakir": {
@@ -778,9 +779,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 8171,
-    "matched_props": 363,
-    "excluded_goblin_demon_lines": 6546,
+    "total_projections_returned": 8168,
+    "matched_props": 364,
+    "excluded_goblin_demon_lines": 6541,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -819,5 +820,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-06T13:00:51.468473+00:00"
+  "fetched_at": "2026-12-06T13:20:43.540245+00:00"
 }
