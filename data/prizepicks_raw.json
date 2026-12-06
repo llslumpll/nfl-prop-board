@@ -74,7 +74,7 @@
       "rushing_yards": 11.5
     },
     "Caleb Williams": {
-      "passing_yards": 221.5,
+      "passing_yards": 222.5,
       "rushing_yards": 18.5
     },
     "Luther Burden III": {
@@ -280,10 +280,11 @@
     },
     "Chase Brown": {
       "rushing_yards": 38.5,
-      "receiving_yards": 18.5
+      "receiving_yards": 18.5,
+      "receptions": 3.5
     },
     "Samaje Perine": {
-      "rushing_yards": 36.5,
+      "rushing_yards": 38.5,
       "receiving_yards": 6.5
     },
     "Denzel Boston": {
@@ -299,7 +300,7 @@
       "receptions": 3
     },
     "Mike Gesicki": {
-      "receiving_yards": 18.5
+      "receiving_yards": 19.5
     },
     "Jack Endries": {
       "receiving_yards": 12.5,
@@ -776,9 +777,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 8121,
-    "matched_props": 361,
-    "excluded_goblin_demon_lines": 6504,
+    "total_projections_returned": 8123,
+    "matched_props": 362,
+    "excluded_goblin_demon_lines": 6505,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -817,5 +818,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-06T03:20:41.292066+00:00"
+  "fetched_at": "2026-12-06T03:41:14.537095+00:00"
 }
