@@ -48263,9 +48263,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "J.J. McCarthy|passing_yards|13": {
     "player": "J.J. McCarthy",
@@ -48518,8 +48516,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Omar Cooper Jr.|receptions|14": {
@@ -49729,7 +49726,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Tyler Shough|passing_yards|13": {
     "player": "Tyler Shough",
@@ -49920,7 +49919,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "Chris Godwin Jr.|receptions|13": {
