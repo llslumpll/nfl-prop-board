@@ -366,7 +366,8 @@
       "receiving_yards": 20.5
     },
     "Darnell Mooney": {
-      "receiving_yards": 19.5
+      "receiving_yards": 19.5,
+      "receptions": 1.5
     },
     "Gregory Desrosiers Jr.": {
       "rushing_yards": 8.5
@@ -775,9 +776,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 8127,
-    "matched_props": 360,
-    "excluded_goblin_demon_lines": 6510,
+    "total_projections_returned": 8129,
+    "matched_props": 361,
+    "excluded_goblin_demon_lines": 6512,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -816,5 +817,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-06T05:40:42.658851+00:00"
+  "fetched_at": "2026-12-06T05:51:27.187626+00:00"
 }
