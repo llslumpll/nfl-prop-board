@@ -48263,7 +48263,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "J.J. McCarthy|passing_yards|13": {
     "player": "J.J. McCarthy",
@@ -49920,8 +49922,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Chris Godwin Jr.|receptions|13": {
@@ -51588,6 +51589,30 @@
       "usage_trend": "down"
     },
     "frozen_at": "2026-12-05 20:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Romeo Doubs|receiving_yards|13": {
+    "player": "Romeo Doubs",
+    "team": "NE",
+    "opponent": "BUF",
+    "week": 13,
+    "stat": "receiving_yards",
+    "projected": 40.3,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 28.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 11.8,
+    "model_prob": 0.6464,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "opponent_recent_form": "better",
+      "usage_trend": "down"
+    },
+    "frozen_at": "2026-12-06 07:20 UTC",
     "graded": false,
     "actual": null,
     "hit": null,
