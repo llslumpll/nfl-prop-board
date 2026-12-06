@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_macros.html" import hits %}
 {% block title %}{{ p.name }} — Prop Edge NFL{% endblock %}
 {% block content %}
 <p class="small"><a href="players.html">&larr; All players</a></p>
@@ -38,7 +39,7 @@
   <p class="small" style="margin:6px 12px">Season {{ r.season if r.season is not none else '—' }} <span class="dim">({{ r.n }} g)</span> &middot; last 5 {{ r.l5 if r.l5 is not none else '—' }} &middot; last season {{ r.last if r.last is not none else '—' }}{% if p.opp and r.vs_n %} &middot; vs {{ p.opp }} {{ r.vs }} <span class="dim">({{ r.vs_n }} g)</span>{% endif %}</p>
   {% if r.rungs %}<div class="table-wrap"><table class="stat-table">
     <thead><tr><th>Kalshi rung &middot; this season</th><th>Price &rarr; really hits</th></tr></thead><tbody>
-    {% for x in r.rungs %}<tr><td><b>{{ x.label }}</b> <span class="dim small">cleared {{ x.cleared }}/{{ x.games }}</span></td><td>{{ x.odds }} <span class="dim small">{{ (x.ask * 100)|round|int }}%</span>{% if x.est is not none %} &rarr; <span class="{{ 'stat-good' if x.edge > 1 else 'stat-bad' if x.edge < -1 }}">~{{ x.est }}%</span>{% endif %}</td></tr>{% endfor %}
+    {% for x in r.rungs %}<tr><td><b>{{ x.label }}</b> <span class="dim small">cleared {{ x.cleared }}/{{ x.games }}</span></td><td>{{ x.odds }} <span class="dim small">{{ (x.ask * 100)|round|int }}%</span> {{ hits(ph('prop', r.stat, x.ask)) }}{% if x.est is not none %} &rarr; <span class="{{ 'stat-good' if x.edge > 1 else 'stat-bad' if x.edge < -1 }}">~{{ x.est }}%</span>{% endif %}</td></tr>{% endfor %}
     </tbody></table></div>{% else %}<p class="small dim" style="margin:0 12px 10px">{% if p.started %}Game has started: Kalshi rungs are hidden until next week.{% else %}No Kalshi rungs open for this stat.{% endif %}</p>{% endif %}
 </section>
 {% endfor %}
