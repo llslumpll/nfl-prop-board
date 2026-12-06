@@ -483,11 +483,11 @@
       "rushing_yards": 7.5
     },
     "Bo Nix": {
-      "passing_yards": 201.5,
+      "passing_yards": 200.5,
       "rushing_yards": 7.5
     },
     "Kyle McCord": {
-      "passing_yards": 140.5,
+      "passing_yards": 139.5,
       "rushing_yards": 6.5
     },
     "Jonah Coleman": {
@@ -516,7 +516,7 @@
       "receptions": 3
     },
     "Chris Bell": {
-      "receiving_yards": 18.5
+      "receiving_yards": 17.5
     },
     "RJ Harvey": {
       "receiving_yards": 17.5,
@@ -612,13 +612,13 @@
       "rushing_yards": 53.5,
       "receiving_yards": 21.5
     },
+    "Khalil Shakir": {
+      "receiving_yards": 38.5,
+      "receptions": 3.5
+    },
     "Dalton Kincaid": {
       "receiving_yards": 38.5,
       "receptions": 3
-    },
-    "Khalil Shakir": {
-      "receiving_yards": 37.5,
-      "receptions": 3.5
     },
     "Romeo Doubs": {
       "receiving_yards": 28.5
@@ -775,9 +775,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 8109,
+    "total_projections_returned": 8116,
     "matched_props": 360,
-    "excluded_goblin_demon_lines": 6501,
+    "excluded_goblin_demon_lines": 6506,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -816,5 +816,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-06T02:20:41.430430+00:00"
+  "fetched_at": "2026-12-06T02:40:40.724199+00:00"
 }
