@@ -1,0 +1,172 @@
+{
+ "note": "NFL beat-reporter injury/availability posts, logged by the hourly NFL tipster task (from Dec 6, 2026). Data only: not used by the site's picks yet. Purpose: measure how much earlier beat reporters post OUT/questionable/inactive news than the site first sees it (data/news.json; injuries parquet). Handles compiled Dec 6 from memory: each is VERIFIED on the logger's first visit (profile exists and still covers that team); unverified/changed ones are noted in 'checked'. National insiders are in 'insiders' (inactives and game-day news).",
+ "reporters": {
+  "ARI": [
+   "theomackie",
+   "JessRoot",
+   "kyleodegard"
+  ],
+  "ATL": [
+   "JoshTheAthletic",
+   "tori_mcelhaney",
+   "DOrlandoAJC"
+  ],
+  "BAL": [
+   "jeffzrebiec",
+   "jamisonhensley"
+  ],
+  "BUF": [
+   "JoeBuscaglia",
+   "agetzenberg",
+   "MattParrino"
+  ],
+  "CAR": [
+   "josephperson",
+   "mike_e_kaye"
+  ],
+  "CHI": [
+   "adamjahns",
+   "CourtneyRCronin",
+   "BradBiggs"
+  ],
+  "CIN": [
+   "pauldehnerjr",
+   "Ben_Baby",
+   "ByJayMorrison"
+  ],
+  "CLE": [
+   "AkronJackson",
+   "MaryKayCabot",
+   "RuiterWrongFAN"
+  ],
+  "DAL": [
+   "jonmachota",
+   "toddarcher",
+   "calvinwatkins"
+  ],
+  "DEN": [
+   "NickKosmider",
+   "MikeKlis",
+   "TroyRenck"
+  ],
+  "DET": [
+   "colton_pouncy",
+   "davebirkett",
+   "Justin_Rogers"
+  ],
+  "GB": [
+   "mattschneidman",
+   "RobDemovsky",
+   "TomSilverstein"
+  ],
+  "HOU": [
+   "AaronWilson_NFL",
+   "BienAimeDJ",
+   "McClain_on_NFL"
+  ],
+  "IND": [
+   "RomeovilleKid",
+   "HolderStephen",
+   "JoelAErickson"
+  ],
+  "JAX": [
+   "_John_Shipley",
+   "ESPNdirocco",
+   "DemetriusH_"
+  ],
+  "KC": [
+   "jessenewell",
+   "adamteicher",
+   "mattderrick"
+  ],
+  "LV": [
+   "VicTafur",
+   "VinnyBonsignore",
+   "PGutierrezESPN"
+  ],
+  "LAC": [
+   "danielrpopper",
+   "krisrhim1",
+   "GilbertManzano"
+  ],
+  "LA": [
+   "JourdanRodrigue",
+   "sbarshop",
+   "LATimesklein"
+  ],
+  "MIA": [
+   "DavidFurones_",
+   "flasportsbuzz",
+   "Marcel_LJ"
+  ],
+  "MIN": [
+   "alec_lewis",
+   "SeifertESPN",
+   "BenGoessling"
+  ],
+  "NE": [
+   "ChadGraff",
+   "MikeReiss",
+   "DougKyed"
+  ],
+  "NO": [
+   "Kat_Terrell",
+   "JeffDuncan_",
+   "nick_underhill"
+  ],
+  "NYG": [
+   "DDuggan21",
+   "JordanRaanan",
+   "art_stapleton"
+  ],
+  "NYJ": [
+   "ZackBlatt",
+   "RichCimini",
+   "BrianCoz"
+  ],
+  "PHI": [
+   "ZBerm",
+   "Tim_McManus",
+   "Jeff_McLane"
+  ],
+  "PIT": [
+   "MarkKaboly",
+   "bepryor",
+   "gerrydulac"
+  ],
+  "SF": [
+   "LombardiHimself",
+   "mattbarrows",
+   "nwagoner",
+   "Eric_Branch"
+  ],
+  "SEA": [
+   "MikeDugar",
+   "BradyHenderson",
+   "bcondotta"
+  ],
+  "TB": [
+   "gregauman",
+   "JennaLaineESPN",
+   "NFLSTROUD"
+  ],
+  "TEN": [
+   "joerexrode",
+   "TDavenport_NFL",
+   "PaulKuharsky"
+  ],
+  "WAS": [
+   "BenStandig",
+   "john_keim",
+   "NickiJhabvala"
+  ]
+ },
+ "insiders": [
+  "AdamSchefter",
+  "RapSheet",
+  "TomPelissero",
+  "JFowlerESPN"
+ ],
+ "checked": {},
+ "posts": []
+}
