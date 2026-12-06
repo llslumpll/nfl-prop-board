@@ -74,7 +74,7 @@
       "rushing_yards": 12.5
     },
     "Caleb Williams": {
-      "passing_yards": 214.5,
+      "passing_yards": 216.5,
       "rushing_yards": 18.5
     },
     "Luther Burden III": {
@@ -104,20 +104,20 @@
       "receiving_yards": 4.5
     },
     "Ameer Abdullah": {
-      "rushing_yards": 28.5,
+      "rushing_yards": 27.5,
       "receiving_yards": 6.5
     },
     "Kalif Raymond": {
       "receiving_yards": 23.5,
       "receptions": 2.5
     },
+    "Nate Boerkircher": {
+      "receiving_yards": 21.5,
+      "receptions": 2
+    },
     "Sam Roush": {
       "receiving_yards": 20.5,
       "receptions": 2.5
-    },
-    "Nate Boerkircher": {
-      "receiving_yards": 20.5,
-      "receptions": 2
     },
     "Brian Thomas Jr.": {
       "receiving_yards": 19.5
@@ -307,12 +307,12 @@
     "Jerry Jeudy": {
       "receiving_yards": 18.5
     },
-    "Jack Endries": {
-      "receiving_yards": 11.5,
-      "receptions": 1.5
-    },
     "Andrei Iosivas": {
       "receiving_yards": 11.5
+    },
+    "Jack Endries": {
+      "receiving_yards": 10.5,
+      "receptions": 1.5
     },
     "Tylan Wallace": {
       "receiving_yards": 7.5
@@ -419,12 +419,12 @@
     "Kyle Pitts Sr.": {
       "receiving_yards": 34.5
     },
+    "Isaac TeSlaa": {
+      "receiving_yards": 14.5
+    },
     "Sione Vaki": {
       "rushing_yards": 14.5,
       "receiving_yards": 3.5
-    },
-    "Isaac TeSlaa": {
-      "receiving_yards": 13.5
     },
     "Joe Milton III": {
       "passing_yards": 210.5,
@@ -439,7 +439,7 @@
       "receptions": 5.5
     },
     "Tyler Allgeier": {
-      "rushing_yards": 60.5,
+      "rushing_yards": 62.5,
       "receiving_yards": 8.5
     },
     "Trey McBride": {
@@ -458,7 +458,7 @@
       "receptions": 2.5
     },
     "Darius Cooper": {
-      "receiving_yards": 25.5,
+      "receiving_yards": 24.5,
       "receptions": 2
     },
     "Harrison Wallace III": {
@@ -482,7 +482,7 @@
       "receiving_yards": 8.5
     },
     "Evan Hull": {
-      "rushing_yards": 7.5
+      "rushing_yards": 8.5
     },
     "Phillip Dorsett II": {
       "receiving_yards": 6.5
@@ -502,7 +502,7 @@
     },
     "Ollie Gordon II": {
       "rushing_yards": 50.5,
-      "receiving_yards": 14.5
+      "receiving_yards": 13.5
     },
     "Jaylen Waddle": {
       "receiving_yards": 39.5
@@ -514,7 +514,8 @@
       "receiving_yards": 25.5
     },
     "Courtland Sutton": {
-      "receiving_yards": 24.5
+      "receiving_yards": 24.5,
+      "receptions": 2.5
     },
     "Greg Dulcich": {
       "receiving_yards": 24.5,
@@ -536,7 +537,7 @@
       "receptions": 1.5
     },
     "Jaylen Wright": {
-      "rushing_yards": 6.5
+      "rushing_yards": 5.5
     },
     "Kirk Cousins": {
       "passing_yards": 237.5,
@@ -688,7 +689,7 @@
       "receptions": 2.5
     },
     "Tank Dell": {
-      "receiving_yards": 28.5,
+      "receiving_yards": 30.5,
       "receptions": 2.5
     },
     "Woody Marks": {
@@ -782,9 +783,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 8249,
-    "matched_props": 361,
-    "excluded_goblin_demon_lines": 6619,
+    "total_projections_returned": 8254,
+    "matched_props": 362,
+    "excluded_goblin_demon_lines": 6623,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -823,5 +824,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-06T15:40:40.132579+00:00"
+  "fetched_at": "2026-12-06T16:00:49.466934+00:00"
 }
