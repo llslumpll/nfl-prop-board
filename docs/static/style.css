@@ -857,3 +857,20 @@ table.stat-table tr:hover td { background: #172c52; }
 .gm-why { margin: 8px 0; }
 .gm-why summary { cursor: pointer; font-family: var(--sans); font-weight: 800; font-size: 0.75rem; letter-spacing: 1px; color: var(--yellow); }
 .gm-why p { margin: 6px 0 0; font-size: 0.9rem; }
+
+/* nfl-update-25: price vs history tags ("-154 = 61% · WON 60%") and trap-spot box */
+.ph-tag { display: inline-block; font-family: var(--sans); font-weight: 700; font-size: 0.95rem; letter-spacing: .5px; padding: 0 6px; border-radius: 4px; background: rgba(255,255,255,.08); color: var(--text-dim); white-space: nowrap; vertical-align: middle; }
+.ph-tag.ph-good { color: #2fd47a; background: rgba(47,212,122,.14); }
+.ph-tag.ph-bad { color: #ff6b6b; background: rgba(255,107,107,.12); }
+.ph-tag.ph-even { color: #e8c440; background: rgba(232,196,64,.14); }
+.ph-odds { margin-top: 6px; font-family: var(--sans); font-size: 1.05rem; line-height: 1.6; }
+.ph-one { white-space: nowrap; }
+.ph-note { font-size: 0.9rem; color: var(--text-dim); line-height: 1.2; }
+.gpk-n .ph-tag { margin-top: 2px; }
+.trap-box { border: 2px dashed rgba(232,196,64,.5); padding: 8px 10px; margin: 8px 0 10px; font-family: var(--sans); font-size: 1.05rem; }
+.trap-h { color: #e8c440; letter-spacing: 1px; margin-bottom: 4px; }
+.trap-h .dim { letter-spacing: 0; }
+.trap-row { margin: 3px 0; }
+.trap-tag { display: inline-block; font-size: 0.9rem; letter-spacing: .5px; padding: 0 6px; background: rgba(232,196,64,.16); color: #e8c440; margin-right: 6px; }
+.trap-tag.trap-short_rest { background: rgba(255,107,107,.14); color: #ff8a8a; }
+.trap-note { font-size: 0.92rem; color: var(--text-dim); line-height: 1.25; margin-top: 4px; }

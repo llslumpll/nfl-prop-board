@@ -148,6 +148,13 @@ def build(oddsapi_mode: str | None = None):
     except Exception as e:  # noqa: BLE001
         print(f"Pick records failed: {e}")
         env.globals["pick_rec"], env.globals["clv"] = {}, None
+    try:  # nfl-update-25: "-154 = 61% · WON 60%" price-vs-history tags, and trap-spot tags on game cards
+        import pricehits_nfl
+        pricehits_nfl.load()
+        env.globals["ph"] = pricehits_nfl.lookup
+    except Exception as e:  # noqa: BLE001
+        print(f"Price hits failed: {e}")
+        env.globals["ph"] = lambda *a, **k: None
     build_time = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     # A URL-safe, ever-changing value tied to this exact build -- used
     # as a query-string cache-buster on static/style.css so every real
@@ -428,6 +435,14 @@ def build(oddsapi_mode: str | None = None):
     # --- Games page (ported from the NBA site, Nov 2026): one card per game this week -- our projected
     # score, FanDuel's lines, our three game picks, injuries, and every player pick in that game.
     games_page = _games_page(fd_games)
+    try:
+        import trapspots_nfl
+        _traps = trapspots_nfl.build(games_page["week"])
+        for _g in games_page["games"]:
+            _g["trap"] = _traps.get(f"{_g['away']}@{_g['home']}")
+        games_page["trap_tested"] = trapspots_nfl.TESTED
+    except Exception as e:  # noqa: BLE001
+        print(f"Trap spots failed: {e}")
     print(f"Games page: week {games_page['week']}, {len(games_page['games'])} game(s).")
     # NBA-style tabs: game picks with chances + price checks, Edges (Kalshi vs FanDuel), live tracker
     try:

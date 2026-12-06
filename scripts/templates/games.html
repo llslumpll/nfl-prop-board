@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_macros.html" import hits %}
 {% block title %}Games — Prop Edge Board{% endblock %}
 {% block content %}
 {% set x = gp.x %}
@@ -10,7 +11,7 @@
     <span class="gpk-why">{% if p.now %}frozen at this number &middot; {% endif %}{{ p.note }}{% if p.market != 'moneyline' and p.model is not none and not p.weight %} &middot; our model alone: {{ (p.model * 100)|round|int }}%, not trusted yet{% endif %}</span>
   </div>
   <div class="gpk-n"><b>{{ (p.chance * 100)|round|int }}%</b><span>CHANCE</span></div>
-  <div class="gpk-n">{% if p.price_str %}<b>{{ p.price_str }}</b><span>NEEDS {{ (p.be * 100)|round(1) }}%</span>{% else %}<b class="dim">&ndash;</b><span>{% if p.now %}LINE MOVED &middot; FANDUEL NOW {{ p.now }}{% else %}NO PRICE YET{% endif %}</span>{% endif %}</div>
+  <div class="gpk-n">{% if p.price_str %}<b>{{ p.price_str }}</b><span>NEEDS {{ (p.be * 100)|round(1) }}%</span>{% if p.market == 'moneyline' %}{{ hits(ph('ml', None, p.be), 'WON', false, 'since 2010') }}{% endif %}{% else %}<b class="dim">&ndash;</b><span>{% if p.now %}LINE MOVED &middot; FANDUEL NOW {{ p.now }}{% else %}NO PRICE YET{% endif %}</span>{% endif %}</div>
   <div class="gpk-tags">
     {% if p.good %}<span class="gp-chip">GOOD PRICE</span>{% endif %}
     {% if p.market != 'moneyline' and not p.weight %}<span class="pk-tag">LEAN</span>{% endif %}
@@ -178,8 +179,13 @@
       {% if o.spread %}{{ g.home }} {{ o.spread.home_point_str }}{% else %}no spread{% endif %}
       &middot; {% if o.total %}O/U {{ o.total.point }}{% else %}no total{% endif %}
       {% if o.moneyline %}&middot; {{ g.away }} {{ o.moneyline.away_price_str }} / {{ g.home }} {{ o.moneyline.home_price_str }}{% endif %}
-    </b></div>
+    </b>
+    {% if o.moneyline and not g.final %}<div class="ph-odds">{% for t, px in [(g.away, o.moneyline.away_price_str), (g.home, o.moneyline.home_price_str)] %}{% set h = ph('ml', None, px) %}{% if h %}<span class="ph-one">{{ t }} {{ px }} = {{ h.exp }}% &middot; {{ hits(h, 'WON', false, 'since 2010') }}</span>{% if not loop.last %} &nbsp; {% endif %}{% endif %}{% endfor %}
+      <div class="ph-note">Teams priced like this since 2010 (9,000+ NFL moneylines): how often they actually won.</div></div>{% endif %}</div>
   </div>
+  {% if g.trap and g.trap.tags and not g.final %}<div class="trap-box"><div class="trap-h">TRAP SPOT? <span class="dim">{{ g.trap.fav }} favored ({{ g.trap.p }}%)</span></div>
+    {% for t in g.trap.tags %}<div class="trap-row"><span class="trap-tag trap-{{ t.key }}">{{ t.label }}</span>{{ t.note }}</div>{% endfor %}
+    <div class="trap-note">{{ gp.trap_tested }}</div></div>{% endif %}
 
   <div class="gm-picks">
     {% for p, label in [(ml, 'MONEYLINE'), (sp, 'SPREAD'), (tt, 'TOTAL')] %}

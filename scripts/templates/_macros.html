@@ -1,3 +1,4 @@
+{% macro hits(h, what='HITS', show_price=false, since='this season') %}{% if h %}<span class="ph-tag ph-{{ h.sig }}" title="{{ since|capitalize }}, everything priced {{ h.exp }}% (+/- {{ h.win }}) {{ 'hit' if what == 'HITS' else 'won' }} {{ h.rate }}% of the time ({{ h.n }}; 95% range {{ h.lo }}-{{ h.hi }}%). Green = clearly above its price, red = clearly below, yellow = about the price.">{% if show_price %}PRICED {{ h.exp }}% &middot; {% endif %}{{ what }} {{ h.rate }}%</span>{% endif %}{% endmacro %}
 {% macro factor_chip(label, factor_dict) %}
   {% if factor_dict %}
   <div class="factor">
