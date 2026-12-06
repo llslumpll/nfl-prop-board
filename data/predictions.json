@@ -51686,5 +51686,72 @@
     "actual": null,
     "hit": null,
     "graded_at": null
+  },
+  "George Pickens|receiving_yards|13": {
+    "player": "George Pickens",
+    "team": "DAL",
+    "opponent": "SEA",
+    "week": 13,
+    "stat": "receiving_yards",
+    "projected": 67.5,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 63.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 4.0,
+    "model_prob": 0.5352,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-06 21:28 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Javonte Williams|rushing_yards|13": {
+    "player": "Javonte Williams",
+    "team": "DAL",
+    "opponent": "SEA",
+    "week": 13,
+    "stat": "rushing_yards",
+    "projected": 53.6,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 57.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -3.9,
+    "model_prob": 0.4515,
+    "signals": {
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-12-06 21:28 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Rico Dowdle|rushing_yards|13": {
+    "player": "Rico Dowdle",
+    "team": "PIT",
+    "opponent": "HOU",
+    "week": 13,
+    "stat": "rushing_yards",
+    "projected": 40.0,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 36.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 3.5,
+    "model_prob": 0.5302,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-06 21:28 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
