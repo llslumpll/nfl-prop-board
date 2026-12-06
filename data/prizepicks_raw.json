@@ -1,7 +1,7 @@
 {
   "props": {
     "Joe Milton III": {
-      "passing_yards": 210.5,
+      "passing_yards": 205.5,
       "rushing_yards": 25.5
     },
     "Kedon Slovis": {
@@ -9,7 +9,7 @@
       "rushing_yards": 5.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 72.5,
+      "receiving_yards": 71.5,
       "receptions": 5.5
     },
     "Tyler Allgeier": {
@@ -17,7 +17,8 @@
       "receiving_yards": 9.5
     },
     "Trey McBride": {
-      "receiving_yards": 54.5
+      "receiving_yards": 54.5,
+      "receptions": 6.5
     },
     "Saquon Barkley": {
       "rushing_yards": 51.5,
@@ -56,7 +57,7 @@
       "rushing_yards": 8.5
     },
     "Elijah Moore": {
-      "receiving_yards": 7.5
+      "receiving_yards": 6.5
     },
     "Phillip Dorsett II": {
       "receiving_yards": 5.5
@@ -66,7 +67,7 @@
       "rushing_yards": 7.5
     },
     "Kyle McCord": {
-      "passing_yards": 140.5,
+      "passing_yards": 138.5,
       "rushing_yards": 6.5
     },
     "Jonah Coleman": {
@@ -99,7 +100,7 @@
       "receptions": 2
     },
     "Evan Engram": {
-      "receiving_yards": 17.5,
+      "receiving_yards": 18.5,
       "receptions": 2
     },
     "RJ Harvey": {
@@ -122,7 +123,7 @@
       "rushing_yards": 2.5
     },
     "Justin Jefferson": {
-      "receiving_yards": 84.5,
+      "receiving_yards": 83.5,
       "receptions": 7
     },
     "Chuba Hubbard": {
@@ -130,10 +131,11 @@
       "receiving_yards": 16.5
     },
     "Tetairoa McMillan": {
-      "receiving_yards": 58.5
+      "receiving_yards": 58.5,
+      "receptions": 4.5
     },
     "Jordan Mason": {
-      "rushing_yards": 57.5,
+      "rushing_yards": 54.5,
       "receiving_yards": 3.5
     },
     "Jalen Coker": {
@@ -161,11 +163,11 @@
       "receiving_yards": 11.5,
       "receptions": 1.5
     },
+    "John Metchie III": {
+      "receiving_yards": 7.5
+    },
     "Jonathon Brooks": {
       "rushing_yards": 6.5
-    },
-    "John Metchie III": {
-      "receiving_yards": 6.5
     },
     "Josh Allen": {
       "passing_yards": 227.5,
@@ -173,14 +175,14 @@
     },
     "Tommy DeVito": {
       "passing_yards": 167.5,
-      "rushing_yards": 18.5
+      "rushing_yards": 19.5
     },
     "James Cook III": {
       "rushing_yards": 89.5,
       "receiving_yards": 7.5
     },
     "DJ Moore": {
-      "receiving_yards": 54.5,
+      "receiving_yards": 56.5,
       "receptions": 4,
       "rushing_yards": 0.5
     },
@@ -206,9 +208,6 @@
     "Mack Hollins": {
       "receiving_yards": 26.5
     },
-    "Keon Coleman": {
-      "receiving_yards": 19.5
-    },
     "Eli Raridon": {
       "receiving_yards": 19.5
     },
@@ -216,7 +215,7 @@
       "receiving_yards": 18.5
     },
     "Ty Johnson": {
-      "receiving_yards": 16.5,
+      "receiving_yards": 15.5,
       "receptions": 2
     },
     "Corey Kiner": {
@@ -352,9 +351,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 3794,
-    "matched_props": 159,
-    "excluded_goblin_demon_lines": 3051,
+    "total_projections_returned": 3776,
+    "matched_props": 160,
+    "excluded_goblin_demon_lines": 3036,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -393,5 +392,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-06T19:40:49.350220+00:00"
+  "fetched_at": "2026-12-06T20:00:46.865031+00:00"
 }
