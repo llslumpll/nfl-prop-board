@@ -31,6 +31,8 @@ TIPSTERS = {
             "note": "Anytime-TD parlays, QB rushing-TD lottos and 100-yard + TD same-game parlays at +1,000 to +20,000. Graded 1U per slip; the legs record shows which TD picks land."},
     "jake": {"name": "Jake Venom TD Watch", "handle": "@jakevenomapp", "what": "TD Watch players", "honest": None,
              "note": "Players he opens in his Venom app on YouTube, priced at the app's own TD % (no sportsbook odds shown). A pick wins if he scores a rushing or receiving TD."},
+    "gcm": {"name": "Green Checkmarks", "handle": "@AllGreenChecks", "what": "props (free, with write-ups)", "honest": True,
+            "note": "Free player props with the price and a written reason (Substack), 1U each: rushing attempts, receiving and rushing yards. Posts weekly recaps that include misses (his week 12 recap called Loveland a void; Loveland played 7 snaps, so it's a miss here). Backfilled from his Substack for weeks 1-13: 36-36 through week 12, weeks 1-6 poor, weeks 7-12 profitable. His pass-attempt, completion, INT and sack props aren't graded here."},
 }
 LAB = {"recyd": "REC YDS", "rec": "REC", "rushyd": "RUSH YDS", "rushatt": "RUSH ATT", "passyd": "PASS YDS",
        "rr": "RUSH+REC YDS", "td": "TD", "ftd": "FIRST TD"}
