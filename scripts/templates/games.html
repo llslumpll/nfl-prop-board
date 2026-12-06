@@ -181,7 +181,7 @@
       {% if o.moneyline %}&middot; {{ g.away }} {{ o.moneyline.away_price_str }} / {{ g.home }} {{ o.moneyline.home_price_str }}{% endif %}
     </b>
     {% if o.moneyline and not g.final %}<div class="ph-odds">{% for t, px in [(g.away, o.moneyline.away_price_str), (g.home, o.moneyline.home_price_str)] %}{% set h = ph('ml', None, px) %}{% if h %}<span class="ph-one">{{ t }} {{ px }} = {{ h.exp }}% &middot; {{ hits(h, 'WON', false, 'since 2010') }}</span>{% if not loop.last %} &nbsp; {% endif %}{% endif %}{% endfor %}
-      <div class="ph-note">Teams priced like this since 2010 (9,000+ NFL moneylines): how often they actually won.</div></div>{% endif %}</div>
+      <div class="ph-note">Teams priced like this since 2010 (4,500+ NFL games, both teams): how often they actually won.</div></div>{% endif %}</div>
   </div>
   {% if g.trap and g.trap.tags and not g.final %}<div class="trap-box"><div class="trap-h">TRAP SPOT? <span class="dim">{{ g.trap.fav }} favored ({{ g.trap.p }}%)</span></div>
     {% for t in g.trap.tags %}<div class="trap-row"><span class="trap-tag trap-{{ t.key }}">{{ t.label }}</span>{{ t.note }}</div>{% endfor %}
