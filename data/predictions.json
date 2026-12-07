@@ -51863,10 +51863,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Justin Jefferson|receiving_yards|14": {
     "player": "Justin Jefferson",
@@ -51940,10 +51937,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Justin Jefferson|receptions|14": {
     "player": "Justin Jefferson",
@@ -53220,10 +53214,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Mason Rudolph|passing_yards|14": {
     "player": "Mason Rudolph",
@@ -53397,10 +53388,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Trevor Lawrence|rushing_yards|14": {
     "player": "Trevor Lawrence",
@@ -53423,9 +53411,220 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
+    "best5_tags": []
+  },
+  "Matthew Golden|receiving_yards|14": {
+    "player": "Matthew Golden",
+    "team": "GB",
+    "opponent": "BUF",
+    "week": 14,
+    "stat": "receiving_yards",
+    "projected": 36.6,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 73.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -36.9,
+    "model_prob": 0.1116,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-07 20:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
     "best5_tags": [
       "best_value",
       "highest_confidence"
+    ]
+  },
+  "Keenan Allen|receiving_yards|14": {
+    "player": "Keenan Allen",
+    "team": "SF",
+    "opponent": "LA",
+    "week": 14,
+    "stat": "receiving_yards",
+    "projected": 56.8,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 34.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 22.3,
+    "model_prob": 0.7037,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "worse",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-07 20:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Christian Watson|receiving_yards|14": {
+    "player": "Christian Watson",
+    "team": "GB",
+    "opponent": "BUF",
+    "week": 14,
+    "stat": "receiving_yards",
+    "projected": 49.8,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 70.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -20.7,
+    "model_prob": 0.2882,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "usage_trend": "up",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-07 20:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Carnell Tate|receiving_yards|14": {
+    "player": "Carnell Tate",
+    "team": "TEN",
+    "opponent": "DET",
+    "week": 14,
+    "stat": "receiving_yards",
+    "projected": 49.9,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 65.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -15.6,
+    "model_prob": 0.2472,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "usage_trend": "up",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-07 20:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Saquon Barkley|rushing_yards|14": {
+    "player": "Saquon Barkley",
+    "team": "PHI",
+    "opponent": "IND",
+    "week": 14,
+    "stat": "rushing_yards",
+    "projected": 88.4,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 56.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 31.9,
+    "model_prob": 0.7436,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-12-07 20:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Blake Corum|rushing_yards|14": {
+    "player": "Blake Corum",
+    "team": "LA",
+    "opponent": "SF",
+    "week": 14,
+    "stat": "rushing_yards",
+    "projected": 38.1,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 68.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -30.4,
+    "model_prob": 0.1381,
+    "signals": {},
+    "frozen_at": "2026-12-07 20:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Jonah Coleman|rushing_yards|14": {
+    "player": "Jonah Coleman",
+    "team": "DEN",
+    "opponent": "NYJ",
+    "week": 14,
+    "stat": "rushing_yards",
+    "projected": 45.7,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 73.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -27.8,
+    "model_prob": 0.1069,
+    "signals": {
+      "injury_flagged": "Questionable"
+    },
+    "frozen_at": "2026-12-07 20:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Derrick Henry|rushing_yards|14": {
+    "player": "Derrick Henry",
+    "team": "BAL",
+    "opponent": "TB",
+    "week": 14,
+    "stat": "rushing_yards",
+    "projected": 85.2,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 62.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 22.7,
+    "model_prob": 0.6795,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "worse"
+    },
+    "frozen_at": "2026-12-07 20:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
     ]
   }
 }
