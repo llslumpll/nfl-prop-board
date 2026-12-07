@@ -51840,10 +51840,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "DeMario Douglas|receiving_yards|14": {
     "player": "DeMario Douglas",
@@ -51919,10 +51916,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Jordan Mason|rushing_yards|14": {
     "player": "Jordan Mason",
@@ -53222,6 +53216,209 @@
       "target_share_trend": "down"
     },
     "frozen_at": "2026-12-07 15:00 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Mason Rudolph|passing_yards|14": {
+    "player": "Mason Rudolph",
+    "team": "PIT",
+    "opponent": "JAX",
+    "week": 14,
+    "stat": "passing_yards",
+    "projected": 130.2,
+    "tier_at_freeze": "Moderate 2026 sample",
+    "market_line": 177.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -47.3,
+    "model_prob": 0.3275,
+    "signals": {},
+    "frozen_at": "2026-12-07 20:00 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
+    ]
+  },
+  "J.J. McCarthy|passing_yards|14": {
+    "player": "J.J. McCarthy",
+    "team": "NYG",
+    "opponent": "SEA",
+    "week": 14,
+    "stat": "passing_yards",
+    "projected": 159.3,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 206.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -47.2,
+    "model_prob": 0.185,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-07 20:00 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Jacoby Brissett|passing_yards|14": {
+    "player": "Jacoby Brissett",
+    "team": "BAL",
+    "opponent": "TB",
+    "week": 14,
+    "stat": "passing_yards",
+    "projected": 192.6,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 235.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -42.9,
+    "model_prob": 0.3534,
+    "signals": {
+      "injury_flagged": "Did Not Participate In Practice"
+    },
+    "frozen_at": "2026-12-07 20:00 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
+    ]
+  },
+  "Bryce Young|passing_yards|14": {
+    "player": "Bryce Young",
+    "team": "CAR",
+    "opponent": "NO",
+    "week": 14,
+    "stat": "passing_yards",
+    "projected": 204.7,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 247.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -42.8,
+    "model_prob": 0.2916,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-07 20:00 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Jordan Love|passing_yards|14": {
+    "player": "Jordan Love",
+    "team": "GB",
+    "opponent": "BUF",
+    "week": 14,
+    "stat": "passing_yards",
+    "projected": 231.5,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 262.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -31.0,
+    "model_prob": 0.3117,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-07 20:00 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "highest_confidence"
+    ]
+  },
+  "Joe Burrow|passing_yards|14": {
+    "player": "Joe Burrow",
+    "team": "CIN",
+    "opponent": "KC",
+    "week": 14,
+    "stat": "passing_yards",
+    "projected": 234.8,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 277.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -42.7,
+    "model_prob": 0.3162,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-07 20:00 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "highest_confidence"
+    ]
+  },
+  "Josh Allen|rushing_yards|14": {
+    "player": "Josh Allen",
+    "team": "BUF",
+    "opponent": "GB",
+    "week": 14,
+    "stat": "rushing_yards",
+    "projected": 39.5,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 29.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 10.0,
+    "model_prob": 0.6803,
+    "signals": {
+      "opponent_recent_form": "worse"
+    },
+    "frozen_at": "2026-12-07 20:00 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Trevor Lawrence|rushing_yards|14": {
+    "player": "Trevor Lawrence",
+    "team": "JAX",
+    "opponent": "PIT",
+    "week": 14,
+    "stat": "rushing_yards",
+    "projected": 18.4,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 11.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 6.9,
+    "model_prob": 0.6799,
+    "signals": {
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-07 20:00 UTC",
     "graded": false,
     "actual": null,
     "hit": null,
