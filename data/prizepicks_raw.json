@@ -45,7 +45,8 @@
       "receptions": 2
     },
     "Emanuel Wilson": {
-      "rushing_yards": 19.5
+      "rushing_yards": 19.5,
+      "receptions": 0.5
     },
     "Brevyn Spann-Ford": {
       "receiving_yards": 13.5
@@ -69,7 +70,7 @@
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 52.5,
-      "receiving_yards": 17.5
+      "receiving_yards": 18.5
     },
     "Jordan Mason": {
       "rushing_yards": 47.5
@@ -78,12 +79,12 @@
       "receiving_yards": 46.5,
       "receptions": 4.5
     },
+    "Aaron Jones Sr.": {
+      "rushing_yards": 35.5,
+      "receiving_yards": 8.5
+    },
     "Jordan Addison": {
       "receiving_yards": 35.5
-    },
-    "Aaron Jones Sr.": {
-      "rushing_yards": 34.5,
-      "receiving_yards": 8.5
     },
     "DeMario Douglas": {
       "receiving_yards": 29.5
@@ -109,9 +110,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 1382,
-    "matched_props": 46,
-    "excluded_goblin_demon_lines": 1205,
+    "total_projections_returned": 1385,
+    "matched_props": 47,
+    "excluded_goblin_demon_lines": 1207,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -150,5 +151,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-07T15:20:31.189896+00:00"
+  "fetched_at": "2026-12-07T15:40:39.045036+00:00"
 }
