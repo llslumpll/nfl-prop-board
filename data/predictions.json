@@ -53250,9 +53250,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "J.J. McCarthy|passing_yards|14": {
     "player": "J.J. McCarthy",
@@ -53327,7 +53325,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "Jordan Love|passing_yards|14": {
@@ -53351,9 +53350,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Joe Burrow|passing_yards|14": {
     "player": "Joe Burrow",
@@ -53561,8 +53558,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Blake Corum|rushing_yards|14": {
@@ -53661,7 +53657,35 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Braelon Allen|rushing_yards|14": {
+    "player": "Braelon Allen",
+    "team": "NYJ",
+    "opponent": "DEN",
+    "week": 14,
+    "stat": "rushing_yards",
+    "projected": 30.3,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 45.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -15.2,
+    "model_prob": 0.1456,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-12-07 23:40 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "highest_confidence"
     ]
   }
 }

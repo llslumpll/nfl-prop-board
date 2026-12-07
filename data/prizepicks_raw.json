@@ -48,7 +48,7 @@
     "Rashid Shaheed": {
       "receiving_yards": 18.5,
       "receptions": 2,
-      "rushing_yards": 1.5
+      "rushing_yards": 0.5
     },
     "Brevyn Spann-Ford": {
       "receiving_yards": 15.5
@@ -91,7 +91,7 @@
       "receiving_yards": 34.5
     },
     "DeMario Douglas": {
-      "receiving_yards": 31.5
+      "receiving_yards": 30.5
     },
     "Hunter Henry": {
       "receiving_yards": 29.5
@@ -109,7 +109,8 @@
       "rushing_yards": 19.5
     },
     "Joe Milton III": {
-      "passing_yards": 196.5
+      "passing_yards": 196.5,
+      "rushing_yards": 20.5
     },
     "Anthony Richardson Sr.": {
       "passing_yards": 169.5,
@@ -120,14 +121,31 @@
       "receiving_yards": 20.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 66.5
+      "receiving_yards": 66.5,
+      "receptions": 5.5
     },
     "Saquon Barkley": {
       "rushing_yards": 56.5,
       "receiving_yards": 7.5
     },
+    "Makai Lemon": {
+      "receiving_yards": 37.5
+    },
     "Tyler Warren": {
       "receiving_yards": 35.5
+    },
+    "Darius Cooper": {
+      "receiving_yards": 30.5,
+      "receptions": 2.5
+    },
+    "Laquon Treadwell": {
+      "receiving_yards": 20.5
+    },
+    "Anthony Gould": {
+      "receiving_yards": 18.5
+    },
+    "Deion Burks": {
+      "receiving_yards": 12.5
     },
     "Bryce Young": {
       "passing_yards": 247.5,
@@ -293,24 +311,42 @@
       "rushing_yards": 17.5
     },
     "Bo Nix": {
-      "passing_yards": 206.5
+      "passing_yards": 206.5,
+      "rushing_yards": 8.5
     },
     "Geno Smith": {
       "passing_yards": 203.5,
       "rushing_yards": 3.5
     },
     "Jonah Coleman": {
-      "rushing_yards": 73.5
+      "rushing_yards": 73.5,
+      "receiving_yards": 16.5,
+      "receptions": 2.5
     },
     "Garrett Wilson": {
-      "receiving_yards": 58.5
+      "receiving_yards": 58.5,
+      "receptions": 3.5
     },
     "Breece Hall": {
       "rushing_yards": 53.5,
       "receiving_yards": 20.5
     },
+    "Braelon Allen": {
+      "rushing_yards": 45.5,
+      "receiving_yards": 5.5
+    },
     "Jaylen Waddle": {
       "receiving_yards": 41.5
+    },
+    "Mason Taylor": {
+      "receiving_yards": 21.5
+    },
+    "RJ Harvey": {
+      "receiving_yards": 20.5,
+      "rushing_yards": 15.5
+    },
+    "Kenyon Sadiq": {
+      "receiving_yards": 16.5
     },
     "Joe Burrow": {
       "passing_yards": 277.5,
@@ -400,15 +436,15 @@
     "Tyler Higbee": {
       "receiving_yards": 31.5
     },
-    "Kyren Williams": {
-      "rushing_yards": 31.5,
-      "receiving_yards": 19.5
-    },
     "Colby Parkinson": {
       "receiving_yards": 24.5
     },
     "Kaelon Black": {
       "rushing_yards": 24.5
+    },
+    "Kyren Williams": {
+      "rushing_yards": 24.5,
+      "receiving_yards": 19.5
     },
     "Jordan Love": {
       "passing_yards": 262.5,
@@ -475,9 +511,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 2522,
-    "matched_props": 204,
-    "excluded_goblin_demon_lines": 2033,
+    "total_projections_returned": 2945,
+    "matched_props": 222,
+    "excluded_goblin_demon_lines": 2381,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -516,5 +552,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-07T23:20:33.054681+00:00"
+  "fetched_at": "2026-12-07T23:40:31.021495+00:00"
 }
