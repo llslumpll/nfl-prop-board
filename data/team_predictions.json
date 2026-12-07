@@ -11513,8 +11513,15 @@
     "reason": "Real net-points-per-game model projects a -4.5-point margin and a 48.4 total. DET's real offensive EPA/play (+0.14) against ATL's real defensive EPA/play allowed (+0.04) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. ATL enters with a real rest advantage (21 real days for ATL vs 14 for DET). DET's real record over their last games is trending up relative to their season pace. ATL is carrying real, meaningfully more Out/Doubtful designations than DET this week -- a real health edge favoring DET.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 12,
+      "away_score": 20,
+      "winner": "AWAY"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "DET@ATL|team_spread|13": {
     "away_team": "DET",
@@ -11538,8 +11545,15 @@
     "reason": "Real net-points-per-game model projects a -4.5-point margin and a 48.4 total. DET's real offensive EPA/play (+0.14) against ATL's real defensive EPA/play allowed (+0.04) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. ATL enters with a real rest advantage (21 real days for ATL vs 14 for DET). DET's real record over their last games is trending up relative to their season pace. ATL is carrying real, meaningfully more Out/Doubtful designations than DET this week -- a real health edge favoring DET. FanDuel's real line is adjacent to the 3-point key number -- a single common scoring play flips who covers.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 12,
+      "away_score": 20,
+      "actual_margin": -8
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "DET@ATL|team_total|13": {
     "away_team": "DET",
@@ -11563,8 +11577,15 @@
     "reason": "Real net-points-per-game model projects a -4.5-point margin and a 48.4 total. DET's real offensive EPA/play (+0.14) against ATL's real defensive EPA/play allowed (+0.04) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. ATL enters with a real rest advantage (21 real days for ATL vs 14 for DET). DET's real record over their last games is trending up relative to their season pace. ATL is carrying real, meaningfully more Out/Doubtful designations than DET this week -- a real health edge favoring DET.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 12,
+      "away_score": 20,
+      "actual_total": 32
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "JAX@CHI|team_moneyline|13": {
     "away_team": "JAX",
@@ -11584,8 +11605,15 @@
     "reason": "Real net-points-per-game model projects a -0.9-point margin and a 45.6 total. CHI's real record over their last games is trending up relative to their season pace. JAX is carrying real, meaningfully more Out/Doubtful designations than CHI this week -- a real health edge favoring CHI.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 27,
+      "away_score": 9,
+      "winner": "HOME"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "JAX@CHI|team_spread|13": {
     "away_team": "JAX",
@@ -11605,8 +11633,15 @@
     "reason": "Real net-points-per-game model projects a -0.9-point margin and a 45.6 total. CHI's real record over their last games is trending up relative to their season pace. JAX is carrying real, meaningfully more Out/Doubtful designations than CHI this week -- a real health edge favoring CHI. FanDuel's real line is adjacent to the 3-point key number -- a single common scoring play flips who covers.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 27,
+      "away_score": 9,
+      "actual_margin": 18
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "JAX@CHI|team_total|13": {
     "away_team": "JAX",
@@ -11626,8 +11661,15 @@
     "reason": "Real net-points-per-game model projects a -0.9-point margin and a 45.6 total. CHI's real record over their last games is trending up relative to their season pace. JAX is carrying real, meaningfully more Out/Doubtful designations than CHI this week -- a real health edge favoring CHI.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 27,
+      "away_score": 9,
+      "actual_total": 36
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "CIN@CLE|team_moneyline|13": {
     "away_team": "CIN",
@@ -11652,8 +11694,15 @@
     "reason": "Real net-points-per-game model projects a -4.0-point margin and a 46.0 total. CIN's real offensive EPA/play (+0.15) against CLE's real defensive EPA/play allowed (-0.01) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. CLE enters with a real rest advantage (21 real days for CLE vs 13 for CIN). CIN is carrying real, meaningfully more Out/Doubtful designations than CLE this week -- a real health edge favoring CLE.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 27,
+      "away_score": 10,
+      "winner": "HOME"
+    },
+    "our_correct": false,
+    "market_correct": false
   },
   "CIN@CLE|team_spread|13": {
     "away_team": "CIN",
@@ -11678,8 +11727,15 @@
     "reason": "Real net-points-per-game model projects a -4.0-point margin and a 46.0 total. CIN's real offensive EPA/play (+0.15) against CLE's real defensive EPA/play allowed (-0.01) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. CLE enters with a real rest advantage (21 real days for CLE vs 13 for CIN). CIN is carrying real, meaningfully more Out/Doubtful designations than CLE this week -- a real health edge favoring CLE.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 27,
+      "away_score": 10,
+      "actual_margin": 17
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "CIN@CLE|team_total|13": {
     "away_team": "CIN",
@@ -11704,8 +11760,15 @@
     "reason": "Real net-points-per-game model projects a -4.0-point margin and a 46.0 total. CIN's real offensive EPA/play (+0.15) against CLE's real defensive EPA/play allowed (-0.01) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. CLE enters with a real rest advantage (21 real days for CLE vs 13 for CIN). CIN is carrying real, meaningfully more Out/Doubtful designations than CLE this week -- a real health edge favoring CLE.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 27,
+      "away_score": 10,
+      "actual_total": 37
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "GB@NO|team_moneyline|13": {
     "away_team": "GB",
@@ -11728,8 +11791,15 @@
     "reason": "Real net-points-per-game model projects a -0.6-point margin and a 46.0 total. GB enters with a real rest advantage (14 real days for NO vs 21 for GB).",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 33,
+      "winner": "AWAY"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "GB@NO|team_spread|13": {
     "away_team": "GB",
@@ -11752,8 +11822,15 @@
     "reason": "Real net-points-per-game model projects a -0.6-point margin and a 46.0 total. GB enters with a real rest advantage (14 real days for NO vs 21 for GB).",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 33,
+      "actual_margin": -13
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "GB@NO|team_total|13": {
     "away_team": "GB",
@@ -11776,8 +11853,15 @@
     "reason": "Real net-points-per-game model projects a -0.6-point margin and a 46.0 total. GB enters with a real rest advantage (14 real days for NO vs 21 for GB).",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 33,
+      "actual_total": 53
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "SF@NYG|team_moneyline|13": {
     "away_team": "SF",
@@ -11796,8 +11880,15 @@
     "reason": "Real net-points-per-game model projects a -3.1-point margin and a 48.1 total. SF's real offensive EPA/play (+0.21) against NYG's real defensive EPA/play allowed (-0.01) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 23,
+      "away_score": 33,
+      "winner": "AWAY"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "SF@NYG|team_spread|13": {
     "away_team": "SF",
@@ -11816,8 +11907,15 @@
     "reason": "Real net-points-per-game model projects a -3.1-point margin and a 48.1 total. SF's real offensive EPA/play (+0.21) against NYG's real defensive EPA/play allowed (-0.01) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. FanDuel's real line is adjacent to the 7-point key number -- a single common scoring play flips who covers.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 23,
+      "away_score": 33,
+      "actual_margin": -10
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "SF@NYG|team_total|13": {
     "away_team": "SF",
@@ -11836,8 +11934,15 @@
     "reason": "Real net-points-per-game model projects a -3.1-point margin and a 48.1 total. SF's real offensive EPA/play (+0.21) against NYG's real defensive EPA/play allowed (-0.01) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 23,
+      "away_score": 33,
+      "actual_total": 56
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "LAC@TB|team_moneyline|13": {
     "away_team": "LAC",
@@ -11858,8 +11963,15 @@
     "reason": "Real net-points-per-game model projects a +7.4-point margin and a 43.3 total. LAC is carrying real, meaningfully more Out/Doubtful designations than TB this week -- a real health edge favoring TB.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 12,
+      "winner": "HOME"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "LAC@TB|team_spread|13": {
     "away_team": "LAC",
@@ -11880,8 +11992,15 @@
     "reason": "Real net-points-per-game model projects a +7.4-point margin and a 43.3 total. LAC is carrying real, meaningfully more Out/Doubtful designations than TB this week -- a real health edge favoring TB.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 12,
+      "actual_margin": 8
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "LAC@TB|team_total|13": {
     "away_team": "LAC",
@@ -11902,8 +12021,15 @@
     "reason": "Real net-points-per-game model projects a +7.4-point margin and a 43.3 total. LAC is carrying real, meaningfully more Out/Doubtful designations than TB this week -- a real health edge favoring TB.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 12,
+      "actual_total": 32
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "WAS@TEN|team_moneyline|13": {
     "away_team": "WAS",
@@ -11922,8 +12048,15 @@
     "reason": "Real net-points-per-game model projects a -1.6-point margin and a 47.4 total. WAS's real record over their last games is trending up relative to their season pace. TEN is carrying real, meaningfully more Out/Doubtful designations than WAS this week -- a real health edge favoring WAS.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 27,
+      "away_score": 20,
+      "winner": "HOME"
+    },
+    "our_correct": false,
+    "market_correct": false
   },
   "WAS@TEN|team_spread|13": {
     "away_team": "WAS",
@@ -11942,8 +12075,15 @@
     "reason": "Real net-points-per-game model projects a -1.6-point margin and a 47.4 total. WAS's real record over their last games is trending up relative to their season pace. TEN is carrying real, meaningfully more Out/Doubtful designations than WAS this week -- a real health edge favoring WAS.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 27,
+      "away_score": 20,
+      "actual_margin": 7
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "WAS@TEN|team_total|13": {
     "away_team": "WAS",
@@ -11962,8 +12102,15 @@
     "reason": "Real net-points-per-game model projects a -1.6-point margin and a 47.4 total. WAS's real record over their last games is trending up relative to their season pace. TEN is carrying real, meaningfully more Out/Doubtful designations than WAS this week -- a real health edge favoring WAS.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 27,
+      "away_score": 20,
+      "actual_total": 47
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "PHI@ARI|team_moneyline|13": {
     "away_team": "PHI",
@@ -11985,8 +12132,15 @@
     "reason": "Real net-points-per-game model projects a -0.7-point margin and a 43.6 total. ARI's real offensive EPA/play (-0.05) against PHI's real defensive EPA/play allowed (+0.06) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. PHI is carrying real, meaningfully more Out/Doubtful designations than ARI this week -- a real health edge favoring ARI.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 39,
+      "away_score": 38,
+      "winner": "HOME"
+    },
+    "our_correct": false,
+    "market_correct": false
   },
   "PHI@ARI|team_spread|13": {
     "away_team": "PHI",
@@ -12008,8 +12162,15 @@
     "reason": "Real net-points-per-game model projects a -0.7-point margin and a 43.6 total. ARI's real offensive EPA/play (-0.05) against PHI's real defensive EPA/play allowed (+0.06) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. PHI is carrying real, meaningfully more Out/Doubtful designations than ARI this week -- a real health edge favoring ARI. FanDuel's real line is exactly on the 3-point key number -- one of the two most common real NFL margins.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 39,
+      "away_score": 38,
+      "actual_margin": 1
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "PHI@ARI|team_total|13": {
     "away_team": "PHI",
@@ -12031,8 +12192,15 @@
     "reason": "Real net-points-per-game model projects a -0.7-point margin and a 43.6 total. ARI's real offensive EPA/play (-0.05) against PHI's real defensive EPA/play allowed (+0.06) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. PHI is carrying real, meaningfully more Out/Doubtful designations than ARI this week -- a real health edge favoring ARI.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 39,
+      "away_score": 38,
+      "actual_total": 77
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "MIA@DEN|team_moneyline|13": {
     "away_team": "MIA",
@@ -12052,8 +12220,15 @@
     "reason": "Real net-points-per-game model projects a +7.8-point margin and a 42.7 total. DEN's real record over their last games is trending up relative to their season pace. MIA is carrying real, meaningfully more Out/Doubtful designations than DEN this week -- a real health edge favoring DEN.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 41,
+      "away_score": 10,
+      "winner": "HOME"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "MIA@DEN|team_spread|13": {
     "away_team": "MIA",
@@ -12073,8 +12248,15 @@
     "reason": "Real net-points-per-game model projects a +7.8-point margin and a 42.7 total. DEN's real record over their last games is trending up relative to their season pace. MIA is carrying real, meaningfully more Out/Doubtful designations than DEN this week -- a real health edge favoring DEN.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 41,
+      "away_score": 10,
+      "actual_margin": 31
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "MIA@DEN|team_total|13": {
     "away_team": "MIA",
@@ -12094,8 +12276,15 @@
     "reason": "Real net-points-per-game model projects a +7.8-point margin and a 42.7 total. DEN's real record over their last games is trending up relative to their season pace. MIA is carrying real, meaningfully more Out/Doubtful designations than DEN this week -- a real health edge favoring DEN.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 41,
+      "away_score": 10,
+      "actual_total": 51
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "CAR@MIN|team_moneyline|13": {
     "away_team": "CAR",
@@ -12116,8 +12305,15 @@
     "reason": "Real net-points-per-game model projects a +3.8-point margin and a 43.5 total. CAR's real offensive EPA/play (+0.03) against MIN's real defensive EPA/play allowed (-0.08) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. MIN's real record over their last games is trending down relative to their season pace.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 30,
+      "away_score": 17,
+      "winner": "HOME"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "CAR@MIN|team_spread|13": {
     "away_team": "CAR",
@@ -12138,8 +12334,15 @@
     "reason": "Real net-points-per-game model projects a +3.8-point margin and a 43.5 total. CAR's real offensive EPA/play (+0.03) against MIN's real defensive EPA/play allowed (-0.08) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. MIN's real record over their last games is trending down relative to their season pace.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 30,
+      "away_score": 17,
+      "actual_margin": 13
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "CAR@MIN|team_total|13": {
     "away_team": "CAR",
@@ -12160,8 +12363,15 @@
     "reason": "Real net-points-per-game model projects a +3.8-point margin and a 43.5 total. CAR's real offensive EPA/play (+0.03) against MIN's real defensive EPA/play allowed (-0.08) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. MIN's real record over their last games is trending down relative to their season pace.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 30,
+      "away_score": 17,
+      "actual_total": 47
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "BUF@NE|team_moneyline|13": {
     "away_team": "BUF",
@@ -12184,8 +12394,15 @@
     "reason": "Real net-points-per-game model projects a -4.5-point margin and a 49.2 total. NE enters with a real rest advantage (21 real days for NE vs 14 for BUF).",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 26,
+      "away_score": 24,
+      "winner": "HOME"
+    },
+    "our_correct": false,
+    "market_correct": false
   },
   "BUF@NE|team_spread|13": {
     "away_team": "BUF",
@@ -12208,8 +12425,15 @@
     "reason": "Real net-points-per-game model projects a -4.5-point margin and a 49.2 total. NE enters with a real rest advantage (21 real days for NE vs 14 for BUF).",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 26,
+      "away_score": 24,
+      "actual_margin": 2
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "BUF@NE|team_total|13": {
     "away_team": "BUF",
@@ -12232,8 +12456,15 @@
     "reason": "Real net-points-per-game model projects a -4.5-point margin and a 49.2 total. NE enters with a real rest advantage (21 real days for NE vs 14 for BUF).",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 26,
+      "away_score": 24,
+      "actual_total": 50
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "HOU@PIT|team_moneyline|13": {
     "away_team": "HOU",
@@ -12257,8 +12488,15 @@
     "reason": "Real net-points-per-game model projects a +0.6-point margin and a 44.8 total. HOU's real offensive EPA/play (+0.05) against PIT's real defensive EPA/play allowed (-0.03) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. HOU enters with a real rest advantage (14 real days for PIT vs 17 for HOU). HOU's real record over their last games is trending up relative to their season pace. HOU is carrying real, meaningfully more Out/Doubtful designations than PIT this week -- a real health edge favoring PIT.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 13,
+      "away_score": 10,
+      "winner": "HOME"
+    },
+    "our_correct": false,
+    "market_correct": false
   },
   "HOU@PIT|team_spread|13": {
     "away_team": "HOU",
@@ -12282,8 +12520,15 @@
     "reason": "Real net-points-per-game model projects a +0.6-point margin and a 44.8 total. HOU's real offensive EPA/play (+0.05) against PIT's real defensive EPA/play allowed (-0.03) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. HOU enters with a real rest advantage (14 real days for PIT vs 17 for HOU). HOU's real record over their last games is trending up relative to their season pace. HOU is carrying real, meaningfully more Out/Doubtful designations than PIT this week -- a real health edge favoring PIT. FanDuel's real line is exactly on the 3-point key number -- one of the two most common real NFL margins.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 13,
+      "away_score": 10,
+      "actual_margin": 3
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "HOU@PIT|team_total|13": {
     "away_team": "HOU",
@@ -12307,8 +12552,15 @@
     "reason": "Real net-points-per-game model projects a +0.6-point margin and a 44.8 total. HOU's real offensive EPA/play (+0.05) against PIT's real defensive EPA/play allowed (-0.03) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. HOU enters with a real rest advantage (14 real days for PIT vs 17 for HOU). HOU's real record over their last games is trending up relative to their season pace. HOU is carrying real, meaningfully more Out/Doubtful designations than PIT this week -- a real health edge favoring PIT.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 13,
+      "away_score": 10,
+      "actual_total": 23
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "DAL@SEA|team_moneyline|13": {
     "away_team": "DAL",

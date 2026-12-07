@@ -1990,6 +1990,7 @@
    "ev": -0.097,
    "family": "ml",
    "good": false,
+   "graded": "2026-12-07 06:55 UTC",
    "id": "ml-2",
    "legs": [
     {
@@ -2004,6 +2005,7 @@
      "kind": "ml",
      "label": "DEN to win",
      "price": -2500,
+     "result": "hit",
      "team": "DEN"
     },
     {
@@ -2018,6 +2020,7 @@
      "kind": "ml",
      "label": "BUF to win",
      "price": -480,
+     "result": "miss",
      "team": "BUF"
     }
    ],
@@ -2025,7 +2028,8 @@
    "name": "Moneyline",
    "size": 2,
    "stake": 1.0,
-   "status": "pending",
+   "status": "miss",
+   "units": -1.0,
    "updated": "2026-12-06 21:01 UTC",
    "week": 13
   },
@@ -2035,6 +2039,7 @@
    "ev": -0.249,
    "family": "ml",
    "good": false,
+   "graded": "2026-12-07 06:55 UTC",
    "id": "ml-3",
    "legs": [
     {
@@ -2049,6 +2054,7 @@
      "kind": "ml",
      "label": "TB to win",
      "price": -310,
+     "result": "hit",
      "team": "TB"
     },
     {
@@ -2063,6 +2069,7 @@
      "kind": "ml",
      "label": "SF to win",
      "price": -360,
+     "result": "hit",
      "team": "SF"
     },
     {
@@ -2077,6 +2084,7 @@
      "kind": "ml",
      "label": "CIN to win",
      "price": -360,
+     "result": "miss",
      "team": "CIN"
     }
    ],
@@ -2084,7 +2092,8 @@
    "name": "Moneyline",
    "size": 3,
    "stake": 0.5,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.5,
    "updated": "2026-12-06 17:41 UTC",
    "week": 13
   },
@@ -2094,6 +2103,7 @@
    "ev": -0.38,
    "family": "ml",
    "good": false,
+   "graded": "2026-12-07 06:55 UTC",
    "id": "ml-4",
    "legs": [
     {
@@ -2122,6 +2132,7 @@
      "kind": "ml",
      "label": "MIN to win",
      "price": -330,
+     "result": "hit",
      "team": "MIN"
     },
     {
@@ -2136,6 +2147,7 @@
      "kind": "ml",
      "label": "DET to win",
      "price": -330,
+     "result": "hit",
      "team": "DET"
     },
     {
@@ -2150,6 +2162,7 @@
      "kind": "ml",
      "label": "WAS to win",
      "price": -198,
+     "result": "miss",
      "team": "WAS"
     }
    ],
@@ -2157,7 +2170,8 @@
    "name": "Moneyline",
    "size": 4,
    "stake": 0.25,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.25,
    "updated": "2026-12-06 17:41 UTC",
    "week": 13
   },
@@ -2185,6 +2199,7 @@
      "team": "SEA"
     },
     {
+     "actual": 1,
      "call": "UNDER",
      "chance": 0.553,
      "conf": 0.519,
@@ -2196,6 +2211,7 @@
      "n": 150,
      "player": "Jalen Coker",
      "projected": 3.4,
+     "result": "hit",
      "stat": "receptions",
      "team": "CAR"
     }
@@ -2214,9 +2230,11 @@
    "ev": 0.015,
    "family": "props",
    "good": true,
+   "graded": "2026-12-07 06:55 UTC",
    "id": "props-3",
    "legs": [
     {
+     "actual": 5,
      "call": "UNDER",
      "chance": 0.553,
      "conf": 0.5,
@@ -2228,6 +2246,7 @@
      "n": 150,
      "player": "Rome Odunze",
      "projected": 3.4,
+     "result": "miss",
      "stat": "receptions",
      "team": "CHI"
     },
@@ -2247,6 +2266,7 @@
      "team": "DAL"
     },
     {
+     "actual": 4,
      "call": "UNDER",
      "chance": 0.553,
      "conf": 0.5,
@@ -2258,6 +2278,7 @@
      "n": 150,
      "player": "DeVonta Smith",
      "projected": 5.2,
+     "result": "hit",
      "stat": "receptions",
      "team": "PHI"
     }
@@ -2266,7 +2287,8 @@
    "name": "Safest props",
    "size": 3,
    "stake": 0.5,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.5,
    "updated": "2026-12-06 17:41 UTC",
    "week": 13
   },
@@ -2276,9 +2298,11 @@
    "ev": -0.065,
    "family": "props",
    "good": false,
+   "graded": "2026-12-07 06:55 UTC",
    "id": "props-4",
    "legs": [
     {
+     "actual": 1,
      "call": "UNDER",
      "chance": 0.553,
      "conf": 0.5,
@@ -2290,10 +2314,12 @@
      "n": 150,
      "player": "Jonah Coleman",
      "projected": 1.2,
+     "result": "hit",
      "stat": "receptions",
      "team": "DEN"
     },
     {
+     "actual": 5,
      "call": "UNDER",
      "chance": 0.553,
      "conf": 0.5,
@@ -2305,10 +2331,12 @@
      "n": 150,
      "player": "Jahmyr Gibbs",
      "projected": 4.3,
+     "result": "miss",
      "stat": "receptions",
      "team": "DET"
     },
     {
+     "actual": 13,
      "call": "UNDER",
      "chance": 0.553,
      "conf": 0.5,
@@ -2320,10 +2348,12 @@
      "n": 150,
      "player": "Justin Jefferson",
      "projected": 5.5,
+     "result": "miss",
      "stat": "receptions",
      "team": "MIN"
     },
     {
+     "actual": 6,
      "call": "UNDER",
      "chance": 0.553,
      "conf": 0.5,
@@ -2335,6 +2365,7 @@
      "n": 150,
      "player": "Carnell Tate",
      "projected": 1.6,
+     "result": "miss",
      "stat": "receptions",
      "team": "TEN"
     }
@@ -2343,7 +2374,8 @@
    "name": "Safest props",
    "size": 4,
    "stake": 0.25,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.25,
    "updated": "2026-12-06 17:41 UTC",
    "week": 13
   },
@@ -2353,9 +2385,11 @@
    "ev": 0.059,
    "family": "td",
    "good": true,
+   "graded": "2026-12-07 06:55 UTC",
    "id": "td-1",
    "legs": [
     {
+     "actual": 1,
      "chance": 0.699,
      "decimal": 1.515,
      "game": "NYG@SF",
@@ -2365,14 +2399,17 @@
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
      "price": 0.66,
+     "result": "hit",
      "team": "SF"
     }
    ],
    "locked": "2026-12-06 18:01 UTC",
    "name": "Touchdowns",
+   "paid": 1.515,
    "size": 1,
    "stake": 0.5,
-   "status": "pending",
+   "status": "hit",
+   "units": 0.26,
    "updated": "2026-12-06 17:41 UTC",
    "week": 13
   },
@@ -2382,9 +2419,11 @@
    "ev": 0.142,
    "family": "td",
    "good": true,
+   "graded": "2026-12-07 06:55 UTC",
    "id": "td-2",
    "legs": [
     {
+     "actual": 1,
      "chance": 0.699,
      "decimal": 1.515,
      "game": "NYG@SF",
@@ -2394,9 +2433,11 @@
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
      "price": 0.66,
+     "result": "hit",
      "team": "SF"
     },
     {
+     "actual": 0,
      "chance": 0.593,
      "decimal": 1.818,
      "game": "BUF@NE",
@@ -2406,6 +2447,7 @@
      "label": "Josh Allen anytime TD",
      "player": "Josh Allen",
      "price": 0.55,
+     "result": "miss",
      "team": "BUF"
     }
    ],
@@ -2413,7 +2455,8 @@
    "name": "Touchdowns",
    "size": 2,
    "stake": 1.0,
-   "status": "pending",
+   "status": "miss",
+   "units": -1.0,
    "updated": "2026-12-06 17:41 UTC",
    "week": 13
   },
@@ -2549,9 +2592,11 @@
    "ev": 0.015,
    "family": "value",
    "good": true,
+   "graded": "2026-12-07 06:55 UTC",
    "id": "value-3",
    "legs": [
     {
+     "actual": 2,
      "call": "UNDER",
      "chance": 0.553,
      "conf": 0.5,
@@ -2563,10 +2608,12 @@
      "n": 150,
      "player": "Greg Dulcich",
      "projected": 2.4,
+     "result": "hit",
      "stat": "receptions",
      "team": "MIA"
     },
     {
+     "actual": 9,
      "call": "UNDER",
      "chance": 0.553,
      "conf": 0.5,
@@ -2578,10 +2625,12 @@
      "n": 150,
      "player": "Jakobi Meyers",
      "projected": 4.6,
+     "result": "miss",
      "stat": "receptions",
      "team": "JAX"
     },
     {
+     "actual": 8,
      "call": "UNDER",
      "chance": 0.553,
      "conf": 0.5,
@@ -2593,6 +2642,7 @@
      "n": 150,
      "player": "Drake London",
      "projected": 5.1,
+     "result": "miss",
      "stat": "receptions",
      "team": "ATL"
     }
@@ -2601,7 +2651,8 @@
    "name": "Good price",
    "size": 3,
    "stake": 0.5,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.5,
    "updated": "2026-12-06 17:41 UTC",
    "week": 13
   }

@@ -705,6 +705,7 @@
    "fair": 0.954,
    "first_ev": 0.0202,
    "first_seen": "2026-12-02 12:01 UTC",
+   "hit": true,
    "home": "DEN",
    "kalshi": "YES DEN at 92%",
    "kickoff": "2026-12-06T21:05:00+00:00",
@@ -716,7 +717,8 @@
    "model_agrees": false,
    "ref": "FanDuel +1040/-2000",
    "side": "DEN ML",
-   "status": "pending",
+   "status": "graded",
+   "units": 0.0808,
    "week": 13
   },
   "spread|CAR @ MIN: CAR +6.5": {
@@ -727,6 +729,7 @@
    "fair": 0.5093,
    "first_ev": 0.0237,
    "first_seen": "2026-12-02 18:40 UTC",
+   "hit": false,
    "home": "MIN",
    "kalshi": "NO MIN by over 6.5 at 47%",
    "kickoff": "2026-12-06T21:25:00+00:00",
@@ -738,7 +741,8 @@
    "model_agrees": true,
    "ref": "FanDuel CAR +6.5",
    "side": "CAR +6.5",
-   "status": "pending",
+   "status": "graded",
+   "units": -1.0,
    "week": 13
   },
   "total|HOU @ PIT: OVER 38.5": {
@@ -749,6 +753,7 @@
    "fair": 0.5116,
    "first_ev": 0.0284,
    "first_seen": "2026-12-03 19:20 UTC",
+   "hit": false,
    "home": "PIT",
    "kalshi": "YES over 38.5 at 48%",
    "kickoff": "2026-12-07T01:20:00+00:00",
@@ -760,7 +765,8 @@
    "model_agrees": true,
    "ref": "FanDuel 38.5 (-115/-105)",
    "side": "OVER 38.5",
-   "status": "pending",
+   "status": "graded",
+   "units": -1.0,
    "week": 13
   },
   "total|HOU @ PIT: OVER 39.5": {
@@ -771,6 +777,7 @@
    "fair": 0.5116,
    "first_ev": 0.0284,
    "first_seen": "2026-12-02 12:01 UTC",
+   "hit": false,
    "home": "PIT",
    "kalshi": "YES over 39.5 at 47%",
    "kickoff": "2026-12-07T01:20:00+00:00",
@@ -782,7 +789,8 @@
    "model_agrees": true,
    "ref": "FanDuel 39.5 (-115/-105)",
    "side": "OVER 39.5",
-   "status": "pending",
+   "status": "graded",
+   "units": -1.0,
    "week": 13
   }
  }
