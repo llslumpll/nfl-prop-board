@@ -18,7 +18,7 @@
     },
     "Zach Charbonnet": {
       "rushing_yards": 78.5,
-      "receiving_yards": 12.5
+      "receiving_yards": 13.5
     },
     "George Pickens": {
       "receiving_yards": 63.5,
@@ -26,10 +26,11 @@
     },
     "Javonte Williams": {
       "rushing_yards": 59.5,
-      "receiving_yards": 10.5
+      "receiving_yards": 10.5,
+      "receptions": 2.5
     },
     "Cooper Kupp": {
-      "receiving_yards": 26.5,
+      "receiving_yards": 27.5,
       "receptions": 2.5
     },
     "Ryan Flournoy": {
@@ -40,12 +41,13 @@
       "receiving_yards": 24.5,
       "receptions": 3
     },
-    "Rashid Shaheed": {
-      "receiving_yards": 19.5,
-      "receptions": 2
-    },
     "Emanuel Wilson": {
-      "rushing_yards": 19.5
+      "rushing_yards": 19.5,
+      "receptions": 0.5
+    },
+    "Rashid Shaheed": {
+      "receiving_yards": 18.5,
+      "receptions": 2
     },
     "Brevyn Spann-Ford": {
       "receiving_yards": 14.5
@@ -58,7 +60,7 @@
       "receiving_yards": 7.5
     },
     "Kirk Cousins": {
-      "passing_yards": 230.5,
+      "passing_yards": 235.5,
       "rushing_yards": 0.5
     },
     "Tommy DeVito": {
@@ -77,7 +79,7 @@
       "receiving_yards": 2.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 47.5,
+      "receiving_yards": 45.5,
       "receptions": 4.5
     },
     "Aaron Jones Sr.": {
@@ -110,9 +112,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 1434,
-    "matched_props": 47,
-    "excluded_goblin_demon_lines": 1245,
+    "total_projections_returned": 1436,
+    "matched_props": 49,
+    "excluded_goblin_demon_lines": 1244,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -151,5 +153,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-07T17:40:36.934536+00:00"
+  "fetched_at": "2026-12-07T18:00:42.424513+00:00"
 }
