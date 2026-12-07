@@ -45,11 +45,10 @@
       "receptions": 2
     },
     "Emanuel Wilson": {
-      "rushing_yards": 19.5,
-      "receptions": 0.5
+      "rushing_yards": 19.5
     },
     "Brevyn Spann-Ford": {
-      "receiving_yards": 13.5
+      "receiving_yards": 14.5
     },
     "Jashaun Corbin": {
       "rushing_yards": 9.5,
@@ -59,10 +58,11 @@
       "receiving_yards": 3.5
     },
     "Kirk Cousins": {
-      "passing_yards": 235.5
+      "passing_yards": 235.5,
+      "rushing_yards": 0.5
     },
     "Tommy DeVito": {
-      "passing_yards": 180.5,
+      "passing_yards": 178.5,
       "rushing_yards": 15.5
     },
     "Justin Jefferson": {
@@ -73,14 +73,15 @@
       "receiving_yards": 18.5
     },
     "Jordan Mason": {
-      "rushing_yards": 47.5
+      "rushing_yards": 47.5,
+      "receiving_yards": 1.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 46.5,
+      "receiving_yards": 45.5,
       "receptions": 4.5
     },
     "Aaron Jones Sr.": {
-      "rushing_yards": 35.5,
+      "rushing_yards": 36.5,
       "receiving_yards": 8.5
     },
     "Jordan Addison": {
@@ -110,9 +111,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 1385,
-    "matched_props": 47,
-    "excluded_goblin_demon_lines": 1207,
+    "total_projections_returned": 1433,
+    "matched_props": 48,
+    "excluded_goblin_demon_lines": 1244,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -151,5 +152,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-07T15:40:39.045036+00:00"
+  "fetched_at": "2026-12-07T16:00:38.890625+00:00"
 }
