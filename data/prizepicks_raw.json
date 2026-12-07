@@ -32,13 +32,13 @@
       "receiving_yards": 25.5,
       "receptions": 2.5
     },
-    "Ryan Flournoy": {
-      "receiving_yards": 25.5,
-      "receptions": 2.5
-    },
     "AJ Barner": {
       "receiving_yards": 25.5,
       "receptions": 3
+    },
+    "Ryan Flournoy": {
+      "receiving_yards": 24.5,
+      "receptions": 2.5
     },
     "Rashid Shaheed": {
       "receiving_yards": 23.5,
@@ -52,8 +52,7 @@
     },
     "Jashaun Corbin": {
       "rushing_yards": 11.5,
-      "receiving_yards": 0.5,
-      "receptions": 0.5
+      "receiving_yards": 0.5
     },
     "Tory Horton": {
       "receiving_yards": 3.5
@@ -69,7 +68,7 @@
       "receiving_yards": 78.5
     },
     "Rhamondre Stevenson": {
-      "rushing_yards": 59.5,
+      "rushing_yards": 57.5,
       "receiving_yards": 18.5
     },
     "Jordan Mason": {
@@ -111,9 +110,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 835,
-    "matched_props": 48,
-    "excluded_goblin_demon_lines": 690,
+    "total_projections_returned": 908,
+    "matched_props": 47,
+    "excluded_goblin_demon_lines": 752,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -152,5 +151,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-07T04:20:43.018782+00:00"
+  "fetched_at": "2026-12-07T04:40:35.368220+00:00"
 }
