@@ -2704,7 +2704,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-08 16:20 UTC",
+   "updated": "2026-12-08 16:41 UTC",
    "week": 14
   },
   "ml-3": {
@@ -2762,7 +2762,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-08 16:20 UTC",
+   "updated": "2026-12-08 16:41 UTC",
    "week": 14
   },
   "ml-4": {
@@ -2834,7 +2834,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-08 16:20 UTC",
+   "updated": "2026-12-08 16:41 UTC",
    "week": 14
   },
   "props-2": {
@@ -2849,6 +2849,21 @@
      "call": "UNDER",
      "chance": 0.558,
      "conf": 0.5,
+     "game": "MIN@NE",
+     "kickoff": "2026-12-11T01:15:00+00:00",
+     "kind": "prop",
+     "label": "Justin Jefferson UNDER 7 REC",
+     "line": 7.0,
+     "n": 165,
+     "player": "Justin Jefferson",
+     "projected": 5.5,
+     "stat": "receptions",
+     "team": "MIN"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.558,
+     "conf": 0.5,
      "game": "CIN@KC",
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "prop",
@@ -2859,7 +2874,23 @@
      "projected": 7.1,
      "stat": "receptions",
      "team": "CIN"
-    },
+    }
+   ],
+   "name": "Safest props",
+   "size": 2,
+   "stake": 1.0,
+   "status": "pending",
+   "updated": "2026-12-08 16:41 UTC",
+   "week": 14
+  },
+  "props-3": {
+   "chance": 0.1737,
+   "decimal": 6.0,
+   "ev": 0.042,
+   "family": "props",
+   "good": true,
+   "id": "props-3",
+   "legs": [
     {
      "call": "UNDER",
      "chance": 0.558,
@@ -2874,23 +2905,7 @@
      "projected": 5.2,
      "stat": "receptions",
      "team": "ATL"
-    }
-   ],
-   "name": "Safest props",
-   "size": 2,
-   "stake": 1.0,
-   "status": "pending",
-   "updated": "2026-12-08 16:20 UTC",
-   "week": 14
-  },
-  "props-3": {
-   "chance": 0.1694,
-   "decimal": 6.0,
-   "ev": 0.016,
-   "family": "props",
-   "good": false,
-   "id": "props-3",
-   "legs": [
+    },
     {
      "call": "UNDER",
      "chance": 0.558,
@@ -2920,6 +2935,37 @@
      "projected": 4.9,
      "stat": "receptions",
      "team": "BAL"
+    }
+   ],
+   "name": "Safest props",
+   "size": 3,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-08 16:41 UTC",
+   "week": 14
+  },
+  "props-4": {
+   "chance": 0.0793,
+   "decimal": 10.0,
+   "ev": -0.207,
+   "family": "props",
+   "good": false,
+   "id": "props-4",
+   "legs": [
+    {
+     "call": "UNDER",
+     "chance": 0.558,
+     "conf": 0.5,
+     "game": "MIN@NE",
+     "kickoff": "2026-12-11T01:15:00+00:00",
+     "kind": "prop",
+     "label": "Mack Hollins UNDER 3 REC",
+     "line": 3.0,
+     "n": 165,
+     "player": "Mack Hollins",
+     "projected": 2.5,
+     "stat": "receptions",
+     "team": "NE"
     },
     {
      "call": "OVER",
@@ -2935,37 +2981,6 @@
      "projected": 328.7,
      "stat": "passing_yards",
      "team": "DET"
-    }
-   ],
-   "name": "Safest props",
-   "size": 3,
-   "stake": 0.5,
-   "status": "pending",
-   "updated": "2026-12-08 16:20 UTC",
-   "week": 14
-  },
-  "props-4": {
-   "chance": 0.0726,
-   "decimal": 10.0,
-   "ev": -0.274,
-   "family": "props",
-   "good": false,
-   "id": "props-4",
-   "legs": [
-    {
-     "call": "OVER",
-     "chance": 0.544,
-     "conf": 0.533,
-     "game": "MIN@NE",
-     "kickoff": "2026-12-11T01:15:00+00:00",
-     "kind": "prop",
-     "label": "Kirk Cousins OVER 235.5 PASS YDS",
-     "line": 235.5,
-     "n": 136,
-     "player": "Kirk Cousins",
-     "projected": 244.0,
-     "stat": "passing_yards",
-     "team": "MIN"
     },
     {
      "call": "UNDER",
@@ -2981,21 +2996,6 @@
      "projected": 5.1,
      "stat": "receiving_yards",
      "team": "IND"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.511,
-     "conf": 0.753,
-     "game": "DET@TEN",
-     "kickoff": "2026-12-13T18:00:00+00:00",
-     "kind": "prop",
-     "label": "Carnell Tate UNDER 65.5 REC YDS",
-     "line": 65.5,
-     "n": 182,
-     "player": "Carnell Tate",
-     "projected": 49.9,
-     "stat": "receiving_yards",
-     "team": "TEN"
     },
     {
      "call": "UNDER",
@@ -3017,7 +3017,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-08 16:20 UTC",
+   "updated": "2026-12-08 16:41 UTC",
    "week": 14
   },
   "td-1": {
@@ -3045,7 +3045,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-08 16:20 UTC",
+   "updated": "2026-12-08 16:41 UTC",
    "week": 14
   },
   "td-2": {
@@ -3085,13 +3085,13 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-08 16:20 UTC",
+   "updated": "2026-12-08 16:41 UTC",
    "week": 14
   },
   "td-3": {
    "chance": 0.0282,
-   "decimal": 209.03,
-   "ev": 4.896,
+   "decimal": 196.722,
+   "ev": 4.549,
    "family": "td",
    "good": true,
    "id": "td-3",
@@ -3122,14 +3122,14 @@
     },
     {
      "chance": 0.259,
-     "decimal": 6.25,
+     "decimal": 5.882,
      "game": "MIN@NE",
      "good": true,
      "kickoff": "2026-12-11T01:15:00+00:00",
      "kind": "td",
      "label": "Hunter Henry anytime TD",
      "player": "Hunter Henry",
-     "price": 0.16,
+     "price": 0.17,
      "team": "NE"
     }
    ],
@@ -3137,13 +3137,13 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-08 16:20 UTC",
+   "updated": "2026-12-08 16:41 UTC",
    "week": 14
   },
   "td-4": {
    "chance": 0.0051,
-   "decimal": 1393.604,
-   "ev": 6.115,
+   "decimal": 1311.548,
+   "ev": 5.696,
    "family": "td",
    "good": true,
    "id": "td-4",
@@ -3174,14 +3174,14 @@
     },
     {
      "chance": 0.259,
-     "decimal": 6.25,
+     "decimal": 5.882,
      "game": "MIN@NE",
      "good": true,
      "kickoff": "2026-12-11T01:15:00+00:00",
      "kind": "td",
      "label": "Hunter Henry anytime TD",
      "player": "Hunter Henry",
-     "price": 0.16,
+     "price": 0.17,
      "team": "NE"
     },
     {
@@ -3201,7 +3201,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-08 16:20 UTC",
+   "updated": "2026-12-08 16:41 UTC",
    "week": 14
   }
  },
