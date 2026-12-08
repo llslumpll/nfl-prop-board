@@ -58,10 +58,10 @@
     },
     "Jonathan Taylor": {
       "rushing_yards": 73.5,
-      "receiving_yards": 20.5
+      "receiving_yards": 15.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 66.5,
+      "receiving_yards": 70.5,
       "receptions": 5.5
     },
     "Saquon Barkley": {
@@ -91,6 +91,10 @@
       "passing_yards": 247.5,
       "rushing_yards": 2.5
     },
+    "Spencer Rattler": {
+      "passing_yards": 191.5,
+      "rushing_yards": 21.5
+    },
     "Chuba Hubbard": {
       "rushing_yards": 81.5,
       "receiving_yards": 20.5
@@ -101,14 +105,37 @@
     "Chris Olave": {
       "receiving_yards": 56.5
     },
+    "Travis Etienne Jr.": {
+      "rushing_yards": 49.5,
+      "receiving_yards": 9.5
+    },
     "Jalen Coker": {
-      "receiving_yards": 45.5
+      "receiving_yards": 45.5,
+      "receptions": 3.5
+    },
+    "Audric Estime": {
+      "rushing_yards": 42.5,
+      "receiving_yards": 2.5
     },
     "Jordyn Tyson": {
-      "receiving_yards": 38.5
+      "receiving_yards": 32.5,
+      "receptions": 3.5
     },
     "Devaughn Vele": {
-      "receiving_yards": 29.5
+      "receiving_yards": 29.5,
+      "receptions": 2.5
+    },
+    "Noah Fant": {
+      "receiving_yards": 12.5,
+      "receptions": 1.5
+    },
+    "Juwan Johnson": {
+      "receiving_yards": 11.5,
+      "receptions": 1.5
+    },
+    "Alvin Kamara": {
+      "receiving_yards": 6.5,
+      "rushing_yards": 4.5
     },
     "C.J. Stroud": {
       "passing_yards": 252.5,
@@ -240,11 +267,11 @@
       "receptions": 4.5
     },
     "KC Concepcion Jr.": {
-      "receiving_yards": 45.5,
+      "receiving_yards": 39.5,
       "receptions": 3.5
     },
     "Kyle Pitts Sr.": {
-      "receiving_yards": 34.5
+      "receiving_yards": 27.5
     },
     "Dylan Sampson": {
       "receiving_yards": 20.5,
@@ -276,7 +303,7 @@
       "receiving_yards": 5.5
     },
     "Jaylen Waddle": {
-      "receiving_yards": 41.5
+      "receiving_yards": 35.5
     },
     "Mason Taylor": {
       "receiving_yards": 21.5
@@ -299,13 +326,13 @@
     "Ja'Marr Chase": {
       "receiving_yards": 90.5
     },
-    "Tee Higgins": {
-      "receiving_yards": 69.5,
-      "receptions": 4.5
-    },
     "Kenneth Walker III": {
       "rushing_yards": 68.5,
-      "receiving_yards": 16.5
+      "receiving_yards": 22.5
+    },
+    "Tee Higgins": {
+      "receiving_yards": 62.5,
+      "receptions": 4.5
     },
     "Travis Kelce": {
       "receiving_yards": 46.5
@@ -422,7 +449,7 @@
     },
     "James Cook III": {
       "rushing_yards": 91.5,
-      "receiving_yards": 7.5
+      "receiving_yards": 11.5
     },
     "Matthew Golden": {
       "receiving_yards": 73.5
@@ -438,14 +465,14 @@
     "DJ Moore": {
       "receiving_yards": 53.5
     },
-    "Dalton Kincaid": {
-      "receiving_yards": 39.5
-    },
     "Tucker Kraft": {
       "receiving_yards": 35.5
     },
     "Khalil Shakir": {
       "receiving_yards": 30.5
+    },
+    "Dalton Kincaid": {
+      "receiving_yards": 29.5
     },
     "Keon Coleman": {
       "receiving_yards": 24.5
@@ -477,9 +504,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 2544,
-    "matched_props": 204,
-    "excluded_goblin_demon_lines": 2075,
+    "total_projections_returned": 2798,
+    "matched_props": 219,
+    "excluded_goblin_demon_lines": 2278,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -518,5 +545,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-08T01:20:30.821610+00:00"
+  "fetched_at": "2026-12-08T01:40:43.409174+00:00"
 }
