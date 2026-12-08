@@ -53716,7 +53716,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Jonathan Taylor|rushing_yards|14": {
     "player": "Jonathan Taylor",
@@ -54078,9 +54081,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "Tyler Warren|receiving_yards|14": {
     "player": "Tyler Warren",
@@ -54105,8 +54106,6 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   }
 }
