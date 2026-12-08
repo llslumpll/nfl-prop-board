@@ -52087,10 +52087,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ],
+    "best5_tags": [],
     "line_attached_at": "2026-12-07 20:40 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-07 20:40 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -52665,10 +52662,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ],
+    "best5_tags": [],
     "line_attached_at": "2026-12-08 06:41 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-08 06:41 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -52694,10 +52688,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ],
+    "best5_tags": [],
     "line_attached_at": "2026-12-07 20:40 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-07 20:40 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -53386,7 +53377,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Josh Allen|rushing_yards|14": {
     "player": "Josh Allen",
@@ -53434,7 +53428,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Matthew Golden|receiving_yards|14": {
     "player": "Matthew Golden",
@@ -53487,7 +53483,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
     ]
   },
   "Christian Watson|receiving_yards|14": {
@@ -53514,7 +53511,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
     ]
   },
   "Carnell Tate|receiving_yards|14": {
@@ -53541,7 +53539,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "Saquon Barkley|rushing_yards|14": {
@@ -53666,10 +53665,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Braelon Allen|rushing_yards|14": {
     "player": "Braelon Allen",
@@ -53694,9 +53690,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Khalil Shakir|receiving_yards|14": {
     "player": "Khalil Shakir",
@@ -53720,10 +53714,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Jonathan Taylor|rushing_yards|14": {
     "player": "Jonathan Taylor",
@@ -53824,10 +53815,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Anthony Gould|receiving_yards|14": {
     "player": "Anthony Gould",
@@ -53851,9 +53839,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "CeeDee Lamb|receptions|15": {
     "player": "CeeDee Lamb",
@@ -54067,5 +54053,58 @@
     "hit": null,
     "graded_at": null,
     "td_rule": "scoring"
+  },
+  "Ladd McConkey|receiving_yards|14": {
+    "player": "Ladd McConkey",
+    "team": "LAC",
+    "opponent": "LV",
+    "week": 14,
+    "stat": "receiving_yards",
+    "projected": 56.0,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 43.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 12.5,
+    "model_prob": 0.6249,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-08 07:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
+    ]
+  },
+  "Tyler Warren|receiving_yards|14": {
+    "player": "Tyler Warren",
+    "team": "IND",
+    "opponent": "PHI",
+    "week": 14,
+    "stat": "receiving_yards",
+    "projected": 45.4,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 35.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 9.9,
+    "model_prob": 0.6572,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "worse",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-08 07:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "highest_confidence"
+    ]
   }
 }
