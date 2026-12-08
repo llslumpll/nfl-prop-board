@@ -39,7 +39,7 @@
       "receiving_yards": 28.5
     },
     "Mack Hollins": {
-      "receiving_yards": 26.5,
+      "receiving_yards": 27.5,
       "receptions": 3
     },
     "Romeo Doubs": {
@@ -254,7 +254,8 @@
       "receptions": 3.5
     },
     "Amon-Ra St. Brown": {
-      "receiving_yards": 83.5
+      "receiving_yards": 82.5,
+      "receptions": 6.5
     },
     "Carnell Tate": {
       "receiving_yards": 75.5
@@ -558,14 +559,14 @@
       "rushing_yards": 6.5
     },
     "Trevor Lawrence": {
-      "passing_yards": 229.5,
+      "passing_yards": 224.5,
       "rushing_yards": 11.5
     },
     "Mason Rudolph": {
-      "passing_yards": 177.5
+      "passing_yards": 182.5
     },
     "DK Metcalf": {
-      "receiving_yards": 36.5
+      "receiving_yards": 39.5
     },
     "Germie Bernard": {
       "receiving_yards": 20.5,
@@ -585,9 +586,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4025,
-    "matched_props": 256,
-    "excluded_goblin_demon_lines": 3331,
+    "total_projections_returned": 4112,
+    "matched_props": 257,
+    "excluded_goblin_demon_lines": 3405,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -626,5 +627,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-08T19:40:40.854575+00:00"
+  "fetched_at": "2026-12-08T20:00:47.384048+00:00"
 }
