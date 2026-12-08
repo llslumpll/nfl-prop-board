@@ -265,10 +265,6 @@
     "Sam LaPorta": {
       "receiving_yards": 39.5
     },
-    "Shedeur Sanders": {
-      "passing_yards": 212.5,
-      "rushing_yards": 23.5
-    },
     "Andy Dalton": {
       "passing_yards": 192.5,
       "rushing_yards": 1.5
@@ -296,6 +292,9 @@
     },
     "Kyle Pitts Sr.": {
       "receiving_yards": 27.5
+    },
+    "Shedeur Sanders": {
+      "rushing_yards": 23.5
     },
     "Dylan Sampson": {
       "receiving_yards": 20.5,
@@ -359,17 +358,18 @@
       "receptions": 4.5
     },
     "Josh Downs": {
-      "receiving_yards": 46.5
+      "receiving_yards": 45.5
     },
     "Rashee Rice": {
       "receiving_yards": 43.5
     },
     "Travis Kelce": {
-      "receiving_yards": 42.5
+      "receiving_yards": 40.5
     },
     "Chase Brown": {
-      "rushing_yards": 31.5,
-      "receiving_yards": 23.5
+      "rushing_yards": 32.5,
+      "receiving_yards": 23.5,
+      "receptions": 3.5
     },
     "Samaje Perine": {
       "rushing_yards": 30.5
@@ -584,5 +584,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-08T05:40:42.396029+00:00"
+  "fetched_at": "2026-12-08T06:00:41.642119+00:00"
 }
