@@ -49332,7 +49332,11 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "td_rule": "scoring"
+    "td_rule": "scoring",
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Joe Burrow|any_td|13": {
     "player": "Joe Burrow",
@@ -52887,7 +52891,11 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "td_rule": "scoring"
+    "td_rule": "scoring",
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Baker Mayfield|any_td|14": {
     "player": "Baker Mayfield",
@@ -52959,10 +52967,7 @@
     "graded_at": null,
     "market_prob": 11.0,
     "td_rule": "scoring",
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Bryce Young|any_td|14": {
     "player": "Bryce Young",
@@ -53030,7 +53035,11 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "td_rule": "scoring"
+    "td_rule": "scoring",
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "J.J. McCarthy|any_td|14": {
     "player": "J.J. McCarthy",
@@ -54154,7 +54163,29 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
+      "best_value"
+    ]
+  },
+  "Cam Ward|passing_yards|14": {
+    "player": "Cam Ward",
+    "team": "TEN",
+    "opponent": "DET",
+    "week": 14,
+    "stat": "passing_yards",
+    "projected": 198.6,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 234.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -35.9,
+    "model_prob": 0.291,
+    "signals": {},
+    "frozen_at": "2026-12-08 18:20 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
       "highest_confidence"
     ]
   }
