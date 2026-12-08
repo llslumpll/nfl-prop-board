@@ -53558,7 +53558,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
     ]
   },
   "Blake Corum|rushing_yards|14": {
@@ -53634,7 +53635,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
     ]
   },
   "Andy Dalton|passing_yards|14": {
@@ -53686,6 +53688,60 @@
     "graded_at": null,
     "best5_tags": [
       "highest_confidence"
+    ]
+  },
+  "Khalil Shakir|receiving_yards|14": {
+    "player": "Khalil Shakir",
+    "team": "BUF",
+    "opponent": "GB",
+    "week": 14,
+    "stat": "receiving_yards",
+    "projected": 47.6,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 30.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 17.1,
+    "model_prob": 0.7112,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-08 01:20 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Jonathan Taylor|rushing_yards|14": {
+    "player": "Jonathan Taylor",
+    "team": "IND",
+    "opponent": "PHI",
+    "week": 14,
+    "stat": "rushing_yards",
+    "projected": 93.8,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 73.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 20.3,
+    "model_prob": 0.6544,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "worse",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-12-08 01:20 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
     ]
   }
 }
