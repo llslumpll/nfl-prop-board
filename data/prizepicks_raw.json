@@ -4,7 +4,7 @@
       "passing_yards": 234.5
     },
     "Tommy DeVito": {
-      "passing_yards": 180.5,
+      "passing_yards": 181.5,
       "rushing_yards": 15.5
     },
     "Justin Jefferson": {
@@ -18,7 +18,7 @@
       "rushing_yards": 47.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 44.5,
+      "receiving_yards": 45.5,
       "receptions": 4.5
     },
     "Aaron Jones Sr.": {
@@ -32,7 +32,7 @@
       "receiving_yards": 30.5
     },
     "Hunter Henry": {
-      "receiving_yards": 28.5
+      "receiving_yards": 27.5
     },
     "Mack Hollins": {
       "receiving_yards": 26.5
@@ -323,7 +323,7 @@
       "receiving_yards": 42.5
     },
     "Chase Brown": {
-      "rushing_yards": 32.5,
+      "rushing_yards": 33.5,
       "receiving_yards": 24.5
     },
     "Samaje Perine": {
@@ -378,14 +378,14 @@
       "receiving_yards": 52.5
     },
     "Brock Purdy": {
-      "passing_yards": 260.5,
+      "passing_yards": 259.5,
       "rushing_yards": 15.5
     },
     "Matthew Stafford": {
       "passing_yards": 199.5
     },
     "Blake Corum": {
-      "rushing_yards": 74.5,
+      "rushing_yards": 73.5,
       "receiving_yards": 15.5,
       "receptions": 2.5
     },
@@ -406,15 +406,15 @@
       "receiving_yards": 34.5
     },
     "Tyler Higbee": {
-      "receiving_yards": 25.5
+      "receiving_yards": 26.5
     },
     "Kyren Williams": {
       "rushing_yards": 25.5,
-      "receiving_yards": 12.5,
-      "receptions": 2.5
+      "receiving_yards": 12.5
     },
     "Kaelon Black": {
-      "rushing_yards": 24.5
+      "rushing_yards": 24.5,
+      "receptions": 0.5
     },
     "Colby Parkinson": {
       "receiving_yards": 19.5
@@ -490,15 +490,18 @@
     },
     "DK Metcalf": {
       "receiving_yards": 36.5
+    },
+    "J.K. Dobbins": {
+      "rushing_yards": 7.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 3047,
-    "matched_props": 207,
-    "excluded_goblin_demon_lines": 2565,
+    "total_projections_returned": 3062,
+    "matched_props": 208,
+    "excluded_goblin_demon_lines": 2577,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -537,5 +540,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-08T13:20:33.776035+00:00"
+  "fetched_at": "2026-12-08T13:40:36.947207+00:00"
 }
