@@ -17,7 +17,7 @@
     },
     "Jordan Mason": {
       "rushing_yards": 47.5,
-      "receiving_yards": 1.5
+      "receiving_yards": 2.5
     },
     "T.J. Hockenson": {
       "receiving_yards": 43.5,
@@ -36,11 +36,11 @@
     "Hunter Henry": {
       "receiving_yards": 29.5
     },
-    "Mack Hollins": {
+    "Romeo Doubs": {
       "receiving_yards": 23.5
     },
-    "Romeo Doubs": {
-      "receiving_yards": 22.5
+    "Mack Hollins": {
+      "receiving_yards": 23.5
     },
     "Eli Raridon": {
       "receiving_yards": 22.5
@@ -372,7 +372,7 @@
       "receiving_yards": 23.5
     },
     "Samaje Perine": {
-      "rushing_yards": 26.5,
+      "rushing_yards": 30.5,
       "receiving_yards": 4.5
     },
     "Xavier Worthy": {
@@ -398,17 +398,22 @@
       "rushing_yards": 18.5
     },
     "Omarion Hampton": {
-      "rushing_yards": 68.5
+      "rushing_yards": 68.5,
+      "receiving_yards": 5.5
     },
     "Brock Bowers": {
       "receiving_yards": 65.5
     },
     "Ashton Jeanty": {
       "rushing_yards": 45.5,
-      "receiving_yards": 32.5
+      "receiving_yards": 32.5,
+      "receptions": 3.5
     },
     "Ladd McConkey": {
       "receiving_yards": 43.5
+    },
+    "Mike Washington Jr.": {
+      "rushing_yards": 32.5
     },
     "J.J. McCarthy": {
       "passing_yards": 206.5,
@@ -540,9 +545,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 3164,
-    "matched_props": 235,
-    "excluded_goblin_demon_lines": 2593,
+    "total_projections_returned": 3325,
+    "matched_props": 238,
+    "excluded_goblin_demon_lines": 2733,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -581,5 +586,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-08T04:20:31.191094+00:00"
+  "fetched_at": "2026-12-08T04:40:31.004313+00:00"
 }
