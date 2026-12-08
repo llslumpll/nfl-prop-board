@@ -1,7 +1,7 @@
 {
   "min_sample": 30,
   "dampen": 0.3,
-  "generated_at": "2026-12-08 06:40 UTC",
+  "generated_at": "2026-12-08 06:52 UTC",
   "bias": {
     "passing_yards": {
       "Career baseline (established veteran)": {
@@ -27,9 +27,9 @@
         "status": "active"
       },
       "Established (2026 sample)": {
-        "bias": 1.58,
-        "sample_size": 138,
-        "avg_raw_bias": 5.26,
+        "bias": 1.29,
+        "sample_size": 140,
+        "avg_raw_bias": 4.29,
         "status": "active"
       },
       "No data (rookie/unproven)": {
@@ -56,15 +56,15 @@
         "status": "active"
       },
       "Moderate 2026 sample": {
-        "bias": 1.21,
-        "sample_size": 113,
-        "avg_raw_bias": 4.04,
+        "bias": 1.37,
+        "sample_size": 114,
+        "avg_raw_bias": 4.58,
         "status": "active"
       },
       "Established (2026 sample)": {
-        "bias": 1.95,
-        "sample_size": 177,
-        "avg_raw_bias": 6.48,
+        "bias": 1.97,
+        "sample_size": 179,
+        "avg_raw_bias": 6.55,
         "status": "active"
       }
     },
@@ -92,9 +92,9 @@
         "status": "active"
       },
       "Established (2026 sample)": {
-        "bias": 1.24,
-        "sample_size": 208,
-        "avg_raw_bias": 4.14,
+        "bias": 1.11,
+        "sample_size": 211,
+        "avg_raw_bias": 3.69,
         "status": "active"
       }
     },
@@ -111,9 +111,9 @@
         "status": "active"
       },
       "Established (2026 sample)": {
-        "bias": 0.02,
-        "sample_size": 181,
-        "avg_raw_bias": 0.06,
+        "bias": 0.0,
+        "sample_size": 184,
+        "avg_raw_bias": 0.01,
         "status": "active"
       }
     }
@@ -125,27 +125,27 @@
   },
   "confidence_shrink": {
     "passing_yards": {
-      "shrink_factor": 0.671,
-      "sample_size": 292,
-      "raw_shrink_factor": -0.098,
+      "shrink_factor": 0.674,
+      "sample_size": 294,
+      "raw_shrink_factor": -0.086,
       "status": "active"
     },
     "rushing_yards": {
-      "shrink_factor": 0.638,
-      "sample_size": 316,
-      "raw_shrink_factor": -0.206,
+      "shrink_factor": 0.64,
+      "sample_size": 319,
+      "raw_shrink_factor": -0.2,
       "status": "active"
     },
     "receiving_yards": {
-      "shrink_factor": 0.775,
-      "sample_size": 360,
-      "raw_shrink_factor": 0.251,
+      "shrink_factor": 0.778,
+      "sample_size": 363,
+      "raw_shrink_factor": 0.258,
       "status": "active"
     },
     "receptions": {
-      "shrink_factor": 0.707,
-      "sample_size": 68,
-      "raw_shrink_factor": 0.023,
+      "shrink_factor": 0.717,
+      "sample_size": 69,
+      "raw_shrink_factor": 0.057,
       "status": "active"
     }
   }

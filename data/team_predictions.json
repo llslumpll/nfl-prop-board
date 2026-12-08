@@ -12585,8 +12585,15 @@
     "reason": "Real net-points-per-game model projects a +3.1-point margin and a 49.4 total. DAL's real offensive EPA/play (+0.13) against SEA's real defensive EPA/play allowed (-0.08) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. SEA enters with a real rest advantage (22 real days for SEA vs 15 for DAL). DAL is carrying real, meaningfully more Out/Doubtful designations than SEA this week -- a real health edge favoring SEA.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 36,
+      "away_score": 10,
+      "winner": "HOME"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "DAL@SEA|team_spread|13": {
     "away_team": "DAL",
@@ -12611,8 +12618,15 @@
     "reason": "Real net-points-per-game model projects a +3.1-point margin and a 49.4 total. DAL's real offensive EPA/play (+0.13) against SEA's real defensive EPA/play allowed (-0.08) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. SEA enters with a real rest advantage (22 real days for SEA vs 15 for DAL). DAL is carrying real, meaningfully more Out/Doubtful designations than SEA this week -- a real health edge favoring SEA.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 36,
+      "away_score": 10,
+      "actual_margin": 26
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "DAL@SEA|team_total|13": {
     "away_team": "DAL",
@@ -12637,8 +12651,15 @@
     "reason": "Real net-points-per-game model projects a +3.1-point margin and a 49.4 total. DAL's real offensive EPA/play (+0.13) against SEA's real defensive EPA/play allowed (-0.08) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. SEA enters with a real rest advantage (22 real days for SEA vs 15 for DAL). DAL is carrying real, meaningfully more Out/Doubtful designations than SEA this week -- a real health edge favoring SEA.",
     "frozen_at": "2026-11-24 23:18 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 36,
+      "away_score": 10,
+      "actual_total": 46
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "MIN@NE|team_moneyline|14": {
     "away_team": "MIN",

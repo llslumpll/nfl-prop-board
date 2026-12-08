@@ -827,6 +827,7 @@
    "out": "Jadarian Price",
    "plays": [
     {
+     "actual": 87,
      "bump": 102,
      "call": "OVER",
      "line": 19.5,
@@ -834,7 +835,7 @@
      "n_wo": 4,
      "now": 20.5,
      "player": "Emanuel Wilson",
-     "result": null,
+     "result": "hit",
      "short": "RUSH YDS",
      "stat": "rushing_yards",
      "with": 36.3,
@@ -865,6 +866,7 @@
      "without": 2.5
     },
     {
+     "actual": 137,
      "bump": 14,
      "call": "OVER",
      "line": 245.5,
@@ -872,7 +874,7 @@
      "n_wo": 4,
      "now": 245.5,
      "player": "Sam Darnold",
-     "result": null,
+     "result": "miss",
      "short": "PASS YDS",
      "stat": "passing_yards",
      "with": 197.8,
@@ -1026,6 +1028,7 @@
    "week": 13
   }
  },
+ "14": {},
  "9": {
   "Brian Robinson|ATL": {
    "opp": "CIN",
