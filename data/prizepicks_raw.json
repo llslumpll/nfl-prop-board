@@ -1,7 +1,7 @@
 {
   "props": {
     "Justin Jefferson": {
-      "receiving_yards": 80.5,
+      "receiving_yards": 81.5,
       "receptions": 7
     },
     "Kirk Cousins": {
@@ -21,11 +21,11 @@
       "receiving_yards": 2.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 44.5,
+      "receiving_yards": 47.5,
       "receptions": 4.5
     },
     "Jordan Addison": {
-      "receiving_yards": 36.5,
+      "receiving_yards": 39.5,
       "receptions": 3
     },
     "Aaron Jones Sr.": {
@@ -39,7 +39,7 @@
       "receiving_yards": 28.5
     },
     "Mack Hollins": {
-      "receiving_yards": 26.5,
+      "receiving_yards": 27.5,
       "receptions": 3
     },
     "Romeo Doubs": {
@@ -243,11 +243,11 @@
       "rushing_yards": 42.5
     },
     "Jared Goff": {
-      "passing_yards": 278.5,
+      "passing_yards": 283.5,
       "rushing_yards": 2.5
     },
     "Cam Ward": {
-      "passing_yards": 238.5,
+      "passing_yards": 239.5,
       "rushing_yards": 17.5
     },
     "Jahmyr Gibbs": {
@@ -262,7 +262,7 @@
       "receiving_yards": 75.5
     },
     "Tony Pollard": {
-      "rushing_yards": 67.5,
+      "rushing_yards": 68.5,
       "receiving_yards": 18.5,
       "receptions": 3.5
     },
@@ -370,7 +370,7 @@
     },
     "Patrick Mahomes": {
       "passing_yards": 263.5,
-      "rushing_yards": 11.5
+      "rushing_yards": 10.5
     },
     "Ja'Marr Chase": {
       "receiving_yards": 88.5,
@@ -391,7 +391,7 @@
       "receiving_yards": 46.5
     },
     "Rashee Rice": {
-      "receiving_yards": 41.5
+      "receiving_yards": 43.5
     },
     "Samaje Perine": {
       "rushing_yards": 31.5,
@@ -410,7 +410,8 @@
     },
     "Emmett Johnson": {
       "receiving_yards": 16.5,
-      "rushing_yards": 9.5
+      "rushing_yards": 9.5,
+      "receptions": 2.5
     },
     "Cyrus Allen": {
       "receiving_yards": 9.5
@@ -481,7 +482,7 @@
     },
     "Blake Corum": {
       "rushing_yards": 74.5,
-      "receiving_yards": 15.5,
+      "receiving_yards": 14.5,
       "receptions": 2.5
     },
     "Christian McCaffrey": {
@@ -503,13 +504,14 @@
     "Tyler Higbee": {
       "receiving_yards": 26.5
     },
-    "Kaelon Black": {
-      "rushing_yards": 25.5
-    },
     "Kyren Williams": {
       "rushing_yards": 25.5,
       "receiving_yards": 13.5,
       "receptions": 2.5
+    },
+    "Kaelon Black": {
+      "rushing_yards": 24.5,
+      "receptions": 0.5
     },
     "Colby Parkinson": {
       "receiving_yards": 20.5
@@ -521,7 +523,7 @@
       "receiving_yards": 7.5
     },
     "Xavier Smith": {
-      "receiving_yards": 7.5
+      "receiving_yards": 5.5
     },
     "Tutu Atwell": {
       "receiving_yards": 4.5
@@ -584,7 +586,7 @@
     },
     "Mason Rudolph": {
       "passing_yards": 182.5,
-      "rushing_yards": 7.5
+      "rushing_yards": 6.5
     },
     "DK Metcalf": {
       "receiving_yards": 39.5
@@ -610,9 +612,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4286,
-    "matched_props": 270,
-    "excluded_goblin_demon_lines": 3531,
+    "total_projections_returned": 4307,
+    "matched_props": 272,
+    "excluded_goblin_demon_lines": 3542,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -651,5 +653,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-08T20:40:42.150425+00:00"
+  "fetched_at": "2026-12-08T21:00:47.393140+00:00"
 }
