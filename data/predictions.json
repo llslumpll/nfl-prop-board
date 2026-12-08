@@ -52084,7 +52084,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [],
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ],
     "line_attached_at": "2026-12-07 20:40 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-07 20:40 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -52691,7 +52694,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [],
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ],
     "line_attached_at": "2026-12-07 20:40 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-07 20:40 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -53259,8 +53265,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "J.J. McCarthy|passing_yards|14": {
@@ -53285,7 +53290,6 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
       "highest_confidence"
     ]
   },
@@ -53380,10 +53384,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Josh Allen|rushing_yards|14": {
     "player": "Josh Allen",
@@ -53512,8 +53513,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Carnell Tate|receiving_yards|14": {
@@ -53644,8 +53644,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Andy Dalton|passing_yards|14": {
@@ -53667,7 +53666,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Braelon Allen|rushing_yards|14": {
     "player": "Braelon Allen",
@@ -53692,7 +53694,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Khalil Shakir|receiving_yards|14": {
     "player": "Khalil Shakir",
@@ -53744,9 +53749,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "Jared Goff|passing_yards|14": {
     "player": "Jared Goff",
@@ -53844,7 +53847,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "CeeDee Lamb|receptions|15": {
     "player": "CeeDee Lamb",
@@ -54107,5 +54112,29 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": []
+  },
+  "Shedeur Sanders|passing_yards|14": {
+    "player": "Shedeur Sanders",
+    "team": "CLE",
+    "opponent": "ATL",
+    "week": 14,
+    "stat": "passing_yards",
+    "projected": 156.8,
+    "tier_at_freeze": "Moderate 2026 sample",
+    "market_line": 204.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -47.7,
+    "model_prob": 0.3009,
+    "signals": {},
+    "frozen_at": "2026-12-08 12:41 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   }
 }
