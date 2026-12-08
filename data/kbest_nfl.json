@@ -201,12 +201,12 @@
    ]
   },
   "14": {
-   "built": "2026-12-08 21:05 UTC",
+   "built": "2026-12-08 21:21 UTC",
    "legs": [
     {
      "ask": 0.68,
      "avg5": 63.8,
-     "bid": 0.67,
+     "bid": 0.66,
      "edge": 0.0676,
      "est": 0.7476,
      "event": "KXNFLRSHYDS-26DEC10MINNE",
@@ -244,7 +244,7 @@
     {
      "ask": 0.64,
      "avg5": 1.2,
-     "bid": 0.57,
+     "bid": 0.58,
      "edge": 0.0712,
      "est": 0.7112,
      "event": "KXNFLTD-26DEC13KCCIN",
@@ -261,11 +261,30 @@
      "week": 14
     },
     {
-     "ask": 0.62,
-     "avg5": 1.4,
-     "bid": 0.57,
+     "ask": 0.6,
+     "avg5": 1,
+     "bid": 0.53,
      "edge": 0.0712,
-     "est": 0.6912,
+     "est": 0.6712,
+     "event": "KXNFLTD-26DEC13CHIMIA",
+     "g": 12,
+     "game": "CHIMIA",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "l5": 0.6,
+     "player": "D'Andre Swift",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC13CHIMIA-CHIDSWIFT4-1",
+     "week": 14
+    },
+    {
+     "ask": 0.64,
+     "avg5": 1.4,
+     "bid": 0.59,
+     "edge": 0.0712,
+     "est": 0.7112,
      "event": "KXNFLTD-26DEC13NOCAR",
      "g": 12,
      "game": "NOCAR",
@@ -277,25 +296,6 @@
      "series": "KXNFLTD",
      "stat": "td",
      "ticker": "KXNFLTD-26DEC13NOCAR-CARCHUBBARD30-1",
-     "week": 14
-    },
-    {
-     "ask": 0.6,
-     "avg5": 280.6,
-     "bid": 0.55,
-     "edge": 0.0517,
-     "est": 0.6517,
-     "event": "KXNFLPASSYDS-26DEC13KCCIN",
-     "g": 12,
-     "game": "KCCIN",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "l5": 0.6,
-     "player": "Patrick Mahomes",
-     "proj": null,
-     "rung": 249.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC13KCCIN-KCPMAHOMES15-250",
      "week": 14
     }
    ]
@@ -433,34 +433,53 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-08 21:05 UTC",
-   "chance": 0.3982,
+   "built": "2026-12-08 21:21 UTC",
+   "chance": 0.3943,
    "legs": [
     {
-     "ask": 0.5,
-     "avg5": 285.4,
-     "bid": 0.46,
+     "ask": 0.56,
+     "avg5": 117,
+     "bid": 0.54,
      "edge": 0.0761,
-     "est": 0.5761,
-     "event": "KXNFLPASSYDS-26DEC13KCCIN",
-     "g": 12,
-     "game": "KCCIN",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "l5": 0.6,
-     "player": "Joe Burrow",
-     "proj": 234.8,
-     "rung": 274.5,
+     "est": 0.6361,
+     "event": "KXNFLPASSYDS-26DEC10MINNE",
+     "g": 5,
+     "game": "MINNE",
+     "kickoff": "2026-12-11T01:15:00Z",
+     "l5": 0.4,
+     "player": "Tommy DeVito",
+     "proj": 121.4,
+     "rung": 174.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC13KCCIN-CINJBURROW9-275",
+     "ticker": "KXNFLPASSYDS-26DEC10MINNE-NETDEVITO16-175",
      "week": 14
     },
     {
-     "ask": 0.62,
+     "ask": 0.85,
+     "avg5": 55.2,
+     "bid": 0.82,
+     "edge": 0.0216,
+     "est": 0.8716,
+     "event": "KXNFLRECYDS-26DEC10MINNE",
+     "g": 12,
+     "game": "MINNE",
+     "kickoff": "2026-12-11T01:15:00Z",
+     "l5": 0.8,
+     "player": "DeMario Douglas",
+     "proj": 35.6,
+     "rung": 9.5,
+     "series": "KXNFLRECYDS",
+     "stat": "recyd",
+     "ticker": "KXNFLRECYDS-26DEC10MINNE-NEDDOUGLAS3-10",
+     "week": 14
+    },
+    {
+     "ask": 0.64,
      "avg5": 1.4,
-     "bid": 0.57,
+     "bid": 0.59,
      "edge": 0.0712,
-     "est": 0.6912,
+     "est": 0.7112,
      "event": "KXNFLTD-26DEC13NOCAR",
      "g": 12,
      "game": "NOCAR",
@@ -475,8 +494,8 @@
      "week": 14
     }
    ],
-   "pays_k": 3.23,
-   "quote_est": 3.05
+   "pays_k": 3.28,
+   "quote_est": 3.01
   }
  }
 }
