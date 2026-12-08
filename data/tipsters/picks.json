@@ -7311,6 +7311,90 @@
    "label": "MNF PrimeTime Parlay (with @MCAnalyticsHQ)",
    "note": "Legs read from the YouTube breakdown; +370 version skipped (either-player TD leg)",
    "why": "See CeeDee, bet CeeDee; Charbonnet takeover"
+  },
+  {
+   "id": "w13-doc-382",
+   "week": 13,
+   "tipster": "doc",
+   "kind": "prop",
+   "legs": [
+    {
+     "player": "Rashid Shaheed",
+     "stat": "rec",
+     "line": 1.5,
+     "side": "over"
+    }
+   ],
+   "odds": -138,
+   "posted": "2026-12-07T23:57Z",
+   "label": "MNF Longshot Ladder (base leg)",
+   "note": "Base of a mixed ladder; the yardage rungs are logged as a separate recyd ladder",
+   "why": "Dallas worst vs explosive passes; easy man coverage"
+  },
+  {
+   "id": "w13-doc-383",
+   "week": 13,
+   "tipster": "doc",
+   "kind": "prop",
+   "legs": [
+    {
+     "player": "Rashid Shaheed",
+     "stat": "recyd",
+     "line": 29.5,
+     "side": "over"
+    }
+   ],
+   "odds": 188,
+   "rungs": [
+    {
+     "line": 49.5,
+     "odds": 550
+    },
+    {
+     "line": 69.5,
+     "odds": 1200
+    }
+   ],
+   "posted": "2026-12-07T23:57Z",
+   "label": "MNF Longshot Ladder (yardage rungs)",
+   "note": "Same post as the o1.5 receptions base leg",
+   "why": "Dallas worst vs explosive passes; easy man coverage"
+  },
+  {
+   "id": "w13-bhb-384",
+   "week": 13,
+   "tipster": "bhb",
+   "kind": "prop",
+   "legs": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "stat": "td",
+     "line": 1.5,
+     "side": "over"
+    },
+    {
+     "player": "CeeDee Lamb",
+     "stat": "td",
+     "line": 1.5,
+     "side": "over"
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "stat": "recyd",
+     "line": 99.5,
+     "side": "over"
+    },
+    {
+     "player": "CeeDee Lamb",
+     "stat": "recyd",
+     "line": 99.5,
+     "side": "over"
+    }
+   ],
+   "odds": 3073,
+   "posted": "2026-12-08T00:53Z",
+   "label": "MNF 2+ TD + 100-yd SGP (I pray you see this banger)",
+   "note": "30% profit boost on the slip; unboosted +2364"
   }
  ]
 }
