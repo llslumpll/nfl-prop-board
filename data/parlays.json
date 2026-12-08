@@ -2704,7 +2704,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-08 23:01 UTC",
+   "updated": "2026-12-08 23:21 UTC",
    "week": 14
   },
   "ml-3": {
@@ -2762,7 +2762,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-08 23:01 UTC",
+   "updated": "2026-12-08 23:21 UTC",
    "week": 14
   },
   "ml-4": {
@@ -2834,7 +2834,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-08 23:01 UTC",
+   "updated": "2026-12-08 23:21 UTC",
    "week": 14
   },
   "props-2": {
@@ -2880,7 +2880,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-08 23:01 UTC",
+   "updated": "2026-12-08 23:21 UTC",
    "week": 14
   },
   "props-3": {
@@ -2910,6 +2910,21 @@
      "call": "UNDER",
      "chance": 0.558,
      "conf": 0.5,
+     "game": "NYG@SEA",
+     "kickoff": "2026-12-13T21:25:00+00:00",
+     "kind": "prop",
+     "label": "Isaiah Likely UNDER 4.5 REC",
+     "line": 4.5,
+     "n": 165,
+     "player": "Isaiah Likely",
+     "projected": 3.0,
+     "stat": "receptions",
+     "team": "NYG"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.558,
+     "conf": 0.5,
      "game": "DET@TEN",
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "prop",
@@ -2920,7 +2935,23 @@
      "projected": 1.8,
      "stat": "receptions",
      "team": "TEN"
-    },
+    }
+   ],
+   "name": "Safest props",
+   "size": 3,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-08 23:21 UTC",
+   "week": 14
+  },
+  "props-4": {
+   "chance": 0.0969,
+   "decimal": 10.0,
+   "ev": -0.031,
+   "family": "props",
+   "good": false,
+   "id": "props-4",
+   "legs": [
     {
      "call": "UNDER",
      "chance": 0.558,
@@ -2935,23 +2966,7 @@
      "projected": 2.6,
      "stat": "receptions",
      "team": "GB"
-    }
-   ],
-   "name": "Safest props",
-   "size": 3,
-   "stake": 0.5,
-   "status": "pending",
-   "updated": "2026-12-08 23:01 UTC",
-   "week": 14
-  },
-  "props-4": {
-   "chance": 0.0888,
-   "decimal": 10.0,
-   "ev": -0.112,
-   "family": "props",
-   "good": false,
-   "id": "props-4",
-   "legs": [
+    },
     {
      "call": "UNDER",
      "chance": 0.558,
@@ -2996,48 +3011,33 @@
      "projected": 2.5,
      "stat": "receptions",
      "team": "NE"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.511,
-     "conf": 0.99,
-     "game": "IND@PHI",
-     "kickoff": "2026-12-13T18:00:00+00:00",
-     "kind": "prop",
-     "label": "Anthony Gould UNDER 18.5 REC YDS",
-     "line": 18.5,
-     "n": 182,
-     "player": "Anthony Gould",
-     "projected": 5.1,
-     "stat": "receiving_yards",
-     "team": "IND"
     }
    ],
    "name": "Safest props",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-08 23:01 UTC",
+   "updated": "2026-12-08 23:21 UTC",
    "week": 14
   },
   "td-1": {
    "chance": 0.667,
-   "decimal": 1.667,
-   "ev": 0.112,
+   "decimal": 1.695,
+   "ev": 0.131,
    "family": "td",
    "good": true,
    "id": "td-1",
    "legs": [
     {
      "chance": 0.667,
-     "decimal": 1.667,
+     "decimal": 1.695,
      "game": "LA@SF",
      "good": true,
      "kickoff": "2026-12-13T21:25:00+00:00",
      "kind": "td",
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
-     "price": 0.6,
+     "price": 0.59,
      "team": "SF"
     }
    ],
@@ -3045,27 +3045,27 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-08 23:01 UTC",
+   "updated": "2026-12-08 23:21 UTC",
    "week": 14
   },
   "td-2": {
    "chance": 0.4215,
-   "decimal": 3.206,
-   "ev": 0.351,
+   "decimal": 3.259,
+   "ev": 0.374,
    "family": "td",
    "good": true,
    "id": "td-2",
    "legs": [
     {
      "chance": 0.667,
-     "decimal": 1.667,
+     "decimal": 1.695,
      "game": "LA@SF",
      "good": true,
      "kickoff": "2026-12-13T21:25:00+00:00",
      "kind": "td",
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
-     "price": 0.6,
+     "price": 0.59,
      "team": "SF"
     },
     {
@@ -3085,27 +3085,27 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-08 23:01 UTC",
+   "updated": "2026-12-08 23:21 UTC",
    "week": 14
   },
   "td-3": {
    "chance": 0.25,
-   "decimal": 6.677,
-   "ev": 0.669,
+   "decimal": 6.519,
+   "ev": 0.63,
    "family": "td",
    "good": true,
    "id": "td-3",
    "legs": [
     {
      "chance": 0.667,
-     "decimal": 1.667,
+     "decimal": 1.695,
      "game": "LA@SF",
      "good": true,
      "kickoff": "2026-12-13T21:25:00+00:00",
      "kind": "td",
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
-     "price": 0.6,
+     "price": 0.59,
      "team": "SF"
     },
     {
@@ -3122,14 +3122,14 @@
     },
     {
      "chance": 0.593,
-     "decimal": 2.083,
+     "decimal": 2.0,
      "game": "BAL@TB",
      "good": true,
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "td",
      "label": "Derrick Henry anytime TD",
      "player": "Derrick Henry",
-     "price": 0.48,
+     "price": 0.5,
      "team": "BAL"
     }
    ],
@@ -3137,27 +3137,27 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-08 23:01 UTC",
+   "updated": "2026-12-08 23:21 UTC",
    "week": 14
   },
   "td-4": {
    "chance": 0.1377,
-   "decimal": 13.909,
-   "ev": 0.916,
+   "decimal": 13.872,
+   "ev": 0.911,
    "family": "td",
    "good": true,
    "id": "td-4",
    "legs": [
     {
      "chance": 0.667,
-     "decimal": 1.667,
+     "decimal": 1.695,
      "game": "LA@SF",
      "good": true,
      "kickoff": "2026-12-13T21:25:00+00:00",
      "kind": "td",
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
-     "price": 0.6,
+     "price": 0.59,
      "team": "SF"
     },
     {
@@ -3174,26 +3174,26 @@
     },
     {
      "chance": 0.593,
-     "decimal": 2.083,
+     "decimal": 2.0,
      "game": "BAL@TB",
      "good": true,
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "td",
      "label": "Derrick Henry anytime TD",
      "player": "Derrick Henry",
-     "price": 0.48,
+     "price": 0.5,
      "team": "BAL"
     },
     {
      "chance": 0.551,
-     "decimal": 2.083,
+     "decimal": 2.128,
      "game": "IND@PHI",
      "good": true,
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "td",
      "label": "Saquon Barkley anytime TD",
      "player": "Saquon Barkley",
-     "price": 0.48,
+     "price": 0.47,
      "team": "PHI"
     }
    ],
@@ -3201,7 +3201,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-08 23:01 UTC",
+   "updated": "2026-12-08 23:21 UTC",
    "week": 14
   }
  },
