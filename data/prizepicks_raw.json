@@ -5,7 +5,7 @@
       "receptions": 7
     },
     "Kirk Cousins": {
-      "passing_yards": 235.5,
+      "passing_yards": 234.5,
       "rushing_yards": 0.5
     },
     "Tommy DeVito": {
@@ -25,7 +25,7 @@
       "receptions": 4.5
     },
     "Jordan Addison": {
-      "receiving_yards": 39.5,
+      "receiving_yards": 36.5,
       "receptions": 3
     },
     "Aaron Jones Sr.": {
@@ -52,12 +52,16 @@
       "rushing_yards": 18.5
     },
     "Tai Felton": {
-      "receiving_yards": 15.5,
+      "receiving_yards": 16.5,
       "receptions": 1.5
+    },
+    "Kyle Williams": {
+      "receiving_yards": 2.5,
+      "receptions": 0.5
     },
     "Joe Milton III": {
       "passing_yards": 196.5,
-      "rushing_yards": 19.5
+      "rushing_yards": 20.5
     },
     "Anthony Richardson Sr.": {
       "passing_yards": 169.5,
@@ -255,7 +259,7 @@
       "rushing_yards": 17.5
     },
     "Jahmyr Gibbs": {
-      "rushing_yards": 94.5,
+      "rushing_yards": 95.5,
       "receiving_yards": 31.5
     },
     "Amon-Ra St. Brown": {
@@ -267,14 +271,13 @@
     },
     "Tony Pollard": {
       "rushing_yards": 69.5,
-      "receiving_yards": 16.5,
-      "receptions": 3.5
+      "receiving_yards": 16.5
     },
     "Jameson Williams": {
       "receiving_yards": 60.5
     },
     "Sam LaPorta": {
-      "receiving_yards": 40.5
+      "receiving_yards": 41.5
     },
     "Xavier Restrepo": {
       "receiving_yards": 36.5,
@@ -616,9 +619,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4325,
-    "matched_props": 274,
-    "excluded_goblin_demon_lines": 3557,
+    "total_projections_returned": 4336,
+    "matched_props": 275,
+    "excluded_goblin_demon_lines": 3562,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -657,5 +660,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-08T21:20:44.947603+00:00"
+  "fetched_at": "2026-12-08T21:40:37.817751+00:00"
 }
