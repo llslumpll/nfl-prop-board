@@ -30,8 +30,7 @@
       "receptions": 2.5
     },
     "Cooper Kupp": {
-      "receiving_yards": 26.5,
-      "receptions": 2.5
+      "receiving_yards": 26.5
     },
     "Ryan Flournoy": {
       "receiving_yards": 25.5,
@@ -42,8 +41,7 @@
       "receptions": 3
     },
     "Emanuel Wilson": {
-      "rushing_yards": 20.5,
-      "receptions": 0.5
+      "rushing_yards": 21.5
     },
     "Rashid Shaheed": {
       "receiving_yards": 18.5,
@@ -408,11 +406,11 @@
       "rushing_yards": 13.5
     },
     "Matthew Stafford": {
-      "passing_yards": 217.5,
+      "passing_yards": 199.5,
       "rushing_yards": 1.5
     },
     "Blake Corum": {
-      "rushing_yards": 68.5,
+      "rushing_yards": 76.5,
       "receiving_yards": 15.5,
       "receptions": 2.5
     },
@@ -427,14 +425,13 @@
       "receiving_yards": 51.5
     },
     "Konata Mumpfield": {
-      "receiving_yards": 46.5,
-      "receptions": 3.5
+      "receiving_yards": 46.5
     },
     "Keenan Allen": {
       "receiving_yards": 34.5
     },
     "Tyler Higbee": {
-      "receiving_yards": 31.5
+      "receiving_yards": 27.5
     },
     "Colby Parkinson": {
       "receiving_yards": 24.5
@@ -444,7 +441,8 @@
     },
     "Kyren Williams": {
       "rushing_yards": 24.5,
-      "receiving_yards": 19.5
+      "receiving_yards": 12.5,
+      "receptions": 2.5
     },
     "Jordan Love": {
       "passing_yards": 262.5,
@@ -511,9 +509,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 2945,
-    "matched_props": 222,
-    "excluded_goblin_demon_lines": 2381,
+    "total_projections_returned": 2976,
+    "matched_props": 220,
+    "excluded_goblin_demon_lines": 2415,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -552,5 +550,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-07T23:40:31.021495+00:00"
+  "fetched_at": "2026-12-08T00:00:41.798941+00:00"
 }
