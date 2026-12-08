@@ -2704,7 +2704,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-08 20:20 UTC",
+   "updated": "2026-12-08 20:41 UTC",
    "week": 14
   },
   "ml-3": {
@@ -2762,7 +2762,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-08 20:20 UTC",
+   "updated": "2026-12-08 20:41 UTC",
    "week": 14
   },
   "ml-4": {
@@ -2834,7 +2834,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-08 20:20 UTC",
+   "updated": "2026-12-08 20:41 UTC",
    "week": 14
   },
   "props-2": {
@@ -2880,7 +2880,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-08 20:20 UTC",
+   "updated": "2026-12-08 20:41 UTC",
    "week": 14
   },
   "props-3": {
@@ -2910,6 +2910,21 @@
      "call": "UNDER",
      "chance": 0.558,
      "conf": 0.5,
+     "game": "DET@TEN",
+     "kickoff": "2026-12-13T18:00:00+00:00",
+     "kind": "prop",
+     "label": "Xavier Restrepo UNDER 3.5 REC",
+     "line": 3.5,
+     "n": 165,
+     "player": "Xavier Restrepo",
+     "projected": 1.8,
+     "stat": "receptions",
+     "team": "TEN"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.558,
+     "conf": 0.5,
      "game": "BUF@GB",
      "kickoff": "2026-12-14T01:20:00+00:00",
      "kind": "prop",
@@ -2920,7 +2935,23 @@
      "projected": 2.6,
      "stat": "receptions",
      "team": "GB"
-    },
+    }
+   ],
+   "name": "Safest props",
+   "size": 3,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-08 20:41 UTC",
+   "week": 14
+  },
+  "props-4": {
+   "chance": 0.0888,
+   "decimal": 10.0,
+   "ev": -0.112,
+   "family": "props",
+   "good": false,
+   "id": "props-4",
+   "legs": [
     {
      "call": "UNDER",
      "chance": 0.558,
@@ -2935,23 +2966,7 @@
      "projected": 1.4,
      "stat": "receptions",
      "team": "TEN"
-    }
-   ],
-   "name": "Safest props",
-   "size": 3,
-   "stake": 0.5,
-   "status": "pending",
-   "updated": "2026-12-08 20:20 UTC",
-   "week": 14
-  },
-  "props-4": {
-   "chance": 0.0866,
-   "decimal": 10.0,
-   "ev": -0.134,
-   "family": "props",
-   "good": false,
-   "id": "props-4",
-   "legs": [
+    },
     {
      "call": "UNDER",
      "chance": 0.558,
@@ -2983,21 +2998,6 @@
      "team": "NE"
     },
     {
-     "call": "OVER",
-     "chance": 0.544,
-     "conf": 0.808,
-     "game": "DET@TEN",
-     "kickoff": "2026-12-13T18:00:00+00:00",
-     "kind": "prop",
-     "label": "Jared Goff OVER 270.5 PASS YDS",
-     "line": 270.5,
-     "n": 136,
-     "player": "Jared Goff",
-     "projected": 328.7,
-     "stat": "passing_yards",
-     "team": "DET"
-    },
-    {
      "call": "UNDER",
      "chance": 0.511,
      "conf": 0.99,
@@ -3017,7 +3017,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-08 20:20 UTC",
+   "updated": "2026-12-08 20:41 UTC",
    "week": 14
   },
   "td-1": {
@@ -3045,7 +3045,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-08 20:20 UTC",
+   "updated": "2026-12-08 20:41 UTC",
    "week": 14
   },
   "td-2": {
@@ -3085,13 +3085,13 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-08 20:20 UTC",
+   "updated": "2026-12-08 20:41 UTC",
    "week": 14
   },
   "td-3": {
    "chance": 0.2065,
-   "decimal": 8.198,
-   "ev": 0.693,
+   "decimal": 8.025,
+   "ev": 0.657,
    "family": "td",
    "good": true,
    "id": "td-3",
@@ -3122,14 +3122,14 @@
     },
     {
      "chance": 0.551,
-     "decimal": 2.174,
+     "decimal": 2.128,
      "game": "IND@PHI",
      "good": true,
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "td",
      "label": "Saquon Barkley anytime TD",
      "player": "Saquon Barkley",
-     "price": 0.46,
+     "price": 0.47,
      "team": "PHI"
     }
    ],
@@ -3137,13 +3137,13 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-08 20:20 UTC",
+   "updated": "2026-12-08 20:41 UTC",
    "week": 14
   },
   "td-4": {
    "chance": 0.1039,
-   "decimal": 18.216,
-   "ev": 0.892,
+   "decimal": 18.24,
+   "ev": 0.895,
    "family": "td",
    "good": true,
    "id": "td-4",
@@ -3174,26 +3174,26 @@
     },
     {
      "chance": 0.551,
-     "decimal": 2.174,
+     "decimal": 2.128,
      "game": "IND@PHI",
      "good": true,
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "td",
      "label": "Saquon Barkley anytime TD",
      "player": "Saquon Barkley",
-     "price": 0.46,
+     "price": 0.47,
      "team": "PHI"
     },
     {
      "chance": 0.503,
-     "decimal": 2.222,
+     "decimal": 2.273,
      "game": "CIN@KC",
      "good": true,
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "td",
      "label": "Ja'Marr Chase anytime TD",
      "player": "Ja'Marr Chase",
-     "price": 0.45,
+     "price": 0.44,
      "team": "CIN"
     }
    ],
@@ -3201,7 +3201,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-08 20:20 UTC",
+   "updated": "2026-12-08 20:41 UTC",
    "week": 14
   }
  },
