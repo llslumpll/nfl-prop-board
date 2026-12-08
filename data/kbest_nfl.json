@@ -201,7 +201,7 @@
    ]
   },
   "14": {
-   "built": "2026-12-08 06:53 UTC",
+   "built": "2026-12-08 07:00 UTC",
    "legs": [
     {
      "ask": 0.61,
@@ -244,7 +244,7 @@
     {
      "ask": 0.66,
      "avg5": 38.8,
-     "bid": 0.63,
+     "bid": 0.62,
      "edge": 0.0237,
      "est": 0.6837,
      "event": "KXNFLRECYDS-26DEC10MINNE",
@@ -263,7 +263,7 @@
     {
      "ask": 0.85,
      "avg5": 55.2,
-     "bid": 0.82,
+     "bid": 0.81,
      "edge": 0.0216,
      "est": 0.8716,
      "event": "KXNFLRECYDS-26DEC10MINNE",
@@ -280,11 +280,11 @@
      "week": 14
     },
     {
-     "ask": 0.81,
+     "ask": 0.86,
      "avg5": 57.4,
-     "bid": 0.76,
+     "bid": 0.83,
      "edge": 0.0216,
-     "est": 0.8316,
+     "est": 0.8816,
      "event": "KXNFLRECYDS-26DEC10MINNE",
      "g": 11,
      "game": "MINNE",
@@ -292,10 +292,10 @@
      "l5": 1.0,
      "player": "T.J. Hockenson",
      "proj": 48.5,
-     "rung": 24.5,
+     "rung": 19.5,
      "series": "KXNFLRECYDS",
      "stat": "recyd",
-     "ticker": "KXNFLRECYDS-26DEC10MINNE-MINTHOCKENSON87-25",
+     "ticker": "KXNFLRECYDS-26DEC10MINNE-MINTHOCKENSON87-20",
      "week": 14
     }
    ]
@@ -433,9 +433,28 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-08 06:53 UTC",
-   "chance": 0.3731,
+   "built": "2026-12-08 07:00 UTC",
+   "chance": 0.374,
    "legs": [
+    {
+     "ask": 0.55,
+     "avg5": 117,
+     "bid": 0.54,
+     "edge": 0.0761,
+     "est": 0.6261,
+     "event": "KXNFLPASSYDS-26DEC10MINNE",
+     "g": 5,
+     "game": "MINNE",
+     "kickoff": "2026-12-11T01:15:00Z",
+     "l5": 0.4,
+     "player": "Tommy DeVito",
+     "proj": 121.4,
+     "rung": 174.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC10MINNE-NETDEVITO16-175",
+     "week": 14
+    },
     {
      "ask": 0.61,
      "avg5": 49,
@@ -456,46 +475,27 @@
      "week": 14
     },
     {
-     "ask": 0.59,
-     "avg5": 245.2,
-     "bid": 0.56,
-     "edge": 0.0566,
-     "est": 0.6466,
-     "event": "KXNFLPASSYDS-26DEC10MINNE",
-     "g": 13,
-     "game": "MINNE",
-     "kickoff": "2026-12-11T01:15:00Z",
-     "l5": 0.4,
-     "player": "Kirk Cousins",
-     "proj": 244.0,
-     "rung": 224.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC10MINNE-MINKCOUSINS8-225",
-     "week": 14
-    },
-    {
-     "ask": 0.83,
-     "avg5": 90.6,
-     "bid": 0.8,
+     "ask": 0.86,
+     "avg5": 57.4,
+     "bid": 0.83,
      "edge": 0.0216,
-     "est": 0.8516,
+     "est": 0.8816,
      "event": "KXNFLRECYDS-26DEC10MINNE",
-     "g": 13,
+     "g": 11,
      "game": "MINNE",
      "kickoff": "2026-12-11T01:15:00Z",
-     "l5": 0.8,
-     "player": "Justin Jefferson",
-     "proj": 80.0,
-     "rung": 49.5,
+     "l5": 1.0,
+     "player": "T.J. Hockenson",
+     "proj": 48.5,
+     "rung": 19.5,
      "series": "KXNFLRECYDS",
      "stat": "recyd",
-     "ticker": "KXNFLRECYDS-26DEC10MINNE-MINJJEFFERSON18-50",
+     "ticker": "KXNFLRECYDS-26DEC10MINNE-MINTHOCKENSON87-20",
      "week": 14
     }
    ],
-   "pays_k": 3.35,
-   "quote_est": 3.07
+   "pays_k": 3.47,
+   "quote_est": 3.17
   }
  }
 }
