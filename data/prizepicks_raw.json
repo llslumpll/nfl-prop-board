@@ -452,13 +452,13 @@
     "Tyler Higbee": {
       "receiving_yards": 27.5
     },
-    "Kaelon Black": {
-      "rushing_yards": 25.5
-    },
     "Kyren Williams": {
       "rushing_yards": 25.5,
       "receiving_yards": 12.5,
       "receptions": 2.5
+    },
+    "Kaelon Black": {
+      "rushing_yards": 24.5
     },
     "Colby Parkinson": {
       "receiving_yards": 19.5
@@ -540,9 +540,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 3167,
+    "total_projections_returned": 3164,
     "matched_props": 235,
-    "excluded_goblin_demon_lines": 2594,
+    "excluded_goblin_demon_lines": 2593,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -581,5 +581,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-08T04:00:41.107022+00:00"
+  "fetched_at": "2026-12-08T04:20:31.191094+00:00"
 }
