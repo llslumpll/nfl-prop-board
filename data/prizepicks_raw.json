@@ -41,23 +41,26 @@
       "receptions": 3
     },
     "Emanuel Wilson": {
-      "rushing_yards": 21.5,
+      "rushing_yards": 20.5,
       "receptions": 0.5
     },
     "Rashid Shaheed": {
       "receiving_yards": 18.5,
       "receptions": 2,
-      "rushing_yards": 1.5
+      "rushing_yards": 0.5
     },
     "Brevyn Spann-Ford": {
       "receiving_yards": 15.5
     },
     "Kendre Miller": {
       "rushing_yards": 8.5,
-      "receiving_yards": 4.5
+      "receiving_yards": 5.5
     },
     "Tory Horton": {
       "receiving_yards": 7.5
+    },
+    "Luke Schoonmaker": {
+      "receiving_yards": 4.5
     },
     "Kirk Cousins": {
       "passing_yards": 235.5,
@@ -403,7 +406,7 @@
       "receiving_yards": 52.5
     },
     "Brock Purdy": {
-      "passing_yards": 250.5,
+      "passing_yards": 260.5,
       "rushing_yards": 13.5
     },
     "Matthew Stafford": {
@@ -510,9 +513,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 2977,
-    "matched_props": 221,
-    "excluded_goblin_demon_lines": 2415,
+    "total_projections_returned": 3000,
+    "matched_props": 222,
+    "excluded_goblin_demon_lines": 2432,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -551,5 +554,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-08T00:40:32.959197+00:00"
+  "fetched_at": "2026-12-08T01:01:08.264058+00:00"
 }
