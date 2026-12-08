@@ -2704,7 +2704,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-08 16:01 UTC",
+   "updated": "2026-12-08 16:20 UTC",
    "week": 14
   },
   "ml-3": {
@@ -2762,7 +2762,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-08 16:01 UTC",
+   "updated": "2026-12-08 16:20 UTC",
    "week": 14
   },
   "ml-4": {
@@ -2834,7 +2834,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-08 16:01 UTC",
+   "updated": "2026-12-08 16:20 UTC",
    "week": 14
   },
   "props-2": {
@@ -2880,17 +2880,32 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-08 16:01 UTC",
+   "updated": "2026-12-08 16:20 UTC",
    "week": 14
   },
   "props-3": {
-   "chance": 0.1651,
+   "chance": 0.1694,
    "decimal": 6.0,
-   "ev": -0.009,
+   "ev": 0.016,
    "family": "props",
    "good": false,
    "id": "props-3",
    "legs": [
+    {
+     "call": "UNDER",
+     "chance": 0.558,
+     "conf": 0.5,
+     "game": "BUF@GB",
+     "kickoff": "2026-12-14T01:20:00+00:00",
+     "kind": "prop",
+     "label": "Matthew Golden UNDER 5.5 REC",
+     "line": 5.5,
+     "n": 165,
+     "player": "Matthew Golden",
+     "projected": 2.6,
+     "stat": "receptions",
+     "team": "GB"
+    },
     {
      "call": "UNDER",
      "chance": 0.558,
@@ -2920,7 +2935,23 @@
      "projected": 328.7,
      "stat": "passing_yards",
      "team": "DET"
-    },
+    }
+   ],
+   "name": "Safest props",
+   "size": 3,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-08 16:20 UTC",
+   "week": 14
+  },
+  "props-4": {
+   "chance": 0.0726,
+   "decimal": 10.0,
+   "ev": -0.274,
+   "family": "props",
+   "good": false,
+   "id": "props-4",
+   "legs": [
     {
      "call": "OVER",
      "chance": 0.544,
@@ -2935,23 +2966,7 @@
      "projected": 244.0,
      "stat": "passing_yards",
      "team": "MIN"
-    }
-   ],
-   "name": "Safest props",
-   "size": 3,
-   "stake": 0.5,
-   "status": "pending",
-   "updated": "2026-12-08 16:01 UTC",
-   "week": 14
-  },
-  "props-4": {
-   "chance": 0.0673,
-   "decimal": 10.0,
-   "ev": -0.327,
-   "family": "props",
-   "good": false,
-   "id": "props-4",
-   "legs": [
+    },
     {
      "call": "UNDER",
      "chance": 0.511,
@@ -2970,21 +2985,6 @@
     {
      "call": "UNDER",
      "chance": 0.511,
-     "conf": 0.888,
-     "game": "BUF@GB",
-     "kickoff": "2026-12-14T01:20:00+00:00",
-     "kind": "prop",
-     "label": "Matthew Golden UNDER 73.5 REC YDS",
-     "line": 73.5,
-     "n": 182,
-     "player": "Matthew Golden",
-     "projected": 36.6,
-     "stat": "receiving_yards",
-     "team": "GB"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.511,
      "conf": 0.753,
      "game": "DET@TEN",
      "kickoff": "2026-12-13T18:00:00+00:00",
@@ -2998,46 +2998,46 @@
      "team": "TEN"
     },
     {
-     "call": "OVER",
-     "chance": 0.504,
-     "conf": 0.806,
-     "game": "BAL@TB",
-     "kickoff": "2026-12-13T18:00:00+00:00",
+     "call": "UNDER",
+     "chance": 0.511,
+     "conf": 0.712,
+     "game": "BUF@GB",
+     "kickoff": "2026-12-14T01:20:00+00:00",
      "kind": "prop",
-     "label": "Ja'Kobi Lane OVER 18.5 REC YDS",
-     "line": 18.5,
-     "n": 250,
-     "player": "Ja'Kobi Lane",
-     "projected": 38.2,
+     "label": "Christian Watson UNDER 70.5 REC YDS",
+     "line": 70.5,
+     "n": 182,
+     "player": "Christian Watson",
+     "projected": 49.8,
      "stat": "receiving_yards",
-     "team": "BAL"
+     "team": "GB"
     }
    ],
    "name": "Safest props",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-08 16:01 UTC",
+   "updated": "2026-12-08 16:20 UTC",
    "week": 14
   },
   "td-1": {
    "chance": 0.33,
-   "decimal": 4.545,
-   "ev": 0.5,
+   "decimal": 4.348,
+   "ev": 0.435,
    "family": "td",
    "good": true,
    "id": "td-1",
    "legs": [
     {
      "chance": 0.33,
-     "decimal": 4.545,
+     "decimal": 4.348,
      "game": "MIN@NE",
      "good": true,
      "kickoff": "2026-12-11T01:15:00+00:00",
      "kind": "td",
      "label": "Jordan Addison anytime TD",
      "player": "Jordan Addison",
-     "price": 0.22,
+     "price": 0.23,
      "team": "MIN"
     }
    ],
@@ -3045,39 +3045,39 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-08 16:01 UTC",
+   "updated": "2026-12-08 16:20 UTC",
    "week": 14
   },
   "td-2": {
    "chance": 0.1089,
-   "decimal": 32.465,
-   "ev": 2.535,
+   "decimal": 33.445,
+   "ev": 2.642,
    "family": "td",
    "good": true,
    "id": "td-2",
    "legs": [
     {
      "chance": 0.33,
-     "decimal": 4.545,
+     "decimal": 4.348,
      "game": "MIN@NE",
      "good": true,
      "kickoff": "2026-12-11T01:15:00+00:00",
      "kind": "td",
      "label": "Jordan Addison anytime TD",
      "player": "Jordan Addison",
-     "price": 0.22,
+     "price": 0.23,
      "team": "MIN"
     },
     {
      "chance": 0.33,
-     "decimal": 7.143,
+     "decimal": 7.692,
      "game": "MIN@NE",
      "good": true,
      "kickoff": "2026-12-11T01:15:00+00:00",
      "kind": "td",
      "label": "Romeo Doubs anytime TD",
      "player": "Romeo Doubs",
-     "price": 0.14,
+     "price": 0.13,
      "team": "NE"
     }
    ],
@@ -3085,39 +3085,39 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-08 16:01 UTC",
+   "updated": "2026-12-08 16:20 UTC",
    "week": 14
   },
   "td-3": {
    "chance": 0.0282,
-   "decimal": 202.906,
-   "ev": 4.723,
+   "decimal": 209.03,
+   "ev": 4.896,
    "family": "td",
    "good": true,
    "id": "td-3",
    "legs": [
     {
      "chance": 0.33,
-     "decimal": 4.545,
+     "decimal": 4.348,
      "game": "MIN@NE",
      "good": true,
      "kickoff": "2026-12-11T01:15:00+00:00",
      "kind": "td",
      "label": "Jordan Addison anytime TD",
      "player": "Jordan Addison",
-     "price": 0.22,
+     "price": 0.23,
      "team": "MIN"
     },
     {
      "chance": 0.33,
-     "decimal": 7.143,
+     "decimal": 7.692,
      "game": "MIN@NE",
      "good": true,
      "kickoff": "2026-12-11T01:15:00+00:00",
      "kind": "td",
      "label": "Romeo Doubs anytime TD",
      "player": "Romeo Doubs",
-     "price": 0.14,
+     "price": 0.13,
      "team": "NE"
     },
     {
@@ -3137,39 +3137,39 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-08 16:01 UTC",
+   "updated": "2026-12-08 16:20 UTC",
    "week": 14
   },
   "td-4": {
    "chance": 0.0051,
-   "decimal": 1449.356,
-   "ev": 6.399,
+   "decimal": 1393.604,
+   "ev": 6.115,
    "family": "td",
    "good": true,
    "id": "td-4",
    "legs": [
     {
      "chance": 0.33,
-     "decimal": 4.545,
+     "decimal": 4.348,
      "game": "MIN@NE",
      "good": true,
      "kickoff": "2026-12-11T01:15:00+00:00",
      "kind": "td",
      "label": "Jordan Addison anytime TD",
      "player": "Jordan Addison",
-     "price": 0.22,
+     "price": 0.23,
      "team": "MIN"
     },
     {
      "chance": 0.33,
-     "decimal": 7.143,
+     "decimal": 7.692,
      "game": "MIN@NE",
      "good": true,
      "kickoff": "2026-12-11T01:15:00+00:00",
      "kind": "td",
      "label": "Romeo Doubs anytime TD",
      "player": "Romeo Doubs",
-     "price": 0.14,
+     "price": 0.13,
      "team": "NE"
     },
     {
@@ -3186,14 +3186,14 @@
     },
     {
      "chance": 0.181,
-     "decimal": 7.143,
+     "decimal": 6.667,
      "game": "MIN@NE",
      "good": true,
      "kickoff": "2026-12-11T01:15:00+00:00",
      "kind": "td",
      "label": "Mack Hollins anytime TD",
      "player": "Mack Hollins",
-     "price": 0.14,
+     "price": 0.15,
      "team": "NE"
     }
    ],
@@ -3201,7 +3201,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-08 16:01 UTC",
+   "updated": "2026-12-08 16:20 UTC",
    "week": 14
   }
  },
