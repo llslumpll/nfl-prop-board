@@ -4,7 +4,7 @@
       "passing_yards": 235.5
     },
     "Tommy DeVito": {
-      "passing_yards": 182.5,
+      "passing_yards": 181.5,
       "rushing_yards": 15.5
     },
     "Justin Jefferson": {
@@ -26,7 +26,7 @@
       "receiving_yards": 8.5
     },
     "Jordan Addison": {
-      "receiving_yards": 33.5
+      "receiving_yards": 34.5
     },
     "DeMario Douglas": {
       "receiving_yards": 30.5
@@ -41,7 +41,7 @@
       "receiving_yards": 22.5
     },
     "Eli Raridon": {
-      "receiving_yards": 22.5
+      "receiving_yards": 21.5
     },
     "Corey Kiner": {
       "rushing_yards": 19.5
@@ -329,7 +329,8 @@
       "rushing_yards": 31.5
     },
     "James Cook III": {
-      "rushing_yards": 91.5
+      "rushing_yards": 91.5,
+      "receiving_yards": 11.5
     },
     "Matthew Golden": {
       "receiving_yards": 73.5
@@ -349,13 +350,16 @@
       "receiving_yards": 35.5
     },
     "Khalil Shakir": {
-      "receiving_yards": 31.5
+      "receiving_yards": 30.5
     },
     "Dalton Kincaid": {
       "receiving_yards": 29.5
     },
+    "Savion Williams": {
+      "receiving_yards": 16.5
+    },
     "Ty Johnson": {
-      "receiving_yards": 15.5,
+      "receiving_yards": 14.5,
       "rushing_yards": 4.5
     },
     "Chris Brooks": {
@@ -377,9 +381,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 1804,
-    "matched_props": 152,
-    "excluded_goblin_demon_lines": 1496,
+    "total_projections_returned": 1853,
+    "matched_props": 154,
+    "excluded_goblin_demon_lines": 1537,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -418,5 +422,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-08T11:40:36.114364+00:00"
+  "fetched_at": "2026-12-08T12:00:49.745905+00:00"
 }
