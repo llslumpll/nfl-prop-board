@@ -201,8 +201,27 @@
    ]
   },
   "14": {
-   "built": "2026-12-09 18:21 UTC",
+   "built": "2026-12-09 18:40 UTC",
    "legs": [
+    {
+     "ask": 0.68,
+     "avg5": 63.8,
+     "bid": 0.67,
+     "edge": 0.0704,
+     "est": 0.7504,
+     "event": "KXNFLRSHYDS-26DEC10MINNE",
+     "g": 12,
+     "game": "MINNE",
+     "kickoff": "2026-12-11T01:15:00Z",
+     "l5": 0.6,
+     "player": "Rhamondre Stevenson",
+     "proj": 47.3,
+     "rung": 39.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-26DEC10MINNE-NERSTEVENSON38-40",
+     "week": 14
+    },
     {
      "ask": 0.61,
      "avg5": 49,
@@ -225,7 +244,7 @@
     {
      "ask": 0.62,
      "avg5": 1.2,
-     "bid": 0.6,
+     "bid": 0.61,
      "edge": 0.0664,
      "est": 0.6864,
      "event": "KXNFLTD-26DEC13KCCIN",
@@ -258,25 +277,6 @@
      "series": "KXNFLTD",
      "stat": "td",
      "ticker": "KXNFLTD-26DEC13NOCAR-CARCHUBBARD30-1",
-     "week": 14
-    },
-    {
-     "ask": 0.63,
-     "avg5": 65,
-     "bid": 0.6,
-     "edge": 0.0617,
-     "est": 0.6917,
-     "event": "KXNFLRSHYDS-26DEC13DENNYJ",
-     "g": 8,
-     "game": "DENNYJ",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "l5": 0.4,
-     "player": "Jonah Coleman",
-     "proj": 45.7,
-     "rung": 59.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC13DENNYJ-DENJCOLEMAN20-60",
      "week": 14
     },
     {
@@ -433,7 +433,7 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-09 18:21 UTC",
+   "built": "2026-12-09 18:40 UTC",
    "chance": 0.4272,
    "legs": [
     {
