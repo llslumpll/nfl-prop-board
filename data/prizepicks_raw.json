@@ -351,13 +351,13 @@
       "receiving_yards": 21.5,
       "rushing_yards": 17.5
     },
+    "Geno Smith": {
+      "passing_yards": 212.5,
+      "rushing_yards": 3.5
+    },
     "Bo Nix": {
       "passing_yards": 206.5,
       "rushing_yards": 8.5
-    },
-    "Geno Smith": {
-      "passing_yards": 203.5,
-      "rushing_yards": 3.5
     },
     "Jonah Coleman": {
       "rushing_yards": 73.5,
@@ -368,13 +368,13 @@
       "receiving_yards": 58.5,
       "receptions": 3.5
     },
-    "Breece Hall": {
-      "rushing_yards": 53.5,
-      "receiving_yards": 20.5
-    },
     "Braelon Allen": {
       "rushing_yards": 45.5,
       "receiving_yards": 6.5
+    },
+    "Breece Hall": {
+      "rushing_yards": 42.5,
+      "receiving_yards": 20.5
     },
     "Jaylen Waddle": {
       "receiving_yards": 35.5
@@ -474,7 +474,7 @@
       "receiving_yards": 45.5
     },
     "Mike Washington Jr.": {
-      "rushing_yards": 30.5
+      "rushing_yards": 31.5
     },
     "Jaxon Smith-Njigba": {
       "receiving_yards": 95.5
@@ -485,7 +485,7 @@
     },
     "J.J. McCarthy": {
       "passing_yards": 213.5,
-      "rushing_yards": 12.5
+      "rushing_yards": 14.5
     },
     "Zach Charbonnet": {
       "rushing_yards": 72.5,
@@ -657,9 +657,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4816,
+    "total_projections_returned": 4906,
     "matched_props": 293,
-    "excluded_goblin_demon_lines": 3993,
+    "excluded_goblin_demon_lines": 4077,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -670,6 +670,8 @@
       "field goal yards (combo)",
       "first fg distance (combo)",
       "halves with 100+ pass yards",
+      "halves with 25+ receiving yards",
+      "halves with 25+ rush yards",
       "int",
       "kicking points",
       "kicking points (combo)",
@@ -688,9 +690,7 @@
       "pat made (combo)",
       "punt touchbacks (combo)",
       "punts",
-      "punts (combo)",
-      "punts inside 20",
-      "quarters with 25+ pass yards"
+      "punts (combo)"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -698,5 +698,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-09T02:40:39.611821+00:00"
+  "fetched_at": "2026-12-09T03:00:49.404339+00:00"
 }
