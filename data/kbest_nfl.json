@@ -201,7 +201,7 @@
    ]
   },
   "14": {
-   "built": "2026-12-09 14:41 UTC",
+   "built": "2026-12-09 15:01 UTC",
    "legs": [
     {
      "ask": 0.68,
@@ -433,50 +433,50 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-09 14:41 UTC",
-   "chance": 0.4204,
+   "built": "2026-12-09 15:01 UTC",
+   "chance": 0.4077,
    "legs": [
     {
-     "ask": 0.53,
-     "avg5": 257.8,
-     "bid": 0.17,
+     "ask": 0.5,
+     "avg5": 285.4,
+     "bid": 0.47,
      "edge": 0.0939,
-     "est": 0.6239,
-     "event": "KXNFLPASSYDS-26DEC13NOCAR",
+     "est": 0.5939,
+     "event": "KXNFLPASSYDS-26DEC13KCCIN",
      "g": 12,
-     "game": "NOCAR",
+     "game": "KCCIN",
      "kickoff": "2026-12-13T18:00:00Z",
-     "l5": 0.4,
-     "player": "Bryce Young",
-     "proj": 204.7,
+     "l5": 0.6,
+     "player": "Joe Burrow",
+     "proj": 234.8,
      "rung": 274.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC13NOCAR-CARBYOUNG9-275",
+     "ticker": "KXNFLPASSYDS-26DEC13KCCIN-CINJBURROW9-275",
      "week": 14
     },
     {
-     "ask": 0.58,
-     "avg5": 219.8,
-     "bid": 0.55,
-     "edge": 0.0939,
-     "est": 0.6739,
-     "event": "KXNFLPASSYDS-26DEC13NYGSEA",
-     "g": 8,
-     "game": "NYGSEA",
-     "kickoff": "2026-12-13T21:25:00Z",
+     "ask": 0.62,
+     "avg5": 1.4,
+     "bid": 0.59,
+     "edge": 0.0664,
+     "est": 0.6864,
+     "event": "KXNFLTD-26DEC13NOCAR",
+     "g": 12,
+     "game": "NOCAR",
+     "kickoff": "2026-12-13T18:00:00Z",
      "l5": 0.6,
-     "player": "J.J. McCarthy",
-     "proj": 159.3,
-     "rung": 199.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC13NYGSEA-NYGJMCCARTHY9-200",
+     "player": "Chuba Hubbard",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC13NOCAR-CARCHUBBARD30-1",
      "week": 14
     }
    ],
-   "pays_k": 3.25,
-   "quote_est": 3.07
+   "pays_k": 3.23,
+   "quote_est": 3.05
   }
  }
 }
