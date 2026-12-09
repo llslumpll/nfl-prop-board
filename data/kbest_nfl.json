@@ -201,7 +201,7 @@
    ]
   },
   "14": {
-   "built": "2026-12-09 21:20 UTC",
+   "built": "2026-12-09 21:41 UTC",
    "legs": [
     {
      "ask": 0.61,
@@ -433,15 +433,15 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-09 21:20 UTC",
-   "chance": 0.4137,
+   "built": "2026-12-09 21:41 UTC",
+   "chance": 0.4109,
    "legs": [
     {
-     "ask": 0.52,
+     "ask": 0.51,
      "avg5": 117,
-     "bid": 0.51,
+     "bid": 0.5,
      "edge": 0.0939,
-     "est": 0.6139,
+     "est": 0.6039,
      "event": "KXNFLPASSYDS-26DEC10MINNE",
      "g": 5,
      "game": "MINNE",
@@ -456,27 +456,27 @@
      "week": 14
     },
     {
-     "ask": 0.58,
-     "avg5": 219.8,
-     "bid": 0.53,
-     "edge": 0.0939,
-     "est": 0.6739,
-     "event": "KXNFLPASSYDS-26DEC13NYGSEA",
+     "ask": 0.61,
+     "avg5": 49,
+     "bid": 0.6,
+     "edge": 0.0704,
+     "est": 0.6804,
+     "event": "KXNFLRSHYDS-26DEC10MINNE",
      "g": 8,
-     "game": "NYGSEA",
-     "kickoff": "2026-12-13T21:25:00Z",
+     "game": "MINNE",
+     "kickoff": "2026-12-11T01:15:00Z",
      "l5": 0.6,
-     "player": "J.J. McCarthy",
-     "proj": 159.3,
-     "rung": 199.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC13NYGSEA-NYGJMCCARTHY9-200",
+     "player": "Jordan Mason",
+     "proj": 39.6,
+     "rung": 39.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-26DEC10MINNE-MINJMASON27-40",
      "week": 14
     }
    ],
-   "pays_k": 3.32,
-   "quote_est": 3.13
+   "pays_k": 3.21,
+   "quote_est": 3.03
   }
  }
 }
