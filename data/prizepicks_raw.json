@@ -114,18 +114,19 @@
       "receiving_yards": 64.5
     },
     "Chris Olave": {
-      "receiving_yards": 56.5
+      "receiving_yards": 56.5,
+      "receptions": 4.5
     },
     "Travis Etienne Jr.": {
       "rushing_yards": 49.5,
-      "receiving_yards": 9.5
+      "receiving_yards": 8.5
     },
     "Jalen Coker": {
       "receiving_yards": 45.5,
       "receptions": 3.5
     },
     "Audric Estime": {
-      "rushing_yards": 41.5,
+      "rushing_yards": 40.5,
       "receiving_yards": 2.5
     },
     "Jordyn Tyson": {
@@ -218,12 +219,12 @@
     "Ted Hurst III": {
       "receiving_yards": 24.5
     },
-    "Chris Godwin Jr.": {
-      "receiving_yards": 24.5
-    },
     "Justice Hill": {
       "receiving_yards": 23.5,
       "rushing_yards": 18.5
+    },
+    "Chris Godwin Jr.": {
+      "receiving_yards": 23.5
     },
     "Ja'Kobi Lane": {
       "receiving_yards": 18.5,
@@ -365,8 +366,7 @@
       "receptions": 2.5
     },
     "Garrett Wilson": {
-      "receiving_yards": 58.5,
-      "receptions": 3.5
+      "receiving_yards": 58.5
     },
     "Braelon Allen": {
       "rushing_yards": 45.5,
@@ -657,9 +657,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4906,
+    "total_projections_returned": 5032,
     "matched_props": 293,
-    "excluded_goblin_demon_lines": 4077,
+    "excluded_goblin_demon_lines": 4199,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -698,5 +698,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-09T03:00:49.404339+00:00"
+  "fetched_at": "2026-12-09T03:20:40.237393+00:00"
 }
