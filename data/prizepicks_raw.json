@@ -131,11 +131,16 @@
       "receiving_yards": 2.5
     },
     "Jordyn Tyson": {
-      "receiving_yards": 32.5,
-      "receptions": 3.5
+      "receiving_yards": 31.5
     },
     "Devaughn Vele": {
       "receiving_yards": 29.5
+    },
+    "Darren Waller": {
+      "receiving_yards": 22.5
+    },
+    "Tommy Tremble": {
+      "receiving_yards": 17.5
     },
     "Juwan Johnson": {
       "receiving_yards": 12.5,
@@ -145,7 +150,7 @@
       "receiving_yards": 11.5
     },
     "Alvin Kamara": {
-      "receiving_yards": 6.5,
+      "receiving_yards": 5.5,
       "rushing_yards": 4.5
     },
     "C.J. Stroud": {
@@ -419,7 +424,7 @@
       "receptions": 2.5
     },
     "Tee Higgins": {
-      "receiving_yards": 60.5
+      "receiving_yards": 61.5
     },
     "Josh Downs": {
       "receiving_yards": 49.5
@@ -436,17 +441,16 @@
     },
     "Chase Brown": {
       "rushing_yards": 29.5,
-      "receiving_yards": 19.5,
-      "receptions": 3.5
-    },
-    "Mike Gesicki": {
-      "receiving_yards": 22.5
+      "receiving_yards": 19.5
     },
     "Xavier Worthy": {
       "receiving_yards": 21.5
     },
+    "Mike Gesicki": {
+      "receiving_yards": 21.5
+    },
     "Andrei Iosivas": {
-      "receiving_yards": 19.5
+      "receiving_yards": 20.5
     },
     "Noah Gray": {
       "receiving_yards": 16.5
@@ -669,9 +673,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 5499,
+    "total_projections_returned": 5513,
     "matched_props": 299,
-    "excluded_goblin_demon_lines": 4582,
+    "excluded_goblin_demon_lines": 4596,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -710,5 +714,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-09T13:20:46.226391+00:00"
+  "fetched_at": "2026-12-09T13:40:42.344719+00:00"
 }
