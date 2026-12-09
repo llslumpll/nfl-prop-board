@@ -201,7 +201,7 @@
    ]
   },
   "14": {
-   "built": "2026-12-09 14:01 UTC",
+   "built": "2026-12-09 14:20 UTC",
    "legs": [
     {
      "ask": 0.68,
@@ -433,69 +433,50 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-09 14:01 UTC",
-   "chance": 0.3961,
+   "built": "2026-12-09 14:20 UTC",
+   "chance": 0.4109,
    "legs": [
     {
-     "ask": 0.68,
-     "avg5": 63.8,
-     "bid": 0.66,
+     "ask": 0.61,
+     "avg5": 49,
+     "bid": 0.6,
      "edge": 0.0704,
-     "est": 0.7504,
+     "est": 0.6804,
      "event": "KXNFLRSHYDS-26DEC10MINNE",
-     "g": 12,
+     "g": 8,
      "game": "MINNE",
      "kickoff": "2026-12-11T01:15:00Z",
      "l5": 0.6,
-     "player": "Rhamondre Stevenson",
-     "proj": 47.3,
+     "player": "Jordan Mason",
+     "proj": 39.6,
      "rung": 39.5,
      "series": "KXNFLRSHYDS",
      "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC10MINNE-NERSTEVENSON38-40",
+     "ticker": "KXNFLRSHYDS-26DEC10MINNE-MINJMASON27-40",
      "week": 14
     },
     {
-     "ask": 0.65,
-     "avg5": 65,
-     "bid": 0.53,
-     "edge": 0.0617,
-     "est": 0.7117,
-     "event": "KXNFLRSHYDS-26DEC13DENNYJ",
-     "g": 8,
-     "game": "DENNYJ",
+     "ask": 0.51,
+     "avg5": 257.8,
+     "bid": 0.17,
+     "edge": 0.0939,
+     "est": 0.6039,
+     "event": "KXNFLPASSYDS-26DEC13NOCAR",
+     "g": 12,
+     "game": "NOCAR",
      "kickoff": "2026-12-13T18:00:00Z",
      "l5": 0.4,
-     "player": "Jonah Coleman",
-     "proj": 45.7,
-     "rung": 59.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC13DENNYJ-DENJCOLEMAN20-60",
-     "week": 14
-    },
-    {
-     "ask": 0.68,
-     "avg5": 72.6,
-     "bid": 0.53,
-     "edge": 0.0617,
-     "est": 0.7417,
-     "event": "KXNFLRSHYDS-26DEC13NYGSEA",
-     "g": 5,
-     "game": "NYGSEA",
-     "kickoff": "2026-12-13T21:25:00Z",
-     "l5": 0.6,
-     "player": "Zach Charbonnet",
-     "proj": 45.6,
-     "rung": 59.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC13NYGSEA-SEAZCHARBONNET26-60",
+     "player": "Bryce Young",
+     "proj": 204.7,
+     "rung": 274.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC13NOCAR-CARBYOUNG9-275",
      "week": 14
     }
    ],
-   "pays_k": 3.33,
-   "quote_est": 3.05
+   "pays_k": 3.21,
+   "quote_est": 3.03
   }
  }
 }
