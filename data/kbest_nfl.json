@@ -201,7 +201,7 @@
    ]
   },
   "14": {
-   "built": "2026-12-09 04:40 UTC",
+   "built": "2026-12-09 05:01 UTC",
    "legs": [
     {
      "ask": 0.68,
@@ -244,7 +244,7 @@
     {
      "ask": 0.64,
      "avg5": 1.2,
-     "bid": 0.59,
+     "bid": 0.58,
      "edge": 0.0664,
      "est": 0.7064,
      "event": "KXNFLTD-26DEC13KCCIN",
@@ -280,11 +280,11 @@
      "week": 14
     },
     {
-     "ask": 0.63,
+     "ask": 0.6,
      "avg5": 1.4,
      "bid": 0.59,
      "edge": 0.0664,
-     "est": 0.6964,
+     "est": 0.6664,
      "event": "KXNFLTD-26DEC13NOCAR",
      "g": 12,
      "game": "NOCAR",
@@ -433,50 +433,50 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-09 04:40 UTC",
-   "chance": 0.41,
+   "built": "2026-12-09 05:01 UTC",
+   "chance": 0.4275,
    "legs": [
     {
-     "ask": 0.62,
-     "avg5": 49,
-     "bid": 0.59,
-     "edge": 0.0704,
-     "est": 0.6904,
-     "event": "KXNFLRSHYDS-26DEC10MINNE",
-     "g": 8,
+     "ask": 0.55,
+     "avg5": 117,
+     "bid": 0.54,
+     "edge": 0.0939,
+     "est": 0.6439,
+     "event": "KXNFLPASSYDS-26DEC10MINNE",
+     "g": 5,
      "game": "MINNE",
      "kickoff": "2026-12-11T01:15:00Z",
-     "l5": 0.6,
-     "player": "Jordan Mason",
-     "proj": 39.6,
-     "rung": 39.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC10MINNE-MINJMASON27-40",
+     "l5": 0.4,
+     "player": "Tommy DeVito",
+     "proj": 121.4,
+     "rung": 174.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC10MINNE-NETDEVITO16-175",
      "week": 14
     },
     {
-     "ask": 0.5,
-     "avg5": 285.4,
-     "bid": 0.48,
+     "ask": 0.57,
+     "avg5": 219.8,
+     "bid": 0.54,
      "edge": 0.0939,
-     "est": 0.5939,
-     "event": "KXNFLPASSYDS-26DEC13KCCIN",
-     "g": 12,
-     "game": "KCCIN",
-     "kickoff": "2026-12-13T18:00:00Z",
+     "est": 0.6639,
+     "event": "KXNFLPASSYDS-26DEC13NYGSEA",
+     "g": 8,
+     "game": "NYGSEA",
+     "kickoff": "2026-12-13T21:25:00Z",
      "l5": 0.6,
-     "player": "Joe Burrow",
-     "proj": 234.8,
-     "rung": 274.5,
+     "player": "J.J. McCarthy",
+     "proj": 159.3,
+     "rung": 199.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC13KCCIN-CINJBURROW9-275",
+     "ticker": "KXNFLPASSYDS-26DEC13NYGSEA-NYGJMCCARTHY9-200",
      "week": 14
     }
    ],
-   "pays_k": 3.23,
-   "quote_est": 3.05
+   "pays_k": 3.19,
+   "quote_est": 3.01
   }
  }
 }
