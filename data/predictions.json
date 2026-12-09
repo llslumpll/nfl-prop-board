@@ -52388,7 +52388,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [],
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ],
     "line_attached_at": "2026-12-08 17:21 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-08 17:21 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -52513,8 +52516,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ],
     "line_attached_at": "2026-12-08 16:20 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-08 16:20 UTC, before kickoff. Call set from the frozen projection vs this line."
@@ -53817,8 +53819,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Romeo Doubs|receiving_yards|14": {
@@ -53966,9 +53967,7 @@
     "graded_at": null,
     "line_attached_at": "2026-12-08 23:50 UTC",
     "line_attach_note": "Projection frozen 2026-12-08 06:53 UTC; this prizepicks line was first seen 2026-12-08 23:50 UTC, before kickoff. Call set from the frozen projection vs this line.",
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Drew Lock|any_td|14": {
     "player": "Drew Lock",
@@ -54188,7 +54187,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "Cam Ward|passing_yards|14": {
     "player": "Cam Ward",
