@@ -53623,8 +53623,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Blake Corum|rushing_yards|14": {
@@ -54267,6 +54266,31 @@
     "graded_at": null,
     "best5_tags": [
       "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Bucky Irving|rushing_yards|14": {
+    "player": "Bucky Irving",
+    "team": "TB",
+    "opponent": "BAL",
+    "week": 14,
+    "stat": "rushing_yards",
+    "projected": 68.6,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 89.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -20.9,
+    "model_prob": 0.258,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-09 16:41 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
       "highest_confidence"
     ]
   }
