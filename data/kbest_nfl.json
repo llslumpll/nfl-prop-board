@@ -201,27 +201,8 @@
    ]
   },
   "14": {
-   "built": "2026-12-09 17:21 UTC",
+   "built": "2026-12-09 17:41 UTC",
    "legs": [
-    {
-     "ask": 0.69,
-     "avg5": 63.8,
-     "bid": 0.67,
-     "edge": 0.0704,
-     "est": 0.7604,
-     "event": "KXNFLRSHYDS-26DEC10MINNE",
-     "g": 12,
-     "game": "MINNE",
-     "kickoff": "2026-12-11T01:15:00Z",
-     "l5": 0.6,
-     "player": "Rhamondre Stevenson",
-     "proj": 47.3,
-     "rung": 39.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC10MINNE-NERSTEVENSON38-40",
-     "week": 14
-    },
     {
      "ask": 0.61,
      "avg5": 49,
@@ -277,6 +258,25 @@
      "series": "KXNFLTD",
      "stat": "td",
      "ticker": "KXNFLTD-26DEC13NOCAR-CARCHUBBARD30-1",
+     "week": 14
+    },
+    {
+     "ask": 0.6,
+     "avg5": 1.4,
+     "bid": 0.57,
+     "edge": 0.0647,
+     "est": 0.6647,
+     "event": "KXNFLTD-26DEC13TBBAL",
+     "g": 12,
+     "game": "TBBAL",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "l5": 1.0,
+     "player": "Bucky Irving",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC13TBBAL-TBBIRVING7-1",
      "week": 14
     },
     {
@@ -433,7 +433,7 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-09 17:21 UTC",
+   "built": "2026-12-09 17:41 UTC",
    "chance": 0.4272,
    "legs": [
     {
