@@ -201,7 +201,7 @@
    ]
   },
   "14": {
-   "built": "2026-12-09 22:01 UTC",
+   "built": "2026-12-09 22:21 UTC",
    "legs": [
     {
      "ask": 0.69,
@@ -280,11 +280,11 @@
      "week": 14
     },
     {
-     "ask": 0.64,
+     "ask": 0.63,
      "avg5": 1.6,
      "bid": 0.61,
      "edge": 0.0647,
-     "est": 0.7047,
+     "est": 0.6947,
      "event": "KXNFLTD-26DEC13LARSF",
      "g": 12,
      "game": "LARSF",
@@ -433,50 +433,50 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-09 22:01 UTC",
-   "chance": 0.41,
+   "built": "2026-12-09 22:21 UTC",
+   "chance": 0.4145,
    "legs": [
     {
-     "ask": 0.62,
-     "avg5": 49,
-     "bid": 0.61,
-     "edge": 0.0704,
-     "est": 0.6904,
-     "event": "KXNFLRSHYDS-26DEC10MINNE",
-     "g": 8,
+     "ask": 0.54,
+     "avg5": 117,
+     "bid": 0.53,
+     "edge": 0.0939,
+     "est": 0.6339,
+     "event": "KXNFLPASSYDS-26DEC10MINNE",
+     "g": 5,
      "game": "MINNE",
      "kickoff": "2026-12-11T01:15:00Z",
-     "l5": 0.6,
-     "player": "Jordan Mason",
-     "proj": 39.6,
-     "rung": 39.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC10MINNE-MINJMASON27-40",
+     "l5": 0.4,
+     "player": "Tommy DeVito",
+     "proj": 121.4,
+     "rung": 174.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC10MINNE-NETDEVITO16-175",
      "week": 14
     },
     {
-     "ask": 0.5,
-     "avg5": 101.6,
-     "bid": 0.42,
+     "ask": 0.56,
+     "avg5": 219.8,
+     "bid": 0.52,
      "edge": 0.0939,
-     "est": 0.5939,
-     "event": "KXNFLPASSYDS-26DEC13ATLCLE",
-     "g": 5,
-     "game": "ATLCLE",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "l5": 0.4,
-     "player": "Shedeur Sanders",
-     "proj": 156.8,
+     "est": 0.6539,
+     "event": "KXNFLPASSYDS-26DEC13NYGSEA",
+     "g": 8,
+     "game": "NYGSEA",
+     "kickoff": "2026-12-13T21:25:00Z",
+     "l5": 0.6,
+     "player": "J.J. McCarthy",
+     "proj": 159.3,
      "rung": 199.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC13ATLCLE-CLESSANDERS2-200",
+     "ticker": "KXNFLPASSYDS-26DEC13NYGSEA-NYGJMCCARTHY9-200",
      "week": 14
     }
    ],
-   "pays_k": 3.23,
-   "quote_est": 3.05
+   "pays_k": 3.31,
+   "quote_est": 3.12
   }
  }
 }
