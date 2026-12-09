@@ -52,7 +52,7 @@
       "rushing_yards": 19.5
     },
     "Tai Felton": {
-      "receiving_yards": 16.5,
+      "receiving_yards": 15.5,
       "receptions": 1.5
     },
     "Kyle Williams": {
@@ -69,7 +69,7 @@
     },
     "Jonathan Taylor": {
       "rushing_yards": 73.5,
-      "receiving_yards": 15.5
+      "receiving_yards": 14.5
     },
     "DeVonta Smith": {
       "receiving_yards": 65.5,
@@ -138,7 +138,7 @@
       "receiving_yards": 29.5
     },
     "Noah Fant": {
-      "receiving_yards": 11.5
+      "receiving_yards": 12.5
     },
     "Juwan Johnson": {
       "receiving_yards": 11.5,
@@ -224,7 +224,7 @@
     },
     "Justice Hill": {
       "receiving_yards": 22.5,
-      "rushing_yards": 18.5,
+      "rushing_yards": 19.5,
       "receptions": 3.5
     },
     "Ja'Kobi Lane": {
@@ -250,8 +250,8 @@
       "receptions": 4.5
     },
     "Ollie Gordon II": {
-      "rushing_yards": 49.5,
-      "receiving_yards": 14.5,
+      "rushing_yards": 48.5,
+      "receiving_yards": 13.5,
       "receptions": 2.5
     },
     "Caleb Douglas": {
@@ -259,27 +259,28 @@
     },
     "Kyle Monangai": {
       "rushing_yards": 42.5,
-      "receiving_yards": 4.5
-    },
-    "Chris Bell": {
-      "receiving_yards": 23.5
+      "receiving_yards": 3.5
     },
     "Greg Dulcich": {
-      "receiving_yards": 22.5
+      "receiving_yards": 23.5
+    },
+    "Chris Bell": {
+      "receiving_yards": 23.5,
+      "receptions": 2.5
     },
     "Sam Roush": {
-      "receiving_yards": 19.5
+      "receiving_yards": 20.5
     },
     "Jared Goff": {
       "passing_yards": 284.5,
       "rushing_yards": 2.5
     },
     "Cam Ward": {
-      "passing_yards": 239.5,
+      "passing_yards": 238.5,
       "rushing_yards": 17.5
     },
     "Jahmyr Gibbs": {
-      "rushing_yards": 92.5,
+      "rushing_yards": 96.5,
       "receiving_yards": 31.5
     },
     "Amon-Ra St. Brown": {
@@ -287,10 +288,10 @@
       "receptions": 6.5
     },
     "Carnell Tate": {
-      "receiving_yards": 75.5
+      "receiving_yards": 76.5
     },
     "Tony Pollard": {
-      "rushing_yards": 69.5,
+      "rushing_yards": 68.5,
       "receiving_yards": 16.5
     },
     "Jameson Williams": {
@@ -354,7 +355,7 @@
       "rushing_yards": 17.5
     },
     "Geno Smith": {
-      "passing_yards": 212.5,
+      "passing_yards": 208.5,
       "rushing_yards": 3.5
     },
     "Bo Nix": {
@@ -367,7 +368,7 @@
     },
     "Braelon Allen": {
       "rushing_yards": 45.5,
-      "receiving_yards": 6.5
+      "receiving_yards": 5.5
     },
     "Breece Hall": {
       "rushing_yards": 43.5,
@@ -467,7 +468,7 @@
     },
     "Ashton Jeanty": {
       "rushing_yards": 51.5,
-      "receiving_yards": 26.5,
+      "receiving_yards": 27.5,
       "receptions": 3.5
     },
     "Ladd McConkey": {
@@ -516,7 +517,7 @@
       "receiving_yards": 18.5
     },
     "Darnell Mooney": {
-      "receiving_yards": 16.5
+      "receiving_yards": 15.5
     },
     "Brock Purdy": {
       "passing_yards": 260.5,
@@ -563,10 +564,10 @@
     "Max Klare": {
       "receiving_yards": 10.5
     },
-    "Xavier Smith": {
-      "receiving_yards": 8.5
-    },
     "CJ Daniels": {
+      "receiving_yards": 7.5
+    },
+    "Xavier Smith": {
       "receiving_yards": 7.5
     },
     "Tutu Atwell": {
@@ -655,9 +656,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 5379,
-    "matched_props": 291,
-    "excluded_goblin_demon_lines": 4471,
+    "total_projections_returned": 5396,
+    "matched_props": 292,
+    "excluded_goblin_demon_lines": 4487,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -696,5 +697,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-09T06:20:47.195539+00:00"
+  "fetched_at": "2026-12-09T06:40:42.483054+00:00"
 }
