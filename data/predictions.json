@@ -52386,10 +52386,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ],
+    "best5_tags": [],
     "line_attached_at": "2026-12-08 17:21 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-08 17:21 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -52565,7 +52562,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ],
     "line_attached_at": "2026-12-09 09:01 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-09 09:01 UTC, before kickoff. Call set from the frozen projection vs this line."
@@ -53056,10 +53054,7 @@
     "hit": null,
     "graded_at": null,
     "td_rule": "scoring",
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "J.J. McCarthy|any_td|14": {
     "player": "J.J. McCarthy",
@@ -53966,7 +53961,9 @@
     "graded_at": null,
     "line_attached_at": "2026-12-08 23:50 UTC",
     "line_attach_note": "Projection frozen 2026-12-08 06:53 UTC; this prizepicks line was first seen 2026-12-08 23:50 UTC, before kickoff. Call set from the frozen projection vs this line.",
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Drew Lock|any_td|14": {
     "player": "Drew Lock",
