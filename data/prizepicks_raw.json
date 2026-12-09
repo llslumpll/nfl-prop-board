@@ -259,11 +259,11 @@
       "rushing_yards": 42.5,
       "receiving_yards": 4.5
     },
-    "Greg Dulcich": {
-      "receiving_yards": 23.5
-    },
     "Chris Bell": {
       "receiving_yards": 23.5
+    },
+    "Greg Dulcich": {
+      "receiving_yards": 22.5
     },
     "Sam Roush": {
       "receiving_yards": 19.5
@@ -273,7 +273,7 @@
       "rushing_yards": 2.5
     },
     "Cam Ward": {
-      "passing_yards": 240.5,
+      "passing_yards": 239.5,
       "rushing_yards": 17.5
     },
     "Jahmyr Gibbs": {
@@ -451,7 +451,7 @@
       "receptions": 1.5
     },
     "Justin Herbert": {
-      "passing_yards": 197.5,
+      "passing_yards": 203.5,
       "rushing_yards": 23.5
     },
     "Fernando Mendoza": {
@@ -459,7 +459,7 @@
       "rushing_yards": 18.5
     },
     "Omarion Hampton": {
-      "rushing_yards": 68.5,
+      "rushing_yards": 59.5,
       "receiving_yards": 5.5
     },
     "Brock Bowers": {
@@ -471,7 +471,7 @@
       "receptions": 3.5
     },
     "Ladd McConkey": {
-      "receiving_yards": 43.5
+      "receiving_yards": 45.5
     },
     "Mike Washington Jr.": {
       "rushing_yards": 30.5
@@ -480,8 +480,8 @@
       "receiving_yards": 95.5
     },
     "Sam Darnold": {
-      "passing_yards": 215.5,
-      "rushing_yards": 4.5
+      "passing_yards": 217.5,
+      "rushing_yards": 8.5
     },
     "J.J. McCarthy": {
       "passing_yards": 206.5,
@@ -517,17 +517,18 @@
       "receiving_yards": 18.5
     },
     "Darnell Mooney": {
-      "receiving_yards": 15.5
+      "receiving_yards": 14.5,
+      "receptions": 1.5
     },
     "Brock Purdy": {
-      "passing_yards": 260.5,
+      "passing_yards": 256.5,
       "rushing_yards": 15.5
     },
     "Matthew Stafford": {
-      "passing_yards": 201.5
+      "passing_yards": 202.5
     },
     "Blake Corum": {
-      "rushing_yards": 73.5,
+      "rushing_yards": 76.5,
       "receiving_yards": 15.5,
       "receptions": 2.5
     },
@@ -551,8 +552,7 @@
       "receiving_yards": 25.5
     },
     "Kaelon Black": {
-      "rushing_yards": 24.5,
-      "receptions": 0.5
+      "rushing_yards": 24.5
     },
     "Kyren Williams": {
       "rushing_yards": 24.5,
@@ -560,16 +560,16 @@
       "receptions": 2.5
     },
     "Colby Parkinson": {
-      "receiving_yards": 20.5
+      "receiving_yards": 21.5
     },
     "Max Klare": {
       "receiving_yards": 10.5
     },
     "CJ Daniels": {
-      "receiving_yards": 7.5
+      "receiving_yards": 8.5
     },
     "Xavier Smith": {
-      "receiving_yards": 7.5
+      "receiving_yards": 5.5
     },
     "Tutu Atwell": {
       "receiving_yards": 4.5
@@ -657,9 +657,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 4762,
+    "total_projections_returned": 4812,
     "matched_props": 293,
-    "excluded_goblin_demon_lines": 3944,
+    "excluded_goblin_demon_lines": 3990,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -698,5 +698,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-09T01:20:42.710775+00:00"
+  "fetched_at": "2026-12-09T01:40:38.412806+00:00"
 }

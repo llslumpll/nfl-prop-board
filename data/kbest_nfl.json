@@ -201,7 +201,7 @@
    ]
   },
   "14": {
-   "built": "2026-12-09 01:21 UTC",
+   "built": "2026-12-09 01:40 UTC",
    "legs": [
     {
      "ask": 0.68,
@@ -244,7 +244,7 @@
     {
      "ask": 0.64,
      "avg5": 1.2,
-     "bid": 0.59,
+     "bid": 0.58,
      "edge": 0.0664,
      "est": 0.7064,
      "event": "KXNFLTD-26DEC13KCCIN",
@@ -261,11 +261,11 @@
      "week": 14
     },
     {
-     "ask": 0.63,
+     "ask": 0.65,
      "avg5": 1.4,
-     "bid": 0.6,
+     "bid": 0.62,
      "edge": 0.0664,
-     "est": 0.6964,
+     "est": 0.7164,
      "event": "KXNFLTD-26DEC13NOCAR",
      "g": 12,
      "game": "NOCAR",
@@ -280,11 +280,11 @@
      "week": 14
     },
     {
-     "ask": 0.61,
+     "ask": 0.62,
      "avg5": 1.6,
-     "bid": 0.59,
+     "bid": 0.6,
      "edge": 0.0647,
-     "est": 0.6747,
+     "est": 0.6847,
      "event": "KXNFLTD-26DEC13LARSF",
      "g": 12,
      "game": "LARSF",
@@ -433,50 +433,50 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-09 01:21 UTC",
-   "chance": 0.4075,
+   "built": "2026-12-09 01:40 UTC",
+   "chance": 0.421,
    "legs": [
     {
-     "ask": 0.51,
-     "avg5": 285.4,
-     "bid": 0.48,
+     "ask": 0.55,
+     "avg5": 117,
+     "bid": 0.54,
      "edge": 0.0939,
-     "est": 0.6039,
-     "event": "KXNFLPASSYDS-26DEC13KCCIN",
-     "g": 12,
-     "game": "KCCIN",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "l5": 0.6,
-     "player": "Joe Burrow",
-     "proj": 234.8,
-     "rung": 274.5,
+     "est": 0.6439,
+     "event": "KXNFLPASSYDS-26DEC10MINNE",
+     "g": 5,
+     "game": "MINNE",
+     "kickoff": "2026-12-11T01:15:00Z",
+     "l5": 0.4,
+     "player": "Tommy DeVito",
+     "proj": 121.4,
+     "rung": 174.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC13KCCIN-CINJBURROW9-275",
+     "ticker": "KXNFLPASSYDS-26DEC10MINNE-NETDEVITO16-175",
      "week": 14
     },
     {
-     "ask": 0.61,
-     "avg5": 1.6,
-     "bid": 0.59,
-     "edge": 0.0647,
-     "est": 0.6747,
-     "event": "KXNFLTD-26DEC13LARSF",
-     "g": 12,
-     "game": "LARSF",
+     "ask": 0.56,
+     "avg5": 219.8,
+     "bid": 0.3,
+     "edge": 0.0939,
+     "est": 0.6539,
+     "event": "KXNFLPASSYDS-26DEC13NYGSEA",
+     "g": 8,
+     "game": "NYGSEA",
      "kickoff": "2026-12-13T21:25:00Z",
-     "l5": 1.0,
-     "player": "Christian McCaffrey",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-26DEC13LARSF-SFCMCCAFFREY23-1",
+     "l5": 0.6,
+     "player": "J.J. McCarthy",
+     "proj": 159.3,
+     "rung": 224.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC13NYGSEA-NYGJMCCARTHY9-225",
      "week": 14
     }
    ],
-   "pays_k": 3.21,
-   "quote_est": 3.03
+   "pays_k": 3.25,
+   "quote_est": 3.06
   }
  }
 }
