@@ -201,7 +201,7 @@
    ]
   },
   "14": {
-   "built": "2026-12-09 02:21 UTC",
+   "built": "2026-12-09 02:40 UTC",
    "legs": [
     {
      "ask": 0.67,
@@ -225,7 +225,7 @@
     {
      "ask": 0.62,
      "avg5": 49,
-     "bid": 0.6,
+     "bid": 0.59,
      "edge": 0.0704,
      "est": 0.6904,
      "event": "KXNFLRSHYDS-26DEC10MINNE",
@@ -244,7 +244,7 @@
     {
      "ask": 0.64,
      "avg5": 1.2,
-     "bid": 0.58,
+     "bid": 0.59,
      "edge": 0.0664,
      "est": 0.7064,
      "event": "KXNFLTD-26DEC13KCCIN",
@@ -263,7 +263,7 @@
     {
      "ask": 0.6,
      "avg5": 1,
-     "bid": 0.54,
+     "bid": 0.53,
      "edge": 0.0664,
      "est": 0.6664,
      "event": "KXNFLTD-26DEC13CHIMIA",
@@ -280,11 +280,11 @@
      "week": 14
     },
     {
-     "ask": 0.64,
+     "ask": 0.63,
      "avg5": 1.4,
-     "bid": 0.62,
+     "bid": 0.59,
      "edge": 0.0664,
-     "est": 0.7064,
+     "est": 0.6964,
      "event": "KXNFLTD-26DEC13NOCAR",
      "g": 12,
      "game": "NOCAR",
@@ -433,15 +433,34 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-09 02:21 UTC",
-   "chance": 0.4075,
+   "built": "2026-12-09 02:40 UTC",
+   "chance": 0.41,
    "legs": [
     {
-     "ask": 0.51,
+     "ask": 0.62,
+     "avg5": 49,
+     "bid": 0.59,
+     "edge": 0.0704,
+     "est": 0.6904,
+     "event": "KXNFLRSHYDS-26DEC10MINNE",
+     "g": 8,
+     "game": "MINNE",
+     "kickoff": "2026-12-11T01:15:00Z",
+     "l5": 0.6,
+     "player": "Jordan Mason",
+     "proj": 39.6,
+     "rung": 39.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-26DEC10MINNE-MINJMASON27-40",
+     "week": 14
+    },
+    {
+     "ask": 0.5,
      "avg5": 285.4,
      "bid": 0.48,
      "edge": 0.0939,
-     "est": 0.6039,
+     "est": 0.5939,
      "event": "KXNFLPASSYDS-26DEC13KCCIN",
      "g": 12,
      "game": "KCCIN",
@@ -454,29 +473,10 @@
      "stat": "passyd",
      "ticker": "KXNFLPASSYDS-26DEC13KCCIN-CINJBURROW9-275",
      "week": 14
-    },
-    {
-     "ask": 0.61,
-     "avg5": 1.4,
-     "bid": 0.55,
-     "edge": 0.0647,
-     "est": 0.6747,
-     "event": "KXNFLTD-26DEC13TBBAL",
-     "g": 12,
-     "game": "TBBAL",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "l5": 1.0,
-     "player": "Bucky Irving",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-26DEC13TBBAL-TBBIRVING7-1",
-     "week": 14
     }
    ],
-   "pays_k": 3.21,
-   "quote_est": 3.03
+   "pays_k": 3.23,
+   "quote_est": 3.05
   }
  }
 }
