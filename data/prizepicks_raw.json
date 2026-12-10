@@ -9,7 +9,7 @@
       "rushing_yards": 0.5
     },
     "Tommy DeVito": {
-      "passing_yards": 173.5,
+      "passing_yards": 168.5,
       "rushing_yards": 18.5
     },
     "Rhamondre Stevenson": {
@@ -29,7 +29,7 @@
       "receiving_yards": 40.5
     },
     "Aaron Jones Sr.": {
-      "rushing_yards": 36.5,
+      "rushing_yards": 37.5,
       "receiving_yards": 11.5,
       "receptions": 2
     },
@@ -51,26 +51,26 @@
       "rushing_yards": 19.5
     },
     "Eli Raridon": {
-      "receiving_yards": 18.5
+      "receiving_yards": 17.5
     },
     "Cody White": {
       "receiving_yards": 11.5
     },
     "Tai Felton": {
-      "receiving_yards": 6.5
+      "receiving_yards": 7.5
     },
     "Gavin Bartholomew": {
       "receiving_yards": 4.5
     },
     "Kyle Williams": {
-      "receiving_yards": 3.5,
+      "receiving_yards": 2.5,
       "receptions": 0.5
     },
     "Ben Yurosek": {
       "receiving_yards": 0.5
     },
     "Joe Milton III": {
-      "passing_yards": 210.5,
+      "passing_yards": 209.5,
       "rushing_yards": 20.5
     },
     "Anthony Richardson Sr.": {
@@ -194,7 +194,7 @@
       "receiving_yards": 63.5
     },
     "Woody Marks": {
-      "rushing_yards": 54.5,
+      "rushing_yards": 55.5,
       "receiving_yards": 16.5
     },
     "Stefon Diggs": {
@@ -310,7 +310,7 @@
     },
     "Luther Burden III": {
       "receiving_yards": 55.5,
-      "receptions": 5
+      "receptions": 4.5
     },
     "Kyle Monangai": {
       "rushing_yards": 47.5,
@@ -421,17 +421,18 @@
       "receptions": 3.5
     },
     "Denzel Boston": {
-      "receiving_yards": 31.5,
+      "receiving_yards": 30.5,
       "receptions": 2.5
     },
     "Kyle Pitts Sr.": {
-      "receiving_yards": 22.5
+      "receiving_yards": 21.5,
+      "receptions": 2.5
     },
     "Jerry Jeudy": {
       "receiving_yards": 20.5
     },
     "Jahan Dotson": {
-      "receiving_yards": 19.5,
+      "receiving_yards": 18.5,
       "receptions": 1.5
     },
     "Austin Hooper": {
@@ -795,10 +796,21 @@
     },
     "Mason Rudolph": {
       "passing_yards": 182.5,
-      "rushing_yards": 7.5
+      "rushing_yards": 8.5
+    },
+    "Parker Washington": {
+      "receiving_yards": 63.5,
+      "receptions": 4.5
+    },
+    "Jakobi Meyers": {
+      "receiving_yards": 53.5,
+      "receptions": 4.5
     },
     "DK Metcalf": {
       "receiving_yards": 39.5
+    },
+    "Brenton Strange": {
+      "receiving_yards": 30.5
     },
     "Pat Freiermuth": {
       "receiving_yards": 20.5
@@ -811,16 +823,16 @@
       "receiving_yards": 11.5
     },
     "Michael Pittman Jr.": {
-      "receiving_yards": 9.5
+      "receiving_yards": 8.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7301,
-    "matched_props": 384,
-    "excluded_goblin_demon_lines": 5868,
+    "total_projections_returned": 7327,
+    "matched_props": 390,
+    "excluded_goblin_demon_lines": 5884,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -859,5 +871,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-10T17:40:49.334230+00:00"
+  "fetched_at": "2026-12-10T18:00:52.158165+00:00"
 }
