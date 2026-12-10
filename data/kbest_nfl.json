@@ -201,7 +201,7 @@
    ]
   },
   "14": {
-   "built": "2026-12-10 01:01 UTC",
+   "built": "2026-12-10 01:21 UTC",
    "legs": [
     {
      "ask": 0.69,
@@ -433,50 +433,50 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-10 01:01 UTC",
-   "chance": 0.4027,
+   "built": "2026-12-10 01:21 UTC",
+   "chance": 0.4049,
    "legs": [
     {
-     "ask": 0.53,
-     "avg5": 117,
-     "bid": 0.52,
-     "edge": 0.0939,
-     "est": 0.6239,
+     "ask": 0.58,
+     "avg5": 245.2,
+     "bid": 0.57,
+     "edge": 0.0587,
+     "est": 0.6387,
      "event": "KXNFLPASSYDS-26DEC10MINNE",
-     "g": 5,
+     "g": 13,
      "game": "MINNE",
      "kickoff": "2026-12-11T01:15:00Z",
      "l5": 0.4,
-     "player": "Tommy DeVito",
-     "proj": 121.4,
-     "rung": 174.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC10MINNE-NETDEVITO16-175",
-     "week": 14
-    },
-    {
-     "ask": 0.59,
-     "avg5": 264.2,
-     "bid": 0.57,
-     "edge": 0.0555,
-     "est": 0.6455,
-     "event": "KXNFLPASSYDS-26DEC13TENDET",
-     "g": 12,
-     "game": "TENDET",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "l5": 1.0,
-     "player": "Cam Ward",
-     "proj": 198.6,
+     "player": "Kirk Cousins",
+     "proj": 244.0,
      "rung": 224.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC13TENDET-TENCWARD1-225",
+     "ticker": "KXNFLPASSYDS-26DEC10MINNE-MINKCOUSINS8-225",
+     "week": 14
+    },
+    {
+     "ask": 0.54,
+     "avg5": 219.8,
+     "bid": 0.53,
+     "edge": 0.0939,
+     "est": 0.6339,
+     "event": "KXNFLPASSYDS-26DEC13NYGSEA",
+     "g": 8,
+     "game": "NYGSEA",
+     "kickoff": "2026-12-13T21:25:00Z",
+     "l5": 0.6,
+     "player": "J.J. McCarthy",
+     "proj": 159.3,
+     "rung": 199.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC13NYGSEA-NYGJMCCARTHY9-200",
      "week": 14
     }
    ],
-   "pays_k": 3.2,
-   "quote_est": 3.02
+   "pays_k": 3.19,
+   "quote_est": 3.01
   }
  }
 }
