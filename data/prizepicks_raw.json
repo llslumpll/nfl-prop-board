@@ -5,11 +5,11 @@
       "receptions": 7
     },
     "Kirk Cousins": {
-      "passing_yards": 233.5,
+      "passing_yards": 237.5,
       "rushing_yards": 0.5
     },
     "Tommy DeVito": {
-      "passing_yards": 177.5,
+      "passing_yards": 176.5,
       "rushing_yards": 15.5
     },
     "Rhamondre Stevenson": {
@@ -98,7 +98,7 @@
       "receiving_yards": 19.5
     },
     "Anthony Gould": {
-      "receiving_yards": 17.5
+      "receiving_yards": 18.5
     },
     "Deion Burks": {
       "receiving_yards": 13.5
@@ -215,8 +215,8 @@
       "receiving_yards": 15.5
     },
     "Austin Ekeler": {
+      "rushing_yards": 14.5,
       "receiving_yards": 13.5,
-      "rushing_yards": 13.5,
       "receptions": 2
     },
     "Jacoby Brissett": {
@@ -317,7 +317,8 @@
       "receiving_yards": 13.5
     },
     "Stephen Carlson": {
-      "receiving_yards": 11.5
+      "receiving_yards": 11.5,
+      "receptions": 1.5
     },
     "Jared Goff": {
       "passing_yards": 283.5,
@@ -435,11 +436,11 @@
     "Pat Bryant": {
       "receiving_yards": 31.5
     },
-    "Omar Cooper Jr.": {
-      "receiving_yards": 30.5,
+    "Adonai Mitchell": {
+      "receiving_yards": 29.5,
       "receptions": 2.5
     },
-    "Adonai Mitchell": {
+    "Omar Cooper Jr.": {
       "receiving_yards": 29.5,
       "receptions": 2.5
     },
@@ -477,7 +478,7 @@
     },
     "Kenneth Walker III": {
       "rushing_yards": 83.5,
-      "receiving_yards": 16.5,
+      "receiving_yards": 17.5,
       "receptions": 2.5
     },
     "Tee Higgins": {
@@ -488,7 +489,7 @@
       "receiving_yards": 49.5
     },
     "Travis Kelce": {
-      "receiving_yards": 44.5
+      "receiving_yards": 45.5
     },
     "Rashee Rice": {
       "receiving_yards": 42.5,
@@ -577,7 +578,7 @@
       "receptions": 6.5
     },
     "Sam Darnold": {
-      "passing_yards": 216.5,
+      "passing_yards": 217.5,
       "rushing_yards": 7.5
     },
     "J.J. McCarthy": {
@@ -598,16 +599,16 @@
       "receptions": 4.5
     },
     "Cam Skattebo": {
-      "rushing_yards": 35.5,
+      "rushing_yards": 34.5,
       "receiving_yards": 9.5,
       "receptions": 1.5
     },
     "Malachi Fields": {
-      "receiving_yards": 33.5,
+      "receiving_yards": 32.5,
       "receptions": 2.5
     },
     "AJ Barner": {
-      "receiving_yards": 22.5
+      "receiving_yards": 23.5
     },
     "Cooper Kupp": {
       "receiving_yards": 21.5,
@@ -772,9 +773,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 6785,
-    "matched_props": 364,
-    "excluded_goblin_demon_lines": 5452,
+    "total_projections_returned": 6788,
+    "matched_props": 365,
+    "excluded_goblin_demon_lines": 5453,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -813,5 +814,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-10T03:00:49.049995+00:00"
+  "fetched_at": "2026-12-10T03:20:45.351662+00:00"
 }
