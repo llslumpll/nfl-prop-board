@@ -6,7 +6,7 @@
     },
     "Kirk Cousins": {
       "passing_yards": 236.5,
-      "rushing_yards": 0.5
+      "rushing_yards": 1.5
     },
     "Tommy DeVito": {
       "passing_yards": 172.5,
@@ -63,7 +63,7 @@
       "receiving_yards": 4.5
     },
     "Kyle Williams": {
-      "receiving_yards": 1.5,
+      "receiving_yards": 0.5,
       "receptions": 0.5
     },
     "Ben Yurosek": {
@@ -75,7 +75,7 @@
     },
     "Anthony Richardson Sr.": {
       "passing_yards": 169.5,
-      "rushing_yards": 42.5
+      "rushing_yards": 43.5
     },
     "Jonathan Taylor": {
       "rushing_yards": 72.5,
@@ -359,7 +359,7 @@
       "rushing_yards": 1.5
     },
     "Cam Ward": {
-      "passing_yards": 240.5,
+      "passing_yards": 241.5,
       "rushing_yards": 16.5
     },
     "Jahmyr Gibbs": {
@@ -389,7 +389,7 @@
       "receptions": 3.5
     },
     "Elic Ayomanor": {
-      "receiving_yards": 31.5,
+      "receiving_yards": 32.5,
       "receptions": 2.5
     },
     "Gunnar Helm": {
@@ -400,7 +400,7 @@
       "receiving_yards": 15.5
     },
     "Isaac TeSlaa": {
-      "receiving_yards": 15.5
+      "receiving_yards": 14.5
     },
     "Daniel Bellinger": {
       "receiving_yards": 9.5,
@@ -427,7 +427,7 @@
       "receptions": 3.5
     },
     "KC Concepcion Jr.": {
-      "receiving_yards": 35.5,
+      "receiving_yards": 34.5,
       "receptions": 3.5
     },
     "Denzel Boston": {
@@ -583,7 +583,7 @@
     },
     "Omarion Hampton": {
       "rushing_yards": 70.5,
-      "receiving_yards": 5.5
+      "receiving_yards": 6.5
     },
     "Brock Bowers": {
       "receiving_yards": 63.5
@@ -598,15 +598,14 @@
       "receptions": 3.5
     },
     "Mike Washington Jr.": {
-      "rushing_yards": 30.5,
-      "receptions": 0.5
-    },
-    "Tre Tucker": {
-      "receiving_yards": 30.5,
-      "receptions": 2.5
+      "rushing_yards": 30.5
     },
     "Tre' Harris": {
       "receiving_yards": 29.5
+    },
+    "Tre Tucker": {
+      "receiving_yards": 29.5,
+      "receptions": 2.5
     },
     "Quentin Johnston": {
       "receiving_yards": 22.5
@@ -625,15 +624,15 @@
       "receptions": 7
     },
     "Sam Darnold": {
-      "passing_yards": 216.5,
+      "passing_yards": 215.5,
       "rushing_yards": 6.5
     },
     "J.J. McCarthy": {
-      "passing_yards": 211.5,
+      "passing_yards": 206.5,
       "rushing_yards": 14.5
     },
     "Zach Charbonnet": {
-      "rushing_yards": 76.5,
+      "rushing_yards": 74.5,
       "receiving_yards": 12.5,
       "receptions": 2
     },
@@ -726,7 +725,7 @@
       "receiving_yards": 5.5
     },
     "Jordan Love": {
-      "passing_yards": 262.5,
+      "passing_yards": 263.5,
       "rushing_yards": 2.5
     },
     "Josh Allen": {
@@ -844,9 +843,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7556,
-    "matched_props": 394,
-    "excluded_goblin_demon_lines": 6040,
+    "total_projections_returned": 7574,
+    "matched_props": 393,
+    "excluded_goblin_demon_lines": 6053,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -885,5 +884,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-10T23:00:47.389839+00:00"
+  "fetched_at": "2026-12-10T23:20:44.072762+00:00"
 }
