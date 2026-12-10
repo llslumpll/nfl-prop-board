@@ -5,11 +5,11 @@
       "receptions": 7
     },
     "Kirk Cousins": {
-      "passing_yards": 234.5,
+      "passing_yards": 233.5,
       "rushing_yards": 0.5
     },
     "Tommy DeVito": {
-      "passing_yards": 176.5,
+      "passing_yards": 177.5,
       "rushing_yards": 15.5
     },
     "Rhamondre Stevenson": {
@@ -38,11 +38,11 @@
       "receptions": 3
     },
     "DeMario Douglas": {
-      "receiving_yards": 27.5,
+      "receiving_yards": 28.5,
       "receptions": 3
     },
     "Hunter Henry": {
-      "receiving_yards": 23.5
+      "receiving_yards": 24.5
     },
     "Romeo Doubs": {
       "receiving_yards": 21.5
@@ -64,19 +64,19 @@
       "receiving_yards": 0.5
     },
     "Joe Milton III": {
-      "passing_yards": 206.5,
+      "passing_yards": 207.5,
       "rushing_yards": 20.5
     },
     "Anthony Richardson Sr.": {
       "passing_yards": 169.5,
-      "rushing_yards": 45.5
+      "rushing_yards": 44.5
     },
     "Jonathan Taylor": {
       "rushing_yards": 72.5,
       "receiving_yards": 18.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 67.5,
+      "receiving_yards": 68.5,
       "receptions": 5.5
     },
     "Saquon Barkley": {
@@ -88,11 +88,11 @@
       "receptions": 4
     },
     "Makai Lemon": {
-      "receiving_yards": 37.5,
+      "receiving_yards": 36.5,
       "receptions": 3.5
     },
     "Darius Cooper": {
-      "receiving_yards": 32.5
+      "receiving_yards": 30.5
     },
     "Laquon Treadwell": {
       "receiving_yards": 19.5
@@ -109,7 +109,7 @@
     },
     "Spencer Rattler": {
       "passing_yards": 190.5,
-      "rushing_yards": 18.5
+      "rushing_yards": 16.5
     },
     "Chuba Hubbard": {
       "rushing_yards": 86.5,
@@ -215,8 +215,8 @@
       "receiving_yards": 15.5
     },
     "Austin Ekeler": {
-      "rushing_yards": 14.5,
       "receiving_yards": 13.5,
+      "rushing_yards": 13.5,
       "receptions": 2
     },
     "Jacoby Brissett": {
@@ -311,7 +311,7 @@
       "receiving_yards": 17.5
     },
     "Kalif Raymond": {
-      "receiving_yards": 16.5
+      "receiving_yards": 17.5
     },
     "Sam Roush": {
       "receiving_yards": 13.5
@@ -340,7 +340,7 @@
       "receiving_yards": 77.5
     },
     "Tony Pollard": {
-      "rushing_yards": 68.5,
+      "rushing_yards": 67.5,
       "receiving_yards": 17.5
     },
     "Jameson Williams": {
@@ -370,12 +370,12 @@
       "receptions": 1.5
     },
     "Shedeur Sanders": {
-      "passing_yards": 187.5,
+      "passing_yards": 188.5,
       "rushing_yards": 24.5
     },
     "Andy Dalton": {
       "passing_yards": 175.5,
-      "rushing_yards": 0.5
+      "rushing_yards": 1.5
     },
     "Bijan Robinson": {
       "rushing_yards": 86.5,
@@ -402,7 +402,7 @@
       "receptions": 2.5
     },
     "Kyle Pitts Sr.": {
-      "receiving_yards": 22.5
+      "receiving_yards": 23.5
     },
     "Bo Nix": {
       "passing_yards": 204.5,
@@ -440,7 +440,7 @@
       "receptions": 2.5
     },
     "Adonai Mitchell": {
-      "receiving_yards": 28.5,
+      "receiving_yards": 29.5,
       "receptions": 2.5
     },
     "Courtland Sutton": {
@@ -452,7 +452,7 @@
       "receptions": 3
     },
     "Mason Taylor": {
-      "receiving_yards": 20.5,
+      "receiving_yards": 19.5,
       "receptions": 2
     },
     "Evan Engram": {
@@ -613,14 +613,14 @@
       "receiving_yards": 21.5,
       "receptions": 2
     },
+    "Rashid Shaheed": {
+      "receiving_yards": 18.5
+    },
     "Darnell Mooney": {
       "receiving_yards": 17.5
     },
-    "Rashid Shaheed": {
-      "receiving_yards": 17.5
-    },
     "Brock Purdy": {
-      "passing_yards": 256.5,
+      "passing_yards": 257.5,
       "rushing_yards": 15.5
     },
     "Matthew Stafford": {
@@ -765,20 +765,21 @@
       "receiving_yards": 12.5
     },
     "Michael Pittman Jr.": {
-      "receiving_yards": 9.5
+      "receiving_yards": 8.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 6746,
+    "total_projections_returned": 6785,
     "matched_props": 364,
-    "excluded_goblin_demon_lines": 5443,
+    "excluded_goblin_demon_lines": 5452,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
       "completion percentage",
+      "completions in first 10 pass attempts",
       "consecutive pass completions",
       "fantasy score",
       "fg made",
@@ -804,8 +805,7 @@
       "pass+rush yds",
       "passer rating",
       "pat made (combo)",
-      "punt touchbacks (combo)",
-      "punts"
+      "punt touchbacks (combo)"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -813,5 +813,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-10T02:40:44.478936+00:00"
+  "fetched_at": "2026-12-10T03:00:49.049995+00:00"
 }
