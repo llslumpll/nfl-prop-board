@@ -22,7 +22,7 @@
       "receiving_yards": 1.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 44.5
+      "receiving_yards": 42.5
     },
     "Jordan Addison": {
       "receiving_yards": 39.5,
@@ -33,7 +33,7 @@
       "receiving_yards": 10.5
     },
     "Mack Hollins": {
-      "receiving_yards": 29.5,
+      "receiving_yards": 31.5,
       "receptions": 3
     },
     "DeMario Douglas": {
@@ -152,12 +152,12 @@
     "Tommy Tremble": {
       "receiving_yards": 17.5
     },
-    "Jonathon Brooks": {
-      "rushing_yards": 14.5,
-      "receiving_yards": 2.5
-    },
     "Juwan Johnson": {
       "receiving_yards": 13.5
+    },
+    "Jonathon Brooks": {
+      "rushing_yards": 13.5,
+      "receiving_yards": 2.5
     },
     "Noah Fant": {
       "receiving_yards": 12.5,
@@ -265,7 +265,7 @@
     },
     "Justice Hill": {
       "rushing_yards": 19.5,
-      "receiving_yards": 16.5
+      "receiving_yards": 17.5
     },
     "Ja'Kobi Lane": {
       "receiving_yards": 17.5
@@ -376,7 +376,7 @@
     },
     "Andy Dalton": {
       "passing_yards": 175.5,
-      "rushing_yards": 0.5
+      "rushing_yards": 1.5
     },
     "Bijan Robinson": {
       "rushing_yards": 86.5,
@@ -421,14 +421,14 @@
       "receiving_yards": 49.5,
       "receptions": 4.5
     },
-    "Braelon Allen": {
-      "rushing_yards": 46.5,
-      "receiving_yards": 7.5
-    },
     "Breece Hall": {
       "rushing_yards": 44.5,
       "receiving_yards": 17.5,
       "receptions": 2.5
+    },
+    "Braelon Allen": {
+      "rushing_yards": 43.5,
+      "receiving_yards": 6.5
     },
     "Jaylen Waddle": {
       "receiving_yards": 39.5,
@@ -483,7 +483,7 @@
       "receptions": 2.5
     },
     "Tee Higgins": {
-      "receiving_yards": 60.5,
+      "receiving_yards": 59.5,
       "receptions": 4.5
     },
     "Josh Downs": {
@@ -778,9 +778,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7106,
+    "total_projections_returned": 7112,
     "matched_props": 366,
-    "excluded_goblin_demon_lines": 5708,
+    "excluded_goblin_demon_lines": 5714,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -819,5 +819,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-10T14:20:44.924335+00:00"
+  "fetched_at": "2026-12-10T14:40:47.124350+00:00"
 }
