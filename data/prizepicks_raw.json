@@ -5,7 +5,7 @@
       "receptions": 7
     },
     "Kirk Cousins": {
-      "passing_yards": 237.5,
+      "passing_yards": 236.5,
       "rushing_yards": 0.5
     },
     "Tommy DeVito": {
@@ -13,7 +13,7 @@
       "rushing_yards": 15.5
     },
     "Rhamondre Stevenson": {
-      "rushing_yards": 53.5,
+      "rushing_yards": 55.5,
       "receiving_yards": 19.5,
       "receptions": 3
     },
@@ -48,7 +48,7 @@
       "receiving_yards": 21.5
     },
     "Corey Kiner": {
-      "rushing_yards": 20.5
+      "rushing_yards": 19.5
     },
     "Eli Raridon": {
       "receiving_yards": 18.5
@@ -150,9 +150,6 @@
     "Tommy Tremble": {
       "receiving_yards": 17.5
     },
-    "Juwan Johnson": {
-      "receiving_yards": 13.5
-    },
     "Jonathon Brooks": {
       "rushing_yards": 13.5,
       "receiving_yards": 2.5
@@ -160,6 +157,9 @@
     "Noah Fant": {
       "receiving_yards": 12.5,
       "receptions": 1.5
+    },
+    "Juwan Johnson": {
+      "receiving_yards": 12.5
     },
     "Alvin Kamara": {
       "receiving_yards": 5.5,
@@ -575,10 +575,10 @@
     },
     "Jaxon Smith-Njigba": {
       "receiving_yards": 99.5,
-      "receptions": 6.5
+      "receptions": 7
     },
     "Sam Darnold": {
-      "passing_yards": 217.5,
+      "passing_yards": 216.5,
       "rushing_yards": 7.5
     },
     "J.J. McCarthy": {
@@ -773,9 +773,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 6788,
+    "total_projections_returned": 6789,
     "matched_props": 365,
-    "excluded_goblin_demon_lines": 5453,
+    "excluded_goblin_demon_lines": 5454,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -814,5 +814,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-10T03:20:45.351662+00:00"
+  "fetched_at": "2026-12-10T03:40:42.533145+00:00"
 }
