@@ -2704,7 +2704,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-10 08:21 UTC",
+   "updated": "2026-12-10 08:41 UTC",
    "week": 14
   },
   "ml-3": {
@@ -2762,7 +2762,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-10 08:21 UTC",
+   "updated": "2026-12-10 08:41 UTC",
    "week": 14
   },
   "ml-4": {
@@ -2834,7 +2834,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-10 08:21 UTC",
+   "updated": "2026-12-10 08:41 UTC",
    "week": 14
   },
   "props-2": {
@@ -2880,7 +2880,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-10 08:21 UTC",
+   "updated": "2026-12-10 08:41 UTC",
    "week": 14
   },
   "props-3": {
@@ -2941,7 +2941,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-10 08:21 UTC",
+   "updated": "2026-12-10 08:41 UTC",
    "week": 14
   },
   "props-4": {
@@ -3017,57 +3017,17 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-10 08:21 UTC",
+   "updated": "2026-12-10 08:41 UTC",
    "week": 14
   },
   "td-1": {
-   "chance": 0.667,
-   "decimal": 1.562,
-   "ev": 0.042,
+   "chance": 0.632,
+   "decimal": 1.923,
+   "ev": 0.215,
    "family": "td",
    "good": true,
    "id": "td-1",
    "legs": [
-    {
-     "chance": 0.667,
-     "decimal": 1.562,
-     "game": "LA@SF",
-     "good": true,
-     "kickoff": "2026-12-13T21:25:00+00:00",
-     "kind": "td",
-     "label": "Christian McCaffrey anytime TD",
-     "player": "Christian McCaffrey",
-     "price": 0.64,
-     "team": "SF"
-    }
-   ],
-   "name": "Touchdowns",
-   "size": 1,
-   "stake": 0.5,
-   "status": "pending",
-   "updated": "2026-12-10 08:21 UTC",
-   "week": 14
-  },
-  "td-2": {
-   "chance": 0.4215,
-   "decimal": 3.004,
-   "ev": 0.266,
-   "family": "td",
-   "good": true,
-   "id": "td-2",
-   "legs": [
-    {
-     "chance": 0.667,
-     "decimal": 1.562,
-     "game": "LA@SF",
-     "good": true,
-     "kickoff": "2026-12-13T21:25:00+00:00",
-     "kind": "td",
-     "label": "Christian McCaffrey anytime TD",
-     "player": "Christian McCaffrey",
-     "price": 0.64,
-     "team": "SF"
-    },
     {
      "chance": 0.632,
      "decimal": 1.923,
@@ -3082,32 +3042,20 @@
     }
    ],
    "name": "Touchdowns",
-   "size": 2,
-   "stake": 1.0,
+   "size": 1,
+   "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-10 08:21 UTC",
+   "updated": "2026-12-10 08:41 UTC",
    "week": 14
   },
-  "td-3": {
-   "chance": 0.25,
-   "decimal": 5.563,
-   "ev": 0.391,
+  "td-2": {
+   "chance": 0.3748,
+   "decimal": 3.561,
+   "ev": 0.335,
    "family": "td",
    "good": true,
-   "id": "td-3",
+   "id": "td-2",
    "legs": [
-    {
-     "chance": 0.667,
-     "decimal": 1.562,
-     "game": "LA@SF",
-     "good": true,
-     "kickoff": "2026-12-13T21:25:00+00:00",
-     "kind": "td",
-     "label": "Christian McCaffrey anytime TD",
-     "player": "Christian McCaffrey",
-     "price": 0.64,
-     "team": "SF"
-    },
     {
      "chance": 0.632,
      "decimal": 1.923,
@@ -3134,32 +3082,20 @@
     }
    ],
    "name": "Touchdowns",
-   "size": 3,
-   "stake": 0.5,
+   "size": 2,
+   "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-10 08:21 UTC",
+   "updated": "2026-12-10 08:41 UTC",
    "week": 14
   },
-  "td-4": {
-   "chance": 0.1482,
-   "decimal": 10.909,
-   "ev": 0.617,
+  "td-3": {
+   "chance": 0.2222,
+   "decimal": 6.984,
+   "ev": 0.552,
    "family": "td",
    "good": true,
-   "id": "td-4",
+   "id": "td-3",
    "legs": [
-    {
-     "chance": 0.667,
-     "decimal": 1.562,
-     "game": "LA@SF",
-     "good": true,
-     "kickoff": "2026-12-13T21:25:00+00:00",
-     "kind": "td",
-     "label": "Christian McCaffrey anytime TD",
-     "player": "Christian McCaffrey",
-     "price": 0.64,
-     "team": "SF"
-    },
     {
      "chance": 0.632,
      "decimal": 1.923,
@@ -3198,10 +3134,74 @@
     }
    ],
    "name": "Touchdowns",
+   "size": 3,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-10 08:41 UTC",
+   "week": 14
+  },
+  "td-4": {
+   "chance": 0.1225,
+   "decimal": 15.183,
+   "ev": 0.859,
+   "family": "td",
+   "good": true,
+   "id": "td-4",
+   "legs": [
+    {
+     "chance": 0.632,
+     "decimal": 1.923,
+     "game": "IND@PHI",
+     "good": true,
+     "kickoff": "2026-12-13T18:00:00+00:00",
+     "kind": "td",
+     "label": "Jonathan Taylor anytime TD",
+     "player": "Jonathan Taylor",
+     "price": 0.52,
+     "team": "IND"
+    },
+    {
+     "chance": 0.593,
+     "decimal": 1.852,
+     "game": "BAL@TB",
+     "good": true,
+     "kickoff": "2026-12-13T18:00:00+00:00",
+     "kind": "td",
+     "label": "Derrick Henry anytime TD",
+     "player": "Derrick Henry",
+     "price": 0.54,
+     "team": "BAL"
+    },
+    {
+     "chance": 0.593,
+     "decimal": 1.961,
+     "game": "BUF@GB",
+     "good": true,
+     "kickoff": "2026-12-14T01:20:00+00:00",
+     "kind": "td",
+     "label": "Josh Allen anytime TD",
+     "player": "Josh Allen",
+     "price": 0.51,
+     "team": "BUF"
+    },
+    {
+     "chance": 0.551,
+     "decimal": 2.174,
+     "game": "IND@PHI",
+     "good": true,
+     "kickoff": "2026-12-13T18:00:00+00:00",
+     "kind": "td",
+     "label": "Saquon Barkley anytime TD",
+     "player": "Saquon Barkley",
+     "price": 0.46,
+     "team": "PHI"
+    }
+   ],
+   "name": "Touchdowns",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-10 08:21 UTC",
+   "updated": "2026-12-10 08:41 UTC",
    "week": 14
   },
   "value-3": {
@@ -3262,7 +3262,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-10 08:21 UTC",
+   "updated": "2026-12-10 08:41 UTC",
    "week": 14
   }
  },
