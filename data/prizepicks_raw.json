@@ -6,7 +6,7 @@
     },
     "Kirk Cousins": {
       "passing_yards": 236.5,
-      "rushing_yards": 1.5
+      "rushing_yards": 0.5
     },
     "Tommy DeVito": {
       "passing_yards": 172.5,
@@ -22,7 +22,7 @@
       "receiving_yards": 1.5
     },
     "Jordan Addison": {
-      "receiving_yards": 40.5,
+      "receiving_yards": 41.5,
       "receptions": 3
     },
     "T.J. Hockenson": {
@@ -41,8 +41,7 @@
       "receiving_yards": 24.5
     },
     "Hunter Henry": {
-      "receiving_yards": 22.5,
-      "receptions": 2.5
+      "receiving_yards": 22.5
     },
     "Romeo Doubs": {
       "receiving_yards": 21.5
@@ -75,7 +74,7 @@
     },
     "Anthony Richardson Sr.": {
       "passing_yards": 169.5,
-      "rushing_yards": 43.5
+      "rushing_yards": 42.5
     },
     "Jonathan Taylor": {
       "rushing_yards": 72.5,
@@ -108,7 +107,7 @@
       "receiving_yards": 18.5
     },
     "Eli Stowers": {
-      "receiving_yards": 17.5
+      "receiving_yards": 16.5
     },
     "Deion Burks": {
       "receiving_yards": 12.5
@@ -326,10 +325,6 @@
     "Caleb Douglas": {
       "receiving_yards": 46.5
     },
-    "Ollie Gordon II": {
-      "rushing_yards": 45.5,
-      "receiving_yards": 13.5
-    },
     "Greg Dulcich": {
       "receiving_yards": 21.5,
       "receptions": 2.5
@@ -469,7 +464,7 @@
       "receptions": 2.5
     },
     "Braelon Allen": {
-      "rushing_yards": 43.5,
+      "rushing_yards": 42.5,
       "receiving_yards": 6.5
     },
     "Jaylen Waddle": {
@@ -479,16 +474,16 @@
     "Pat Bryant": {
       "receiving_yards": 33.5
     },
-    "Adonai Mitchell": {
-      "receiving_yards": 28.5,
+    "Omar Cooper Jr.": {
+      "receiving_yards": 30.5,
       "receptions": 2.5
     },
-    "Omar Cooper Jr.": {
-      "receiving_yards": 28.5,
+    "Adonai Mitchell": {
+      "receiving_yards": 29.5,
       "receptions": 2.5
     },
     "RJ Harvey": {
-      "receiving_yards": 22.5,
+      "receiving_yards": 23.5,
       "rushing_yards": 16.5,
       "receptions": 3
     },
@@ -624,7 +619,7 @@
       "receptions": 7
     },
     "Sam Darnold": {
-      "passing_yards": 215.5,
+      "passing_yards": 217.5,
       "rushing_yards": 6.5
     },
     "J.J. McCarthy": {
@@ -693,9 +688,6 @@
     "George Kittle": {
       "receiving_yards": 49.5
     },
-    "Keenan Allen": {
-      "receiving_yards": 34.5
-    },
     "Tyler Higbee": {
       "receiving_yards": 27.5
     },
@@ -705,8 +697,7 @@
       "receptions": 2.5
     },
     "Kaelon Black": {
-      "rushing_yards": 23.5,
-      "receptions": 0.5
+      "rushing_yards": 23.5
     },
     "Colby Parkinson": {
       "receiving_yards": 21.5,
@@ -843,9 +834,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7574,
-    "matched_props": 393,
-    "excluded_goblin_demon_lines": 6053,
+    "total_projections_returned": 7563,
+    "matched_props": 388,
+    "excluded_goblin_demon_lines": 6049,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -884,5 +875,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-10T23:20:44.072762+00:00"
+  "fetched_at": "2026-12-10T23:40:41.596992+00:00"
 }
