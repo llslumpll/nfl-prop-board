@@ -22,7 +22,7 @@
       "receiving_yards": 1.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 44.5
+      "receiving_yards": 43.5
     },
     "Jordan Addison": {
       "receiving_yards": 39.5,
@@ -152,6 +152,9 @@
     "Tommy Tremble": {
       "receiving_yards": 17.5
     },
+    "Juwan Johnson": {
+      "receiving_yards": 13.5
+    },
     "Jonathon Brooks": {
       "rushing_yards": 13.5,
       "receiving_yards": 2.5
@@ -159,9 +162,6 @@
     "Noah Fant": {
       "receiving_yards": 12.5,
       "receptions": 1.5
-    },
-    "Juwan Johnson": {
-      "receiving_yards": 12.5
     },
     "Alvin Kamara": {
       "receiving_yards": 5.5,
@@ -411,7 +411,7 @@
       "rushing_yards": 8.5
     },
     "Geno Smith": {
-      "passing_yards": 201.5,
+      "passing_yards": 200.5,
       "rushing_yards": 3.5
     },
     "Jonah Coleman": {
@@ -434,12 +434,12 @@
       "receiving_yards": 39.5,
       "receptions": 3.5
     },
+    "Pat Bryant": {
+      "receiving_yards": 31.5
+    },
     "Adonai Mitchell": {
       "receiving_yards": 29.5,
       "receptions": 2.5
-    },
-    "Pat Bryant": {
-      "receiving_yards": 28.5
     },
     "Omar Cooper Jr.": {
       "receiving_yards": 28.5,
@@ -778,9 +778,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7034,
+    "total_projections_returned": 7045,
     "matched_props": 366,
-    "excluded_goblin_demon_lines": 5638,
+    "excluded_goblin_demon_lines": 5649,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -819,5 +819,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-10T10:40:44.099919+00:00"
+  "fetched_at": "2026-12-10T11:00:49.222131+00:00"
 }
