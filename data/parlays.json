@@ -2704,7 +2704,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-10 18:01 UTC",
+   "updated": "2026-12-10 18:21 UTC",
    "week": 14
   },
   "ml-3": {
@@ -2762,7 +2762,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-10 18:01 UTC",
+   "updated": "2026-12-10 18:21 UTC",
    "week": 14
   },
   "ml-4": {
@@ -2834,7 +2834,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-10 18:01 UTC",
+   "updated": "2026-12-10 18:21 UTC",
    "week": 14
   },
   "props-2": {
@@ -2880,7 +2880,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-10 18:01 UTC",
+   "updated": "2026-12-10 18:21 UTC",
    "week": 14
   },
   "props-3": {
@@ -2910,6 +2910,21 @@
      "call": "UNDER",
      "chance": 0.558,
      "conf": 0.5,
+     "game": "JAX@PIT",
+     "kickoff": "2026-12-15T01:15:00+00:00",
+     "kind": "prop",
+     "label": "Parker Washington UNDER 4.5 REC",
+     "line": 4.5,
+     "n": 165,
+     "player": "Parker Washington",
+     "projected": 0.0,
+     "stat": "receptions",
+     "team": "JAX"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.558,
+     "conf": 0.5,
      "game": "ATL@CLE",
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "prop",
@@ -2920,7 +2935,23 @@
      "projected": 5.2,
      "stat": "receptions",
      "team": "ATL"
-    },
+    }
+   ],
+   "name": "Safest props",
+   "size": 3,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-10 18:21 UTC",
+   "week": 14
+  },
+  "props-4": {
+   "chance": 0.0969,
+   "decimal": 10.0,
+   "ev": -0.031,
+   "family": "props",
+   "good": false,
+   "id": "props-4",
+   "legs": [
     {
      "call": "UNDER",
      "chance": 0.558,
@@ -2935,23 +2966,7 @@
      "projected": 3.0,
      "stat": "receptions",
      "team": "NYG"
-    }
-   ],
-   "name": "Safest props",
-   "size": 3,
-   "stake": 0.5,
-   "status": "pending",
-   "updated": "2026-12-10 18:01 UTC",
-   "week": 14
-  },
-  "props-4": {
-   "chance": 0.0969,
-   "decimal": 10.0,
-   "ev": -0.031,
-   "family": "props",
-   "good": false,
-   "id": "props-4",
-   "legs": [
+    },
     {
      "call": "UNDER",
      "chance": 0.558,
@@ -2996,28 +3011,13 @@
      "projected": 2.6,
      "stat": "receptions",
      "team": "GB"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.558,
-     "conf": 0.5,
-     "game": "BAL@TB",
-     "kickoff": "2026-12-13T18:00:00+00:00",
-     "kind": "prop",
-     "label": "Zay Flowers UNDER 5.5 REC",
-     "line": 5.5,
-     "n": 165,
-     "player": "Zay Flowers",
-     "projected": 4.9,
-     "stat": "receptions",
-     "team": "BAL"
     }
    ],
    "name": "Safest props",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-10 18:01 UTC",
+   "updated": "2026-12-10 18:21 UTC",
    "week": 14
   },
   "td-1": {
@@ -3045,7 +3045,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-10 18:01 UTC",
+   "updated": "2026-12-10 18:21 UTC",
    "week": 14
   },
   "td-2": {
@@ -3085,7 +3085,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-10 18:01 UTC",
+   "updated": "2026-12-10 18:21 UTC",
    "week": 14
   },
   "td-3": {
@@ -3137,7 +3137,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-10 18:01 UTC",
+   "updated": "2026-12-10 18:21 UTC",
    "week": 14
   },
   "td-4": {
@@ -3201,7 +3201,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-10 18:01 UTC",
+   "updated": "2026-12-10 18:21 UTC",
    "week": 14
   },
   "value-3": {
@@ -3231,6 +3231,21 @@
      "call": "UNDER",
      "chance": 0.558,
      "conf": 0.5,
+     "game": "BAL@TB",
+     "kickoff": "2026-12-13T18:00:00+00:00",
+     "kind": "prop",
+     "label": "Zay Flowers UNDER 5.5 REC",
+     "line": 5.5,
+     "n": 165,
+     "player": "Zay Flowers",
+     "projected": 4.9,
+     "stat": "receptions",
+     "team": "BAL"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.558,
+     "conf": 0.5,
      "game": "MIN@NE",
      "kickoff": "2026-12-11T01:15:00+00:00",
      "kind": "prop",
@@ -3241,28 +3256,13 @@
      "projected": 2.5,
      "stat": "receptions",
      "team": "NE"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.558,
-     "conf": 0.5,
-     "game": "CHI@MIA",
-     "kickoff": "2026-12-13T18:00:00+00:00",
-     "kind": "prop",
-     "label": "Rome Odunze UNDER 3.5 REC",
-     "line": 3.5,
-     "n": 165,
-     "player": "Rome Odunze",
-     "projected": 3.2,
-     "stat": "receptions",
-     "team": "CHI"
     }
    ],
    "name": "Good price",
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-10 18:01 UTC",
+   "updated": "2026-12-10 18:21 UTC",
    "week": 14
   }
  },
