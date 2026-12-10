@@ -1028,7 +1028,82 @@
    "week": 13
   }
  },
- "14": {},
+ "14": {
+  "Drake Maye|NE": {
+   "opp": "MIN",
+   "out": "Drake Maye",
+   "plays": [
+    {
+     "bump": 153,
+     "call": "OVER",
+     "line": 18.5,
+     "n_wo": 2,
+     "player": "Eli Raridon",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 25.7,
+     "without": 65
+    },
+    {
+     "bump": 149,
+     "call": "OVER",
+     "line": 53.5,
+     "moved": false,
+     "n_wo": 2,
+     "now": 53.5,
+     "player": "Rhamondre Stevenson",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 40.3,
+     "without": 100.5
+    },
+    {
+     "bump": 48,
+     "call": "OVER",
+     "line": 3,
+     "n_wo": 2,
+     "player": "Rhamondre Stevenson",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 2.7,
+     "without": 4
+    },
+    {
+     "bump": 415,
+     "call": "OVER",
+     "line": 173.5,
+     "moved": false,
+     "n_wo": 2,
+     "now": 173.5,
+     "player": "Tommy DeVito",
+     "result": null,
+     "short": "PASS YDS",
+     "stat": "passing_yards",
+     "with": 44,
+     "without": 226.5
+    },
+    {
+     "bump": 207,
+     "call": "OVER",
+     "line": 16.5,
+     "n_wo": 2,
+     "player": "Tommy DeVito",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 7,
+     "without": 21.5
+    }
+   ],
+   "pos": "QB",
+   "seen": "2026-12-10 21:59 UTC",
+   "team": "NE",
+   "week": 14
+  }
+ },
  "9": {
   "Brian Robinson|ATL": {
    "opp": "CIN",
