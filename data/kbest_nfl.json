@@ -201,7 +201,7 @@
    ]
   },
   "14": {
-   "built": "2026-12-10 19:02 UTC",
+   "built": "2026-12-10 19:21 UTC",
    "legs": [
     {
      "ask": 0.63,
@@ -433,50 +433,50 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-10 19:02 UTC",
-   "chance": 0.4077,
+   "built": "2026-12-10 19:21 UTC",
+   "chance": 0.4047,
    "legs": [
     {
-     "ask": 0.5,
-     "avg5": 285.4,
-     "bid": 0.47,
-     "edge": 0.0939,
-     "est": 0.5939,
-     "event": "KXNFLPASSYDS-26DEC13KCCIN",
-     "g": 12,
-     "game": "KCCIN",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "l5": 0.6,
-     "player": "Joe Burrow",
-     "proj": 234.8,
-     "rung": 274.5,
+     "ask": 0.59,
+     "avg5": 245.2,
+     "bid": 0.58,
+     "edge": 0.0587,
+     "est": 0.6487,
+     "event": "KXNFLPASSYDS-26DEC10MINNE",
+     "g": 13,
+     "game": "MINNE",
+     "kickoff": "2026-12-11T01:15:00Z",
+     "l5": 0.4,
+     "player": "Kirk Cousins",
+     "proj": 244.0,
+     "rung": 224.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC13KCCIN-CINJBURROW9-275",
+     "ticker": "KXNFLPASSYDS-26DEC10MINNE-MINKCOUSINS8-225",
      "week": 14
     },
     {
-     "ask": 0.62,
-     "avg5": 1.4,
-     "bid": 0.6,
-     "edge": 0.0664,
-     "est": 0.6864,
-     "event": "KXNFLTD-26DEC13NOCAR",
-     "g": 12,
-     "game": "NOCAR",
-     "kickoff": "2026-12-13T18:00:00Z",
+     "ask": 0.53,
+     "avg5": 219.8,
+     "bid": 0.48,
+     "edge": 0.0939,
+     "est": 0.6239,
+     "event": "KXNFLPASSYDS-26DEC13NYGSEA",
+     "g": 8,
+     "game": "NYGSEA",
+     "kickoff": "2026-12-13T21:25:00Z",
      "l5": 0.6,
-     "player": "Chuba Hubbard",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-26DEC13NOCAR-CARCHUBBARD30-1",
+     "player": "J.J. McCarthy",
+     "proj": 159.3,
+     "rung": 199.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC13NYGSEA-NYGJMCCARTHY9-200",
      "week": 14
     }
    ],
-   "pays_k": 3.23,
-   "quote_est": 3.05
+   "pays_k": 3.2,
+   "quote_est": 3.02
   }
  }
 }
