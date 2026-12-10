@@ -9,7 +9,7 @@
       "rushing_yards": 0.5
     },
     "Tommy DeVito": {
-      "passing_yards": 176.5,
+      "passing_yards": 174.5,
       "rushing_yards": 15.5
     },
     "Rhamondre Stevenson": {
@@ -22,8 +22,7 @@
       "receiving_yards": 1.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 44.5,
-      "receptions": 4.5
+      "receiving_yards": 44.5
     },
     "Jordan Addison": {
       "receiving_yards": 39.5,
@@ -54,7 +53,10 @@
       "receiving_yards": 18.5
     },
     "Tai Felton": {
-      "receiving_yards": 10.5
+      "receiving_yards": 9.5
+    },
+    "Gavin Bartholomew": {
+      "receiving_yards": 6.5
     },
     "Kyle Williams": {
       "receiving_yards": 1.5,
@@ -409,7 +411,7 @@
       "rushing_yards": 8.5
     },
     "Geno Smith": {
-      "passing_yards": 201.5,
+      "passing_yards": 200.5,
       "rushing_yards": 3.5
     },
     "Jonah Coleman": {
@@ -421,7 +423,7 @@
     },
     "Braelon Allen": {
       "rushing_yards": 46.5,
-      "receiving_yards": 7.5
+      "receiving_yards": 6.5
     },
     "Breece Hall": {
       "rushing_yards": 44.5,
@@ -772,9 +774,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 6859,
+    "total_projections_returned": 6875,
     "matched_props": 364,
-    "excluded_goblin_demon_lines": 5469,
+    "excluded_goblin_demon_lines": 5485,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -813,5 +815,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-10T08:00:49.928258+00:00"
+  "fetched_at": "2026-12-10T08:20:44.110036+00:00"
 }
