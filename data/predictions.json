@@ -48532,10 +48532,10 @@
     "stat": "receptions",
     "projected": 0.0,
     "tier_at_freeze": "Moderate 2026 sample",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 2.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -2.5,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Out",
@@ -48545,7 +48545,9 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "line_attached_at": "2026-12-10 02:01 UTC",
+    "line_attach_note": "Projection frozen 2026-11-30 20:52 UTC; this prizepicks line was first seen 2026-12-10 02:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Parker Washington|receptions|13": {
     "player": "Parker Washington",
@@ -48887,10 +48889,10 @@
     "stat": "receptions",
     "projected": 4.5,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 4.0,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 0.5,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Full Participation in Practice",
@@ -48900,7 +48902,9 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "line_attached_at": "2026-12-10 02:01 UTC",
+    "line_attach_note": "Projection frozen 2026-11-30 20:52 UTC; this prizepicks line was first seen 2026-12-10 02:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Harold Fannin Jr.|receptions|13": {
     "player": "Harold Fannin Jr.",
@@ -52166,7 +52170,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [],
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ],
     "line_attached_at": "2026-12-08 23:01 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-08 23:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -52285,9 +52292,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ],
+    "best5_tags": [],
     "line_attached_at": "2026-12-08 20:01 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-08 20:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -52513,8 +52518,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ],
     "line_attached_at": "2026-12-08 16:20 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-08 16:20 UTC, before kickoff. Call set from the frozen projection vs this line."
@@ -52569,9 +52573,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ],
+    "best5_tags": [],
     "line_attached_at": "2026-12-09 09:01 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-09 09:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -52598,8 +52600,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ],
     "line_attached_at": "2026-12-08 16:01 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-08 16:01 UTC, before kickoff. Call set from the frozen projection vs this line."
@@ -52612,10 +52613,10 @@
     "stat": "receptions",
     "projected": 3.1,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 3.0,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 0.1,
     "model_prob": null,
     "signals": {
       "target_share_trend": "up"
@@ -52624,7 +52625,9 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "line_attached_at": "2026-12-10 02:01 UTC",
+    "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-10 02:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Jahmyr Gibbs|receptions|14": {
     "player": "Jahmyr Gibbs",
@@ -52647,7 +52650,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [],
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ],
     "line_attached_at": "2026-12-08 19:41 UTC",
     "line_attach_note": "Projection frozen 2026-12-07 06:55 UTC; this prizepicks line was first seen 2026-12-08 19:41 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -53936,10 +53942,10 @@
     "stat": "receptions",
     "projected": 2.9,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 3.0,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -0.1,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Questionable",
@@ -53949,7 +53955,9 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "line_attached_at": "2026-12-10 02:01 UTC",
+    "line_attach_note": "Projection frozen 2026-12-08 06:53 UTC; this prizepicks line was first seen 2026-12-10 02:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Luther Burden III|receptions|14": {
     "player": "Luther Burden III",
