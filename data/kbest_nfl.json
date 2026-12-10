@@ -201,7 +201,7 @@
    ]
   },
   "14": {
-   "built": "2026-12-10 12:41 UTC",
+   "built": "2026-12-10 13:01 UTC",
    "legs": [
     {
      "ask": 0.69,
@@ -244,7 +244,7 @@
     {
      "ask": 0.63,
      "avg5": 1.2,
-     "bid": 0.59,
+     "bid": 0.6,
      "edge": 0.0664,
      "est": 0.6964,
      "event": "KXNFLTD-26DEC13KCCIN",
@@ -433,50 +433,50 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-10 12:41 UTC",
-   "chance": 0.411,
+   "built": "2026-12-10 13:01 UTC",
+   "chance": 0.41,
    "legs": [
     {
-     "ask": 0.54,
-     "avg5": 219.8,
-     "bid": 0.53,
+     "ask": 0.5,
+     "avg5": 117,
+     "bid": 0.49,
      "edge": 0.0939,
-     "est": 0.6339,
-     "event": "KXNFLPASSYDS-26DEC13NYGSEA",
-     "g": 8,
-     "game": "NYGSEA",
-     "kickoff": "2026-12-13T21:25:00Z",
-     "l5": 0.6,
-     "player": "J.J. McCarthy",
-     "proj": 159.3,
-     "rung": 199.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC13NYGSEA-NYGJMCCARTHY9-200",
-     "week": 14
-    },
-    {
-     "ask": 0.57,
-     "avg5": 86,
-     "bid": 0.52,
-     "edge": 0.0783,
-     "est": 0.6483,
-     "event": "KXNFLPASSYDS-26DEC14PITJAC",
+     "est": 0.5939,
+     "event": "KXNFLPASSYDS-26DEC10MINNE",
      "g": 5,
-     "game": "PITJAC",
-     "kickoff": "2026-12-15T01:15:00Z",
-     "l5": 0.2,
-     "player": "Mason Rudolph",
-     "proj": 130.2,
+     "game": "MINNE",
+     "kickoff": "2026-12-11T01:15:00Z",
+     "l5": 0.4,
+     "player": "Tommy DeVito",
+     "proj": 121.4,
      "rung": 174.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC14PITJAC-PITMRUDOLPH2-175",
+     "ticker": "KXNFLPASSYDS-26DEC10MINNE-NETDEVITO16-175",
+     "week": 14
+    },
+    {
+     "ask": 0.62,
+     "avg5": 49,
+     "bid": 0.61,
+     "edge": 0.0704,
+     "est": 0.6904,
+     "event": "KXNFLRSHYDS-26DEC10MINNE",
+     "g": 8,
+     "game": "MINNE",
+     "kickoff": "2026-12-11T01:15:00Z",
+     "l5": 0.6,
+     "player": "Jordan Mason",
+     "proj": 39.6,
+     "rung": 39.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-26DEC10MINNE-MINJMASON27-40",
      "week": 14
     }
    ],
-   "pays_k": 3.25,
-   "quote_est": 3.07
+   "pays_k": 3.23,
+   "quote_est": 3.05
   }
  }
 }
