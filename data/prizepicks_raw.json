@@ -29,7 +29,7 @@
       "receiving_yards": 40.5
     },
     "Aaron Jones Sr.": {
-      "rushing_yards": 37.5,
+      "rushing_yards": 36.5,
       "receiving_yards": 11.5,
       "receptions": 2
     },
@@ -60,7 +60,7 @@
       "receiving_yards": 6.5
     },
     "Gavin Bartholomew": {
-      "receiving_yards": 5.5
+      "receiving_yards": 4.5
     },
     "Kyle Williams": {
       "receiving_yards": 3.5,
@@ -75,7 +75,7 @@
     },
     "Anthony Richardson Sr.": {
       "passing_yards": 169.5,
-      "rushing_yards": 45.5
+      "rushing_yards": 44.5
     },
     "Jonathan Taylor": {
       "rushing_yards": 72.5,
@@ -83,7 +83,7 @@
       "receptions": 2.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 69.5
+      "receiving_yards": 70.5
     },
     "Saquon Barkley": {
       "rushing_yards": 57.5,
@@ -194,7 +194,7 @@
       "receiving_yards": 63.5
     },
     "Woody Marks": {
-      "rushing_yards": 55.5,
+      "rushing_yards": 54.5,
       "receiving_yards": 16.5
     },
     "Stefon Diggs": {
@@ -268,7 +268,7 @@
       "receptions": 3
     },
     "Ted Hurst III": {
-      "receiving_yards": 25.5,
+      "receiving_yards": 26.5,
       "receptions": 2
     },
     "Rashod Bateman": {
@@ -278,12 +278,13 @@
       "receiving_yards": 24.5,
       "receptions": 3
     },
-    "Chris Godwin Jr.": {
-      "receiving_yards": 23.5
-    },
     "Justice Hill": {
       "rushing_yards": 19.5,
       "receiving_yards": 16.5
+    },
+    "Chris Godwin Jr.": {
+      "receiving_yards": 19.5,
+      "receptions": 2.5
     },
     "Ja'Kobi Lane": {
       "receiving_yards": 17.5
@@ -386,15 +387,14 @@
       "receptions": 2.5
     },
     "Calvin Ridley": {
-      "receiving_yards": 15.5,
-      "receptions": 1.5
+      "receiving_yards": 15.5
     },
     "Daniel Bellinger": {
       "receiving_yards": 9.5,
       "receptions": 1.5
     },
     "Shedeur Sanders": {
-      "passing_yards": 184.5,
+      "passing_yards": 183.5,
       "rushing_yards": 26.5
     },
     "Andy Dalton": {
@@ -406,8 +406,7 @@
       "receiving_yards": 28.5
     },
     "Drake London": {
-      "receiving_yards": 56.5,
-      "receptions": 4.5
+      "receiving_yards": 56.5
     },
     "Quinshon Judkins": {
       "rushing_yards": 49.5,
@@ -418,15 +417,15 @@
       "receptions": 4
     },
     "KC Concepcion Jr.": {
-      "receiving_yards": 36.5,
+      "receiving_yards": 35.5,
       "receptions": 3.5
     },
     "Denzel Boston": {
-      "receiving_yards": 30.5,
+      "receiving_yards": 31.5,
       "receptions": 2.5
     },
     "Kyle Pitts Sr.": {
-      "receiving_yards": 21.5
+      "receiving_yards": 22.5
     },
     "Jerry Jeudy": {
       "receiving_yards": 20.5
@@ -632,8 +631,8 @@
       "receptions": 2
     },
     "Malik Nabers": {
-      "receiving_yards": 56.5,
-      "receptions": 5
+      "receiving_yards": 62.5,
+      "receptions": 5.5
     },
     "Isaiah Likely": {
       "receiving_yards": 50.5,
@@ -645,7 +644,8 @@
     },
     "Cam Skattebo": {
       "rushing_yards": 33.5,
-      "receiving_yards": 9.5
+      "receiving_yards": 9.5,
+      "receptions": 1.5
     },
     "AJ Barner": {
       "receiving_yards": 23.5
@@ -655,10 +655,11 @@
       "receptions": 2
     },
     "Rashid Shaheed": {
-      "receiving_yards": 18.5
+      "receiving_yards": 17.5
     },
     "Darnell Mooney": {
-      "receiving_yards": 17.5
+      "receiving_yards": 16.5,
+      "receptions": 1.5
     },
     "Brock Purdy": {
       "passing_yards": 260.5,
@@ -775,12 +776,12 @@
     "Dawson Knox": {
       "receiving_yards": 11.5
     },
+    "Chris Brooks": {
+      "receiving_yards": 7.5,
+      "rushing_yards": 5.5
+    },
     "Kaleb Johnson": {
       "rushing_yards": 7.5
-    },
-    "Chris Brooks": {
-      "receiving_yards": 6.5,
-      "rushing_yards": 5.5
     },
     "Tyrell Shavers": {
       "receiving_yards": 6.5
@@ -817,9 +818,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7276,
-    "matched_props": 383,
-    "excluded_goblin_demon_lines": 5844,
+    "total_projections_returned": 7301,
+    "matched_props": 384,
+    "excluded_goblin_demon_lines": 5868,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -858,5 +859,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-10T17:20:45.233763+00:00"
+  "fetched_at": "2026-12-10T17:40:49.334230+00:00"
 }
