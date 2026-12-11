@@ -43,7 +43,7 @@
       "receiving_yards": 15.5
     },
     "Deion Burks": {
-      "receiving_yards": 13.5
+      "receiving_yards": 12.5
     },
     "Zach Ertz": {
       "receiving_yards": 4.5
@@ -127,7 +127,7 @@
       "receiving_yards": 63.5
     },
     "Woody Marks": {
-      "rushing_yards": 54.5,
+      "rushing_yards": 55.5,
       "receiving_yards": 16.5
     },
     "Stefon Diggs": {
@@ -208,7 +208,7 @@
       "receptions": 3
     },
     "Rashod Bateman": {
-      "receiving_yards": 26.5
+      "receiving_yards": 25.5
     },
     "Mark Andrews": {
       "receiving_yards": 24.5,
@@ -249,7 +249,8 @@
       "receptions": 4.5
     },
     "Rome Odunze": {
-      "receiving_yards": 51.5
+      "receiving_yards": 51.5,
+      "receptions": 3.5
     },
     "Kyle Monangai": {
       "rushing_yards": 47.5,
@@ -279,7 +280,7 @@
       "receptions": 1.5
     },
     "Stephen Carlson": {
-      "receiving_yards": 10.5,
+      "receiving_yards": 11.5,
       "receptions": 1.5
     },
     "Jared Goff": {
@@ -303,7 +304,7 @@
     },
     "Tony Pollard": {
       "rushing_yards": 67.5,
-      "receiving_yards": 17.5
+      "receiving_yards": 16.5
     },
     "Jameson Williams": {
       "receiving_yards": 61.5,
@@ -325,7 +326,7 @@
       "receptions": 2.5
     },
     "Calvin Ridley": {
-      "receiving_yards": 15.5
+      "receiving_yards": 16.5
     },
     "Isaac TeSlaa": {
       "receiving_yards": 15.5
@@ -354,7 +355,7 @@
       "receiving_yards": 42.5
     },
     "KC Concepcion Jr.": {
-      "receiving_yards": 35.5,
+      "receiving_yards": 34.5,
       "receptions": 3.5
     },
     "Denzel Boston": {
@@ -452,7 +453,7 @@
       "receptions": 2.5
     },
     "Tee Higgins": {
-      "receiving_yards": 61.5,
+      "receiving_yards": 58.5,
       "receptions": 4.5
     },
     "Josh Downs": {
@@ -510,7 +511,7 @@
     },
     "Omarion Hampton": {
       "rushing_yards": 71.5,
-      "receiving_yards": 6.5
+      "receiving_yards": 5.5
     },
     "Brock Bowers": {
       "receiving_yards": 63.5
@@ -543,7 +544,7 @@
     },
     "Keaton Mitchell": {
       "rushing_yards": 11.5,
-      "receiving_yards": 11.5,
+      "receiving_yards": 10.5,
       "receptions": 2
     },
     "Jaxon Smith-Njigba": {
@@ -555,7 +556,7 @@
       "rushing_yards": 6.5
     },
     "J.J. McCarthy": {
-      "passing_yards": 203.5,
+      "passing_yards": 201.5,
       "rushing_yards": 14.5
     },
     "Zach Charbonnet": {
@@ -620,7 +621,7 @@
       "receiving_yards": 49.5
     },
     "Tyler Higbee": {
-      "receiving_yards": 28.5
+      "receiving_yards": 27.5
     },
     "Kyren Williams": {
       "rushing_yards": 24.5,
@@ -718,14 +719,14 @@
     },
     "Trevor Lawrence": {
       "passing_yards": 227.5,
-      "rushing_yards": 9.5
+      "rushing_yards": 10.5
     },
     "Mason Rudolph": {
       "passing_yards": 182.5,
       "rushing_yards": 4.5
     },
     "Parker Washington": {
-      "receiving_yards": 61.5
+      "receiving_yards": 62.5
     },
     "Jaylen Warren": {
       "rushing_yards": 59.5,
@@ -739,7 +740,7 @@
       "receiving_yards": 39.5
     },
     "Brenton Strange": {
-      "receiving_yards": 31.5
+      "receiving_yards": 30.5
     },
     "Rico Dowdle": {
       "rushing_yards": 30.5,
@@ -750,7 +751,7 @@
       "receiving_yards": 20.5
     },
     "Germie Bernard": {
-      "receiving_yards": 18.5,
+      "receiving_yards": 19.5,
       "receptions": 2.5
     },
     "Michael Pittman Jr.": {
@@ -764,9 +765,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7000,
-    "matched_props": 355,
-    "excluded_goblin_demon_lines": 5542,
+    "total_projections_returned": 7026,
+    "matched_props": 356,
+    "excluded_goblin_demon_lines": 5552,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -791,13 +792,13 @@
       "pass yards (combo)",
       "pass+rush yds",
       "passer rating",
+      "punt touchbacks (combo)",
       "punts",
+      "punts (combo)",
       "punts inside 20",
       "quarters with 1+ reception",
       "quarters with 25+ pass yards",
-      "quarters with 5+ receiving yards",
-      "rec targets",
-      "receiving yards"
+      "quarters with 5+ receiving yards"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -805,5 +806,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-11T03:00:58.906415+00:00"
+  "fetched_at": "2026-12-11T03:20:46.941224+00:00"
 }
