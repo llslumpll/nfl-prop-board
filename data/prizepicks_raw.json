@@ -38,7 +38,7 @@
       "receptions": 2
     },
     "Anthony Gould": {
-      "receiving_yards": 18.5
+      "receiving_yards": 17.5
     },
     "Eli Stowers": {
       "receiving_yards": 15.5
@@ -265,7 +265,7 @@
       "receptions": 2.5
     },
     "Chris Bell": {
-      "receiving_yards": 20.5
+      "receiving_yards": 21.5
     },
     "Kalif Raymond": {
       "receiving_yards": 20.5
@@ -278,11 +278,11 @@
       "receptions": 1.5
     },
     "Kevin Coleman Jr.": {
-      "receiving_yards": 13.5,
+      "receiving_yards": 12.5,
       "receptions": 1.5
     },
     "Stephen Carlson": {
-      "receiving_yards": 11.5,
+      "receiving_yards": 10.5,
       "receptions": 1.5
     },
     "Jared Goff": {
@@ -600,7 +600,8 @@
       "receiving_yards": 18.5
     },
     "Darnell Mooney": {
-      "receiving_yards": 17.5
+      "receiving_yards": 17.5,
+      "receptions": 1.5
     },
     "Brock Purdy": {
       "passing_yards": 256.5,
@@ -631,13 +632,14 @@
     "Tyler Higbee": {
       "receiving_yards": 28.5
     },
+    "Kaelon Black": {
+      "rushing_yards": 24.5,
+      "receptions": 0.5
+    },
     "Kyren Williams": {
       "rushing_yards": 24.5,
       "receiving_yards": 14.5,
       "receptions": 2.5
-    },
-    "Kaelon Black": {
-      "rushing_yards": 23.5
     },
     "Colby Parkinson": {
       "receiving_yards": 21.5,
@@ -776,8 +778,8 @@
     "total_leagues": 142,
     "nfl_league_id": "9",
     "total_projections_returned": 7060,
-    "matched_props": 367,
-    "excluded_goblin_demon_lines": 5580,
+    "matched_props": 369,
+    "excluded_goblin_demon_lines": 5574,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -816,5 +818,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-11T06:20:45.254550+00:00"
+  "fetched_at": "2026-12-11T06:40:45.840483+00:00"
 }
