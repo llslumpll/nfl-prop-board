@@ -40,7 +40,7 @@
       "receiving_yards": 18.5
     },
     "Eli Stowers": {
-      "receiving_yards": 16.5
+      "receiving_yards": 15.5
     },
     "Deion Burks": {
       "receiving_yards": 12.5
@@ -54,7 +54,7 @@
     },
     "Spencer Rattler": {
       "passing_yards": 190.5,
-      "rushing_yards": 17.5
+      "rushing_yards": 16.5
     },
     "Chuba Hubbard": {
       "rushing_yards": 86.5,
@@ -127,7 +127,7 @@
       "receiving_yards": 63.5
     },
     "Woody Marks": {
-      "rushing_yards": 55.5,
+      "rushing_yards": 54.5,
       "receiving_yards": 16.5
     },
     "Stefon Diggs": {
@@ -522,7 +522,7 @@
     },
     "Ashton Jeanty": {
       "rushing_yards": 46.5,
-      "receiving_yards": 28.5,
+      "receiving_yards": 26.5,
       "receptions": 3.5
     },
     "Mike Washington Jr.": {
@@ -765,9 +765,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 6900,
+    "total_projections_returned": 6948,
     "matched_props": 356,
-    "excluded_goblin_demon_lines": 5526,
+    "excluded_goblin_demon_lines": 5529,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -791,14 +791,14 @@
       "pass yards",
       "pass yards (combo)",
       "pass+rush yds",
+      "passer rating",
       "quarters with 1+ reception",
       "quarters with 25+ pass yards",
       "quarters with 5+ receiving yards",
       "rec targets",
       "receiving yards",
       "receiving yards (combo)",
-      "receptions",
-      "rush attempts"
+      "receptions"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -806,5 +806,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-11T02:20:48.221987+00:00"
+  "fetched_at": "2026-12-11T02:40:41.585019+00:00"
 }
