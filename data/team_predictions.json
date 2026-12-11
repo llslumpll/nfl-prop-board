@@ -12681,8 +12681,15 @@
     "reason": "Real net-points-per-game model projects a +0.2-point margin and a 40.8 total. NE's real offensive EPA/play (+0.03) against MIN's real defensive EPA/play allowed (-0.07) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. MIN's real record over their last games is trending down relative to their season pace. NE is carrying real, meaningfully more Out/Doubtful designations than MIN this week -- a real health edge favoring MIN.",
     "frozen_at": "2026-12-02 12:01 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 9,
+      "away_score": 10,
+      "winner": "AWAY"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "MIN@NE|team_spread|14": {
     "away_team": "MIN",
@@ -12704,8 +12711,15 @@
     "reason": "Real net-points-per-game model projects a +0.2-point margin and a 40.8 total. NE's real offensive EPA/play (+0.03) against MIN's real defensive EPA/play allowed (-0.07) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. MIN's real record over their last games is trending down relative to their season pace. NE is carrying real, meaningfully more Out/Doubtful designations than MIN this week -- a real health edge favoring MIN. FanDuel's real line is adjacent to the 7-point key number -- a single common scoring play flips who covers.",
     "frozen_at": "2026-12-02 12:01 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 9,
+      "away_score": 10,
+      "actual_margin": -1
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "MIN@NE|team_total|14": {
     "away_team": "MIN",
@@ -12727,8 +12741,15 @@
     "reason": "Real net-points-per-game model projects a +0.2-point margin and a 40.8 total. NE's real offensive EPA/play (+0.03) against MIN's real defensive EPA/play allowed (-0.07) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. MIN's real record over their last games is trending down relative to their season pace. NE is carrying real, meaningfully more Out/Doubtful designations than MIN this week -- a real health edge favoring MIN.",
     "frozen_at": "2026-12-02 12:01 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 9,
+      "away_score": 10,
+      "actual_total": 19
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "TB@BAL|team_moneyline|14": {
     "away_team": "TB",

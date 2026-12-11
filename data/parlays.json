@@ -2704,13 +2704,13 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-11 06:41 UTC",
+   "updated": "2026-12-11 06:56 UTC",
    "week": 14
   },
   "ml-3": {
    "chance": 0.3659,
-   "decimal": 2.388,
-   "ev": -0.126,
+   "decimal": 2.276,
+   "ev": -0.167,
    "family": "ml",
    "good": false,
    "id": "ml-3",
@@ -2733,14 +2733,14 @@
      "away": "NYG",
      "call": "HOME",
      "chance": 0.712,
-     "decimal": 1.282,
+     "decimal": 1.222,
      "game": "NYG@SEA",
      "good": false,
      "home": "SEA",
      "kickoff": "2026-12-13T21:25:00+00:00",
      "kind": "ml",
      "label": "SEA to win",
-     "price": -355,
+     "price": -450,
      "team": "SEA"
     },
     {
@@ -2762,7 +2762,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-11 06:41 UTC",
+   "updated": "2026-12-11 06:56 UTC",
    "week": 14
   },
   "ml-4": {
@@ -2813,6 +2813,7 @@
      "kind": "ml",
      "label": "MIN to win",
      "price": -250,
+     "result": "hit",
      "team": "MIN"
     },
     {
@@ -2862,6 +2863,7 @@
      "team": "NYJ"
     },
     {
+     "actual": 7,
      "call": "UNDER",
      "chance": 0.558,
      "conf": 0.5,
@@ -2873,6 +2875,7 @@
      "n": 165,
      "player": "Justin Jefferson",
      "projected": 5.5,
+     "result": "void",
      "stat": "receptions",
      "team": "MIN"
     }
@@ -2886,23 +2889,23 @@
    "week": 14
   },
   "props-3": {
-   "chance": 0.1737,
+   "chance": 0.1728,
    "decimal": 6.0,
-   "ev": 0.042,
+   "ev": 0.037,
    "family": "props",
    "good": true,
    "id": "props-3",
    "legs": [
     {
      "call": "UNDER",
-     "chance": 0.558,
+     "chance": 0.557,
      "conf": 0.5,
      "game": "CIN@KC",
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "prop",
      "label": "Ja'Marr Chase UNDER 7.5 REC",
      "line": 7.5,
-     "n": 165,
+     "n": 167,
      "player": "Ja'Marr Chase",
      "projected": 7.1,
      "stat": "receptions",
@@ -2910,14 +2913,14 @@
     },
     {
      "call": "UNDER",
-     "chance": 0.558,
+     "chance": 0.557,
      "conf": 0.5,
      "game": "JAX@PIT",
      "kickoff": "2026-12-15T01:15:00+00:00",
      "kind": "prop",
      "label": "Parker Washington UNDER 4.5 REC",
      "line": 4.5,
-     "n": 165,
+     "n": 167,
      "player": "Parker Washington",
      "projected": 0.0,
      "stat": "receptions",
@@ -2925,14 +2928,14 @@
     },
     {
      "call": "UNDER",
-     "chance": 0.558,
+     "chance": 0.557,
      "conf": 0.5,
      "game": "ATL@CLE",
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "prop",
      "label": "Drake London UNDER 5.5 REC",
      "line": 5.5,
-     "n": 165,
+     "n": 167,
      "player": "Drake London",
      "projected": 5.2,
      "stat": "receptions",
@@ -2943,27 +2946,27 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-11 06:41 UTC",
+   "updated": "2026-12-11 06:56 UTC",
    "week": 14
   },
   "props-4": {
-   "chance": 0.0969,
+   "chance": 0.0963,
    "decimal": 10.0,
-   "ev": -0.031,
+   "ev": -0.037,
    "family": "props",
    "good": false,
    "id": "props-4",
    "legs": [
     {
      "call": "UNDER",
-     "chance": 0.558,
+     "chance": 0.557,
      "conf": 0.5,
      "game": "DEN@NYJ",
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "prop",
      "label": "Pat Bryant UNDER 3 REC",
      "line": 3.0,
-     "n": 165,
+     "n": 167,
      "player": "Pat Bryant",
      "projected": 2.5,
      "stat": "receptions",
@@ -2971,14 +2974,14 @@
     },
     {
      "call": "UNDER",
-     "chance": 0.558,
+     "chance": 0.557,
      "conf": 0.5,
      "game": "NYG@SEA",
      "kickoff": "2026-12-13T21:25:00+00:00",
      "kind": "prop",
      "label": "Isaiah Likely UNDER 4.5 REC",
      "line": 4.5,
-     "n": 165,
+     "n": 167,
      "player": "Isaiah Likely",
      "projected": 3.0,
      "stat": "receptions",
@@ -2986,14 +2989,14 @@
     },
     {
      "call": "UNDER",
-     "chance": 0.558,
+     "chance": 0.557,
      "conf": 0.5,
      "game": "DET@TEN",
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "prop",
      "label": "Xavier Restrepo UNDER 3.5 REC",
      "line": 3.5,
-     "n": 165,
+     "n": 167,
      "player": "Xavier Restrepo",
      "projected": 1.8,
      "stat": "receptions",
@@ -3001,14 +3004,14 @@
     },
     {
      "call": "UNDER",
-     "chance": 0.558,
+     "chance": 0.557,
      "conf": 0.5,
      "game": "LAC@LV",
      "kickoff": "2026-12-13T21:05:00+00:00",
      "kind": "prop",
      "label": "Ladd McConkey UNDER 4.5 REC",
      "line": 4.5,
-     "n": 165,
+     "n": 167,
      "player": "Ladd McConkey",
      "projected": 4.0,
      "stat": "receptions",
@@ -3019,7 +3022,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-11 06:41 UTC",
+   "updated": "2026-12-11 06:56 UTC",
    "week": 14
   },
   "td-1": {
@@ -3047,7 +3050,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-11 06:41 UTC",
+   "updated": "2026-12-11 06:56 UTC",
    "week": 14
   },
   "td-2": {
@@ -3087,13 +3090,13 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-11 06:41 UTC",
+   "updated": "2026-12-11 06:56 UTC",
    "week": 14
   },
   "td-3": {
    "chance": 0.25,
-   "decimal": 5.339,
-   "ev": 0.335,
+   "decimal": 5.436,
+   "ev": 0.359,
    "family": "td",
    "good": true,
    "id": "td-3",
@@ -3124,14 +3127,14 @@
     },
     {
      "chance": 0.593,
-     "decimal": 1.754,
+     "decimal": 1.786,
      "game": "BAL@TB",
      "good": true,
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "td",
      "label": "Derrick Henry anytime TD",
      "player": "Derrick Henry",
-     "price": 0.57,
+     "price": 0.56,
      "team": "BAL"
     }
    ],
@@ -3139,13 +3142,13 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-11 06:41 UTC",
+   "updated": "2026-12-11 06:56 UTC",
    "week": 14
   },
   "td-4": {
    "chance": 0.1482,
-   "decimal": 9.706,
-   "ev": 0.439,
+   "decimal": 9.883,
+   "ev": 0.465,
    "family": "td",
    "good": true,
    "id": "td-4",
@@ -3176,14 +3179,14 @@
     },
     {
      "chance": 0.593,
-     "decimal": 1.754,
+     "decimal": 1.786,
      "game": "BAL@TB",
      "good": true,
      "kickoff": "2026-12-13T18:00:00+00:00",
      "kind": "td",
      "label": "Derrick Henry anytime TD",
      "player": "Derrick Henry",
-     "price": 0.57,
+     "price": 0.56,
      "team": "BAL"
     },
     {
@@ -3203,7 +3206,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-11 06:41 UTC",
+   "updated": "2026-12-11 06:56 UTC",
    "week": 14
   },
   "value-3": {
@@ -3245,6 +3248,7 @@
      "team": "BAL"
     },
     {
+     "actual": 2,
      "call": "UNDER",
      "chance": 0.558,
      "conf": 0.5,
@@ -3256,6 +3260,7 @@
      "n": 165,
      "player": "Mack Hollins",
      "projected": 2.5,
+     "result": "hit",
      "stat": "receptions",
      "team": "NE"
     }
