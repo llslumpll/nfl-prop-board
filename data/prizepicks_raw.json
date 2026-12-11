@@ -34,7 +34,8 @@
       "receptions": 2.5
     },
     "Laquon Treadwell": {
-      "receiving_yards": 20.5
+      "receiving_yards": 20.5,
+      "receptions": 2
     },
     "Anthony Gould": {
       "receiving_yards": 18.5
@@ -82,7 +83,8 @@
       "receiving_yards": 2.5
     },
     "Jordyn Tyson": {
-      "receiving_yards": 30.5
+      "receiving_yards": 32.5,
+      "receptions": 3.5
     },
     "Devaughn Vele": {
       "receiving_yards": 29.5
@@ -101,7 +103,7 @@
       "receiving_yards": 13.5
     },
     "Noah Fant": {
-      "receiving_yards": 12.5,
+      "receiving_yards": 11.5,
       "receptions": 1.5
     },
     "Jonathon Brooks": {
@@ -147,7 +149,8 @@
       "receptions": 3
     },
     "Treylon Burks": {
-      "receiving_yards": 32.5
+      "receiving_yards": 32.5,
+      "receptions": 2
     },
     "Marvin Harrison Jr.": {
       "receiving_yards": 31.5,
@@ -214,22 +217,22 @@
       "receiving_yards": 24.5,
       "receptions": 3
     },
+    "Justice Hill": {
+      "rushing_yards": 19.5,
+      "receiving_yards": 16.5
+    },
     "Chris Godwin Jr.": {
       "receiving_yards": 19.5,
       "receptions": 2.5
     },
-    "Justice Hill": {
-      "rushing_yards": 18.5,
-      "receiving_yards": 17.5
-    },
     "Ja'Kobi Lane": {
-      "receiving_yards": 16.5
+      "receiving_yards": 17.5
     },
     "Jalen McMillan": {
       "receiving_yards": 11.5
     },
     "Matt Hibner": {
-      "receiving_yards": 9.5
+      "receiving_yards": 10.5
     },
     "Caleb Williams": {
       "passing_yards": 229.5,
@@ -241,8 +244,7 @@
     },
     "D'Andre Swift": {
       "rushing_yards": 56.5,
-      "receiving_yards": 13.5,
-      "receptions": 2
+      "receiving_yards": 13.5
     },
     "Luther Burden III": {
       "receiving_yards": 56.5,
@@ -300,7 +302,8 @@
       "receiving_yards": 83.5
     },
     "Carnell Tate": {
-      "receiving_yards": 77.5
+      "receiving_yards": 77.5,
+      "receptions": 6
     },
     "Tony Pollard": {
       "rushing_yards": 67.5,
@@ -311,7 +314,8 @@
       "receptions": 4
     },
     "Sam LaPorta": {
-      "receiving_yards": 41.5
+      "receiving_yards": 41.5,
+      "receptions": 3.5
     },
     "Xavier Restrepo": {
       "receiving_yards": 32.5,
@@ -345,7 +349,8 @@
     },
     "Bijan Robinson": {
       "rushing_yards": 86.5,
-      "receiving_yards": 28.5
+      "receiving_yards": 28.5,
+      "receptions": 3.5
     },
     "Drake London": {
       "receiving_yards": 56.5,
@@ -405,7 +410,8 @@
       "receptions": 3.5
     },
     "Pat Bryant": {
-      "receiving_yards": 33.5
+      "receiving_yards": 33.5,
+      "receptions": 3
     },
     "Omar Cooper Jr.": {
       "receiving_yards": 32.5,
@@ -417,8 +423,7 @@
     },
     "RJ Harvey": {
       "receiving_yards": 23.5,
-      "rushing_yards": 16.5,
-      "receptions": 3
+      "rushing_yards": 16.5
     },
     "Courtland Sutton": {
       "receiving_yards": 20.5
@@ -473,14 +478,16 @@
     },
     "Chase Brown": {
       "rushing_yards": 29.5,
-      "receiving_yards": 19.5
+      "receiving_yards": 19.5,
+      "receptions": 3.5
     },
     "Mike Gesicki": {
       "receiving_yards": 21.5,
       "receptions": 2
     },
     "Xavier Worthy": {
-      "receiving_yards": 19.5
+      "receiving_yards": 19.5,
+      "receptions": 1.5
     },
     "Andrei Iosivas": {
       "receiving_yards": 18.5,
@@ -765,9 +772,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7025,
-    "matched_props": 356,
-    "excluded_goblin_demon_lines": 5552,
+    "total_projections_returned": 7033,
+    "matched_props": 363,
+    "excluded_goblin_demon_lines": 5554,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -806,5 +813,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-11T03:40:44.231819+00:00"
+  "fetched_at": "2026-12-11T04:00:53.215535+00:00"
 }
