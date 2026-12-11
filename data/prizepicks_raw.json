@@ -124,7 +124,7 @@
       "rushing_yards": 3.5
     },
     "C.J. Stroud": {
-      "passing_yards": 262.5,
+      "passing_yards": 261.5,
       "rushing_yards": 11.5
     },
     "Jayden Daniels": {
@@ -147,7 +147,7 @@
       "receptions": 1.5
     },
     "Chig Okonkwo": {
-      "receiving_yards": 41.5,
+      "receiving_yards": 39.5,
       "receptions": 4
     },
     "Tank Dell": {
@@ -300,7 +300,7 @@
       "receptions": 1.5
     },
     "Jared Goff": {
-      "passing_yards": 282.5,
+      "passing_yards": 283.5,
       "rushing_yards": 1.5
     },
     "Cam Ward": {
@@ -309,7 +309,7 @@
     },
     "Jahmyr Gibbs": {
       "rushing_yards": 90.5,
-      "receiving_yards": 28.5,
+      "receiving_yards": 30.5,
       "receptions": 3.5
     },
     "Amon-Ra St. Brown": {
@@ -332,7 +332,7 @@
       "receptions": 3.5
     },
     "Xavier Restrepo": {
-      "receiving_yards": 32.5,
+      "receiving_yards": 33.5,
       "receptions": 3.5
     },
     "Elic Ayomanor": {
@@ -340,13 +340,14 @@
       "receptions": 2.5
     },
     "Gunnar Helm": {
-      "receiving_yards": 20.5
-    },
-    "Isaac TeSlaa": {
-      "receiving_yards": 17.5
+      "receiving_yards": 20.5,
+      "receptions": 2.5
     },
     "Calvin Ridley": {
       "receiving_yards": 16.5
+    },
+    "Isaac TeSlaa": {
+      "receiving_yards": 15.5
     },
     "Daniel Bellinger": {
       "receiving_yards": 9.5,
@@ -386,12 +387,12 @@
       "receiving_yards": 22.5,
       "receptions": 2.5
     },
-    "Jerry Jeudy": {
-      "receiving_yards": 21.5
-    },
     "Jahan Dotson": {
       "receiving_yards": 20.5,
       "receptions": 1.5
+    },
+    "Jerry Jeudy": {
+      "receiving_yards": 18.5
     },
     "Austin Hooper": {
       "receiving_yards": 4.5
@@ -532,18 +533,18 @@
       "rushing_yards": 17.5
     },
     "Omarion Hampton": {
-      "rushing_yards": 71.5,
+      "rushing_yards": 70.5,
       "receiving_yards": 5.5
     },
     "Brock Bowers": {
       "receiving_yards": 64.5
     },
     "Ladd McConkey": {
-      "receiving_yards": 55.5,
+      "receiving_yards": 56.5,
       "receptions": 4.5
     },
     "Ashton Jeanty": {
-      "rushing_yards": 42.5,
+      "rushing_yards": 43.5,
       "receiving_yards": 26.5,
       "receptions": 3.5
     },
@@ -566,7 +567,7 @@
       "receptions": 2.5
     },
     "Keaton Mitchell": {
-      "rushing_yards": 11.5,
+      "rushing_yards": 12.5,
       "receiving_yards": 11.5,
       "receptions": 2
     },
@@ -575,8 +576,8 @@
       "receptions": 7
     },
     "Sam Darnold": {
-      "passing_yards": 215.5,
-      "rushing_yards": 7.5
+      "passing_yards": 214.5,
+      "rushing_yards": 8.5
     },
     "J.J. McCarthy": {
       "passing_yards": 199.5,
@@ -596,13 +597,12 @@
       "receptions": 4.5
     },
     "Malachi Fields": {
-      "receiving_yards": 33.5,
+      "receiving_yards": 34.5,
       "receptions": 2.5
     },
     "Cam Skattebo": {
       "rushing_yards": 33.5,
-      "receiving_yards": 8.5,
-      "receptions": 1.5
+      "receiving_yards": 8.5
     },
     "AJ Barner": {
       "receiving_yards": 23.5
@@ -611,12 +611,11 @@
       "receiving_yards": 19.5,
       "receptions": 2
     },
-    "Rashid Shaheed": {
+    "Darnell Mooney": {
       "receiving_yards": 18.5
     },
-    "Darnell Mooney": {
-      "receiving_yards": 17.5,
-      "receptions": 1.5
+    "Rashid Shaheed": {
+      "receiving_yards": 18.5
     },
     "Brock Purdy": {
       "passing_yards": 254.5,
@@ -721,7 +720,7 @@
       "receptions": 1.5
     },
     "Savion Williams": {
-      "receiving_yards": 12.5,
+      "receiving_yards": 13.5,
       "rushing_yards": 4.5,
       "receptions": 1.5
     },
@@ -739,11 +738,11 @@
       "rushing_yards": 4.5
     },
     "Tyrell Shavers": {
-      "receiving_yards": 3.5
+      "receiving_yards": 4.5
     },
     "Trevor Lawrence": {
       "passing_yards": 227.5,
-      "rushing_yards": 9.5
+      "rushing_yards": 10.5
     },
     "Mason Rudolph": {
       "passing_yards": 182.5,
@@ -753,12 +752,13 @@
       "receiving_yards": 63.5
     },
     "Jaylen Warren": {
-      "rushing_yards": 60.5,
+      "rushing_yards": 59.5,
       "receiving_yards": 18.5,
       "receptions": 2.5
     },
     "Jakobi Meyers": {
-      "receiving_yards": 51.5
+      "receiving_yards": 50.5,
+      "receptions": 4.5
     },
     "DK Metcalf": {
       "receiving_yards": 39.5
@@ -790,9 +790,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7263,
+    "total_projections_returned": 7282,
     "matched_props": 372,
-    "excluded_goblin_demon_lines": 5771,
+    "excluded_goblin_demon_lines": 5785,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -831,5 +831,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-11T17:00:47.695626+00:00"
+  "fetched_at": "2026-12-11T17:20:44.388932+00:00"
 }
