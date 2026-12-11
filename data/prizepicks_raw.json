@@ -106,14 +106,15 @@
       "receiving_yards": 12.5
     },
     "Noah Fant": {
-      "receiving_yards": 11.5
+      "receiving_yards": 11.5,
+      "receptions": 1.5
     },
     "Jonathon Brooks": {
       "rushing_yards": 11.5,
       "receiving_yards": 1.5
     },
     "John Metchie III": {
-      "receiving_yards": 8.5
+      "receiving_yards": 9.5
     },
     "Alvin Kamara": {
       "receiving_yards": 5.5,
@@ -231,7 +232,7 @@
       "receiving_yards": 17.5
     },
     "Jalen McMillan": {
-      "receiving_yards": 12.5
+      "receiving_yards": 11.5
     },
     "Matt Hibner": {
       "receiving_yards": 10.5
@@ -270,7 +271,7 @@
       "receiving_yards": 21.5
     },
     "Kalif Raymond": {
-      "receiving_yards": 21.5
+      "receiving_yards": 19.5
     },
     "Zavion Thomas": {
       "receiving_yards": 17.5
@@ -288,7 +289,7 @@
       "receptions": 1.5
     },
     "Jared Goff": {
-      "passing_yards": 281.5,
+      "passing_yards": 282.5,
       "rushing_yards": 1.5
     },
     "Cam Ward": {
@@ -331,15 +332,18 @@
       "receiving_yards": 20.5,
       "receptions": 2.5
     },
-    "Calvin Ridley": {
-      "receiving_yards": 16.5
-    },
     "Isaac TeSlaa": {
-      "receiving_yards": 15.5
+      "receiving_yards": 17.5
+    },
+    "Calvin Ridley": {
+      "receiving_yards": 14.5
     },
     "Daniel Bellinger": {
       "receiving_yards": 9.5,
       "receptions": 1.5
+    },
+    "Nicholas Singleton": {
+      "rushing_yards": 7.5
     },
     "Shedeur Sanders": {
       "passing_yards": 183.5,
@@ -416,7 +420,7 @@
       "receptions": 3
     },
     "Omar Cooper Jr.": {
-      "receiving_yards": 32.5,
+      "receiving_yards": 31.5,
       "receptions": 2.5
     },
     "Adonai Mitchell": {
@@ -460,7 +464,7 @@
       "receptions": 2.5
     },
     "Tee Higgins": {
-      "receiving_yards": 62.5,
+      "receiving_yards": 59.5,
       "receptions": 4.5
     },
     "Josh Downs": {
@@ -480,18 +484,18 @@
     },
     "Chase Brown": {
       "rushing_yards": 29.5,
-      "receiving_yards": 20.5,
+      "receiving_yards": 19.5,
       "receptions": 3.5
     },
     "Xavier Worthy": {
-      "receiving_yards": 19.5
+      "receiving_yards": 20.5
     },
     "Mike Gesicki": {
-      "receiving_yards": 19.5,
+      "receiving_yards": 18.5,
       "receptions": 2
     },
     "Andrei Iosivas": {
-      "receiving_yards": 18.5,
+      "receiving_yards": 17.5,
       "receptions": 1.5
     },
     "Noah Gray": {
@@ -586,8 +590,7 @@
     },
     "Cam Skattebo": {
       "rushing_yards": 33.5,
-      "receiving_yards": 8.5,
-      "receptions": 1.5
+      "receiving_yards": 8.5
     },
     "AJ Barner": {
       "receiving_yards": 23.5
@@ -596,12 +599,12 @@
       "receiving_yards": 19.5,
       "receptions": 2
     },
-    "Rashid Shaheed": {
-      "receiving_yards": 18.5
-    },
     "Darnell Mooney": {
       "receiving_yards": 17.5,
       "receptions": 1.5
+    },
+    "Rashid Shaheed": {
+      "receiving_yards": 17.5
     },
     "Brock Purdy": {
       "passing_yards": 254.5,
@@ -661,7 +664,7 @@
       "rushing_yards": 2.5
     },
     "Josh Allen": {
-      "passing_yards": 221.5,
+      "passing_yards": 222.5,
       "rushing_yards": 30.5
     },
     "James Cook III": {
@@ -706,7 +709,7 @@
       "receptions": 1.5
     },
     "Savion Williams": {
-      "receiving_yards": 12.5,
+      "receiving_yards": 13.5,
       "rushing_yards": 4.5,
       "receptions": 1.5
     },
@@ -775,9 +778,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7133,
-    "matched_props": 365,
-    "excluded_goblin_demon_lines": 5654,
+    "total_projections_returned": 7145,
+    "matched_props": 366,
+    "excluded_goblin_demon_lines": 5665,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -816,5 +819,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-11T15:20:41.112508+00:00"
+  "fetched_at": "2026-12-11T15:40:42.835526+00:00"
 }
