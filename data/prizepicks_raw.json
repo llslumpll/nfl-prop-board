@@ -151,7 +151,7 @@
       "receptions": 1.5
     },
     "Chig Okonkwo": {
-      "receiving_yards": 41.5,
+      "receiving_yards": 39.5,
       "receptions": 4
     },
     "Tank Dell": {
@@ -243,14 +243,14 @@
     "Jalen McMillan": {
       "receiving_yards": 12.5
     },
+    "Devontez Walker": {
+      "receiving_yards": 12.5
+    },
     "Matt Hibner": {
       "receiving_yards": 11.5
     },
-    "Devontez Walker": {
-      "receiving_yards": 10.5
-    },
     "Josh Cuevas": {
-      "receiving_yards": 8.5
+      "receiving_yards": 9.5
     },
     "Tez Johnson": {
       "receiving_yards": 6.5
@@ -319,7 +319,7 @@
       "receiving_yards": 2.5
     },
     "Jared Goff": {
-      "passing_yards": 283.5,
+      "passing_yards": 284.5,
       "rushing_yards": 2.5
     },
     "Cam Ward": {
@@ -351,7 +351,7 @@
       "receiving_yards": 42.5
     },
     "Xavier Restrepo": {
-      "receiving_yards": 35.5
+      "receiving_yards": 34.5
     },
     "Elic Ayomanor": {
       "receiving_yards": 32.5,
@@ -428,7 +428,7 @@
       "receptions": 1.5
     },
     "Zachariah Branch": {
-      "receiving_yards": 8.5
+      "receiving_yards": 7.5
     },
     "Bo Nix": {
       "passing_yards": 204.5,
@@ -540,7 +540,7 @@
       "receptions": 3.5
     },
     "Xavier Worthy": {
-      "receiving_yards": 20.5
+      "receiving_yards": 19.5
     },
     "Mike Gesicki": {
       "receiving_yards": 18.5
@@ -583,7 +583,7 @@
       "receiving_yards": 6.5
     },
     "Brock Bowers": {
-      "receiving_yards": 65.5
+      "receiving_yards": 64.5
     },
     "Ladd McConkey": {
       "receiving_yards": 56.5,
@@ -612,7 +612,7 @@
       "receiving_yards": 22.5
     },
     "David Njoku": {
-      "receiving_yards": 20.5,
+      "receiving_yards": 19.5,
       "receptions": 2.5
     },
     "Jalen Nailor": {
@@ -644,7 +644,7 @@
     },
     "Zach Charbonnet": {
       "rushing_yards": 72.5,
-      "receiving_yards": 13.5,
+      "receiving_yards": 12.5,
       "receptions": 2
     },
     "Malik Nabers": {
@@ -666,7 +666,7 @@
       "receiving_yards": 22.5
     },
     "Emanuel Wilson": {
-      "rushing_yards": 22.5,
+      "rushing_yards": 21.5,
       "receptions": 0.5
     },
     "Cooper Kupp": {
@@ -758,7 +758,7 @@
     },
     "James Cook III": {
       "rushing_yards": 93.5,
-      "receiving_yards": 7.5
+      "receiving_yards": 6.5
     },
     "Christian Watson": {
       "receiving_yards": 72.5,
@@ -874,14 +874,15 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 8019,
+    "total_projections_returned": 8025,
     "matched_props": 408,
-    "excluded_goblin_demon_lines": 6420,
+    "excluded_goblin_demon_lines": 6425,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
       "completion percentage",
       "completions in first 10 pass attempts",
+      "consecutive pass completions",
       "fantasy score",
       "fg made",
       "fg made (combo)",
@@ -906,8 +907,7 @@
       "punts (combo)",
       "punts inside 20",
       "quarters with 1+ reception",
-      "quarters with 25+ pass yards",
-      "quarters with 5+ receiving yards"
+      "quarters with 25+ pass yards"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -915,5 +915,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-11T23:20:42.152379+00:00"
+  "fetched_at": "2026-12-11T23:40:40.110327+00:00"
 }
