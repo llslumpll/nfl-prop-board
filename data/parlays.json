@@ -2704,7 +2704,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-11 04:01 UTC",
+   "updated": "2026-12-11 04:21 UTC",
    "week": 14
   },
   "ml-3": {
@@ -2762,7 +2762,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-11 04:01 UTC",
+   "updated": "2026-12-11 04:21 UTC",
    "week": 14
   },
   "ml-4": {
@@ -2943,7 +2943,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-11 04:01 UTC",
+   "updated": "2026-12-11 04:21 UTC",
    "week": 14
   },
   "props-4": {
@@ -2954,6 +2954,21 @@
    "good": false,
    "id": "props-4",
    "legs": [
+    {
+     "call": "UNDER",
+     "chance": 0.558,
+     "conf": 0.5,
+     "game": "DEN@NYJ",
+     "kickoff": "2026-12-13T18:00:00+00:00",
+     "kind": "prop",
+     "label": "Pat Bryant UNDER 3 REC",
+     "line": 3.0,
+     "n": 165,
+     "player": "Pat Bryant",
+     "projected": 2.5,
+     "stat": "receptions",
+     "team": "DEN"
+    },
     {
      "call": "UNDER",
      "chance": 0.558,
@@ -2998,28 +3013,13 @@
      "projected": 4.0,
      "stat": "receptions",
      "team": "LAC"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.558,
-     "conf": 0.5,
-     "game": "BUF@GB",
-     "kickoff": "2026-12-14T01:20:00+00:00",
-     "kind": "prop",
-     "label": "Matthew Golden UNDER 5.5 REC",
-     "line": 5.5,
-     "n": 165,
-     "player": "Matthew Golden",
-     "projected": 2.6,
-     "stat": "receptions",
-     "team": "GB"
     }
    ],
    "name": "Safest props",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-11 04:01 UTC",
+   "updated": "2026-12-11 04:21 UTC",
    "week": 14
   },
   "td-1": {
@@ -3047,7 +3047,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-11 04:01 UTC",
+   "updated": "2026-12-11 04:21 UTC",
    "week": 14
   },
   "td-2": {
@@ -3087,7 +3087,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-11 04:01 UTC",
+   "updated": "2026-12-11 04:21 UTC",
    "week": 14
   },
   "td-3": {
@@ -3139,7 +3139,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-11 04:01 UTC",
+   "updated": "2026-12-11 04:21 UTC",
    "week": 14
   },
   "td-4": {
@@ -3203,7 +3203,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-11 04:01 UTC",
+   "updated": "2026-12-11 04:21 UTC",
    "week": 14
   },
   "value-3": {

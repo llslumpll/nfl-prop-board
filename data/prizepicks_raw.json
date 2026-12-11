@@ -14,7 +14,7 @@
       "receptions": 2.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 70.5,
+      "receiving_yards": 69.5,
       "receptions": 5.5
     },
     "Saquon Barkley": {
@@ -141,7 +141,7 @@
       "receptions": 1.5
     },
     "Chig Okonkwo": {
-      "receiving_yards": 40.5,
+      "receiving_yards": 39.5,
       "receptions": 4
     },
     "Tank Dell": {
@@ -255,7 +255,7 @@
       "receptions": 3.5
     },
     "Kyle Monangai": {
-      "rushing_yards": 47.5,
+      "rushing_yards": 50.5,
       "receiving_yards": 5.5
     },
     "Caleb Douglas": {
@@ -275,7 +275,8 @@
       "receiving_yards": 17.5
     },
     "Sam Roush": {
-      "receiving_yards": 13.5
+      "receiving_yards": 13.5,
+      "receptions": 1.5
     },
     "Kevin Coleman Jr.": {
       "receiving_yards": 13.5,
@@ -368,7 +369,8 @@
       "receptions": 2.5
     },
     "Kyle Pitts Sr.": {
-      "receiving_yards": 22.5
+      "receiving_yards": 22.5,
+      "receptions": 2.5
     },
     "Jerry Jeudy": {
       "receiving_yards": 20.5
@@ -655,7 +657,7 @@
       "receiving_yards": 5.5
     },
     "Jordan Love": {
-      "passing_yards": 259.5,
+      "passing_yards": 263.5,
       "rushing_yards": 2.5
     },
     "Josh Allen": {
@@ -684,7 +686,8 @@
       "receptions": 4
     },
     "Khalil Shakir": {
-      "receiving_yards": 40.5
+      "receiving_yards": 40.5,
+      "receptions": 3.5
     },
     "Dalton Kincaid": {
       "receiving_yards": 36.5,
@@ -762,7 +765,8 @@
       "receptions": 2.5
     },
     "Michael Pittman Jr.": {
-      "receiving_yards": 13.5
+      "receiving_yards": 13.5,
+      "receptions": 1.5
     },
     "Darnell Washington": {
       "receiving_yards": 11.5
@@ -772,9 +776,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 7033,
-    "matched_props": 363,
-    "excluded_goblin_demon_lines": 5554,
+    "total_projections_returned": 7051,
+    "matched_props": 368,
+    "excluded_goblin_demon_lines": 5567,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -813,5 +817,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-11T04:00:53.215535+00:00"
+  "fetched_at": "2026-12-11T04:20:46.444981+00:00"
 }
