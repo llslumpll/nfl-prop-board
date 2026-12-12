@@ -138,12 +138,12 @@
       "receiving_yards": 63.5,
       "receptions": 5
     },
-    "Woody Marks": {
-      "rushing_yards": 51.5,
-      "receiving_yards": 15.5
-    },
     "Stefon Diggs": {
       "receiving_yards": 49.5
+    },
+    "Woody Marks": {
+      "rushing_yards": 49.5,
+      "receiving_yards": 15.5
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 47.5,
@@ -232,15 +232,15 @@
     "Cade Otton": {
       "receiving_yards": 25.5
     },
-    "Ja'Kobi Lane": {
-      "receiving_yards": 25.5
-    },
     "Rashod Bateman": {
       "receiving_yards": 25.5
     },
     "Mark Andrews": {
       "receiving_yards": 24.5,
       "receptions": 3
+    },
+    "Ja'Kobi Lane": {
+      "receiving_yards": 24.5
     },
     "Justice Hill": {
       "rushing_yards": 19.5,
@@ -250,10 +250,10 @@
       "receiving_yards": 19.5,
       "receptions": 2.5
     },
-    "Devontez Walker": {
-      "receiving_yards": 15.5
-    },
     "Jalen McMillan": {
+      "receiving_yards": 12.5
+    },
+    "Devontez Walker": {
       "receiving_yards": 12.5
     },
     "Matt Hibner": {
@@ -334,7 +334,7 @@
       "rushing_yards": 2.5
     },
     "Cam Ward": {
-      "passing_yards": 241.5,
+      "passing_yards": 242.5,
       "rushing_yards": 16.5
     },
     "Jahmyr Gibbs": {
@@ -418,7 +418,7 @@
       "receptions": 3.5
     },
     "Denzel Boston": {
-      "receiving_yards": 32.5,
+      "receiving_yards": 30.5,
       "receptions": 2.5
     },
     "Raheim Sanders": {
@@ -437,14 +437,15 @@
       "receiving_yards": 11.5
     },
     "Zachariah Branch": {
-      "receiving_yards": 8.5
+      "receiving_yards": 10.5,
+      "receptions": 1.5
     },
     "Bo Nix": {
       "passing_yards": 204.5,
       "rushing_yards": 8.5
     },
     "Geno Smith": {
-      "passing_yards": 199.5,
+      "passing_yards": 198.5,
       "rushing_yards": 3.5
     },
     "Jonah Coleman": {
@@ -468,11 +469,11 @@
       "receptions": 3.5
     },
     "Pat Bryant": {
-      "receiving_yards": 35.5,
+      "receiving_yards": 34.5,
       "receptions": 3
     },
     "Omar Cooper Jr.": {
-      "receiving_yards": 33.5,
+      "receiving_yards": 32.5,
       "receptions": 2.5
     },
     "Adonai Mitchell": {
@@ -490,22 +491,22 @@
       "receiving_yards": 19.5,
       "receptions": 2
     },
-    "Kenyon Sadiq": {
-      "receiving_yards": 18.5,
-      "receptions": 2
-    },
     "Evan Engram": {
       "receiving_yards": 18.5,
       "receptions": 2
     },
+    "Kenyon Sadiq": {
+      "receiving_yards": 16.5,
+      "receptions": 2
+    },
     "Adam Trautman": {
-      "receiving_yards": 4.5
+      "receiving_yards": 5.5
     },
     "Marvin Mims Jr.": {
       "receiving_yards": 4.5
     },
     "Troy Franklin": {
-      "receiving_yards": 3.5
+      "receiving_yards": 4.5
     },
     "Joe Burrow": {
       "passing_yards": 272.5,
@@ -513,7 +514,7 @@
     },
     "Patrick Mahomes": {
       "passing_yards": 263.5,
-      "rushing_yards": 11.5
+      "rushing_yards": 12.5
     },
     "Ja'Marr Chase": {
       "receiving_yards": 85.5,
@@ -567,7 +568,7 @@
       "rushing_yards": 10.5
     },
     "Cyrus Allen": {
-      "receiving_yards": 12.5
+      "receiving_yards": 11.5
     },
     "Jack Endries": {
       "receiving_yards": 10.5,
@@ -595,7 +596,7 @@
       "receiving_yards": 64.5
     },
     "Ladd McConkey": {
-      "receiving_yards": 55.5,
+      "receiving_yards": 56.5,
       "receptions": 4.5
     },
     "Ashton Jeanty": {
@@ -697,7 +698,7 @@
       "receiving_yards": 4.5
     },
     "Brock Purdy": {
-      "passing_yards": 256.5,
+      "passing_yards": 254.5,
       "rushing_yards": 15.5
     },
     "Matthew Stafford": {
@@ -786,7 +787,7 @@
       "receptions": 4
     },
     "Khalil Shakir": {
-      "receiving_yards": 40.5,
+      "receiving_yards": 41.5,
       "receptions": 3.5
     },
     "Dalton Kincaid": {
@@ -891,9 +892,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 8575,
-    "matched_props": 409,
-    "excluded_goblin_demon_lines": 6877,
+    "total_projections_returned": 8599,
+    "matched_props": 410,
+    "excluded_goblin_demon_lines": 6890,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -904,11 +905,15 @@
       "fg made",
       "fg made (combo)",
       "field goal yards (combo)",
+      "first fg distance (combo)",
       "halves with 100+ pass yards",
       "halves with 25+ receiving yards",
       "halves with 25+ rush yards",
       "int",
+      "int (combo)",
       "kicking points",
+      "kicking points (combo)",
+      "last fg distance (combo)",
       "longest completion",
       "longest fg made yds (combo)",
       "longest reception",
@@ -919,12 +924,8 @@
       "pass yards",
       "pass yards (combo)",
       "pass+rush yds",
-      "passer rating",
-      "punt touchbacks (combo)",
-      "punts",
-      "punts (combo)",
-      "punts inside 20",
-      "quarters with 1+ reception"
+      "pass+rush+rec tds",
+      "passer rating"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -932,5 +933,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-12T18:20:42.206366+00:00"
+  "fetched_at": "2026-12-12T18:40:50.256942+00:00"
 }
