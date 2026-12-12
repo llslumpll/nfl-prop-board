@@ -722,7 +722,7 @@
     },
     "Kyren Williams": {
       "rushing_yards": 23.5,
-      "receiving_yards": 14.5,
+      "receiving_yards": 15.5,
       "receptions": 2.5
     },
     "Kaelon Black": {
@@ -757,7 +757,7 @@
     },
     "James Cook III": {
       "rushing_yards": 93.5,
-      "receiving_yards": 6.5
+      "receiving_yards": 7.5
     },
     "Christian Watson": {
       "receiving_yards": 72.5,
@@ -882,9 +882,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 8207,
+    "total_projections_returned": 8212,
     "matched_props": 410,
-    "excluded_goblin_demon_lines": 6553,
+    "excluded_goblin_demon_lines": 6558,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -915,7 +915,7 @@
       "punts (combo)",
       "punts inside 20",
       "quarters with 1+ reception",
-      "quarters with 25+ pass yards"
+      "quarters with 10+ receiving yards"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -923,5 +923,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-12T05:20:50.952667+00:00"
+  "fetched_at": "2026-12-12T05:40:44.881597+00:00"
 }
