@@ -149,7 +149,7 @@
       "receptions": 1.5
     },
     "Chig Okonkwo": {
-      "receiving_yards": 41.5,
+      "receiving_yards": 42.5,
       "receptions": 4
     },
     "Treylon Burks": {
@@ -179,6 +179,9 @@
       "rushing_yards": 14.5,
       "receiving_yards": 13.5,
       "receptions": 2
+    },
+    "Van Jefferson": {
+      "receiving_yards": 13.5
     },
     "Marlin Klein": {
       "receiving_yards": 10.5
@@ -219,15 +222,15 @@
     "Cade Otton": {
       "receiving_yards": 25.5
     },
+    "Ja'Kobi Lane": {
+      "receiving_yards": 25.5
+    },
     "Rashod Bateman": {
       "receiving_yards": 25.5
     },
     "Mark Andrews": {
       "receiving_yards": 24.5,
       "receptions": 3
-    },
-    "Ja'Kobi Lane": {
-      "receiving_yards": 24.5
     },
     "Justice Hill": {
       "rushing_yards": 19.5,
@@ -430,7 +433,7 @@
       "rushing_yards": 8.5
     },
     "Geno Smith": {
-      "passing_yards": 199.5,
+      "passing_yards": 201.5,
       "rushing_yards": 3.5
     },
     "Jonah Coleman": {
@@ -454,11 +457,12 @@
       "receptions": 3.5
     },
     "Pat Bryant": {
-      "receiving_yards": 34.5,
+      "receiving_yards": 36.5,
       "receptions": 3
     },
     "Omar Cooper Jr.": {
-      "receiving_yards": 32.5
+      "receiving_yards": 32.5,
+      "receptions": 2.5
     },
     "Adonai Mitchell": {
       "receiving_yards": 28.5,
@@ -879,9 +883,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 8328,
-    "matched_props": 405,
-    "excluded_goblin_demon_lines": 6659,
+    "total_projections_returned": 8344,
+    "matched_props": 407,
+    "excluded_goblin_demon_lines": 6673,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -920,5 +924,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-12T16:20:51.128116+00:00"
+  "fetched_at": "2026-12-12T16:40:41.664237+00:00"
 }
