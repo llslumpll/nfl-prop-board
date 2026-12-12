@@ -145,12 +145,16 @@
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 47.5,
-      "receiving_yards": 9.5,
+      "receiving_yards": 8.5,
       "receptions": 1.5
     },
     "Chig Okonkwo": {
       "receiving_yards": 41.5,
       "receptions": 4
+    },
+    "Treylon Burks": {
+      "receiving_yards": 35.5,
+      "receptions": 2
     },
     "Tank Dell": {
       "receiving_yards": 33.5,
@@ -159,10 +163,6 @@
     "Xavier Hutchinson": {
       "receiving_yards": 32.5,
       "receptions": 3
-    },
-    "Treylon Burks": {
-      "receiving_yards": 30.5,
-      "receptions": 2
     },
     "Marvin Harrison Jr.": {
       "receiving_yards": 28.5,
@@ -177,7 +177,7 @@
       "receptions": 2
     },
     "Marlin Klein": {
-      "receiving_yards": 9.5
+      "receiving_yards": 10.5
     },
     "Rachaad White": {
       "rushing_yards": 6.5,
@@ -450,7 +450,7 @@
       "receptions": 3.5
     },
     "Pat Bryant": {
-      "receiving_yards": 33.5,
+      "receiving_yards": 34.5,
       "receptions": 3
     },
     "Omar Cooper Jr.": {
@@ -536,10 +536,6 @@
     "Mike Gesicki": {
       "receiving_yards": 18.5
     },
-    "Emmett Johnson": {
-      "receiving_yards": 17.5,
-      "rushing_yards": 10.5
-    },
     "Andrei Iosivas": {
       "receiving_yards": 17.5,
       "receptions": 1.5
@@ -547,8 +543,12 @@
     "Noah Gray": {
       "receiving_yards": 15.5
     },
+    "Emmett Johnson": {
+      "receiving_yards": 15.5,
+      "rushing_yards": 10.5
+    },
     "Cyrus Allen": {
-      "receiving_yards": 11.5
+      "receiving_yards": 12.5
     },
     "Jack Endries": {
       "receiving_yards": 10.5,
@@ -580,7 +580,7 @@
       "receptions": 4.5
     },
     "Ashton Jeanty": {
-      "rushing_yards": 44.5,
+      "rushing_yards": 42.5,
       "receiving_yards": 25.5,
       "receptions": 3.5
     },
@@ -605,17 +605,17 @@
     "David Njoku": {
       "receiving_yards": 19.5
     },
-    "Jack Bech": {
-      "receiving_yards": 13.5,
-      "receptions": 1.5
-    },
     "Jalen Nailor": {
       "receiving_yards": 13.5
     },
     "Keaton Mitchell": {
       "rushing_yards": 11.5,
-      "receiving_yards": 11.5,
+      "receiving_yards": 10.5,
       "receptions": 2
+    },
+    "Jack Bech": {
+      "receiving_yards": 11.5,
+      "receptions": 1.5
     },
     "Charlie Kolar": {
       "receiving_yards": 6.5
@@ -626,7 +626,7 @@
     },
     "Sam Darnold": {
       "passing_yards": 216.5,
-      "rushing_yards": 8.5
+      "rushing_yards": 7.5
     },
     "J.J. McCarthy": {
       "passing_yards": 192.5,
@@ -634,7 +634,7 @@
     },
     "Zach Charbonnet": {
       "rushing_yards": 72.5,
-      "receiving_yards": 13.5,
+      "receiving_yards": 12.5,
       "receptions": 2
     },
     "Malik Nabers": {
@@ -646,7 +646,7 @@
       "receptions": 4.5
     },
     "Cam Skattebo": {
-      "rushing_yards": 32.5,
+      "rushing_yards": 33.5,
       "receiving_yards": 9.5
     },
     "Malachi Fields": {
@@ -656,7 +656,7 @@
       "receiving_yards": 22.5
     },
     "Emanuel Wilson": {
-      "rushing_yards": 21.5,
+      "rushing_yards": 22.5,
       "receptions": 0.5
     },
     "Cooper Kupp": {
@@ -812,11 +812,11 @@
     },
     "Trevor Lawrence": {
       "passing_yards": 229.5,
-      "rushing_yards": 10.5
+      "rushing_yards": 9.5
     },
     "Mason Rudolph": {
       "passing_yards": 182.5,
-      "rushing_yards": 4.5
+      "rushing_yards": 3.5
     },
     "Parker Washington": {
       "receiving_yards": 65.5
@@ -872,9 +872,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 8259,
+    "total_projections_returned": 8268,
     "matched_props": 402,
-    "excluded_goblin_demon_lines": 6619,
+    "excluded_goblin_demon_lines": 6630,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -913,5 +913,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-12T15:40:54.288691+00:00"
+  "fetched_at": "2026-12-12T16:00:48.912847+00:00"
 }
