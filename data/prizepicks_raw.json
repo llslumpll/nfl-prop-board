@@ -1,7 +1,7 @@
 {
   "props": {
     "Joe Milton III": {
-      "passing_yards": 208.5,
+      "passing_yards": 210.5,
       "rushing_yards": 19.5
     },
     "Anthony Richardson Sr.": {
@@ -32,10 +32,10 @@
     "Darius Cooper": {
       "receiving_yards": 27.5
     },
-    "Laquon Treadwell": {
-      "receiving_yards": 19.5
-    },
     "Anthony Gould": {
+      "receiving_yards": 18.5
+    },
+    "Laquon Treadwell": {
       "receiving_yards": 18.5
     },
     "Tank Bigsby": {
@@ -135,7 +135,7 @@
       "rushing_yards": 3.5
     },
     "C.J. Stroud": {
-      "passing_yards": 263.5,
+      "passing_yards": 262.5,
       "rushing_yards": 11.5
     },
     "Jayden Daniels": {
@@ -157,20 +157,20 @@
     },
     "Woody Marks": {
       "rushing_yards": 47.5,
-      "receiving_yards": 15.5
+      "receiving_yards": 14.5
     },
     "Chig Okonkwo": {
       "receiving_yards": 39.5,
       "receptions": 4
     },
+    "Tank Dell": {
+      "receiving_yards": 33.5,
+      "receptions": 3
+    },
     "Treylon Burks": {
       "receiving_yards": 33.5
     },
     "Xavier Hutchinson": {
-      "receiving_yards": 32.5,
-      "receptions": 3
-    },
-    "Tank Dell": {
       "receiving_yards": 32.5,
       "receptions": 3
     },
@@ -286,7 +286,7 @@
       "rushing_yards": 10.5
     },
     "Kyle Monangai": {
-      "rushing_yards": 64.5,
+      "rushing_yards": 65.5,
       "receiving_yards": 6.5
     },
     "Luther Burden III": {
@@ -307,7 +307,7 @@
     },
     "Jaylen Wright": {
       "rushing_yards": 28.5,
-      "receiving_yards": 7.5
+      "receiving_yards": 8.5
     },
     "Kaytron Allen": {
       "rushing_yards": 28.5,
@@ -365,7 +365,7 @@
       "receptions": 6
     },
     "Tony Pollard": {
-      "rushing_yards": 64.5,
+      "rushing_yards": 66.5,
       "receiving_yards": 17.5
     },
     "Jameson Williams": {
@@ -483,7 +483,7 @@
       "receiving_yards": 36.5
     },
     "Pat Bryant": {
-      "receiving_yards": 36.5,
+      "receiving_yards": 34.5,
       "receptions": 3
     },
     "Omar Cooper Jr.": {
@@ -503,7 +503,7 @@
       "receptions": 2
     },
     "Mason Taylor": {
-      "receiving_yards": 18.5,
+      "receiving_yards": 19.5,
       "receptions": 2
     },
     "Evan Engram": {
@@ -511,7 +511,7 @@
       "receptions": 2
     },
     "Kenyon Sadiq": {
-      "receiving_yards": 17.5,
+      "receiving_yards": 16.5,
       "receptions": 2
     },
     "Adam Trautman": {
@@ -521,7 +521,7 @@
       "receiving_yards": 4.5
     },
     "Troy Franklin": {
-      "receiving_yards": 4.5
+      "receiving_yards": 3.5
     },
     "Joe Burrow": {
       "passing_yards": 272.5,
@@ -689,7 +689,8 @@
     },
     "Emanuel Wilson": {
       "rushing_yards": 24.5,
-      "receptions": 0.5
+      "receptions": 0.5,
+      "receiving_yards": 0.5
     },
     "AJ Barner": {
       "receiving_yards": 23.5
@@ -916,9 +917,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 9378,
-    "matched_props": 428,
-    "excluded_goblin_demon_lines": 7528,
+    "total_projections_returned": 9377,
+    "matched_props": 429,
+    "excluded_goblin_demon_lines": 7526,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -957,5 +958,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-13T08:20:44.812173+00:00"
+  "fetched_at": "2026-12-13T08:40:41.485617+00:00"
 }
