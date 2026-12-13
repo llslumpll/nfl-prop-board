@@ -1,7 +1,7 @@
 {
   "props": {
     "Joe Milton III": {
-      "passing_yards": 210.5,
+      "passing_yards": 208.5,
       "rushing_yards": 21.5
     },
     "Anthony Richardson Sr.": {
@@ -318,12 +318,12 @@
       "receiving_yards": 25.5,
       "receptions": 3
     },
-    "Chris Bell": {
-      "receiving_yards": 19.5,
-      "receptions": 2
-    },
     "Kalif Raymond": {
       "receiving_yards": 19.5
+    },
+    "Chris Bell": {
+      "receiving_yards": 18.5,
+      "receptions": 2
     },
     "Zavion Thomas": {
       "receiving_yards": 17.5,
@@ -365,7 +365,7 @@
       "receptions": 6
     },
     "Tony Pollard": {
-      "rushing_yards": 65.5,
+      "rushing_yards": 66.5,
       "receiving_yards": 17.5
     },
     "Jameson Williams": {
@@ -762,7 +762,7 @@
       "receptions": 3
     },
     "Kaelon Black": {
-      "rushing_yards": 19.5
+      "rushing_yards": 21.5
     },
     "Max Klare": {
       "receiving_yards": 10.5
@@ -918,9 +918,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 9304,
+    "total_projections_returned": 9307,
     "matched_props": 430,
-    "excluded_goblin_demon_lines": 7460,
+    "excluded_goblin_demon_lines": 7463,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -959,5 +959,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-13T03:00:54.923875+00:00"
+  "fetched_at": "2026-12-13T03:13:47.505826+00:00"
 }
