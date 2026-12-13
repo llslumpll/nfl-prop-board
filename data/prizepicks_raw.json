@@ -72,7 +72,7 @@
       "rushing_yards": 15.5
     },
     "Chuba Hubbard": {
-      "rushing_yards": 86.5,
+      "rushing_yards": 85.5,
       "receiving_yards": 20.5,
       "receptions": 3
     },
@@ -143,7 +143,8 @@
       "receptions": 5
     },
     "Stefon Diggs": {
-      "receiving_yards": 49.5
+      "receiving_yards": 49.5,
+      "receptions": 5
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 47.5,
@@ -170,7 +171,8 @@
       "receptions": 3
     },
     "Marvin Harrison Jr.": {
-      "receiving_yards": 28.5
+      "receiving_yards": 28.5,
+      "receptions": 2.5
     },
     "Jawhar Jordan": {
       "rushing_yards": 21.5,
@@ -244,12 +246,12 @@
     "Ja'Kobi Lane": {
       "receiving_yards": 24.5
     },
+    "Chris Godwin Jr.": {
+      "receiving_yards": 20.5
+    },
     "Justice Hill": {
       "rushing_yards": 19.5,
       "receiving_yards": 17.5
-    },
-    "Chris Godwin Jr.": {
-      "receiving_yards": 19.5
     },
     "Devontez Walker": {
       "receiving_yards": 12.5
@@ -489,7 +491,7 @@
       "rushing_yards": 15.5
     },
     "Courtland Sutton": {
-      "receiving_yards": 22.5
+      "receiving_yards": 21.5
     },
     "Mason Taylor": {
       "receiving_yards": 18.5,
@@ -904,9 +906,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 9282,
-    "matched_props": 416,
-    "excluded_goblin_demon_lines": 7459,
+    "total_projections_returned": 9298,
+    "matched_props": 418,
+    "excluded_goblin_demon_lines": 7474,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -945,5 +947,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-13T02:20:43.480956+00:00"
+  "fetched_at": "2026-12-13T02:40:46.357328+00:00"
 }
