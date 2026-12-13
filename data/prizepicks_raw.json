@@ -13,7 +13,8 @@
       "receiving_yards": 6.5
     },
     "Brock Bowers": {
-      "receiving_yards": 66.5
+      "receiving_yards": 66.5,
+      "receptions": 5.5
     },
     "Ladd McConkey": {
       "receiving_yards": 56.5,
@@ -46,14 +47,14 @@
       "receiving_yards": 20.5,
       "receptions": 2.5
     },
+    "Jack Bech": {
+      "receiving_yards": 12.5,
+      "receptions": 1.5
+    },
     "Keaton Mitchell": {
       "rushing_yards": 11.5,
       "receiving_yards": 10.5,
       "receptions": 2
-    },
-    "Jack Bech": {
-      "receiving_yards": 11.5,
-      "receptions": 1.5
     },
     "Jalen Nailor": {
       "receiving_yards": 9.5
@@ -84,15 +85,16 @@
       "receiving_yards": 45.5,
       "receptions": 4.5
     },
+    "Cam Skattebo": {
+      "rushing_yards": 31.5,
+      "receiving_yards": 8.5
+    },
     "Malachi Fields": {
       "receiving_yards": 30.5
     },
-    "Cam Skattebo": {
-      "rushing_yards": 30.5,
-      "receiving_yards": 8.5
-    },
     "Emanuel Wilson": {
-      "rushing_yards": 25.5
+      "rushing_yards": 24.5,
+      "receiving_yards": 0.5
     },
     "AJ Barner": {
       "receiving_yards": 23.5
@@ -181,7 +183,7 @@
       "receiving_yards": 4.5
     },
     "Kyle Juszczyk": {
-      "receiving_yards": 3.5
+      "receiving_yards": 2.5
     },
     "Jordan Love": {
       "passing_yards": 268.5,
@@ -319,8 +321,8 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 3343,
-    "matched_props": 142,
+    "total_projections_returned": 3346,
+    "matched_props": 144,
     "excluded_goblin_demon_lines": 2693,
     "sample_stat_types_seen": [
       "anytime tds",
@@ -360,5 +362,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-13T18:40:42.470127+00:00"
+  "fetched_at": "2026-12-13T19:00:49.201932+00:00"
 }

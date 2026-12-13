@@ -55915,5 +55915,29 @@
       "best_value",
       "highest_confidence"
     ]
+  },
+  "Emanuel Wilson|rushing_yards|14": {
+    "player": "Emanuel Wilson",
+    "team": "SEA",
+    "opponent": "NYG",
+    "week": 14,
+    "stat": "rushing_yards",
+    "projected": 36.8,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 24.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 12.3,
+    "model_prob": 0.6966,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "worse",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-12-13 19:01 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
