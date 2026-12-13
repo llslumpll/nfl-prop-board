@@ -55939,5 +55939,51 @@
     "actual": null,
     "hit": null,
     "graded_at": null
+  },
+  "Jakobi Meyers|receiving_yards|14": {
+    "player": "Jakobi Meyers",
+    "team": "JAX",
+    "opponent": "PIT",
+    "week": 14,
+    "stat": "receiving_yards",
+    "projected": 54.3,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 53.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 0.8,
+    "model_prob": 0.5123,
+    "signals": {
+      "injury_flagged": "Limited Participation in Practice",
+      "opponent_recent_form": "better",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-13 21:40 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Jaylen Warren|rushing_yards|14": {
+    "player": "Jaylen Warren",
+    "team": "PIT",
+    "opponent": "JAX",
+    "week": 14,
+    "stat": "rushing_yards",
+    "projected": 44.9,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 54.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -9.6,
+    "model_prob": 0.3796,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-13 21:40 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
