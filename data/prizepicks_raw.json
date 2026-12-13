@@ -14,7 +14,8 @@
       "receptions": 2.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 69.5
+      "receiving_yards": 69.5,
+      "receptions": 5.5
     },
     "Saquon Barkley": {
       "rushing_yards": 57.5,
@@ -31,10 +32,10 @@
     "Darius Cooper": {
       "receiving_yards": 27.5
     },
-    "Anthony Gould": {
-      "receiving_yards": 18.5
-    },
     "Laquon Treadwell": {
+      "receiving_yards": 19.5
+    },
+    "Anthony Gould": {
       "receiving_yards": 18.5
     },
     "Tank Bigsby": {
@@ -281,7 +282,7 @@
       "rushing_yards": 12.5
     },
     "Kyle McCord": {
-      "passing_yards": 159.5,
+      "passing_yards": 160.5,
       "rushing_yards": 10.5
     },
     "Kyle Monangai": {
@@ -335,7 +336,7 @@
     },
     "Sam Roush": {
       "receiving_yards": 11.5,
-      "receptions": 2
+      "receptions": 1.5
     },
     "Stephen Carlson": {
       "receiving_yards": 10.5,
@@ -345,7 +346,7 @@
       "receiving_yards": 4.5
     },
     "Jared Goff": {
-      "passing_yards": 283.5,
+      "passing_yards": 286.5,
       "rushing_yards": 2.5
     },
     "Cam Ward": {
@@ -450,7 +451,7 @@
       "receptions": 1.5
     },
     "Jerry Jeudy": {
-      "receiving_yards": 13.5
+      "receiving_yards": 14.5
     },
     "Zachariah Branch": {
       "receiving_yards": 10.5,
@@ -644,7 +645,7 @@
     },
     "Keaton Mitchell": {
       "rushing_yards": 11.5,
-      "receiving_yards": 10.5,
+      "receiving_yards": 11.5,
       "receptions": 2
     },
     "Jalen Nailor": {
@@ -914,9 +915,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 9341,
-    "matched_props": 426,
-    "excluded_goblin_demon_lines": 7496,
+    "total_projections_returned": 9346,
+    "matched_props": 427,
+    "excluded_goblin_demon_lines": 7497,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -955,5 +956,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-13T12:00:57.826725+00:00"
+  "fetched_at": "2026-12-13T12:20:46.670491+00:00"
 }
