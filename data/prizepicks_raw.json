@@ -14,7 +14,7 @@
       "receptions": 2.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 70.5,
+      "receiving_yards": 69.5,
       "receptions": 5.5
     },
     "Saquon Barkley": {
@@ -50,7 +50,7 @@
     },
     "Will Shipley": {
       "rushing_yards": 12.5,
-      "receiving_yards": 5.5
+      "receiving_yards": 4.5
     },
     "Deion Burks": {
       "receiving_yards": 11.5
@@ -59,7 +59,7 @@
       "rushing_yards": 6.5
     },
     "Zach Ertz": {
-      "receiving_yards": 5.5
+      "receiving_yards": 4.5
     },
     "Quez Watkins": {
       "receiving_yards": 4.5
@@ -121,7 +121,7 @@
     },
     "Jonathon Brooks": {
       "rushing_yards": 12.5,
-      "receiving_yards": 1.5
+      "receiving_yards": 0.5
     },
     "Noah Fant": {
       "receiving_yards": 11.5,
@@ -282,8 +282,8 @@
       "rushing_yards": 12.5
     },
     "Kyle McCord": {
-      "passing_yards": 160.5,
-      "rushing_yards": 11.5
+      "passing_yards": 159.5,
+      "rushing_yards": 10.5
     },
     "Kyle Monangai": {
       "rushing_yards": 65.5,
@@ -343,7 +343,7 @@
       "receiving_yards": 4.5
     },
     "Jared Goff": {
-      "passing_yards": 286.5,
+      "passing_yards": 284.5,
       "rushing_yards": 2.5
     },
     "Cam Ward": {
@@ -419,7 +419,7 @@
       "receptions": 4.5
     },
     "Dylan Sampson": {
-      "rushing_yards": 44.5,
+      "rushing_yards": 43.5,
       "receiving_yards": 19.5
     },
     "Harold Fannin Jr.": {
@@ -559,7 +559,7 @@
       "receiving_yards": 5.5
     },
     "Chase Brown": {
-      "rushing_yards": 28.5,
+      "rushing_yards": 29.5,
       "receiving_yards": 21.5,
       "receptions": 3.5
     },
@@ -567,12 +567,12 @@
       "receiving_yards": 19.5,
       "receptions": 1.5
     },
-    "Andrei Iosivas": {
-      "receiving_yards": 18.5,
-      "receptions": 1.5
-    },
     "Mike Gesicki": {
       "receiving_yards": 18.5
+    },
+    "Andrei Iosivas": {
+      "receiving_yards": 17.5,
+      "receptions": 1.5
     },
     "Emmett Johnson": {
       "receiving_yards": 16.5,
@@ -618,7 +618,8 @@
       "receiving_yards": 25.5
     },
     "Mike Washington Jr.": {
-      "rushing_yards": 29.5
+      "rushing_yards": 29.5,
+      "receptions": 0.5
     },
     "Tre' Harris": {
       "receiving_yards": 29.5
@@ -837,8 +838,7 @@
     },
     "Chris Brooks": {
       "receiving_yards": 8.5,
-      "rushing_yards": 6.5,
-      "receptions": 1.5
+      "rushing_yards": 6.5
     },
     "Kaleb Johnson": {
       "rushing_yards": 6.5
@@ -915,9 +915,9 @@
   "diagnostics": {
     "total_leagues": 142,
     "nfl_league_id": "9",
-    "total_projections_returned": 9374,
+    "total_projections_returned": 9380,
     "matched_props": 427,
-    "excluded_goblin_demon_lines": 7525,
+    "excluded_goblin_demon_lines": 7531,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -956,5 +956,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-13T09:40:44.210422+00:00"
+  "fetched_at": "2026-12-13T10:00:47.033023+00:00"
 }
