@@ -201,7 +201,7 @@
    ]
   },
   "14": {
-   "built": "2026-12-13 14:41 UTC",
+   "built": "2026-12-13 15:01 UTC",
    "legs": [
     {
      "ask": 0.65,
@@ -261,11 +261,30 @@
      "week": 14
     },
     {
-     "ask": 0.64,
+     "ask": 0.6,
+     "avg5": 83.2,
+     "bid": 0.59,
+     "edge": 0.0704,
+     "est": 0.6704,
+     "event": "KXNFLRSHYDS-26DEC13ATLCLE",
+     "g": 12,
+     "game": "ATLCLE",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "l5": 0.4,
+     "player": "Bijan Robinson",
+     "proj": 75.1,
+     "rung": 79.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-26DEC13ATLCLE-ATLBROBINSON7-80",
+     "week": 14
+    },
+    {
+     "ask": 0.63,
      "avg5": 79,
      "bid": 0.62,
      "edge": 0.0704,
-     "est": 0.7104,
+     "est": 0.7004,
      "event": "KXNFLRSHYDS-26DEC13KCCIN",
      "g": 9,
      "game": "KCCIN",
@@ -277,25 +296,6 @@
      "series": "KXNFLRSHYDS",
      "stat": "rushyd",
      "ticker": "KXNFLRSHYDS-26DEC13KCCIN-KCKWALKER9-70",
-     "week": 14
-    },
-    {
-     "ask": 0.66,
-     "avg5": 0.8,
-     "bid": 0.65,
-     "edge": 0.0664,
-     "est": 0.7264,
-     "event": "KXNFLTD-26DEC13CHIMIA",
-     "g": 7,
-     "game": "CHIMIA",
-     "kickoff": "2026-12-13T18:00:00Z",
-     "l5": 0.4,
-     "player": "Kyle Monangai",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-26DEC13CHIMIA-CHIKMONANGAI25-1",
      "week": 14
     }
    ]
@@ -433,26 +433,26 @@
    "quote_est": 3.01
   },
   "14": {
-   "built": "2026-12-13 14:41 UTC",
-   "chance": 0.4008,
+   "built": "2026-12-13 15:01 UTC",
+   "chance": 0.3949,
    "legs": [
     {
-     "ask": 0.57,
-     "avg5": 199,
-     "bid": 0.56,
-     "edge": 0.0783,
-     "est": 0.6483,
-     "event": "KXNFLPASSYDS-26DEC13INDPHI",
+     "ask": 0.58,
+     "avg5": 172.8,
+     "bid": 0.57,
+     "edge": 0.0587,
+     "est": 0.6387,
+     "event": "KXNFLPASSYDS-26DEC13CHIMIA",
      "g": 4,
-     "game": "INDPHI",
+     "game": "CHIMIA",
      "kickoff": "2026-12-13T18:00:00Z",
-     "l5": 0.25,
-     "player": "Joe Milton III",
-     "proj": 111.0,
-     "rung": 199.5,
+     "l5": 0.75,
+     "player": "Kyle McCord",
+     "proj": 166.9,
+     "rung": 149.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC13INDPHI-PHIJMILTON10-200",
+     "ticker": "KXNFLPASSYDS-26DEC13CHIMIA-MIAKMCCORD14-150",
      "week": 14
     },
     {
@@ -475,8 +475,8 @@
      "week": 14
     }
    ],
-   "pays_k": 3.25,
-   "quote_est": 3.07
+   "pays_k": 3.19,
+   "quote_est": 3.01
   }
  }
 }
