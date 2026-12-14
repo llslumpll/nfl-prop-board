@@ -57201,8 +57201,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Cam Ward|passing_yards|15": {
@@ -57409,7 +57408,6 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
       "highest_confidence"
     ]
   },
@@ -57436,9 +57434,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Spencer Rattler|passing_yards|15": {
     "player": "Spencer Rattler",
@@ -57462,7 +57458,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "Juwan Johnson|receiving_yards|15": {
@@ -57488,7 +57485,31 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
+    "best5_tags": []
+  },
+  "Kevin Coleman Jr.|receiving_yards|15": {
+    "player": "Kevin Coleman Jr.",
+    "team": "MIA",
+    "opponent": "GB",
+    "week": 15,
+    "stat": "receiving_yards",
+    "projected": 37.9,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 15.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 22.4,
+    "model_prob": 0.8367,
+    "signals": {
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-14 21:20 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
     "best5_tags": [
+      "best_value",
       "highest_confidence"
     ]
   }
