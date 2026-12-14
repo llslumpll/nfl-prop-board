@@ -56021,10 +56021,10 @@
     "stat": "receptions",
     "projected": 6.5,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 6.5,
+    "market_source": "prizepicks",
+    "call": "PUSH",
+    "edge": 0.0,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Questionable"
@@ -56033,7 +56033,9 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "line_attached_at": "2026-12-14 23:40 UTC",
+    "line_attach_note": "Projection frozen 2026-12-14 00:26 UTC; this prizepicks line was first seen 2026-12-14 23:40 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Cade Otton|receptions|15": {
     "player": "Cade Otton",
@@ -56565,10 +56567,10 @@
     "stat": "receptions",
     "projected": 3.6,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 3.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 0.1,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Questionable",
@@ -56578,7 +56580,9 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "line_attached_at": "2026-12-14 23:40 UTC",
+    "line_attach_note": "Projection frozen 2026-12-14 00:26 UTC; this prizepicks line was first seen 2026-12-14 23:40 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Zach Ertz|receptions|15": {
     "player": "Zach Ertz",
@@ -57082,9 +57086,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "Ladd McConkey|receiving_yards|15": {
     "player": "Ladd McConkey",
@@ -57256,7 +57258,6 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
       "highest_confidence"
     ]
   },
@@ -57334,8 +57335,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Ashton Jeanty|rushing_yards|15": {
@@ -57460,8 +57460,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Juwan Johnson|receiving_yards|15": {
@@ -57536,6 +57535,85 @@
     "graded_at": null,
     "best5_tags": [
       "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Braelon Allen|rushing_yards|15": {
+    "player": "Braelon Allen",
+    "team": "NYJ",
+    "opponent": "ARI",
+    "week": 15,
+    "stat": "rushing_yards",
+    "projected": 31.5,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 52.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -21.0,
+    "model_prob": 0.0724,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-14 23:40 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Breece Hall|rushing_yards|15": {
+    "player": "Breece Hall",
+    "team": "NYJ",
+    "opponent": "ARI",
+    "week": 15,
+    "stat": "rushing_yards",
+    "projected": 62.4,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 45.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 16.9,
+    "model_prob": 0.6626,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-14 23:40 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
+    ]
+  },
+  "Kenneth Walker III|rushing_yards|15": {
+    "player": "Kenneth Walker III",
+    "team": "KC",
+    "opponent": "NE",
+    "week": 15,
+    "stat": "rushing_yards",
+    "projected": 71.6,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 87.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -15.9,
+    "model_prob": 0.2979,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-12-14 23:40 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
       "highest_confidence"
     ]
   }
