@@ -57085,10 +57085,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Caleb Williams|passing_yards|15": {
     "player": "Caleb Williams",
@@ -57344,6 +57341,85 @@
     "graded_at": null,
     "best5_tags": [
       "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Nico Collins|receiving_yards|15": {
+    "player": "Nico Collins",
+    "team": "HOU",
+    "opponent": "JAX",
+    "week": 15,
+    "stat": "receiving_yards",
+    "projected": 79.0,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 61.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 17.5,
+    "model_prob": 0.6517,
+    "signals": {
+      "injury_flagged": "Limited Participation in Practice"
+    },
+    "frozen_at": "2026-12-14 18:01 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
+    ]
+  },
+  "Carnell Tate|receiving_yards|15": {
+    "player": "Carnell Tate",
+    "team": "TEN",
+    "opponent": "IND",
+    "week": 15,
+    "stat": "receiving_yards",
+    "projected": 53.4,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 70.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -17.1,
+    "model_prob": 0.227,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-14 18:01 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Pat Bryant|receiving_yards|15": {
+    "player": "Pat Bryant",
+    "team": "DEN",
+    "opponent": "LV",
+    "week": 15,
+    "stat": "receiving_yards",
+    "projected": 34.6,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 45.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -10.9,
+    "model_prob": 0.3084,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "usage_trend": "up",
+      "target_share_trend": "down"
+    },
+    "frozen_at": "2026-12-14 18:01 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
       "highest_confidence"
     ]
   }
