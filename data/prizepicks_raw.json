@@ -9,7 +9,8 @@
       "rushing_yards": 4.5
     },
     "Jakobi Meyers": {
-      "receiving_yards": 54.5
+      "receiving_yards": 55.5,
+      "receptions": 5
     },
     "Jaylen Warren": {
       "rushing_yards": 54.5,
@@ -23,7 +24,8 @@
       "receiving_yards": 41.5
     },
     "Josh Cameron": {
-      "receiving_yards": 35.5
+      "receiving_yards": 35.5,
+      "receptions": 3
     },
     "Brenton Strange": {
       "receiving_yards": 34.5
@@ -61,11 +63,10 @@
       "receiving_yards": 7.5
     },
     "Roman Wilson": {
-      "receiving_yards": 4.5
+      "receiving_yards": 3.5
     },
     "LeQuint Allen Jr.": {
-      "receiving_yards": 0.5,
-      "receptions": 0.5
+      "receiving_yards": 0.5
     },
     "Brock Purdy": {
       "passing_yards": 262.5,
@@ -76,7 +77,7 @@
       "rushing_yards": 25.5
     },
     "Christian McCaffrey": {
-      "rushing_yards": 64.5,
+      "rushing_yards": 65.5,
       "receiving_yards": 34.5,
       "receptions": 4
     },
@@ -85,20 +86,20 @@
       "receiving_yards": 7.5,
       "receptions": 1.5
     },
-    "Mike Evans": {
-      "receiving_yards": 58.5,
-      "receptions": 4
-    },
     "Ladd McConkey": {
       "receiving_yards": 58.5,
       "receptions": 4.5
+    },
+    "Mike Evans": {
+      "receiving_yards": 56.5,
+      "receptions": 4
     },
     "George Kittle": {
       "receiving_yards": 55.5,
       "receptions": 4
     },
     "Deebo Samuel Sr.": {
-      "receiving_yards": 35.5,
+      "receiving_yards": 34.5,
       "rushing_yards": 8.5
     },
     "Kaelon Black": {
@@ -109,10 +110,10 @@
       "receptions": 3
     },
     "David Njoku": {
-      "receiving_yards": 24.5
+      "receiving_yards": 25.5
     },
     "Kyle Juszczyk": {
-      "receiving_yards": 3.5
+      "receiving_yards": 2.5
     },
     "Sam Darnold": {
       "passing_yards": 218.5,
@@ -331,7 +332,7 @@
       "receiving_yards": 9.5
     },
     "Joe Burrow": {
-      "passing_yards": 277.5,
+      "passing_yards": 287.5,
       "rushing_yards": 8.5
     },
     "Bryce Young": {
@@ -360,7 +361,7 @@
       "receiving_yards": 28.5
     },
     "Samaje Perine": {
-      "rushing_yards": 24.5,
+      "rushing_yards": 25.5,
       "receiving_yards": 6.5
     },
     "Mike Gesicki": {
@@ -563,7 +564,7 @@
     },
     "Patrick Mahomes": {
       "passing_yards": 241.5,
-      "rushing_yards": 13.5
+      "rushing_yards": 11.5
     },
     "Tommy DeVito": {
       "passing_yards": 162.5,
@@ -579,8 +580,7 @@
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 50.5,
-      "receiving_yards": 17.5,
-      "receptions": 2.5
+      "receiving_yards": 17.5
     },
     "Rashee Rice": {
       "receiving_yards": 44.5,
@@ -618,9 +618,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 3781,
+    "total_projections_returned": 3837,
     "matched_props": 269,
-    "excluded_goblin_demon_lines": 3089,
+    "excluded_goblin_demon_lines": 3141,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -659,5 +659,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-14T22:20:33.344263+00:00"
+  "fetched_at": "2026-12-14T22:40:33.749978+00:00"
 }
