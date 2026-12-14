@@ -57061,10 +57061,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Ladd McConkey|receiving_yards|15": {
     "player": "Ladd McConkey",
@@ -57268,8 +57265,86 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
+    "best5_tags": []
+  },
+  "Jonah Coleman|rushing_yards|15": {
+    "player": "Jonah Coleman",
+    "team": "DEN",
+    "opponent": "LV",
+    "week": 15,
+    "stat": "rushing_yards",
+    "projected": 47.3,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 70.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -23.2,
+    "model_prob": 0.1497,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-14 17:40 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Saquon Barkley|rushing_yards|15": {
+    "player": "Saquon Barkley",
+    "team": "PHI",
+    "opponent": "SEA",
+    "week": 15,
+    "stat": "rushing_yards",
+    "projected": 69.1,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 51.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 17.6,
+    "model_prob": 0.641,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-12-14 17:40 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
     "best5_tags": [
       "best_value"
+    ]
+  },
+  "Ashton Jeanty|rushing_yards|15": {
+    "player": "Ashton Jeanty",
+    "team": "LV",
+    "opponent": "DEN",
+    "week": 15,
+    "stat": "rushing_yards",
+    "projected": 54.1,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 40.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 13.6,
+    "model_prob": 0.6516,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-14 17:40 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
     ]
   }
 }
