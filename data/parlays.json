@@ -2669,6 +2669,7 @@
    "ev": -0.073,
    "family": "ml",
    "good": false,
+   "graded": "2026-12-14 00:26 UTC",
    "id": "ml-2",
    "legs": [
     {
@@ -2683,6 +2684,7 @@
      "kind": "ml",
      "label": "CHI to win",
      "price": -2000,
+     "result": "hit",
      "team": "CHI"
     },
     {
@@ -2697,14 +2699,17 @@
      "kind": "ml",
      "label": "DET to win",
      "price": -590,
+     "result": "hit",
      "team": "DET"
     }
    ],
    "locked": "2026-12-13 18:01 UTC",
    "name": "Moneyline",
+   "paid": 1.227,
    "size": 2,
    "stake": 1.0,
-   "status": "pending",
+   "status": "hit",
+   "units": 0.23,
    "updated": "2026-12-13 17:43 UTC",
    "week": 14
   },
@@ -2756,6 +2761,7 @@
      "kind": "ml",
      "label": "CAR to win",
      "price": -260,
+     "result": "hit",
      "team": "CAR"
     }
    ],
@@ -2773,6 +2779,7 @@
    "ev": -0.086,
    "family": "ml",
    "good": false,
+   "graded": "2026-12-14 00:26 UTC",
    "id": "ml-4",
    "legs": [
     {
@@ -2787,6 +2794,7 @@
      "kind": "ml",
      "label": "LV to win",
      "price": -154,
+     "result": "miss",
      "team": "LV"
     },
     {
@@ -2830,6 +2838,7 @@
      "kind": "ml",
      "label": "PHI to win",
      "price": -136,
+     "result": "miss",
      "team": "PHI"
     }
    ],
@@ -2837,7 +2846,8 @@
    "name": "Moneyline",
    "size": 4,
    "stake": 0.25,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.25,
    "updated": "2026-12-11 01:02 UTC",
    "week": 14
   },
@@ -2847,9 +2857,11 @@
    "ev": -0.066,
    "family": "props",
    "good": false,
+   "graded": "2026-12-14 00:26 UTC",
    "id": "props-2",
    "legs": [
     {
+     "actual": 3,
      "call": "UNDER",
      "chance": 0.558,
      "conf": 0.5,
@@ -2861,6 +2873,7 @@
      "n": 165,
      "player": "Omar Cooper Jr.",
      "projected": 0.0,
+     "result": "miss",
      "stat": "receptions",
      "team": "NYJ"
     },
@@ -2886,7 +2899,8 @@
    "name": "Safest props",
    "size": 2,
    "stake": 1.0,
-   "status": "pending",
+   "status": "miss",
+   "units": -1.0,
    "updated": "2026-12-11 01:02 UTC",
    "week": 14
   },
@@ -2896,9 +2910,11 @@
    "ev": 0.037,
    "family": "props",
    "good": true,
+   "graded": "2026-12-14 00:26 UTC",
    "id": "props-3",
    "legs": [
     {
+     "actual": 7,
      "call": "UNDER",
      "chance": 0.557,
      "conf": 0.5,
@@ -2910,6 +2926,7 @@
      "n": 167,
      "player": "Ja'Marr Chase",
      "projected": 7.1,
+     "result": "hit",
      "stat": "receptions",
      "team": "CIN"
     },
@@ -2929,6 +2946,7 @@
      "team": "JAX"
     },
     {
+     "actual": 8,
      "call": "UNDER",
      "chance": 0.557,
      "conf": 0.5,
@@ -2940,6 +2958,7 @@
      "n": 167,
      "player": "Drake London",
      "projected": 5.2,
+     "result": "miss",
      "stat": "receptions",
      "team": "ATL"
     }
@@ -2948,7 +2967,8 @@
    "name": "Safest props",
    "size": 3,
    "stake": 0.5,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.5,
    "updated": "2026-12-13 17:43 UTC",
    "week": 14
   },
@@ -2958,9 +2978,11 @@
    "ev": -0.037,
    "family": "props",
    "good": false,
+   "graded": "2026-12-14 00:26 UTC",
    "id": "props-4",
    "legs": [
     {
+     "actual": 4,
      "call": "UNDER",
      "chance": 0.557,
      "conf": 0.5,
@@ -2972,6 +2994,7 @@
      "n": 167,
      "player": "Pat Bryant",
      "projected": 2.5,
+     "result": "miss",
      "stat": "receptions",
      "team": "DEN"
     },
@@ -2991,6 +3014,7 @@
      "team": "NYG"
     },
     {
+     "actual": 4,
      "call": "UNDER",
      "chance": 0.557,
      "conf": 0.5,
@@ -3002,6 +3026,7 @@
      "n": 167,
      "player": "Xavier Restrepo",
      "projected": 1.8,
+     "result": "miss",
      "stat": "receptions",
      "team": "TEN"
     },
@@ -3025,7 +3050,8 @@
    "name": "Safest props",
    "size": 4,
    "stake": 0.25,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.25,
    "updated": "2026-12-13 17:43 UTC",
    "week": 14
   },
@@ -3079,6 +3105,7 @@
      "team": "SF"
     },
     {
+     "actual": 1,
      "chance": 0.632,
      "decimal": 1.887,
      "game": "IND@PHI",
@@ -3088,6 +3115,7 @@
      "label": "Jonathan Taylor anytime TD",
      "player": "Jonathan Taylor",
      "price": 0.53,
+     "result": "hit",
      "team": "IND"
     }
    ],
@@ -3120,6 +3148,7 @@
      "team": "SF"
     },
     {
+     "actual": 1,
      "chance": 0.632,
      "decimal": 1.887,
      "game": "IND@PHI",
@@ -3129,9 +3158,11 @@
      "label": "Jonathan Taylor anytime TD",
      "player": "Jonathan Taylor",
      "price": 0.53,
+     "result": "hit",
      "team": "IND"
     },
     {
+     "actual": 1,
      "chance": 0.593,
      "decimal": 1.786,
      "game": "BAL@TB",
@@ -3141,6 +3172,7 @@
      "label": "Derrick Henry anytime TD",
      "player": "Derrick Henry",
      "price": 0.56,
+     "result": "hit",
      "team": "BAL"
     }
    ],
@@ -3173,6 +3205,7 @@
      "team": "SF"
     },
     {
+     "actual": 1,
      "chance": 0.632,
      "decimal": 1.887,
      "game": "IND@PHI",
@@ -3182,9 +3215,11 @@
      "label": "Jonathan Taylor anytime TD",
      "player": "Jonathan Taylor",
      "price": 0.53,
+     "result": "hit",
      "team": "IND"
     },
     {
+     "actual": 1,
      "chance": 0.593,
      "decimal": 1.786,
      "game": "BAL@TB",
@@ -3194,6 +3229,7 @@
      "label": "Derrick Henry anytime TD",
      "player": "Derrick Henry",
      "price": 0.56,
+     "result": "hit",
      "team": "BAL"
     },
     {
@@ -3223,9 +3259,11 @@
    "ev": 0.042,
    "family": "value",
    "good": true,
+   "graded": "2026-12-14 00:26 UTC",
    "id": "value-3",
    "legs": [
     {
+     "actual": 6,
      "call": "UNDER",
      "chance": 0.558,
      "conf": 0.5,
@@ -3237,10 +3275,12 @@
      "n": 165,
      "player": "Carnell Tate",
      "projected": 1.4,
+     "result": "miss",
      "stat": "receptions",
      "team": "TEN"
     },
     {
+     "actual": 4,
      "call": "UNDER",
      "chance": 0.558,
      "conf": 0.5,
@@ -3252,6 +3292,7 @@
      "n": 165,
      "player": "Zay Flowers",
      "projected": 4.9,
+     "result": "hit",
      "stat": "receptions",
      "team": "BAL"
     },
@@ -3277,7 +3318,8 @@
    "name": "Good price",
    "size": 3,
    "stake": 0.5,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.5,
    "updated": "2026-12-11 01:02 UTC",
    "week": 14
   }
