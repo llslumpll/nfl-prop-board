@@ -16,14 +16,14 @@
       "receiving_yards": 17.5
     },
     "Bhayshul Tuten": {
-      "rushing_yards": 49.5,
+      "rushing_yards": 48.5,
       "receiving_yards": 12.5
     },
     "DK Metcalf": {
       "receiving_yards": 41.5
     },
     "Josh Cameron": {
-      "receiving_yards": 37.5
+      "receiving_yards": 36.5
     },
     "Brenton Strange": {
       "receiving_yards": 34.5
@@ -118,15 +118,15 @@
       "rushing_yards": 5.5
     },
     "Joe Milton III": {
-      "passing_yards": 173.5,
-      "rushing_yards": 18.5
+      "passing_yards": 175.5,
+      "rushing_yards": 17.5
     },
     "Jaxon Smith-Njigba": {
       "receiving_yards": 105.5
     },
     "Zach Charbonnet": {
       "rushing_yards": 75.5,
-      "receiving_yards": 10.5
+      "receiving_yards": 11.5
     },
     "DeVonta Smith": {
       "receiving_yards": 64.5
@@ -138,8 +138,12 @@
     "Makai Lemon": {
       "receiving_yards": 31.5
     },
+    "Emanuel Wilson": {
+      "rushing_yards": 26.5,
+      "receptions": 0.5
+    },
     "Dallas Goedert": {
-      "receiving_yards": 23.5
+      "receiving_yards": 24.5
     },
     "Cooper Kupp": {
       "receiving_yards": 22.5
@@ -149,7 +153,7 @@
       "receptions": 2.5
     },
     "Rashid Shaheed": {
-      "receiving_yards": 16.5,
+      "receiving_yards": 17.5,
       "receptions": 1.5
     },
     "Josh Allen": {
@@ -334,7 +338,8 @@
       "rushing_yards": 1.5
     },
     "Ja'Marr Chase": {
-      "receiving_yards": 86.5
+      "receiving_yards": 86.5,
+      "receptions": 7.5
     },
     "Chuba Hubbard": {
       "rushing_yards": 82.5,
@@ -348,6 +353,13 @@
     },
     "Jalen Coker": {
       "receiving_yards": 52.5
+    },
+    "Chase Brown": {
+      "rushing_yards": 47.5,
+      "receiving_yards": 28.5
+    },
+    "Mike Gesicki": {
+      "receiving_yards": 19.5
     },
     "Shedeur Sanders": {
       "passing_yards": 210.5,
@@ -388,7 +400,7 @@
       "rushing_yards": 2.5
     },
     "Malik Willis": {
-      "passing_yards": 177.5,
+      "passing_yards": 179.5,
       "rushing_yards": 25.5
     },
     "Matthew Golden": {
@@ -581,9 +593,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 3426,
-    "matched_props": 250,
-    "excluded_goblin_demon_lines": 2803,
+    "total_projections_returned": 3482,
+    "matched_props": 256,
+    "excluded_goblin_demon_lines": 2840,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -622,5 +634,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-14T21:20:33.348629+00:00"
+  "fetched_at": "2026-12-14T21:40:45.341305+00:00"
 }
