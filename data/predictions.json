@@ -57394,7 +57394,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "Carnell Tate|receiving_yards|15": {
     "player": "Carnell Tate",
@@ -57496,7 +57498,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Kevin Coleman Jr.|receiving_yards|15": {
     "player": "Kevin Coleman Jr.",
@@ -57544,7 +57548,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
     ]
   },
   "Braelon Allen|rushing_yards|15": {
@@ -57644,10 +57649,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Patrick Mahomes|passing_yards|15": {
     "player": "Patrick Mahomes",
@@ -57670,8 +57672,6 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   }
 }
