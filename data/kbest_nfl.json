@@ -301,7 +301,7 @@
    ]
   },
   "15": {
-   "built": "2026-12-15 23:41 UTC",
+   "built": "2026-12-15 23:46 UTC",
    "legs": [
     {
      "ask": 0.62,
@@ -598,45 +598,45 @@
    "quote_est": 3.0
   },
   "15": {
-   "built": "2026-12-15 23:41 UTC",
-   "chance": 0.3903,
+   "built": "2026-12-15 23:46 UTC",
+   "chance": 0.3874,
    "legs": [
     {
-     "ask": 0.73,
-     "avg5": 182.8,
-     "bid": 0.7,
-     "edge": 0.0355,
-     "est": 0.7655,
-     "event": "KXNFLPASSYDS-26DEC17SFLAC",
-     "g": 12,
-     "game": "SFLAC",
-     "kickoff": "2026-12-18T01:15:00Z",
+     "ask": 0.66,
+     "avg5": 173,
+     "bid": 0.63,
+     "edge": 0.0505,
+     "est": 0.7105,
+     "event": "KXNFLPASSYDS-26DEC19SEAPHI",
+     "g": 5,
+     "game": "SEAPHI",
+     "kickoff": "2026-12-19T22:00:00Z",
      "l5": 0.6,
-     "player": "Justin Herbert",
-     "proj": 194.3,
-     "rung": 174.5,
+     "player": "Joe Milton III",
+     "proj": null,
+     "rung": 149.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC17SFLAC-LACJHERBERT10-175",
+     "ticker": "KXNFLPASSYDS-26DEC19SEAPHI-PHIJMILTON10-150",
      "week": 15
     },
     {
-     "ask": 0.62,
-     "avg5": 0.6,
-     "bid": 0.59,
-     "edge": 0.0724,
-     "est": 0.6924,
-     "event": "KXNFLTD-26DEC19CHIBUF",
+     "ask": 0.69,
+     "avg5": 274.6,
+     "bid": 0.55,
+     "edge": 0.0505,
+     "est": 0.7405,
+     "event": "KXNFLPASSYDS-26DEC20CINCAR",
      "g": 13,
-     "game": "CHIBUF",
-     "kickoff": "2026-12-20T01:20:00Z",
-     "l5": 0.4,
-     "player": "Josh Allen",
-     "proj": 0.9,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-26DEC19CHIBUF-BUFJALLEN17-1",
+     "game": "CINCAR",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "l5": 0.6,
+     "player": "Joe Burrow",
+     "proj": null,
+     "rung": 274.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC20CINCAR-CINJBURROW9-275",
      "week": 15
     },
     {
@@ -659,8 +659,8 @@
      "week": 15
     }
    ],
-   "pays_k": 3.3,
-   "quote_est": 3.02
+   "pays_k": 3.28,
+   "quote_est": 3.0
   }
  }
 }
