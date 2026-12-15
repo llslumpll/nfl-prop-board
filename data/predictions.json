@@ -57621,5 +57621,31 @@
     "best5_tags": [
       "highest_confidence"
     ]
+  },
+  "Travis Kelce|receiving_yards|15": {
+    "player": "Travis Kelce",
+    "team": "KC",
+    "opponent": "NE",
+    "week": 15,
+    "stat": "receiving_yards",
+    "projected": 61.2,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 42.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 18.7,
+    "model_prob": 0.704,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-15 05:40 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "highest_confidence"
+    ]
   }
 }
