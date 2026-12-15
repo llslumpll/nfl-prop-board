@@ -43,7 +43,8 @@
       "receiving_yards": 31.5
     },
     "Tre' Harris": {
-      "receiving_yards": 30.5
+      "receiving_yards": 30.5,
+      "receptions": 3
     },
     "Keenan Allen": {
       "receiving_yards": 29.5,
@@ -202,11 +203,11 @@
       "receptions": 3.5
     },
     "Laquon Treadwell": {
-      "receiving_yards": 30.5,
+      "receiving_yards": 31.5,
       "receptions": 2.5
     },
     "Anthony Gould": {
-      "receiving_yards": 28.5,
+      "receiving_yards": 29.5,
       "receptions": 2.5
     },
     "Elic Ayomanor": {
@@ -217,10 +218,10 @@
       "receiving_yards": 26.5
     },
     "Deion Burks": {
-      "receiving_yards": 13.5
+      "receiving_yards": 14.5
     },
     "Calvin Ridley": {
-      "receiving_yards": 12.5
+      "receiving_yards": 11.5
     },
     "Daniel Bellinger": {
       "receiving_yards": 10.5
@@ -312,7 +313,7 @@
       "receiving_yards": 9.5
     },
     "Joe Burrow": {
-      "passing_yards": 300.5,
+      "passing_yards": 299.5,
       "rushing_yards": 8.5
     },
     "Bryce Young": {
@@ -404,7 +405,7 @@
       "rushing_yards": 25.5
     },
     "Christian Watson": {
-      "receiving_yards": 72.5
+      "receiving_yards": 73.5
     },
     "Matthew Golden": {
       "receiving_yards": 72.5,
@@ -508,7 +509,7 @@
       "rushing_yards": 18.5
     },
     "Jonah Coleman": {
-      "rushing_yards": 70.5,
+      "rushing_yards": 71.5,
       "receiving_yards": 7.5
     },
     "Brock Bowers": {
@@ -589,7 +590,7 @@
       "receiving_yards": 29.5
     },
     "Colby Parkinson": {
-      "receiving_yards": 28.5
+      "receiving_yards": 25.5
     },
     "Tutu Atwell": {
       "receiving_yards": 21.5,
@@ -607,7 +608,7 @@
       "rushing_yards": 2.5
     },
     "Jahmyr Gibbs": {
-      "rushing_yards": 88.5,
+      "rushing_yards": 89.5,
       "receiving_yards": 22.5
     },
     "Justin Jefferson": {
@@ -713,12 +714,13 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 5091,
-    "matched_props": 319,
-    "excluded_goblin_demon_lines": 4352,
+    "total_projections_returned": 5153,
+    "matched_props": 320,
+    "excluded_goblin_demon_lines": 4356,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
+      "completion percentage",
       "consecutive pass completions",
       "fantasy score",
       "fg made",
@@ -742,11 +744,10 @@
       "pass+rush+rec tds",
       "passer rating",
       "pat made (combo)",
-      "rec targets",
-      "rec tds",
-      "receiving yards",
-      "receiving yards (combo)",
-      "receptions"
+      "punt touchbacks (combo)",
+      "punts",
+      "punts (combo)",
+      "punts inside 20"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -754,5 +755,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-15T21:20:41.922183+00:00"
+  "fetched_at": "2026-12-15T21:40:42.530106+00:00"
 }
