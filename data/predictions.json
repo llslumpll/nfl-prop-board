@@ -56461,9 +56461,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ],
+    "best5_tags": [],
     "line_attached_at": "2026-12-14 19:01 UTC",
     "line_attach_note": "Projection frozen 2026-12-14 00:26 UTC; this prizepicks line was first seen 2026-12-14 19:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -57198,7 +57196,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
     ]
   },
   "Bryce Young|passing_yards|15": {
@@ -57248,7 +57247,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Jayden Daniels|rushing_yards|15": {
     "player": "Jayden Daniels",
@@ -57475,9 +57477,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Juwan Johnson|receiving_yards|15": {
     "player": "Juwan Johnson",
@@ -57502,9 +57502,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Kevin Coleman Jr.|receiving_yards|15": {
     "player": "Kevin Coleman Jr.",
@@ -57528,8 +57526,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Andy Dalton|passing_yards|15": {
@@ -57653,7 +57650,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Patrick Mahomes|passing_yards|15": {
     "player": "Patrick Mahomes",
