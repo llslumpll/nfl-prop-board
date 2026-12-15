@@ -2719,6 +2719,7 @@
    "ev": -0.202,
    "family": "ml",
    "good": false,
+   "graded": "2026-12-15 23:06 UTC",
    "id": "ml-3",
    "legs": [
     {
@@ -2733,6 +2734,7 @@
      "kind": "ml",
      "label": "JAX to win",
      "price": -320,
+     "result": "hit",
      "team": "JAX"
     },
     {
@@ -2747,6 +2749,7 @@
      "kind": "ml",
      "label": "SEA to win",
      "price": -500,
+     "result": "hit",
      "team": "SEA"
     },
     {
@@ -2767,9 +2770,11 @@
    ],
    "locked": "2026-12-13 18:01 UTC",
    "name": "Moneyline",
+   "paid": 2.181,
    "size": 3,
    "stake": 0.5,
-   "status": "pending",
+   "status": "hit",
+   "units": 0.59,
    "updated": "2026-12-13 17:43 UTC",
    "week": 14
   },
@@ -3061,9 +3066,11 @@
    "ev": 0.093,
    "family": "td",
    "good": true,
+   "graded": "2026-12-15 23:06 UTC",
    "id": "td-1",
    "legs": [
     {
+     "actual": 0,
      "chance": 0.667,
      "decimal": 1.639,
      "game": "LA@SF",
@@ -3073,6 +3080,7 @@
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
      "price": 0.61,
+     "result": "miss",
      "team": "SF"
     }
    ],
@@ -3080,7 +3088,8 @@
    "name": "Touchdowns",
    "size": 1,
    "stake": 0.5,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.5,
    "updated": "2026-12-13 21:20 UTC",
    "week": 14
   },
@@ -3090,9 +3099,11 @@
    "ev": 0.283,
    "family": "td",
    "good": true,
+   "graded": "2026-12-15 23:06 UTC",
    "id": "td-2",
    "legs": [
     {
+     "actual": 0,
      "chance": 0.667,
      "decimal": 1.613,
      "game": "LA@SF",
@@ -3102,6 +3113,7 @@
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
      "price": 0.62,
+     "result": "miss",
      "team": "SF"
     },
     {
@@ -3123,7 +3135,8 @@
    "name": "Touchdowns",
    "size": 2,
    "stake": 1.0,
-   "status": "pending",
+   "status": "miss",
+   "units": -1.0,
    "updated": "2026-12-13 17:43 UTC",
    "week": 14
   },
@@ -3133,9 +3146,11 @@
    "ev": 0.359,
    "family": "td",
    "good": true,
+   "graded": "2026-12-15 23:06 UTC",
    "id": "td-3",
    "legs": [
     {
+     "actual": 0,
      "chance": 0.667,
      "decimal": 1.613,
      "game": "LA@SF",
@@ -3145,6 +3160,7 @@
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
      "price": 0.62,
+     "result": "miss",
      "team": "SF"
     },
     {
@@ -3180,7 +3196,8 @@
    "name": "Touchdowns",
    "size": 3,
    "stake": 0.5,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.5,
    "updated": "2026-12-13 17:43 UTC",
    "week": 14
   },
@@ -3190,9 +3207,11 @@
    "ev": 0.439,
    "family": "td",
    "good": true,
+   "graded": "2026-12-15 23:06 UTC",
    "id": "td-4",
    "legs": [
     {
+     "actual": 0,
      "chance": 0.667,
      "decimal": 1.613,
      "game": "LA@SF",
@@ -3202,6 +3221,7 @@
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
      "price": 0.62,
+     "result": "miss",
      "team": "SF"
     },
     {
@@ -3233,6 +3253,7 @@
      "team": "BAL"
     },
     {
+     "actual": 1,
      "chance": 0.593,
      "decimal": 1.786,
      "game": "BUF@GB",
@@ -3242,6 +3263,7 @@
      "label": "Josh Allen anytime TD",
      "player": "Josh Allen",
      "price": 0.56,
+     "result": "hit",
      "team": "BUF"
     }
    ],
@@ -3249,7 +3271,8 @@
    "name": "Touchdowns",
    "size": 4,
    "stake": 0.25,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.25,
    "updated": "2026-12-13 17:43 UTC",
    "week": 14
   },
@@ -3322,6 +3345,549 @@
    "units": -0.5,
    "updated": "2026-12-11 01:02 UTC",
    "week": 14
+  }
+ },
+ "15": {
+  "ml-2": {
+   "chance": 0.7534,
+   "decimal": 1.243,
+   "ev": -0.064,
+   "family": "ml",
+   "good": false,
+   "id": "ml-2",
+   "legs": [
+    {
+     "away": "SF",
+     "call": "AWAY",
+     "chance": 0.872,
+     "decimal": 1.125,
+     "game": "SF@LAC",
+     "good": false,
+     "home": "LAC",
+     "kickoff": "2026-12-18T01:15:00+00:00",
+     "kind": "ml",
+     "label": "SF to win",
+     "price": -800,
+     "team": "SF"
+    },
+    {
+     "away": "MIA",
+     "call": "HOME",
+     "chance": 0.864,
+     "decimal": 1.105,
+     "game": "MIA@GB",
+     "good": false,
+     "home": "GB",
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "ml",
+     "label": "GB to win",
+     "price": -950,
+     "team": "GB"
+    }
+   ],
+   "name": "Moneyline",
+   "size": 2,
+   "stake": 1.0,
+   "status": "pending",
+   "updated": "2026-12-15 23:06 UTC",
+   "week": 15
+  },
+  "ml-3": {
+   "chance": 0.4307,
+   "decimal": 1.927,
+   "ev": -0.17,
+   "family": "ml",
+   "good": false,
+   "id": "ml-3",
+   "legs": [
+    {
+     "away": "NE",
+     "call": "HOME",
+     "chance": 0.798,
+     "decimal": 1.169,
+     "game": "NE@KC",
+     "good": false,
+     "home": "KC",
+     "kickoff": "2026-12-22T01:15:00+00:00",
+     "kind": "ml",
+     "label": "KC to win",
+     "price": -590,
+     "team": "KC"
+    },
+    {
+     "away": "SEA",
+     "call": "AWAY",
+     "chance": 0.756,
+     "decimal": 1.125,
+     "game": "SEA@PHI",
+     "good": false,
+     "home": "PHI",
+     "kickoff": "2026-12-19T22:00:00+00:00",
+     "kind": "ml",
+     "label": "SEA to win",
+     "price": -800,
+     "team": "SEA"
+    },
+    {
+     "away": "DAL",
+     "call": "HOME",
+     "chance": 0.714,
+     "decimal": 1.465,
+     "game": "DAL@LA",
+     "good": true,
+     "home": "LA",
+     "kickoff": "2026-12-20T21:25:00+00:00",
+     "kind": "ml",
+     "label": "LA to win",
+     "price": -215,
+     "team": "LA"
+    }
+   ],
+   "name": "Moneyline",
+   "size": 3,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-15 23:06 UTC",
+   "week": 15
+  },
+  "ml-4": {
+   "chance": 0.1885,
+   "decimal": 4.101,
+   "ev": -0.227,
+   "family": "ml",
+   "good": false,
+   "id": "ml-4",
+   "legs": [
+    {
+     "away": "NO",
+     "call": "HOME",
+     "chance": 0.69,
+     "decimal": 1.312,
+     "game": "NO@TB",
+     "good": false,
+     "home": "TB",
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "ml",
+     "label": "TB to win",
+     "price": -320,
+     "team": "TB"
+    },
+    {
+     "away": "ATL",
+     "call": "HOME",
+     "chance": 0.676,
+     "decimal": 1.37,
+     "game": "ATL@WAS",
+     "good": false,
+     "home": "WAS",
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "ml",
+     "label": "WAS to win",
+     "price": -270,
+     "team": "WAS"
+    },
+    {
+     "away": "DEN",
+     "call": "AWAY",
+     "chance": 0.653,
+     "decimal": 1.339,
+     "game": "DEN@LV",
+     "good": false,
+     "home": "LV",
+     "kickoff": "2026-12-20T21:25:00+00:00",
+     "kind": "ml",
+     "label": "DEN to win",
+     "price": -295,
+     "team": "DEN"
+    },
+    {
+     "away": "BAL",
+     "call": "HOME",
+     "chance": 0.619,
+     "decimal": 1.704,
+     "game": "BAL@PIT",
+     "good": true,
+     "home": "PIT",
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "ml",
+     "label": "PIT to win",
+     "price": -142,
+     "team": "PIT"
+    }
+   ],
+   "name": "Moneyline",
+   "size": 4,
+   "stake": 0.25,
+   "status": "pending",
+   "updated": "2026-12-15 23:06 UTC",
+   "week": 15
+  },
+  "props-2": {
+   "chance": 0.3036,
+   "decimal": 3.0,
+   "ev": -0.089,
+   "family": "props",
+   "good": false,
+   "id": "props-2",
+   "legs": [
+    {
+     "call": "OVER",
+     "chance": 0.551,
+     "conf": 0.789,
+     "game": "DAL@LA",
+     "kickoff": "2026-12-20T21:25:00+00:00",
+     "kind": "prop",
+     "label": "Matthew Stafford OVER 231.5 PASS YDS",
+     "line": 231.5,
+     "n": 147,
+     "player": "Matthew Stafford",
+     "projected": 287.7,
+     "stat": "passing_yards",
+     "team": "LA"
+    },
+    {
+     "call": "OVER",
+     "chance": 0.551,
+     "conf": 0.727,
+     "game": "KC@NE",
+     "kickoff": "2026-12-22T01:15:00+00:00",
+     "kind": "prop",
+     "label": "Patrick Mahomes OVER 234.5 PASS YDS",
+     "line": 234.5,
+     "n": 147,
+     "player": "Patrick Mahomes",
+     "projected": 267.9,
+     "stat": "passing_yards",
+     "team": "KC"
+    }
+   ],
+   "name": "Safest props",
+   "size": 2,
+   "stake": 1.0,
+   "status": "pending",
+   "updated": "2026-12-15 23:06 UTC",
+   "week": 15
+  },
+  "props-3": {
+   "chance": 0.1583,
+   "decimal": 6.0,
+   "ev": -0.05,
+   "family": "props",
+   "good": false,
+   "id": "props-3",
+   "legs": [
+    {
+     "call": "OVER",
+     "chance": 0.551,
+     "conf": 0.62,
+     "game": "LAC@SF",
+     "kickoff": "2026-12-18T01:15:00+00:00",
+     "kind": "prop",
+     "label": "Brock Purdy OVER 261.5 PASS YDS",
+     "line": 261.5,
+     "n": 147,
+     "player": "Brock Purdy",
+     "projected": 282.4,
+     "stat": "passing_yards",
+     "team": "SF"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.536,
+     "conf": 0.649,
+     "game": "PHI@SEA",
+     "kickoff": "2026-12-19T22:00:00+00:00",
+     "kind": "prop",
+     "label": "Jaxon Smith-Njigba UNDER 7 REC",
+     "line": 7,
+     "n": 181,
+     "player": "Jaxon Smith-Njigba",
+     "projected": 6.0,
+     "stat": "receptions",
+     "team": "SEA"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.536,
+     "conf": 0.5,
+     "game": "ATL@WAS",
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "prop",
+     "label": "Drake London UNDER 5.5 REC",
+     "line": 5.5,
+     "n": 181,
+     "player": "Drake London",
+     "projected": 4.8,
+     "stat": "receptions",
+     "team": "ATL"
+    }
+   ],
+   "name": "Safest props",
+   "size": 3,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-15 23:06 UTC",
+   "week": 15
+  },
+  "props-4": {
+   "chance": 0.0825,
+   "decimal": 10.0,
+   "ev": -0.175,
+   "family": "props",
+   "good": false,
+   "id": "props-4",
+   "legs": [
+    {
+     "call": "UNDER",
+     "chance": 0.536,
+     "conf": 0.5,
+     "game": "LAC@SF",
+     "kickoff": "2026-12-18T01:15:00+00:00",
+     "kind": "prop",
+     "label": "Ladd McConkey UNDER 4.5 REC",
+     "line": 4.5,
+     "n": 181,
+     "player": "Ladd McConkey",
+     "projected": 3.7,
+     "stat": "receptions",
+     "team": "LAC"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.536,
+     "conf": 0.5,
+     "game": "HOU@JAX",
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "prop",
+     "label": "Xavier Hutchinson UNDER 3.5 REC",
+     "line": 3.5,
+     "n": 181,
+     "player": "Xavier Hutchinson",
+     "projected": 1.8,
+     "stat": "receptions",
+     "team": "HOU"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.536,
+     "conf": 0.5,
+     "game": "NO@TB",
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "prop",
+     "label": "Ted Hurst III UNDER 2.5 REC",
+     "line": 2.5,
+     "n": 181,
+     "player": "Ted Hurst III",
+     "projected": 0.9,
+     "stat": "receptions",
+     "team": "TB"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.536,
+     "conf": 0.5,
+     "game": "IND@TEN",
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "prop",
+     "label": "Carnell Tate UNDER 6.5 REC",
+     "line": 6.5,
+     "n": 181,
+     "player": "Carnell Tate",
+     "projected": 1.5,
+     "stat": "receptions",
+     "team": "TEN"
+    }
+   ],
+   "name": "Safest props",
+   "size": 4,
+   "stake": 0.25,
+   "status": "pending",
+   "updated": "2026-12-15 23:06 UTC",
+   "week": 15
+  },
+  "td-1": {
+   "chance": 0.593,
+   "decimal": 2.381,
+   "ev": 0.412,
+   "family": "td",
+   "good": true,
+   "id": "td-1",
+   "legs": [
+    {
+     "chance": 0.593,
+     "decimal": 2.381,
+     "game": "DAL@LA",
+     "good": true,
+     "kickoff": "2026-12-20T21:25:00+00:00",
+     "kind": "td",
+     "label": "Kyren Williams anytime TD",
+     "player": "Kyren Williams",
+     "price": 0.42,
+     "team": "LA"
+    }
+   ],
+   "name": "Touchdowns",
+   "size": 1,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-15 23:06 UTC",
+   "week": 15
+  },
+  "td-2": {
+   "chance": 0.3267,
+   "decimal": 6.614,
+   "ev": 1.161,
+   "family": "td",
+   "good": true,
+   "id": "td-2",
+   "legs": [
+    {
+     "chance": 0.593,
+     "decimal": 2.381,
+     "game": "DAL@LA",
+     "good": true,
+     "kickoff": "2026-12-20T21:25:00+00:00",
+     "kind": "td",
+     "label": "Kyren Williams anytime TD",
+     "player": "Kyren Williams",
+     "price": 0.42,
+     "team": "LA"
+    },
+    {
+     "chance": 0.551,
+     "decimal": 2.778,
+     "game": "CLE@NYG",
+     "good": true,
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "td",
+     "label": "Cam Skattebo anytime TD",
+     "player": "Cam Skattebo",
+     "price": 0.36,
+     "team": "NYG"
+    }
+   ],
+   "name": "Touchdowns",
+   "size": 2,
+   "stake": 1.0,
+   "status": "pending",
+   "updated": "2026-12-15 23:06 UTC",
+   "week": 15
+  },
+  "td-3": {
+   "chance": 0.18,
+   "decimal": 20.67,
+   "ev": 2.721,
+   "family": "td",
+   "good": true,
+   "id": "td-3",
+   "legs": [
+    {
+     "chance": 0.593,
+     "decimal": 2.381,
+     "game": "DAL@LA",
+     "good": true,
+     "kickoff": "2026-12-20T21:25:00+00:00",
+     "kind": "td",
+     "label": "Kyren Williams anytime TD",
+     "player": "Kyren Williams",
+     "price": 0.42,
+     "team": "LA"
+    },
+    {
+     "chance": 0.551,
+     "decimal": 2.778,
+     "game": "CLE@NYG",
+     "good": true,
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "td",
+     "label": "Cam Skattebo anytime TD",
+     "player": "Cam Skattebo",
+     "price": 0.36,
+     "team": "NYG"
+    },
+    {
+     "chance": 0.551,
+     "decimal": 3.125,
+     "game": "PHI@SEA",
+     "good": true,
+     "kickoff": "2026-12-19T22:00:00+00:00",
+     "kind": "td",
+     "label": "Saquon Barkley anytime TD",
+     "player": "Saquon Barkley",
+     "price": 0.32,
+     "team": "PHI"
+    }
+   ],
+   "name": "Touchdowns",
+   "size": 3,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-15 23:06 UTC",
+   "week": 15
+  },
+  "td-4": {
+   "chance": 0.0906,
+   "decimal": 44.937,
+   "ev": 3.069,
+   "family": "td",
+   "good": true,
+   "id": "td-4",
+   "legs": [
+    {
+     "chance": 0.593,
+     "decimal": 2.381,
+     "game": "DAL@LA",
+     "good": true,
+     "kickoff": "2026-12-20T21:25:00+00:00",
+     "kind": "td",
+     "label": "Kyren Williams anytime TD",
+     "player": "Kyren Williams",
+     "price": 0.42,
+     "team": "LA"
+    },
+    {
+     "chance": 0.551,
+     "decimal": 2.778,
+     "game": "CLE@NYG",
+     "good": true,
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "td",
+     "label": "Cam Skattebo anytime TD",
+     "player": "Cam Skattebo",
+     "price": 0.36,
+     "team": "NYG"
+    },
+    {
+     "chance": 0.551,
+     "decimal": 3.125,
+     "game": "PHI@SEA",
+     "good": true,
+     "kickoff": "2026-12-19T22:00:00+00:00",
+     "kind": "td",
+     "label": "Saquon Barkley anytime TD",
+     "player": "Saquon Barkley",
+     "price": 0.32,
+     "team": "PHI"
+    },
+    {
+     "chance": 0.503,
+     "decimal": 2.174,
+     "game": "CAR@CIN",
+     "good": true,
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "td",
+     "label": "Tee Higgins anytime TD",
+     "player": "Tee Higgins",
+     "price": 0.46,
+     "team": "CIN"
+    }
+   ],
+   "name": "Touchdowns",
+   "size": 4,
+   "stake": 0.25,
+   "status": "pending",
+   "updated": "2026-12-15 23:06 UTC",
+   "week": 15
   }
  },
  "9": {

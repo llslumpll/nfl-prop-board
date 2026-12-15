@@ -299,6 +299,106 @@
      "week": 14
     }
    ]
+  },
+  "15": {
+   "built": "2026-12-15 23:06 UTC",
+   "legs": [
+    {
+     "ask": 0.61,
+     "avg5": 280.2,
+     "bid": 0.58,
+     "edge": 0.0555,
+     "est": 0.6655,
+     "event": "KXNFLPASSYDS-26DEC17SFLAC",
+     "g": 12,
+     "game": "SFLAC",
+     "kickoff": "2026-12-18T01:15:00Z",
+     "l5": 0.6,
+     "player": "Brock Purdy",
+     "proj": 282.4,
+     "rung": 249.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-250",
+     "week": 15
+    },
+    {
+     "ask": 0.62,
+     "avg5": 0.6,
+     "bid": 0.59,
+     "edge": 0.0724,
+     "est": 0.6924,
+     "event": "KXNFLTD-26DEC19CHIBUF",
+     "g": 13,
+     "game": "CHIBUF",
+     "kickoff": "2026-12-20T01:20:00Z",
+     "l5": 0.4,
+     "player": "Josh Allen",
+     "proj": 0.9,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC19CHIBUF-BUFJALLEN17-1",
+     "week": 15
+    },
+    {
+     "ask": 0.65,
+     "avg5": 0.6,
+     "bid": 0.59,
+     "edge": 0.0664,
+     "est": 0.7164,
+     "event": "KXNFLTD-26DEC20INDTEN",
+     "g": 13,
+     "game": "INDTEN",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "l5": 0.4,
+     "player": "Jonathan Taylor",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC20INDTEN-INDJTAYLOR28-1",
+     "week": 15
+    },
+    {
+     "ask": 0.61,
+     "avg5": 1.2,
+     "bid": 0.56,
+     "edge": 0.0647,
+     "est": 0.6747,
+     "event": "KXNFLTD-26DEC20NOTB",
+     "g": 13,
+     "game": "NOTB",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "l5": 0.8,
+     "player": "Bucky Irving",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC20NOTB-TBBIRVING7-1",
+     "week": 15
+    },
+    {
+     "ask": 0.67,
+     "avg5": 0.6,
+     "bid": 0.62,
+     "edge": 0.0664,
+     "est": 0.7364,
+     "event": "KXNFLTD-26DEC20DALLAR",
+     "g": 13,
+     "game": "DALLAR",
+     "kickoff": "2026-12-20T21:25:00Z",
+     "l5": 0.6,
+     "player": "Blake Corum",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC20DALLAR-LARBCORUM24-1",
+     "week": 15
+    }
+   ]
   }
  },
  "triple": {
@@ -496,6 +596,71 @@
    ],
    "pays_k": 3.28,
    "quote_est": 3.0
+  },
+  "15": {
+   "built": "2026-12-15 23:06 UTC",
+   "chance": 0.3853,
+   "legs": [
+    {
+     "ask": 0.74,
+     "avg5": 182.8,
+     "bid": 0.7,
+     "edge": 0.0355,
+     "est": 0.7755,
+     "event": "KXNFLPASSYDS-26DEC17SFLAC",
+     "g": 12,
+     "game": "SFLAC",
+     "kickoff": "2026-12-18T01:15:00Z",
+     "l5": 0.6,
+     "player": "Justin Herbert",
+     "proj": 194.3,
+     "rung": 174.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC17SFLAC-LACJHERBERT10-175",
+     "week": 15
+    },
+    {
+     "ask": 0.61,
+     "avg5": 1.2,
+     "bid": 0.56,
+     "edge": 0.0647,
+     "est": 0.6747,
+     "event": "KXNFLTD-26DEC20NOTB",
+     "g": 13,
+     "game": "NOTB",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "l5": 0.8,
+     "player": "Bucky Irving",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC20NOTB-TBBIRVING7-1",
+     "week": 15
+    },
+    {
+     "ask": 0.67,
+     "avg5": 0.6,
+     "bid": 0.62,
+     "edge": 0.0664,
+     "est": 0.7364,
+     "event": "KXNFLTD-26DEC20DALLAR",
+     "g": 13,
+     "game": "DALLAR",
+     "kickoff": "2026-12-20T21:25:00Z",
+     "l5": 0.6,
+     "player": "Blake Corum",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC20DALLAR-LARBCORUM24-1",
+     "week": 15
+    }
+   ],
+   "pays_k": 3.31,
+   "quote_est": 3.03
   }
  }
 }
