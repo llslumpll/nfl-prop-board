@@ -23,7 +23,7 @@
       "receptions": 4.5
     },
     "Mike Evans": {
-      "receiving_yards": 56.5,
+      "receiving_yards": 58.5,
       "receptions": 4
     },
     "George Kittle": {
@@ -70,7 +70,7 @@
     },
     "Saquon Barkley": {
       "rushing_yards": 47.5,
-      "receiving_yards": 7.5
+      "receiving_yards": 3.5
     },
     "Makai Lemon": {
       "receiving_yards": 30.5
@@ -91,7 +91,7 @@
       "receiving_yards": 18.5
     },
     "Rashid Shaheed": {
-      "receiving_yards": 16.5
+      "receiving_yards": 17.5
     },
     "Caleb Williams": {
       "passing_yards": 256.5,
@@ -378,10 +378,6 @@
     "Kevin Coleman Jr.": {
       "receiving_yards": 15.5
     },
-    "Jayden Daniels": {
-      "passing_yards": 223.5,
-      "rushing_yards": 33.5
-    },
     "Andy Dalton": {
       "passing_yards": 219.5,
       "rushing_yards": 1.5
@@ -403,6 +399,9 @@
     },
     "Chig Okonkwo": {
       "receiving_yards": 41.5
+    },
+    "Jayden Daniels": {
+      "rushing_yards": 33.5
     },
     "Kyle Pitts Sr.": {
       "receiving_yards": 30.5,
@@ -532,7 +531,7 @@
       "receiving_yards": 82.5
     },
     "Amon-Ra St. Brown": {
-      "receiving_yards": 71.5
+      "receiving_yards": 72.5
     },
     "Jameson Williams": {
       "receiving_yards": 50.5
@@ -569,7 +568,7 @@
     },
     "Tommy DeVito": {
       "passing_yards": 177.5,
-      "rushing_yards": 15.5
+      "rushing_yards": 14.5
     },
     "Kenneth Walker III": {
       "rushing_yards": 87.5,
@@ -620,17 +619,17 @@
       "rushing_yards": 14.5
     },
     "Emmett Johnson": {
-      "rushing_yards": 12.5,
-      "receiving_yards": 11.5
+      "receiving_yards": 13.5,
+      "rushing_yards": 12.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 4269,
-    "matched_props": 281,
-    "excluded_goblin_demon_lines": 3540,
+    "total_projections_returned": 4290,
+    "matched_props": 280,
+    "excluded_goblin_demon_lines": 3562,
     "sample_stat_types_seen": [
       "anytime tds",
       "fantasy score",
@@ -669,5 +668,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-15T09:20:35.797300+00:00"
+  "fetched_at": "2026-12-15T10:00:42.889581+00:00"
 }
