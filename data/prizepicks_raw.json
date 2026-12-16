@@ -23,7 +23,7 @@
       "receptions": 1.5
     },
     "Mike Evans": {
-      "receiving_yards": 57.5,
+      "receiving_yards": 56.5,
       "receptions": 4
     },
     "George Kittle": {
@@ -36,12 +36,11 @@
       "receptions": 3.5
     },
     "Quentin Johnston": {
-      "receiving_yards": 33.5
+      "receiving_yards": 34.5
     },
     "Kaelon Black": {
       "rushing_yards": 30.5,
-      "receptions": 0.5,
-      "receiving_yards": 0.5
+      "receptions": 0.5
     },
     "Keenan Allen": {
       "receiving_yards": 30.5,
@@ -58,7 +57,7 @@
       "receiving_yards": 9.5
     },
     "Kyle Juszczyk": {
-      "receiving_yards": 6.5
+      "receiving_yards": 5.5
     },
     "Oronde Gadsden II": {
       "receiving_yards": 5.5
@@ -295,7 +294,7 @@
     },
     "Mason Rudolph": {
       "passing_yards": 199.5,
-      "rushing_yards": 4.5
+      "rushing_yards": 5.5
     },
     "Zay Flowers": {
       "receiving_yards": 74.5,
@@ -336,7 +335,7 @@
       "receiving_yards": 14.5
     },
     "Baker Mayfield": {
-      "passing_yards": 230.5,
+      "passing_yards": 234.5,
       "rushing_yards": 16.5
     },
     "Spencer Rattler": {
@@ -367,14 +366,13 @@
       "rushing_yards": 25.5
     },
     "Juwan Johnson": {
-      "receiving_yards": 23.5,
-      "receptions": 2.5
+      "receiving_yards": 23.5
     },
     "Noah Fant": {
       "receiving_yards": 9.5
     },
     "Joe Burrow": {
-      "passing_yards": 307.5,
+      "passing_yards": 309.5,
       "rushing_yards": 9.5
     },
     "Bryce Young": {
@@ -402,11 +400,11 @@
       "receptions": 4
     },
     "Chase Brown": {
-      "rushing_yards": 46.5,
+      "rushing_yards": 45.5,
       "receiving_yards": 26.5
     },
     "Mike Gesicki": {
-      "receiving_yards": 22.5
+      "receiving_yards": 23.5
     },
     "Samaje Perine": {
       "rushing_yards": 19.5,
@@ -420,7 +418,8 @@
       "receiving_yards": 11.5
     },
     "Jack Endries": {
-      "receiving_yards": 10.5
+      "receiving_yards": 10.5,
+      "receptions": 1.5
     },
     "Shedeur Sanders": {
       "passing_yards": 217.5,
@@ -479,17 +478,17 @@
     },
     "Josh Jacobs": {
       "rushing_yards": 64.5,
-      "receiving_yards": 18.5,
+      "receiving_yards": 17.5,
       "receptions": 3
     },
     "Caleb Douglas": {
       "receiving_yards": 44.5
     },
     "Greg Dulcich": {
-      "receiving_yards": 29.5
+      "receiving_yards": 28.5
     },
     "Chris Bell": {
-      "receiving_yards": 26.5,
+      "receiving_yards": 27.5,
       "receptions": 2.5
     },
     "Savion Williams": {
@@ -812,9 +811,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6756,
-    "matched_props": 374,
-    "excluded_goblin_demon_lines": 5522,
+    "total_projections_returned": 6762,
+    "matched_props": 373,
+    "excluded_goblin_demon_lines": 5528,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -853,5 +852,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-16T22:00:58.035437+00:00"
+  "fetched_at": "2026-12-16T22:20:43.305084+00:00"
 }
