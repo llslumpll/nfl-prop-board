@@ -301,7 +301,7 @@
    ]
   },
   "15": {
-   "built": "2026-12-16 06:50 UTC",
+   "built": "2026-12-16 07:01 UTC",
    "legs": [
     {
      "ask": 0.61,
@@ -361,6 +361,25 @@
      "week": 15
     },
     {
+     "ask": 0.6,
+     "avg5": 48.4,
+     "bid": 0.52,
+     "edge": 0.0561,
+     "est": 0.6561,
+     "event": "KXNFLRECYDS-26DEC20BALPIT",
+     "g": 13,
+     "game": "BALPIT",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "l5": 0.6,
+     "player": "DK Metcalf",
+     "proj": 60.3,
+     "rung": 39.5,
+     "series": "KXNFLRECYDS",
+     "stat": "recyd",
+     "ticker": "KXNFLRECYDS-26DEC20BALPIT-PITDMETCALF4-40",
+     "week": 15
+    },
+    {
      "ask": 0.63,
      "avg5": 64.6,
      "bid": 0.52,
@@ -377,25 +396,6 @@
      "series": "KXNFLRSHYDS",
      "stat": "rushyd",
      "ticker": "KXNFLRSHYDS-26DEC20DENLV-DENJCOLEMAN20-60",
-     "week": 15
-    },
-    {
-     "ask": 0.64,
-     "avg5": 255.2,
-     "bid": 0.62,
-     "edge": 0.0491,
-     "est": 0.6891,
-     "event": "KXNFLPASSYDS-26DEC20DETMIN",
-     "g": 14,
-     "game": "DETMIN",
-     "kickoff": "2026-12-21T01:20:00Z",
-     "l5": 0.6,
-     "player": "Kirk Cousins",
-     "proj": null,
-     "rung": 224.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC20DETMIN-MINKCOUSINS8-225",
      "week": 15
     }
    ]
@@ -598,15 +598,15 @@
    "quote_est": 3.0
   },
   "15": {
-   "built": "2026-12-16 06:50 UTC",
-   "chance": 0.3983,
+   "built": "2026-12-16 07:01 UTC",
+   "chance": 0.4132,
    "legs": [
     {
-     "ask": 0.53,
+     "ask": 0.58,
      "avg5": 254.6,
-     "bid": 0.47,
+     "bid": 0.46,
      "edge": 0.0831,
-     "est": 0.6131,
+     "est": 0.6631,
      "event": "KXNFLPASSYDS-26DEC20INDTEN",
      "g": 13,
      "game": "INDTEN",
@@ -621,27 +621,27 @@
      "week": 15
     },
     {
-     "ask": 0.58,
-     "avg5": 257.8,
-     "bid": 0.53,
-     "edge": 0.0696,
-     "est": 0.6496,
+     "ask": 0.54,
+     "avg5": 132.2,
+     "bid": 0.49,
+     "edge": 0.0831,
+     "est": 0.6231,
      "event": "KXNFLPASSYDS-26DEC20BALPIT",
-     "g": 12,
+     "g": 6,
      "game": "BALPIT",
      "kickoff": "2026-12-20T18:00:00Z",
-     "l5": 0.8,
-     "player": "Jacoby Brissett",
-     "proj": 181.4,
-     "rung": 224.5,
+     "l5": 0.4,
+     "player": "Mason Rudolph",
+     "proj": 137.1,
+     "rung": 199.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC20BALPIT-BALJBRISSETT7-225",
+     "ticker": "KXNFLPASSYDS-26DEC20BALPIT-PITMRUDOLPH2-200",
      "week": 15
     }
    ],
-   "pays_k": 3.25,
-   "quote_est": 3.07
+   "pays_k": 3.19,
+   "quote_est": 3.01
   }
  }
 }
