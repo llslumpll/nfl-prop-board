@@ -301,7 +301,7 @@
    ]
   },
   "15": {
-   "built": "2026-12-16 07:41 UTC",
+   "built": "2026-12-16 08:01 UTC",
    "legs": [
     {
      "ask": 0.61,
@@ -342,11 +342,11 @@
      "week": 15
     },
     {
-     "ask": 0.6,
+     "ask": 0.62,
      "avg5": 48.4,
-     "bid": 0.52,
+     "bid": 0.53,
      "edge": 0.0561,
-     "est": 0.6561,
+     "est": 0.6761,
      "event": "KXNFLRECYDS-26DEC20BALPIT",
      "g": 13,
      "game": "BALPIT",
@@ -361,11 +361,11 @@
      "week": 15
     },
     {
-     "ask": 0.64,
+     "ask": 0.65,
      "avg5": 64.6,
      "bid": 0.52,
      "edge": 0.0675,
-     "est": 0.7075,
+     "est": 0.7175,
      "event": "KXNFLRSHYDS-26DEC20DENLV",
      "g": 9,
      "game": "DENLV",
@@ -598,9 +598,28 @@
    "quote_est": 3.0
   },
   "15": {
-   "built": "2026-12-16 07:41 UTC",
-   "chance": 0.3983,
+   "built": "2026-12-16 08:01 UTC",
+   "chance": 0.4065,
    "legs": [
+    {
+     "ask": 0.58,
+     "avg5": 254.6,
+     "bid": 0.46,
+     "edge": 0.0831,
+     "est": 0.6631,
+     "event": "KXNFLPASSYDS-26DEC20INDTEN",
+     "g": 13,
+     "game": "INDTEN",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "l5": 0.6,
+     "player": "Cam Ward",
+     "proj": 192.9,
+     "rung": 249.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC20INDTEN-TENCWARD1-250",
+     "week": 15
+    },
     {
      "ask": 0.53,
      "avg5": 132.2,
@@ -618,25 +637,6 @@
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
      "ticker": "KXNFLPASSYDS-26DEC20BALPIT-PITMRUDOLPH2-200",
-     "week": 15
-    },
-    {
-     "ask": 0.58,
-     "avg5": 257.8,
-     "bid": 0.49,
-     "edge": 0.0696,
-     "est": 0.6496,
-     "event": "KXNFLPASSYDS-26DEC20BALPIT",
-     "g": 12,
-     "game": "BALPIT",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "l5": 0.8,
-     "player": "Jacoby Brissett",
-     "proj": 181.4,
-     "rung": 224.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC20BALPIT-BALJBRISSETT7-225",
      "week": 15
     }
    ],
