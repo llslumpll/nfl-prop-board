@@ -301,7 +301,7 @@
    ]
   },
   "15": {
-   "built": "2026-12-16 04:21 UTC",
+   "built": "2026-12-16 04:41 UTC",
    "legs": [
     {
      "ask": 0.61,
@@ -342,11 +342,11 @@
      "week": 15
     },
     {
-     "ask": 0.65,
+     "ask": 0.64,
      "avg5": 0.6,
      "bid": 0.6,
      "edge": 0.0664,
-     "est": 0.7164,
+     "est": 0.7064,
      "event": "KXNFLTD-26DEC20INDTEN",
      "g": 13,
      "game": "INDTEN",
@@ -598,50 +598,50 @@
    "quote_est": 3.0
   },
   "15": {
-   "built": "2026-12-16 04:21 UTC",
-   "chance": 0.3922,
+   "built": "2026-12-16 04:41 UTC",
+   "chance": 0.3975,
    "legs": [
     {
-     "ask": 0.6,
-     "avg5": 280.2,
-     "bid": 0.59,
-     "edge": 0.0555,
-     "est": 0.6555,
-     "event": "KXNFLPASSYDS-26DEC17SFLAC",
-     "g": 12,
-     "game": "SFLAC",
-     "kickoff": "2026-12-18T01:15:00Z",
-     "l5": 0.6,
-     "player": "Brock Purdy",
-     "proj": 282.4,
+     "ask": 0.54,
+     "avg5": 252.2,
+     "bid": 0.52,
+     "edge": 0.0587,
+     "est": 0.5987,
+     "event": "KXNFLPASSYDS-26DEC19CHIBUF",
+     "g": 10,
+     "game": "CHIBUF",
+     "kickoff": "2026-12-20T01:20:00Z",
+     "l5": 0.4,
+     "player": "Caleb Williams",
+     "proj": 240.3,
      "rung": 249.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-250",
+     "ticker": "KXNFLPASSYDS-26DEC19CHIBUF-CHICWILLIAMS18-250",
      "week": 15
     },
     {
-     "ask": 0.52,
-     "avg5": 257.8,
-     "bid": 0.04,
-     "edge": 0.0783,
-     "est": 0.5983,
+     "ask": 0.57,
+     "avg5": 132.2,
+     "bid": 0.13,
+     "edge": 0.0939,
+     "est": 0.6639,
      "event": "KXNFLPASSYDS-26DEC20BALPIT",
-     "g": 12,
+     "g": 6,
      "game": "BALPIT",
      "kickoff": "2026-12-20T18:00:00Z",
-     "l5": 0.0,
-     "player": "Jacoby Brissett",
-     "proj": 181.4,
-     "rung": 349.5,
+     "l5": 0.4,
+     "player": "Mason Rudolph",
+     "proj": 137.1,
+     "rung": 224.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC20BALPIT-BALJBRISSETT7-350",
+     "ticker": "KXNFLPASSYDS-26DEC20BALPIT-PITMRUDOLPH2-225",
      "week": 15
     }
    ],
-   "pays_k": 3.21,
-   "quote_est": 3.03
+   "pays_k": 3.25,
+   "quote_est": 3.07
   }
  }
 }
