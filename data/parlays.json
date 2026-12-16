@@ -3389,7 +3389,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-16 06:01 UTC",
+   "updated": "2026-12-16 06:21 UTC",
    "week": 15
   },
   "ml-3": {
@@ -3447,7 +3447,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-16 06:01 UTC",
+   "updated": "2026-12-16 06:21 UTC",
    "week": 15
   },
   "ml-4": {
@@ -3519,7 +3519,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-16 06:01 UTC",
+   "updated": "2026-12-16 06:21 UTC",
    "week": 15
   },
   "props-2": {
@@ -3565,7 +3565,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-16 06:01 UTC",
+   "updated": "2026-12-16 06:21 UTC",
    "week": 15
   },
   "props-3": {
@@ -3626,7 +3626,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-16 06:01 UTC",
+   "updated": "2026-12-16 06:21 UTC",
    "week": 15
   },
   "props-4": {
@@ -3702,95 +3702,107 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-16 06:01 UTC",
+   "updated": "2026-12-16 06:21 UTC",
    "week": 15
   },
   "td-1": {
    "chance": 0.593,
-   "decimal": 2.381,
-   "ev": 0.412,
+   "decimal": 2.174,
+   "ev": 0.289,
    "family": "td",
    "good": true,
    "id": "td-1",
    "legs": [
     {
      "chance": 0.593,
-     "decimal": 2.381,
-     "game": "DAL@LA",
+     "decimal": 2.174,
+     "game": "BAL@PIT",
      "good": true,
-     "kickoff": "2026-12-20T21:25:00+00:00",
+     "kickoff": "2026-12-20T18:00:00+00:00",
      "kind": "td",
-     "label": "Kyren Williams anytime TD",
-     "player": "Kyren Williams",
-     "price": 0.42,
-     "team": "LA"
+     "label": "Derrick Henry anytime TD",
+     "player": "Derrick Henry",
+     "price": 0.46,
+     "team": "BAL"
     }
    ],
    "name": "Touchdowns",
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-16 06:01 UTC",
+   "updated": "2026-12-16 06:21 UTC",
    "week": 15
   },
   "td-2": {
-   "chance": 0.3267,
-   "decimal": 6.614,
-   "ev": 1.161,
+   "chance": 0.3516,
+   "decimal": 5.302,
+   "ev": 0.864,
    "family": "td",
    "good": true,
    "id": "td-2",
    "legs": [
     {
      "chance": 0.593,
-     "decimal": 2.381,
+     "decimal": 2.174,
+     "game": "BAL@PIT",
+     "good": true,
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "td",
+     "label": "Derrick Henry anytime TD",
+     "player": "Derrick Henry",
+     "price": 0.46,
+     "team": "BAL"
+    },
+    {
+     "chance": 0.593,
+     "decimal": 2.439,
      "game": "DAL@LA",
      "good": true,
      "kickoff": "2026-12-20T21:25:00+00:00",
      "kind": "td",
      "label": "Kyren Williams anytime TD",
      "player": "Kyren Williams",
-     "price": 0.42,
+     "price": 0.41,
      "team": "LA"
-    },
-    {
-     "chance": 0.551,
-     "decimal": 2.778,
-     "game": "CLE@NYG",
-     "good": true,
-     "kickoff": "2026-12-20T18:00:00+00:00",
-     "kind": "td",
-     "label": "Cam Skattebo anytime TD",
-     "player": "Cam Skattebo",
-     "price": 0.36,
-     "team": "NYG"
     }
    ],
    "name": "Touchdowns",
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-16 06:01 UTC",
+   "updated": "2026-12-16 06:21 UTC",
    "week": 15
   },
   "td-3": {
-   "chance": 0.1644,
-   "decimal": 14.38,
-   "ev": 1.363,
+   "chance": 0.1938,
+   "decimal": 14.73,
+   "ev": 1.854,
    "family": "td",
    "good": true,
    "id": "td-3",
    "legs": [
     {
      "chance": 0.593,
-     "decimal": 2.381,
+     "decimal": 2.174,
+     "game": "BAL@PIT",
+     "good": true,
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "td",
+     "label": "Derrick Henry anytime TD",
+     "player": "Derrick Henry",
+     "price": 0.46,
+     "team": "BAL"
+    },
+    {
+     "chance": 0.593,
+     "decimal": 2.439,
      "game": "DAL@LA",
      "good": true,
      "kickoff": "2026-12-20T21:25:00+00:00",
      "kind": "td",
      "label": "Kyren Williams anytime TD",
      "player": "Kyren Williams",
-     "price": 0.42,
+     "price": 0.41,
      "team": "LA"
     },
     {
@@ -3804,45 +3816,45 @@
      "player": "Cam Skattebo",
      "price": 0.36,
      "team": "NYG"
-    },
-    {
-     "chance": 0.503,
-     "decimal": 2.174,
-     "game": "CAR@CIN",
-     "good": true,
-     "kickoff": "2026-12-20T18:00:00+00:00",
-     "kind": "td",
-     "label": "Tee Higgins anytime TD",
-     "player": "Tee Higgins",
-     "price": 0.46,
-     "team": "CIN"
     }
    ],
    "name": "Touchdowns",
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-16 06:01 UTC",
+   "updated": "2026-12-16 06:21 UTC",
    "week": 15
   },
   "td-4": {
-   "chance": 0.0741,
-   "decimal": 34.238,
-   "ev": 1.538,
+   "chance": 0.0975,
+   "decimal": 32.023,
+   "ev": 2.121,
    "family": "td",
    "good": true,
    "id": "td-4",
    "legs": [
     {
      "chance": 0.593,
-     "decimal": 2.381,
+     "decimal": 2.174,
+     "game": "BAL@PIT",
+     "good": true,
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "td",
+     "label": "Derrick Henry anytime TD",
+     "player": "Derrick Henry",
+     "price": 0.46,
+     "team": "BAL"
+    },
+    {
+     "chance": 0.593,
+     "decimal": 2.439,
      "game": "DAL@LA",
      "good": true,
      "kickoff": "2026-12-20T21:25:00+00:00",
      "kind": "td",
      "label": "Kyren Williams anytime TD",
      "player": "Kyren Williams",
-     "price": 0.42,
+     "price": 0.41,
      "team": "LA"
     },
     {
@@ -3868,25 +3880,13 @@
      "player": "Tee Higgins",
      "price": 0.46,
      "team": "CIN"
-    },
-    {
-     "chance": 0.451,
-     "decimal": 2.381,
-     "game": "LAC@SF",
-     "good": true,
-     "kickoff": "2026-12-18T01:15:00+00:00",
-     "kind": "td",
-     "label": "George Kittle anytime TD",
-     "player": "George Kittle",
-     "price": 0.42,
-     "team": "SF"
     }
    ],
    "name": "Touchdowns",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-16 06:01 UTC",
+   "updated": "2026-12-16 06:21 UTC",
    "week": 15
   }
  },
