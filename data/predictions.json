@@ -57535,8 +57535,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Andy Dalton|passing_yards|15": {
@@ -57559,8 +57558,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Braelon Allen|rushing_yards|15": {
@@ -57659,9 +57657,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Patrick Mahomes|passing_yards|15": {
     "player": "Patrick Mahomes",
@@ -58544,7 +58540,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Jaylen Warren|rushing_yards|15": {
     "player": "Jaylen Warren",
@@ -58571,6 +58570,31 @@
     "graded_at": null,
     "best5_tags": [
       "best_value"
+    ]
+  },
+  "Jordan Love|passing_yards|15": {
+    "player": "Jordan Love",
+    "team": "GB",
+    "opponent": "MIA",
+    "week": 15,
+    "stat": "passing_yards",
+    "projected": 238.8,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 285.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -46.7,
+    "model_prob": 0.2297,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-16 05:41 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "highest_confidence"
     ]
   }
 }
