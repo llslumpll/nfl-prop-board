@@ -17,17 +17,17 @@
       "receiving_yards": 64.5,
       "receptions": 5
     },
+    "Mike Evans": {
+      "receiving_yards": 58.5,
+      "receptions": 4
+    },
     "Omarion Hampton": {
       "rushing_yards": 57.5,
       "receiving_yards": 7.5,
       "receptions": 1.5
     },
-    "Mike Evans": {
-      "receiving_yards": 56.5,
-      "receptions": 4
-    },
     "George Kittle": {
-      "receiving_yards": 53.5,
+      "receiving_yards": 54.5,
       "receptions": 4
     },
     "Deebo Samuel Sr.": {
@@ -70,7 +70,7 @@
       "rushing_yards": 5.5
     },
     "Joe Milton III": {
-      "passing_yards": 171.5,
+      "passing_yards": 172.5,
       "rushing_yards": 18.5
     },
     "Jaxon Smith-Njigba": {
@@ -122,7 +122,7 @@
       "rushing_yards": 42.5
     },
     "Caleb Williams": {
-      "passing_yards": 251.5,
+      "passing_yards": 253.5,
       "rushing_yards": 17.5
     },
     "James Cook III": {
@@ -218,7 +218,7 @@
       "receptions": 2.5
     },
     "Elic Ayomanor": {
-      "receiving_yards": 29.5,
+      "receiving_yards": 30.5,
       "receptions": 2.5
     },
     "Anthony Gould": {
@@ -244,13 +244,13 @@
     "Quinn Ewers": {
       "passing_yards": 166.5
     },
+    "Nico Collins": {
+      "receiving_yards": 65.5,
+      "receptions": 5
+    },
     "Bhayshul Tuten": {
       "rushing_yards": 65.5,
       "receiving_yards": 10.5
-    },
-    "Nico Collins": {
-      "receiving_yards": 64.5,
-      "receptions": 5
     },
     "Parker Washington": {
       "receiving_yards": 59.5
@@ -259,12 +259,12 @@
       "rushing_yards": 40.5,
       "receiving_yards": 15.5
     },
+    "Xavier Hutchinson": {
+      "receiving_yards": 32.5,
+      "receptions": 3
+    },
     "Marvin Harrison Jr.": {
       "receiving_yards": 32.5
-    },
-    "Xavier Hutchinson": {
-      "receiving_yards": 31.5,
-      "receptions": 3
     },
     "Tank Dell": {
       "receiving_yards": 31.5,
@@ -297,7 +297,7 @@
     },
     "Zay Flowers": {
       "receiving_yards": 74.5,
-      "receptions": 5
+      "receptions": 5.5
     },
     "Jaylen Warren": {
       "rushing_yards": 73.5,
@@ -338,15 +338,14 @@
       "rushing_yards": 16.5
     },
     "Spencer Rattler": {
-      "passing_yards": 208.5,
+      "passing_yards": 205.5,
       "rushing_yards": 16.5
     },
     "Chris Olave": {
-      "receiving_yards": 62.5,
-      "receptions": 5.5
+      "receiving_yards": 62.5
     },
     "Emeka Egbuka": {
-      "receiving_yards": 45.5,
+      "receiving_yards": 51.5,
       "receptions": 4.5
     },
     "Travis Etienne Jr.": {
@@ -369,7 +368,7 @@
       "rushing_yards": 25.5
     },
     "Juwan Johnson": {
-      "receiving_yards": 23.5,
+      "receiving_yards": 22.5,
       "receptions": 2.5
     },
     "Noah Fant": {
@@ -482,14 +481,14 @@
     },
     "Josh Jacobs": {
       "rushing_yards": 64.5,
-      "receiving_yards": 17.5,
+      "receiving_yards": 18.5,
       "receptions": 3
     },
     "Caleb Douglas": {
       "receiving_yards": 44.5
     },
     "Greg Dulcich": {
-      "receiving_yards": 28.5
+      "receiving_yards": 29.5
     },
     "Chris Bell": {
       "receiving_yards": 27.5,
@@ -505,6 +504,9 @@
     },
     "Jonnu Smith": {
       "receiving_yards": 12.5
+    },
+    "Mark Redman": {
+      "receiving_yards": 7.5
     },
     "Jayden Daniels": {
       "passing_yards": 220.5,
@@ -814,9 +816,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6806,
+    "total_projections_returned": 6815,
     "matched_props": 374,
-    "excluded_goblin_demon_lines": 5571,
+    "excluded_goblin_demon_lines": 5579,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -855,5 +857,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-16T22:40:43.257295+00:00"
+  "fetched_at": "2026-12-16T22:59:55.373384+00:00"
 }
