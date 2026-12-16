@@ -301,12 +301,12 @@
    ]
   },
   "15": {
-   "built": "2026-12-16 21:21 UTC",
+   "built": "2026-12-16 21:41 UTC",
    "legs": [
     {
      "ask": 0.61,
      "avg5": 280.2,
-     "bid": 0.59,
+     "bid": 0.58,
      "edge": 0.0573,
      "est": 0.6673,
      "event": "KXNFLPASSYDS-26DEC17SFLAC",
@@ -342,11 +342,30 @@
      "week": 15
     },
     {
-     "ask": 0.66,
+     "ask": 0.63,
+     "avg5": 53.8,
+     "bid": 0.57,
+     "edge": 0.0561,
+     "est": 0.6861,
+     "event": "KXNFLRECYDS-26DEC20CLENYG",
+     "g": 13,
+     "game": "CLENYG",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "l5": 0.6,
+     "player": "Malik Nabers",
+     "proj": 73.1,
+     "rung": 49.5,
+     "series": "KXNFLRECYDS",
+     "stat": "recyd",
+     "ticker": "KXNFLRECYDS-26DEC20CLENYG-NYGMNABERS1-50",
+     "week": 15
+    },
+    {
+     "ask": 0.62,
      "avg5": 52.8,
      "bid": 0.6,
      "edge": 0.0675,
-     "est": 0.7275,
+     "est": 0.6875,
      "event": "KXNFLRSHYDS-26DEC20NYJARI",
      "g": 13,
      "game": "NYJARI",
@@ -361,11 +380,11 @@
      "week": 15
     },
     {
-     "ask": 0.64,
+     "ask": 0.65,
      "avg5": 64.6,
-     "bid": 0.59,
+     "bid": 0.57,
      "edge": 0.0675,
-     "est": 0.7075,
+     "est": 0.7175,
      "event": "KXNFLRSHYDS-26DEC20DENLV",
      "g": 9,
      "game": "DENLV",
@@ -377,25 +396,6 @@
      "series": "KXNFLRSHYDS",
      "stat": "rushyd",
      "ticker": "KXNFLRSHYDS-26DEC20DENLV-DENJCOLEMAN20-60",
-     "week": 15
-    },
-    {
-     "ask": 0.69,
-     "avg5": 195.8,
-     "bid": 0.65,
-     "edge": 0.0602,
-     "est": 0.7502,
-     "event": "KXNFLPASSYDS-26DEC20DALLAR",
-     "g": 13,
-     "game": "DALLAR",
-     "kickoff": "2026-12-20T21:25:00Z",
-     "l5": 0.6,
-     "player": "Matthew Stafford",
-     "proj": 287.7,
-     "rung": 199.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC20DALLAR-LARMSTAFFORD9-200",
      "week": 15
     }
    ]
@@ -598,7 +598,7 @@
    "quote_est": 3.0
   },
   "15": {
-   "built": "2026-12-16 21:21 UTC",
+   "built": "2026-12-16 21:41 UTC",
    "chance": 0.4065,
    "legs": [
     {
