@@ -56053,10 +56053,10 @@
     "stat": "receptions",
     "projected": 3.7,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 4.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -0.8,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Full Participation in Practice"
@@ -56065,7 +56065,9 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "line_attached_at": "2026-12-16 16:21 UTC",
+    "line_attach_note": "Projection frozen 2026-12-14 00:26 UTC; this prizepicks line was first seen 2026-12-16 16:21 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "KC Concepcion|receptions|15": {
     "player": "KC Concepcion",
@@ -57584,7 +57586,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "Breece Hall|rushing_yards|15": {
@@ -57872,9 +57875,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Blake Corum|rushing_yards|15": {
     "player": "Blake Corum",
@@ -58567,9 +58568,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "Jordan Love|passing_yards|15": {
     "player": "Jordan Love",
@@ -58617,8 +58616,34 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
+    "best5_tags": []
+  },
+  "Reggie Virgil|receiving_yards|15": {
+    "player": "Reggie Virgil",
+    "team": "ARI",
+    "opponent": "NYJ",
+    "week": 15,
+    "stat": "receiving_yards",
+    "projected": 41.6,
+    "tier_at_freeze": "Moderate 2026 sample",
+    "market_line": 22.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 19.1,
+    "model_prob": 0.7986,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "worse",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-12-16 16:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
     ]
   }
 }
