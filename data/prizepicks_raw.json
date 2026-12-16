@@ -128,7 +128,7 @@
     },
     "James Cook III": {
       "rushing_yards": 90.5,
-      "receiving_yards": 9.5,
+      "receiving_yards": 10.5,
       "receptions": 1.5
     },
     "Rome Odunze": {
@@ -182,7 +182,7 @@
       "receiving_yards": 8.5
     },
     "Tyrell Shavers": {
-      "receiving_yards": 2.5,
+      "receiving_yards": 3.5,
       "receptions": 0.5
     },
     "Ray Davis": {
@@ -324,7 +324,7 @@
     },
     "Rico Dowdle": {
       "rushing_yards": 23.5,
-      "receiving_yards": 8.5,
+      "receiving_yards": 9.5,
       "receptions": 1.5
     },
     "Justice Hill": {
@@ -344,7 +344,7 @@
       "rushing_yards": 16.5
     },
     "Spencer Rattler": {
-      "passing_yards": 207.5,
+      "passing_yards": 208.5,
       "rushing_yards": 16.5
     },
     "Chris Olave": {
@@ -425,13 +425,13 @@
     "Jack Endries": {
       "receiving_yards": 10.5
     },
-    "J.J. McCarthy": {
-      "passing_yards": 218.5,
-      "rushing_yards": 12.5
-    },
     "Shedeur Sanders": {
       "passing_yards": 217.5,
       "rushing_yards": 29.5
+    },
+    "J.J. McCarthy": {
+      "passing_yards": 217.5,
+      "rushing_yards": 12.5
     },
     "Malik Nabers": {
       "receiving_yards": 57.5
@@ -460,7 +460,7 @@
     },
     "Tyrone Tracy Jr.": {
       "rushing_yards": 17.5,
-      "receiving_yards": 8.5
+      "receiving_yards": 7.5
     },
     "Darnell Mooney": {
       "receiving_yards": 15.5
@@ -470,7 +470,7 @@
       "rushing_yards": 1.5
     },
     "Malik Willis": {
-      "passing_yards": 175.5,
+      "passing_yards": 170.5,
       "rushing_yards": 29.5
     },
     "Matthew Golden": {
@@ -571,13 +571,13 @@
       "receiving_yards": 24.5,
       "receptions": 3
     },
+    "Harrison Wallace III": {
+      "receiving_yards": 43.5,
+      "receptions": 4
+    },
     "Adonai Mitchell": {
       "receiving_yards": 39.5,
       "receptions": 2.5
-    },
-    "Harrison Wallace III": {
-      "receiving_yards": 38.5,
-      "receptions": 4
     },
     "Omar Cooper Jr.": {
       "receiving_yards": 34.5
@@ -727,7 +727,7 @@
       "receiving_yards": 3.5
     },
     "Jordan Addison": {
-      "receiving_yards": 40.5,
+      "receiving_yards": 42.5,
       "receptions": 3.5
     },
     "Sam LaPorta": {
@@ -806,9 +806,6 @@
       "rushing_yards": 14.5,
       "receiving_yards": 10.5
     },
-    "Corey Kiner": {
-      "rushing_yards": 13.5
-    },
     "Efton Chism III": {
       "receiving_yards": 0.5
     }
@@ -817,9 +814,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6573,
-    "matched_props": 377,
-    "excluded_goblin_demon_lines": 5424,
+    "total_projections_returned": 6646,
+    "matched_props": 376,
+    "excluded_goblin_demon_lines": 5429,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -858,5 +855,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-16T19:20:46.798104+00:00"
+  "fetched_at": "2026-12-16T19:40:45.373760+00:00"
 }
