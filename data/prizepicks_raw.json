@@ -99,7 +99,7 @@
       "receptions": 3
     },
     "Dallas Goedert": {
-      "receiving_yards": 24.5,
+      "receiving_yards": 23.5,
       "receptions": 2.5
     },
     "AJ Barner": {
@@ -113,7 +113,8 @@
       "receiving_yards": 17.5
     },
     "Darius Cooper": {
-      "receiving_yards": 16.5
+      "receiving_yards": 16.5,
+      "receptions": 1.5
     },
     "Tank Bigsby": {
       "rushing_yards": 10.5
@@ -128,7 +129,7 @@
     },
     "James Cook III": {
       "rushing_yards": 90.5,
-      "receiving_yards": 10.5,
+      "receiving_yards": 9.5,
       "receptions": 1.5
     },
     "Rome Odunze": {
@@ -430,19 +431,19 @@
       "rushing_yards": 29.5
     },
     "J.J. McCarthy": {
-      "passing_yards": 217.5,
+      "passing_yards": 215.5,
       "rushing_yards": 12.5
     },
     "Malik Nabers": {
       "receiving_yards": 57.5
     },
     "KC Concepcion Jr.": {
-      "receiving_yards": 54.5,
+      "receiving_yards": 53.5,
       "receptions": 4.5
     },
     "Cam Skattebo": {
       "rushing_yards": 51.5,
-      "receiving_yards": 6.5
+      "receiving_yards": 5.5
     },
     "Harold Fannin Jr.": {
       "receiving_yards": 50.5
@@ -452,18 +453,18 @@
       "receptions": 4.5
     },
     "Malachi Fields": {
-      "receiving_yards": 38.5
+      "receiving_yards": 39.5
     },
     "Quinshon Judkins": {
       "rushing_yards": 35.5,
-      "receiving_yards": 7.5
+      "receiving_yards": 6.5
     },
     "Tyrone Tracy Jr.": {
-      "rushing_yards": 17.5,
+      "rushing_yards": 21.5,
       "receiving_yards": 7.5
     },
     "Darnell Mooney": {
-      "receiving_yards": 15.5
+      "receiving_yards": 14.5
     },
     "Jordan Love": {
       "passing_yards": 285.5,
@@ -582,16 +583,16 @@
     "Omar Cooper Jr.": {
       "receiving_yards": 34.5
     },
-    "Simi Fehoko": {
-      "receiving_yards": 22.5
+    "Reggie Virgil": {
+      "receiving_yards": 22.5,
+      "receptions": 1.5
     },
     "Mason Taylor": {
       "receiving_yards": 21.5,
       "receptions": 2.5
     },
-    "Reggie Virgil": {
-      "receiving_yards": 17.5,
-      "receptions": 1.5
+    "Simi Fehoko": {
+      "receiving_yards": 20.5
     },
     "Kenyon Sadiq": {
       "receiving_yards": 16.5
@@ -814,9 +815,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6646,
-    "matched_props": 376,
-    "excluded_goblin_demon_lines": 5429,
+    "total_projections_returned": 6651,
+    "matched_props": 377,
+    "excluded_goblin_demon_lines": 5434,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -855,5 +856,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-16T19:40:45.373760+00:00"
+  "fetched_at": "2026-12-16T20:00:45.691832+00:00"
 }
