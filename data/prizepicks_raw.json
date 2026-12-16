@@ -14,7 +14,7 @@
       "rushing_yards": 25.5
     },
     "Ladd McConkey": {
-      "receiving_yards": 61.5
+      "receiving_yards": 62.5
     },
     "Omarion Hampton": {
       "rushing_yards": 58.5,
@@ -255,7 +255,7 @@
       "receiving_yards": 14.5
     },
     "Marvin Harrison Jr.": {
-      "receiving_yards": 32.5
+      "receiving_yards": 31.5
     },
     "Xavier Hutchinson": {
       "receiving_yards": 30.5,
@@ -287,12 +287,42 @@
       "passing_yards": 239.5,
       "rushing_yards": 4.5
     },
+    "Mason Rudolph": {
+      "passing_yards": 196.5,
+      "rushing_yards": 3.5
+    },
     "Zay Flowers": {
       "receiving_yards": 74.5
     },
+    "Jaylen Warren": {
+      "rushing_yards": 63.5,
+      "receiving_yards": 16.5
+    },
     "Derrick Henry": {
       "rushing_yards": 62.5,
-      "receiving_yards": 7.5
+      "receiving_yards": 7.5,
+      "receptions": 1.5
+    },
+    "DK Metcalf": {
+      "receiving_yards": 39.5
+    },
+    "Pat Freiermuth": {
+      "receiving_yards": 25.5
+    },
+    "Mark Andrews": {
+      "receiving_yards": 24.5
+    },
+    "Rico Dowdle": {
+      "rushing_yards": 24.5,
+      "receiving_yards": 9.5,
+      "receptions": 1.5
+    },
+    "Justice Hill": {
+      "receiving_yards": 18.5,
+      "rushing_yards": 15.5
+    },
+    "Darnell Washington": {
+      "receiving_yards": 13.5
     },
     "Baker Mayfield": {
       "passing_yards": 222.5,
@@ -426,7 +456,7 @@
     },
     "Malik Willis": {
       "passing_yards": 175.5,
-      "rushing_yards": 24.5
+      "rushing_yards": 29.5
     },
     "Matthew Golden": {
       "receiving_yards": 84.5,
@@ -746,9 +776,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 5597,
-    "matched_props": 338,
-    "excluded_goblin_demon_lines": 4699,
+    "total_projections_returned": 5803,
+    "matched_props": 352,
+    "excluded_goblin_demon_lines": 4879,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -759,6 +789,8 @@
       "fg made (combo)",
       "field goal yards (combo)",
       "first fg distance (combo)",
+      "halves with 100+ pass yards",
+      "halves with 25+ receiving yards",
       "int",
       "int (combo)",
       "kicking points",
@@ -777,9 +809,7 @@
       "pass+rush+rec tds",
       "passer rating",
       "pat made (combo)",
-      "punt touchbacks (combo)",
-      "punts",
-      "punts (combo)"
+      "punt touchbacks (combo)"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -787,5 +817,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-16T02:20:43.397461+00:00"
+  "fetched_at": "2026-12-16T02:40:45.070323+00:00"
 }
