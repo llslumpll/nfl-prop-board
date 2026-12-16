@@ -3389,7 +3389,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-16 16:21 UTC",
+   "updated": "2026-12-16 16:41 UTC",
    "week": 15
   },
   "ml-3": {
@@ -3447,7 +3447,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-16 16:21 UTC",
+   "updated": "2026-12-16 16:41 UTC",
    "week": 15
   },
   "ml-4": {
@@ -3519,7 +3519,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-16 16:21 UTC",
+   "updated": "2026-12-16 16:41 UTC",
    "week": 15
   },
   "props-2": {
@@ -3565,7 +3565,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-16 16:21 UTC",
+   "updated": "2026-12-16 16:41 UTC",
    "week": 15
   },
   "props-3": {
@@ -3610,23 +3610,23 @@
      "call": "UNDER",
      "chance": 0.536,
      "conf": 0.5,
-     "game": "ATL@WAS",
+     "game": "NO@TB",
      "kickoff": "2026-12-20T18:00:00+00:00",
      "kind": "prop",
-     "label": "Drake London UNDER 5.5 REC",
-     "line": 5.5,
+     "label": "Cade Otton UNDER 4.5 REC",
+     "line": 4.5,
      "n": 181,
-     "player": "Drake London",
-     "projected": 4.8,
+     "player": "Cade Otton",
+     "projected": 3.7,
      "stat": "receptions",
-     "team": "ATL"
+     "team": "TB"
     }
    ],
    "name": "Safest props",
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-16 16:21 UTC",
+   "updated": "2026-12-16 16:41 UTC",
    "week": 15
   },
   "props-4": {
@@ -3637,6 +3637,21 @@
    "good": false,
    "id": "props-4",
    "legs": [
+    {
+     "call": "UNDER",
+     "chance": 0.536,
+     "conf": 0.5,
+     "game": "ATL@WAS",
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "prop",
+     "label": "Drake London UNDER 5.5 REC",
+     "line": 5.5,
+     "n": 181,
+     "player": "Drake London",
+     "projected": 4.8,
+     "stat": "receptions",
+     "team": "ATL"
+    },
     {
      "call": "UNDER",
      "chance": 0.536,
@@ -3681,28 +3696,13 @@
      "projected": 1.8,
      "stat": "receptions",
      "team": "HOU"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.536,
-     "conf": 0.5,
-     "game": "NO@TB",
-     "kickoff": "2026-12-20T18:00:00+00:00",
-     "kind": "prop",
-     "label": "Ted Hurst III UNDER 2.5 REC",
-     "line": 2.5,
-     "n": 181,
-     "player": "Ted Hurst III",
-     "projected": 0.9,
-     "stat": "receptions",
-     "team": "TB"
     }
    ],
    "name": "Safest props",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-16 16:21 UTC",
+   "updated": "2026-12-16 16:41 UTC",
    "week": 15
   },
   "td-1": {
@@ -3730,7 +3730,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-16 16:21 UTC",
+   "updated": "2026-12-16 16:41 UTC",
    "week": 15
   },
   "td-2": {
@@ -3770,13 +3770,13 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-16 16:21 UTC",
+   "updated": "2026-12-16 16:41 UTC",
    "week": 15
   },
   "td-3": {
-   "chance": 0.1938,
-   "decimal": 11.648,
-   "ev": 1.257,
+   "chance": 0.1769,
+   "decimal": 8.923,
+   "ev": 0.578,
    "family": "td",
    "good": true,
    "id": "td-3",
@@ -3806,29 +3806,29 @@
      "team": "LA"
     },
     {
-     "chance": 0.551,
-     "decimal": 2.778,
-     "game": "CLE@NYG",
+     "chance": 0.503,
+     "decimal": 2.128,
+     "game": "CAR@CIN",
      "good": true,
      "kickoff": "2026-12-20T18:00:00+00:00",
      "kind": "td",
-     "label": "Cam Skattebo anytime TD",
-     "player": "Cam Skattebo",
-     "price": 0.36,
-     "team": "NYG"
+     "label": "Tee Higgins anytime TD",
+     "player": "Tee Higgins",
+     "price": 0.47,
+     "team": "CIN"
     }
    ],
    "name": "Touchdowns",
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-16 16:21 UTC",
+   "updated": "2026-12-16 16:41 UTC",
    "week": 15
   },
   "td-4": {
-   "chance": 0.0975,
-   "decimal": 24.787,
-   "ev": 1.416,
+   "chance": 0.0798,
+   "decimal": 21.762,
+   "ev": 0.736,
    "family": "td",
    "good": true,
    "id": "td-4",
@@ -3858,18 +3858,6 @@
      "team": "LA"
     },
     {
-     "chance": 0.551,
-     "decimal": 2.778,
-     "game": "CLE@NYG",
-     "good": true,
-     "kickoff": "2026-12-20T18:00:00+00:00",
-     "kind": "td",
-     "label": "Cam Skattebo anytime TD",
-     "player": "Cam Skattebo",
-     "price": 0.36,
-     "team": "NYG"
-    },
-    {
      "chance": 0.503,
      "decimal": 2.128,
      "game": "CAR@CIN",
@@ -3880,13 +3868,25 @@
      "player": "Tee Higgins",
      "price": 0.47,
      "team": "CIN"
+    },
+    {
+     "chance": 0.451,
+     "decimal": 2.439,
+     "game": "LAC@SF",
+     "good": true,
+     "kickoff": "2026-12-18T01:15:00+00:00",
+     "kind": "td",
+     "label": "Mike Evans anytime TD",
+     "player": "Mike Evans",
+     "price": 0.41,
+     "team": "SF"
     }
    ],
    "name": "Touchdowns",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-16 16:21 UTC",
+   "updated": "2026-12-16 16:41 UTC",
    "week": 15
   }
  },
