@@ -57358,9 +57358,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "Ashton Jeanty|rushing_yards|15": {
     "player": "Ashton Jeanty",
@@ -58546,5 +58544,32 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": []
+  },
+  "Jaylen Warren|rushing_yards|15": {
+    "player": "Jaylen Warren",
+    "team": "PIT",
+    "opponent": "BAL",
+    "week": 15,
+    "stat": "rushing_yards",
+    "projected": 49.4,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 73.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -24.1,
+    "model_prob": 0.2208,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better",
+      "usage_trend": "down"
+    },
+    "frozen_at": "2026-12-16 03:41 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
+    ]
   }
 }
