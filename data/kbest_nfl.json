@@ -301,14 +301,14 @@
    ]
   },
   "15": {
-   "built": "2026-12-16 01:21 UTC",
+   "built": "2026-12-16 01:40 UTC",
    "legs": [
     {
-     "ask": 0.62,
+     "ask": 0.61,
      "avg5": 0.6,
-     "bid": 0.58,
+     "bid": 0.59,
      "edge": 0.0724,
-     "est": 0.6924,
+     "est": 0.6824,
      "event": "KXNFLTD-26DEC19CHIBUF",
      "g": 13,
      "game": "CHIBUF",
@@ -342,11 +342,11 @@
      "week": 15
     },
     {
-     "ask": 0.64,
+     "ask": 0.65,
      "avg5": 0.6,
      "bid": 0.6,
      "edge": 0.0664,
-     "est": 0.7064,
+     "est": 0.7164,
      "event": "KXNFLTD-26DEC20INDTEN",
      "g": 13,
      "game": "INDTEN",
@@ -598,8 +598,8 @@
    "quote_est": 3.0
   },
   "15": {
-   "built": "2026-12-16 01:21 UTC",
-   "chance": 0.3828,
+   "built": "2026-12-16 01:40 UTC",
+   "chance": 0.3882,
    "legs": [
     {
      "ask": 0.69,
@@ -621,22 +621,22 @@
      "week": 15
     },
     {
-     "ask": 0.64,
-     "avg5": 0.8,
-     "bid": 0.56,
+     "ask": 0.65,
+     "avg5": 0.6,
+     "bid": 0.6,
      "edge": 0.0664,
-     "est": 0.7064,
-     "event": "KXNFLTD-26DEC20MIAGB",
-     "g": 5,
-     "game": "MIAGB",
+     "est": 0.7164,
+     "event": "KXNFLTD-26DEC20INDTEN",
+     "g": 13,
+     "game": "INDTEN",
      "kickoff": "2026-12-20T18:00:00Z",
-     "l5": 0.6,
-     "player": "Josh Jacobs",
+     "l5": 0.4,
+     "player": "Jonathan Taylor",
      "proj": null,
      "rung": 0.5,
      "series": "KXNFLTD",
      "stat": "td",
-     "ticker": "KXNFLTD-26DEC20MIAGB-GBJJACOBS8-1",
+     "ticker": "KXNFLTD-26DEC20INDTEN-INDJTAYLOR28-1",
      "week": 15
     },
     {
@@ -659,8 +659,8 @@
      "week": 15
     }
    ],
-   "pays_k": 3.38,
-   "quote_est": 3.1
+   "pays_k": 3.33,
+   "quote_est": 3.05
   }
  }
 }
