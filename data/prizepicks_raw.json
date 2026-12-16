@@ -17,14 +17,14 @@
       "receiving_yards": 64.5,
       "receptions": 5
     },
-    "Mike Evans": {
-      "receiving_yards": 58.5,
-      "receptions": 4
-    },
     "Omarion Hampton": {
       "rushing_yards": 57.5,
       "receiving_yards": 7.5,
       "receptions": 1.5
+    },
+    "Mike Evans": {
+      "receiving_yards": 57.5,
+      "receptions": 4
     },
     "George Kittle": {
       "receiving_yards": 54.5,
@@ -247,31 +247,32 @@
     "Quinn Ewers": {
       "passing_yards": 166.5
     },
-    "Nico Collins": {
-      "receiving_yards": 65.5,
-      "receptions": 5
-    },
     "Bhayshul Tuten": {
       "rushing_yards": 65.5,
-      "receiving_yards": 10.5
+      "receiving_yards": 11.5
+    },
+    "Nico Collins": {
+      "receiving_yards": 64.5,
+      "receptions": 5
     },
     "Parker Washington": {
-      "receiving_yards": 59.5
+      "receiving_yards": 56.5,
+      "receptions": 4.5
     },
     "Woody Marks": {
       "rushing_yards": 40.5,
       "receiving_yards": 15.5
     },
-    "Xavier Hutchinson": {
-      "receiving_yards": 32.5,
-      "receptions": 3
-    },
     "Marvin Harrison Jr.": {
       "receiving_yards": 32.5
     },
     "Tank Dell": {
-      "receiving_yards": 31.5,
+      "receiving_yards": 32.5,
       "receptions": 2.5
+    },
+    "Xavier Hutchinson": {
+      "receiving_yards": 31.5,
+      "receptions": 3
     },
     "Jawhar Jordan": {
       "rushing_yards": 29.5
@@ -353,7 +354,7 @@
     },
     "Travis Etienne Jr.": {
       "rushing_yards": 42.5,
-      "receiving_yards": 11.5
+      "receiving_yards": 10.5
     },
     "Cade Otton": {
       "receiving_yards": 38.5
@@ -368,14 +369,14 @@
       "receiving_yards": 28.5
     },
     "Audric Estime": {
-      "rushing_yards": 25.5
+      "rushing_yards": 24.5
     },
     "Juwan Johnson": {
       "receiving_yards": 22.5,
       "receptions": 2.5
     },
     "Noah Fant": {
-      "receiving_yards": 9.5
+      "receiving_yards": 10.5
     },
     "Joe Burrow": {
       "passing_yards": 309.5,
@@ -472,7 +473,7 @@
       "rushing_yards": 1.5
     },
     "Malik Willis": {
-      "passing_yards": 174.5,
+      "passing_yards": 173.5,
       "rushing_yards": 29.5
     },
     "Matthew Golden": {
@@ -484,7 +485,7 @@
     },
     "Josh Jacobs": {
       "rushing_yards": 64.5,
-      "receiving_yards": 18.5,
+      "receiving_yards": 17.5,
       "receptions": 3
     },
     "Caleb Douglas": {
@@ -506,7 +507,7 @@
       "receiving_yards": 15.5
     },
     "Jonnu Smith": {
-      "receiving_yards": 12.5
+      "receiving_yards": 13.5
     },
     "Mark Redman": {
       "receiving_yards": 7.5
@@ -571,7 +572,7 @@
       "receptions": 4.5
     },
     "Breece Hall": {
-      "rushing_yards": 44.5,
+      "rushing_yards": 45.5,
       "receiving_yards": 24.5,
       "receptions": 3
     },
@@ -579,13 +580,13 @@
       "receiving_yards": 43.5,
       "receptions": 4
     },
-    "Jeremiyah Love": {
-      "rushing_yards": 40.5,
-      "receiving_yards": 6.5
-    },
     "Adonai Mitchell": {
       "receiving_yards": 39.5,
       "receptions": 2.5
+    },
+    "Jeremiyah Love": {
+      "rushing_yards": 39.5,
+      "receiving_yards": 6.5
     },
     "Omar Cooper Jr.": {
       "receiving_yards": 35.5
@@ -688,7 +689,7 @@
     },
     "Kyren Williams": {
       "rushing_yards": 37.5,
-      "receiving_yards": 14.5
+      "receiving_yards": 15.5
     },
     "Ryan Flournoy": {
       "receiving_yards": 27.5,
@@ -819,9 +820,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6816,
-    "matched_props": 375,
-    "excluded_goblin_demon_lines": 5579,
+    "total_projections_returned": 6820,
+    "matched_props": 376,
+    "excluded_goblin_demon_lines": 5582,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -860,5 +861,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-16T23:01:07.984638+00:00"
+  "fetched_at": "2026-12-16T23:20:46.613248+00:00"
 }
