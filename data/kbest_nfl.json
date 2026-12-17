@@ -301,12 +301,31 @@
    ]
   },
   "15": {
-   "built": "2026-12-17 12:41 UTC",
+   "built": "2026-12-17 13:01 UTC",
    "legs": [
     {
      "ask": 0.61,
+     "avg5": 280.2,
+     "bid": 0.6,
+     "edge": 0.0573,
+     "est": 0.6673,
+     "event": "KXNFLPASSYDS-26DEC17SFLAC",
+     "g": 12,
+     "game": "SFLAC",
+     "kickoff": "2026-12-18T01:15:00Z",
+     "l5": 0.6,
+     "player": "Brock Purdy",
+     "proj": 282.4,
+     "rung": 249.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC17SFLAC-SFBPURDY13-250",
+     "week": 15
+    },
+    {
+     "ask": 0.61,
      "avg5": 0.6,
-     "bid": 0.58,
+     "bid": 0.6,
      "edge": 0.0628,
      "est": 0.6728,
      "event": "KXNFLTD-26DEC19CHIBUF",
@@ -323,11 +342,11 @@
      "week": 15
     },
     {
-     "ask": 0.71,
+     "ask": 0.7,
      "avg5": 147,
      "bid": 0.67,
      "edge": 0.0576,
-     "est": 0.7676,
+     "est": 0.7576,
      "event": "KXNFLPASSYDS-26DEC20NOTB",
      "g": 3,
      "game": "NOTB",
@@ -377,25 +396,6 @@
      "series": "KXNFLRSHYDS",
      "stat": "rushyd",
      "ticker": "KXNFLRSHYDS-26DEC20DENLV-DENJCOLEMAN20-60",
-     "week": 15
-    },
-    {
-     "ask": 0.69,
-     "avg5": 195.8,
-     "bid": 0.66,
-     "edge": 0.0602,
-     "est": 0.7502,
-     "event": "KXNFLPASSYDS-26DEC20DALLAR",
-     "g": 13,
-     "game": "DALLAR",
-     "kickoff": "2026-12-20T21:25:00Z",
-     "l5": 0.6,
-     "player": "Matthew Stafford",
-     "proj": 287.7,
-     "rung": 199.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC20DALLAR-LARMSTAFFORD9-200",
      "week": 15
     }
    ]
@@ -598,8 +598,8 @@
    "quote_est": 3.0
   },
   "15": {
-   "built": "2026-12-17 12:41 UTC",
-   "chance": 0.3956,
+   "built": "2026-12-17 13:01 UTC",
+   "chance": 0.3918,
    "legs": [
     {
      "ask": 0.52,
@@ -622,21 +622,21 @@
     },
     {
      "ask": 0.58,
-     "avg5": 147,
-     "bid": 0.51,
-     "edge": 0.076,
-     "est": 0.656,
-     "event": "KXNFLPASSYDS-26DEC20NOTB",
-     "g": 3,
-     "game": "NOTB",
+     "avg5": 257.8,
+     "bid": 0.56,
+     "edge": 0.0696,
+     "est": 0.6496,
+     "event": "KXNFLPASSYDS-26DEC20BALPIT",
+     "g": 12,
+     "game": "BALPIT",
      "kickoff": "2026-12-20T18:00:00Z",
-     "l5": 0.3333333333333333,
-     "player": "Spencer Rattler",
-     "proj": 156.3,
-     "rung": 199.5,
+     "l5": 0.8,
+     "player": "Jacoby Brissett",
+     "proj": 181.4,
+     "rung": 224.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC20NOTB-NOSRATTLER2-200",
+     "ticker": "KXNFLPASSYDS-26DEC20BALPIT-BALJBRISSETT7-225",
      "week": 15
     }
    ],

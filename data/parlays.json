@@ -3389,7 +3389,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-17 12:41 UTC",
+   "updated": "2026-12-17 13:01 UTC",
    "week": 15
   },
   "ml-3": {
@@ -3447,7 +3447,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-17 12:41 UTC",
+   "updated": "2026-12-17 13:01 UTC",
    "week": 15
   },
   "ml-4": {
@@ -3519,7 +3519,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-17 12:41 UTC",
+   "updated": "2026-12-17 13:01 UTC",
    "week": 15
   },
   "props-2": {
@@ -3565,7 +3565,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-17 12:41 UTC",
+   "updated": "2026-12-17 13:01 UTC",
    "week": 15
   },
   "props-3": {
@@ -3626,7 +3626,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-17 12:41 UTC",
+   "updated": "2026-12-17 13:01 UTC",
    "week": 15
   },
   "props-4": {
@@ -3702,27 +3702,27 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-17 12:41 UTC",
+   "updated": "2026-12-17 13:01 UTC",
    "week": 15
   },
   "td-1": {
    "chance": 0.593,
-   "decimal": 2.083,
-   "ev": 0.235,
+   "decimal": 1.961,
+   "ev": 0.163,
    "family": "td",
    "good": true,
    "id": "td-1",
    "legs": [
     {
      "chance": 0.593,
-     "decimal": 2.083,
+     "decimal": 1.961,
      "game": "BAL@PIT",
      "good": true,
      "kickoff": "2026-12-20T18:00:00+00:00",
      "kind": "td",
      "label": "Derrick Henry anytime TD",
      "player": "Derrick Henry",
-     "price": 0.48,
+     "price": 0.51,
      "team": "BAL"
     }
    ],
@@ -3730,39 +3730,39 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-17 12:41 UTC",
+   "updated": "2026-12-17 13:01 UTC",
    "week": 15
   },
   "td-2": {
    "chance": 0.3516,
-   "decimal": 4.845,
-   "ev": 0.704,
+   "decimal": 4.357,
+   "ev": 0.532,
    "family": "td",
    "good": true,
    "id": "td-2",
    "legs": [
     {
      "chance": 0.593,
-     "decimal": 2.083,
+     "decimal": 1.961,
      "game": "BAL@PIT",
      "good": true,
      "kickoff": "2026-12-20T18:00:00+00:00",
      "kind": "td",
      "label": "Derrick Henry anytime TD",
      "player": "Derrick Henry",
-     "price": 0.48,
+     "price": 0.51,
      "team": "BAL"
     },
     {
      "chance": 0.593,
-     "decimal": 2.326,
+     "decimal": 2.222,
      "game": "DAL@LA",
      "good": true,
      "kickoff": "2026-12-20T21:25:00+00:00",
      "kind": "td",
      "label": "Kyren Williams anytime TD",
      "player": "Kyren Williams",
-     "price": 0.43,
+     "price": 0.45,
      "team": "LA"
     }
    ],
@@ -3770,104 +3770,40 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-17 12:41 UTC",
+   "updated": "2026-12-17 13:01 UTC",
    "week": 15
   },
   "td-3": {
-   "chance": 0.1938,
-   "decimal": 12.752,
-   "ev": 1.471,
+   "chance": 0.1769,
+   "decimal": 9.272,
+   "ev": 0.64,
    "family": "td",
    "good": true,
    "id": "td-3",
    "legs": [
     {
      "chance": 0.593,
-     "decimal": 2.083,
+     "decimal": 1.961,
      "game": "BAL@PIT",
      "good": true,
      "kickoff": "2026-12-20T18:00:00+00:00",
      "kind": "td",
      "label": "Derrick Henry anytime TD",
      "player": "Derrick Henry",
-     "price": 0.48,
+     "price": 0.51,
      "team": "BAL"
     },
     {
      "chance": 0.593,
-     "decimal": 2.326,
+     "decimal": 2.222,
      "game": "DAL@LA",
      "good": true,
      "kickoff": "2026-12-20T21:25:00+00:00",
      "kind": "td",
      "label": "Kyren Williams anytime TD",
      "player": "Kyren Williams",
-     "price": 0.43,
+     "price": 0.45,
      "team": "LA"
-    },
-    {
-     "chance": 0.551,
-     "decimal": 2.632,
-     "game": "CLE@NYG",
-     "good": true,
-     "kickoff": "2026-12-20T18:00:00+00:00",
-     "kind": "td",
-     "label": "Cam Skattebo anytime TD",
-     "player": "Cam Skattebo",
-     "price": 0.38,
-     "team": "NYG"
-    }
-   ],
-   "name": "Touchdowns",
-   "size": 3,
-   "stake": 0.5,
-   "status": "pending",
-   "updated": "2026-12-17 12:41 UTC",
-   "week": 15
-  },
-  "td-4": {
-   "chance": 0.0975,
-   "decimal": 27.137,
-   "ev": 1.645,
-   "family": "td",
-   "good": true,
-   "id": "td-4",
-   "legs": [
-    {
-     "chance": 0.593,
-     "decimal": 2.083,
-     "game": "BAL@PIT",
-     "good": true,
-     "kickoff": "2026-12-20T18:00:00+00:00",
-     "kind": "td",
-     "label": "Derrick Henry anytime TD",
-     "player": "Derrick Henry",
-     "price": 0.48,
-     "team": "BAL"
-    },
-    {
-     "chance": 0.593,
-     "decimal": 2.326,
-     "game": "DAL@LA",
-     "good": true,
-     "kickoff": "2026-12-20T21:25:00+00:00",
-     "kind": "td",
-     "label": "Kyren Williams anytime TD",
-     "player": "Kyren Williams",
-     "price": 0.43,
-     "team": "LA"
-    },
-    {
-     "chance": 0.551,
-     "decimal": 2.632,
-     "game": "CLE@NYG",
-     "good": true,
-     "kickoff": "2026-12-20T18:00:00+00:00",
-     "kind": "td",
-     "label": "Cam Skattebo anytime TD",
-     "player": "Cam Skattebo",
-     "price": 0.38,
-     "team": "NYG"
     },
     {
      "chance": 0.503,
@@ -3883,10 +3819,74 @@
     }
    ],
    "name": "Touchdowns",
+   "size": 3,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-17 13:01 UTC",
+   "week": 15
+  },
+  "td-4": {
+   "chance": 0.0798,
+   "decimal": 22.615,
+   "ev": 0.804,
+   "family": "td",
+   "good": true,
+   "id": "td-4",
+   "legs": [
+    {
+     "chance": 0.593,
+     "decimal": 1.961,
+     "game": "BAL@PIT",
+     "good": true,
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "td",
+     "label": "Derrick Henry anytime TD",
+     "player": "Derrick Henry",
+     "price": 0.51,
+     "team": "BAL"
+    },
+    {
+     "chance": 0.593,
+     "decimal": 2.222,
+     "game": "DAL@LA",
+     "good": true,
+     "kickoff": "2026-12-20T21:25:00+00:00",
+     "kind": "td",
+     "label": "Kyren Williams anytime TD",
+     "player": "Kyren Williams",
+     "price": 0.45,
+     "team": "LA"
+    },
+    {
+     "chance": 0.503,
+     "decimal": 2.128,
+     "game": "CAR@CIN",
+     "good": true,
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "td",
+     "label": "Tee Higgins anytime TD",
+     "player": "Tee Higgins",
+     "price": 0.47,
+     "team": "CIN"
+    },
+    {
+     "chance": 0.451,
+     "decimal": 2.439,
+     "game": "LAC@SF",
+     "good": true,
+     "kickoff": "2026-12-18T01:15:00+00:00",
+     "kind": "td",
+     "label": "Mike Evans anytime TD",
+     "player": "Mike Evans",
+     "price": 0.41,
+     "team": "SF"
+    }
+   ],
+   "name": "Touchdowns",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-17 12:41 UTC",
+   "updated": "2026-12-17 13:01 UTC",
    "week": 15
   }
  },
