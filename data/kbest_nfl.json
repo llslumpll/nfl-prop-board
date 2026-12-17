@@ -301,7 +301,7 @@
    ]
   },
   "15": {
-   "built": "2026-12-17 08:21 UTC",
+   "built": "2026-12-17 08:41 UTC",
    "legs": [
     {
      "ask": 0.61,
@@ -325,7 +325,7 @@
     {
      "ask": 0.6,
      "avg5": 0.6,
-     "bid": 0.56,
+     "bid": 0.54,
      "edge": 0.0628,
      "est": 0.6628,
      "event": "KXNFLTD-26DEC19CHIBUF",
@@ -339,6 +339,25 @@
      "series": "KXNFLTD",
      "stat": "td",
      "ticker": "KXNFLTD-26DEC19CHIBUF-BUFJALLEN17-1",
+     "week": 15
+    },
+    {
+     "ask": 0.7,
+     "avg5": 147,
+     "bid": 0.67,
+     "edge": 0.0576,
+     "est": 0.7576,
+     "event": "KXNFLPASSYDS-26DEC20NOTB",
+     "g": 3,
+     "game": "NOTB",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "l5": 0.3333333333333333,
+     "player": "Spencer Rattler",
+     "proj": 156.3,
+     "rung": 174.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC20NOTB-NOSRATTLER2-175",
      "week": 15
     },
     {
@@ -358,25 +377,6 @@
      "series": "KXNFLRSHYDS",
      "stat": "rushyd",
      "ticker": "KXNFLRSHYDS-26DEC20NYJARI-NYJBALLEN0-50",
-     "week": 15
-    },
-    {
-     "ask": 0.61,
-     "avg5": 42,
-     "bid": 0.57,
-     "edge": 0.0561,
-     "est": 0.6661,
-     "event": "KXNFLRECYDS-26DEC20NYJARI",
-     "g": 4,
-     "game": "NYJARI",
-     "kickoff": "2026-12-20T21:05:00Z",
-     "l5": 0.75,
-     "player": "Reggie Virgil",
-     "proj": 41.6,
-     "rung": 14.5,
-     "series": "KXNFLRECYDS",
-     "stat": "recyd",
-     "ticker": "KXNFLRECYDS-26DEC20NYJARI-ARIRVIRGIL82-15",
      "week": 15
     },
     {
@@ -598,50 +598,50 @@
    "quote_est": 3.0
   },
   "15": {
-   "built": "2026-12-17 08:21 UTC",
-   "chance": 0.4004,
+   "built": "2026-12-17 08:41 UTC",
+   "chance": 0.3997,
    "legs": [
     {
-     "ask": 0.56,
-     "avg5": 147,
-     "bid": 0.52,
-     "edge": 0.076,
-     "est": 0.636,
-     "event": "KXNFLPASSYDS-26DEC20NOTB",
-     "g": 3,
-     "game": "NOTB",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "l5": 0.3333333333333333,
-     "player": "Spencer Rattler",
-     "proj": 156.3,
-     "rung": 199.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC20NOTB-NOSRATTLER2-200",
+     "ask": 0.6,
+     "avg5": 0.6,
+     "bid": 0.54,
+     "edge": 0.0628,
+     "est": 0.6628,
+     "event": "KXNFLTD-26DEC19CHIBUF",
+     "g": 13,
+     "game": "CHIBUF",
+     "kickoff": "2026-12-20T01:20:00Z",
+     "l5": 0.4,
+     "player": "Josh Allen",
+     "proj": 0.9,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC19CHIBUF-BUFJALLEN17-1",
      "week": 15
     },
     {
-     "ask": 0.56,
-     "avg5": 257.8,
-     "bid": 0.52,
-     "edge": 0.0696,
-     "est": 0.6296,
+     "ask": 0.52,
+     "avg5": 132.2,
+     "bid": 0.43,
+     "edge": 0.0831,
+     "est": 0.6031,
      "event": "KXNFLPASSYDS-26DEC20BALPIT",
-     "g": 12,
+     "g": 6,
      "game": "BALPIT",
      "kickoff": "2026-12-20T18:00:00Z",
-     "l5": 0.8,
-     "player": "Jacoby Brissett",
-     "proj": 181.4,
-     "rung": 224.5,
+     "l5": 0.4,
+     "player": "Mason Rudolph",
+     "proj": 137.1,
+     "rung": 199.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC20BALPIT-BALJBRISSETT7-225",
+     "ticker": "KXNFLPASSYDS-26DEC20BALPIT-PITMRUDOLPH2-200",
      "week": 15
     }
    ],
-   "pays_k": 3.19,
-   "quote_est": 3.01
+   "pays_k": 3.21,
+   "quote_est": 3.03
   }
  }
 }
