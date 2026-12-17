@@ -17,13 +17,13 @@
       "receiving_yards": 64.5,
       "receptions": 5
     },
+    "Omarion Hampton": {
+      "rushing_yards": 55.5,
+      "receiving_yards": 8.5
+    },
     "George Kittle": {
       "receiving_yards": 55.5,
       "receptions": 4
-    },
-    "Omarion Hampton": {
-      "rushing_yards": 54.5,
-      "receiving_yards": 8.5
     },
     "Mike Evans": {
       "receiving_yards": 53.5,
@@ -42,8 +42,7 @@
       "receptions": 3
     },
     "Kaelon Black": {
-      "rushing_yards": 33.5,
-      "receptions": 0.5
+      "rushing_yards": 33.5
     },
     "Tre' Harris": {
       "receiving_yards": 30.5,
@@ -59,7 +58,7 @@
       "receiving_yards": 6.5
     },
     "Kyle Juszczyk": {
-      "receiving_yards": 5.5
+      "receiving_yards": 4.5
     },
     "Keaton Mitchell": {
       "rushing_yards": 4.5,
@@ -367,14 +366,13 @@
       "receiving_yards": 14.5,
       "receptions": 1.5
     },
-    "Matt Hibner": {
-      "receiving_yards": 11.5,
-      "receptions": 1.5
+    "Josh Cuevas": {
+      "receiving_yards": 12.5
     },
     "Michael Pittman Jr.": {
       "receiving_yards": 10.5
     },
-    "Josh Cuevas": {
+    "Matt Hibner": {
       "receiving_yards": 9.5
     },
     "Baker Mayfield": {
@@ -396,15 +394,14 @@
     },
     "Travis Etienne Jr.": {
       "rushing_yards": 45.5,
-      "receiving_yards": 11.5,
+      "receiving_yards": 10.5,
       "receptions": 2
     },
     "Ted Hurst III": {
       "receiving_yards": 42.5
     },
     "Jordyn Tyson": {
-      "receiving_yards": 33.5,
-      "receptions": 3.5
+      "receiving_yards": 33.5
     },
     "Cade Otton": {
       "receiving_yards": 31.5
@@ -413,16 +410,15 @@
       "receiving_yards": 28.5,
       "receptions": 3
     },
+    "Juwan Johnson": {
+      "receiving_yards": 26.5
+    },
     "Chris Godwin Jr.": {
       "receiving_yards": 25.5
     },
     "Audric Estime": {
       "rushing_yards": 24.5,
       "receiving_yards": 1.5
-    },
-    "Juwan Johnson": {
-      "receiving_yards": 22.5,
-      "receptions": 2.5
     },
     "Jalen McMillan": {
       "receiving_yards": 15.5,
@@ -432,7 +428,7 @@
       "receiving_yards": 6.5
     },
     "Joe Burrow": {
-      "passing_yards": 306.5,
+      "passing_yards": 307.5,
       "rushing_yards": 9.5
     },
     "Bryce Young": {
@@ -472,7 +468,7 @@
       "receiving_yards": 21.5
     },
     "Samaje Perine": {
-      "rushing_yards": 20.5,
+      "rushing_yards": 19.5,
       "receiving_yards": 5.5
     },
     "Mitchell Evans": {
@@ -769,7 +765,7 @@
       "receiving_yards": 18.5
     },
     "Max Klare": {
-      "receiving_yards": 10.5
+      "receiving_yards": 9.5
     },
     "Kirk Cousins": {
       "passing_yards": 246.5,
@@ -795,10 +791,11 @@
       "receiving_yards": 49.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 44.5
+      "receiving_yards": 43.5
     },
     "Jordan Addison": {
-      "receiving_yards": 41.5
+      "receiving_yards": 43.5,
+      "receptions": 3.5
     },
     "Jordan Mason": {
       "rushing_yards": 40.5,
@@ -887,9 +884,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7915,
-    "matched_props": 407,
-    "excluded_goblin_demon_lines": 6398,
+    "total_projections_returned": 7925,
+    "matched_props": 404,
+    "excluded_goblin_demon_lines": 6409,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -928,5 +925,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-17T23:20:44.163344+00:00"
+  "fetched_at": "2026-12-17T23:40:42.903154+00:00"
 }
