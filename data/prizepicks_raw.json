@@ -2,7 +2,7 @@
   "props": {
     "Christian McCaffrey": {
       "rushing_yards": 63.5,
-      "receiving_yards": 33.5,
+      "receiving_yards": 34.5,
       "receptions": 4
     },
     "Brock Purdy": {
@@ -14,35 +14,35 @@
       "rushing_yards": 25.5
     },
     "Ladd McConkey": {
-      "receiving_yards": 64.5,
+      "receiving_yards": 65.5,
       "receptions": 5
     },
-    "Omarion Hampton": {
-      "rushing_yards": 57.5,
-      "receiving_yards": 8.5,
-      "receptions": 1.5
-    },
     "George Kittle": {
-      "receiving_yards": 55.5,
+      "receiving_yards": 54.5,
       "receptions": 4
     },
     "Mike Evans": {
-      "receiving_yards": 55.5,
-      "receptions": 4
+      "receiving_yards": 54.5,
+      "receptions": 3.5
+    },
+    "Omarion Hampton": {
+      "rushing_yards": 53.5,
+      "receiving_yards": 8.5,
+      "receptions": 1.5
     },
     "Quentin Johnston": {
-      "receiving_yards": 44.5
+      "receiving_yards": 45.5
     },
     "Deebo Samuel Sr.": {
       "receiving_yards": 38.5,
-      "rushing_yards": 8.5,
+      "rushing_yards": 7.5,
       "receptions": 3.5
     },
     "Keenan Allen": {
-      "receiving_yards": 35.5
+      "receiving_yards": 34.5
     },
     "Kaelon Black": {
-      "rushing_yards": 30.5,
+      "rushing_yards": 32.5,
       "receptions": 0.5,
       "receiving_yards": 0.5
     },
@@ -51,7 +51,7 @@
       "receptions": 3
     },
     "David Njoku": {
-      "receiving_yards": 23.5
+      "receiving_yards": 22.5
     },
     "Oronde Gadsden II": {
       "receiving_yards": 8.5
@@ -59,14 +59,18 @@
     "Charlie Kolar": {
       "receiving_yards": 8.5
     },
-    "Keaton Mitchell": {
-      "rushing_yards": 7.5,
-      "receiving_yards": 2.5
-    },
     "Kyle Juszczyk": {
       "receiving_yards": 5.5
     },
+    "Keaton Mitchell": {
+      "rushing_yards": 5.5,
+      "receiving_yards": 3.5
+    },
     "Luke Farrell": {
+      "receiving_yards": 0.5
+    },
+    "Jordan Watkins": {
+      "receptions": 0.5,
       "receiving_yards": 0.5
     },
     "Sam Darnold": {
@@ -79,7 +83,7 @@
     },
     "Jaxon Smith-Njigba": {
       "receiving_yards": 102.5,
-      "receptions": 7
+      "receptions": 6.5
     },
     "Zach Charbonnet": {
       "rushing_yards": 74.5,
@@ -103,7 +107,7 @@
       "receptions": 3
     },
     "Dallas Goedert": {
-      "receiving_yards": 24.5,
+      "receiving_yards": 25.5,
       "receptions": 2.5
     },
     "AJ Barner": {
@@ -275,10 +279,10 @@
       "receptions": 2.5
     },
     "Marvin Harrison Jr.": {
-      "receiving_yards": 29.5
+      "receiving_yards": 30.5
     },
     "Jawhar Jordan": {
-      "rushing_yards": 28.5
+      "rushing_yards": 29.5
     },
     "J.K. Dobbins": {
       "rushing_yards": 25.5
@@ -420,7 +424,7 @@
       "rushing_yards": 9.5
     },
     "Bryce Young": {
-      "passing_yards": 259.5,
+      "passing_yards": 258.5,
       "rushing_yards": 2.5
     },
     "Ja'Marr Chase": {
@@ -572,7 +576,7 @@
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 60.5,
-      "receiving_yards": 5.5
+      "receiving_yards": 6.5
     },
     "Stefon Diggs": {
       "receiving_yards": 48.5,
@@ -727,7 +731,7 @@
       "receiving_yards": 63.5
     },
     "Konata Mumpfield": {
-      "receiving_yards": 49.5,
+      "receiving_yards": 50.5,
       "receptions": 3.5
     },
     "Kyren Williams": {
@@ -742,11 +746,10 @@
       "receptions": 3
     },
     "Colby Parkinson": {
-      "receiving_yards": 27.5
+      "receiving_yards": 28.5
     },
     "Tutu Atwell": {
-      "receiving_yards": 18.5,
-      "receptions": 1.5
+      "receiving_yards": 18.5
     },
     "Max Klare": {
       "receiving_yards": 10.5
@@ -866,9 +869,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7383,
-    "matched_props": 396,
-    "excluded_goblin_demon_lines": 6042,
+    "total_projections_returned": 7401,
+    "matched_props": 397,
+    "excluded_goblin_demon_lines": 6055,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -907,5 +910,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-17T17:22:26.970501+00:00"
+  "fetched_at": "2026-12-17T17:40:43.806945+00:00"
 }
