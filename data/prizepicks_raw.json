@@ -10,7 +10,7 @@
       "rushing_yards": 18.5
     },
     "Justin Herbert": {
-      "passing_yards": 220.5,
+      "passing_yards": 222.5,
       "rushing_yards": 25.5
     },
     "Ladd McConkey": {
@@ -59,12 +59,12 @@
     "Charlie Kolar": {
       "receiving_yards": 8.5
     },
-    "Kyle Juszczyk": {
-      "receiving_yards": 6.5
-    },
     "Keaton Mitchell": {
       "rushing_yards": 6.5,
       "receiving_yards": 3.5
+    },
+    "Kyle Juszczyk": {
+      "receiving_yards": 5.5
     },
     "Luke Farrell": {
       "receiving_yards": 0.5
@@ -336,7 +336,7 @@
       "receptions": 1.5
     },
     "Germie Bernard": {
-      "receiving_yards": 21.5
+      "receiving_yards": 22.5
     },
     "Ja'Kobi Lane": {
       "receiving_yards": 19.5,
@@ -377,7 +377,7 @@
       "receiving_yards": 67.5
     },
     "Sean Tucker": {
-      "rushing_yards": 64.5
+      "rushing_yards": 62.5
     },
     "Emeka Egbuka": {
       "receiving_yards": 51.5
@@ -394,19 +394,21 @@
       "receptions": 3.5
     },
     "Cade Otton": {
-      "receiving_yards": 32.5
+      "receiving_yards": 30.5,
+      "receptions": 3.5
     },
     "Devaughn Vele": {
-      "receiving_yards": 26.5
+      "receiving_yards": 28.5
     },
     "Chris Godwin Jr.": {
-      "receiving_yards": 26.5
+      "receiving_yards": 27.5
     },
     "Audric Estime": {
       "rushing_yards": 23.5
     },
     "Juwan Johnson": {
-      "receiving_yards": 22.5
+      "receiving_yards": 22.5,
+      "receptions": 2.5
     },
     "Jalen McMillan": {
       "receiving_yards": 16.5
@@ -494,7 +496,7 @@
       "receiving_yards": 6.5
     },
     "Malachi Fields": {
-      "receiving_yards": 33.5,
+      "receiving_yards": 32.5,
       "receptions": 2.5
     },
     "Tyrone Tracy Jr.": {
@@ -588,7 +590,7 @@
       "receiving_yards": 27.5
     },
     "Austin Ekeler": {
-      "rushing_yards": 21.5,
+      "rushing_yards": 17.5,
       "receiving_yards": 11.5
     },
     "Geno Smith": {
@@ -694,7 +696,7 @@
       "receiving_yards": 21.5
     },
     "Evan Engram": {
-      "receiving_yards": 18.5
+      "receiving_yards": 19.5
     },
     "Jalen Nailor": {
       "receiving_yards": 13.5,
@@ -865,9 +867,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7330,
-    "matched_props": 395,
-    "excluded_goblin_demon_lines": 5994,
+    "total_projections_returned": 7334,
+    "matched_props": 397,
+    "excluded_goblin_demon_lines": 5995,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -906,5 +908,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-17T15:33:53.217976+00:00"
+  "fetched_at": "2026-12-17T15:40:49.906977+00:00"
 }
