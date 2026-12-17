@@ -417,6 +417,22 @@
       "floor_strike": 0.5
     },
     {
+      "event_title": "Jacksonville vs Houston: Touchdowns",
+      "market_title": "Bhayshul Tuten: 1+",
+      "ticker": "KXNFLTD-26DEC20JACHOU-JACBTUTEN33-1",
+      "yes_bid": 0.43,
+      "yes_ask": 0.46,
+      "yes_bid_cents": 43,
+      "yes_ask_cents": 46,
+      "price": 0.45,
+      "decimal_odds": 2.22,
+      "implied_pct": 45.0,
+      "volume": 0,
+      "close_time": "2026-12-22T18:00:00Z",
+      "series_ticker": "KXNFLTD",
+      "floor_strike": 0.5
+    },
+    {
       "event_title": "Dallas vs Los Angeles R: Touchdowns",
       "market_title": "Kyren Williams: 1+",
       "ticker": "KXNFLTD-26DEC20DALLAR-LARKWILLIAMS23-1",
@@ -472,22 +488,6 @@
       "yes_ask": 0.45,
       "yes_bid_cents": 42,
       "yes_ask_cents": 45,
-      "price": 0.43,
-      "decimal_odds": 2.33,
-      "implied_pct": 43.0,
-      "volume": 0,
-      "close_time": "2026-12-22T18:00:00Z",
-      "series_ticker": "KXNFLTD",
-      "floor_strike": 0.5
-    },
-    {
-      "event_title": "Jacksonville vs Houston: Touchdowns",
-      "market_title": "Bhayshul Tuten: 1+",
-      "ticker": "KXNFLTD-26DEC20JACHOU-JACBTUTEN33-1",
-      "yes_bid": 0.39,
-      "yes_ask": 0.46,
-      "yes_bid_cents": 39,
-      "yes_ask_cents": 46,
       "price": 0.43,
       "decimal_odds": 2.33,
       "implied_pct": 43.0,
@@ -8707,22 +8707,6 @@
       "floor_strike": 7.5
     },
     {
-      "event_title": "Baltimore vs Pittsburgh: Spread",
-      "market_title": "Baltimore wins by over 4.5 points",
-      "ticker": "KXNFLSPREAD-26DEC20BALPIT-BAL5",
-      "yes_bid": 0.27,
-      "yes_ask": 0.28,
-      "yes_bid_cents": 27,
-      "yes_ask_cents": 28,
-      "price": 0.28,
-      "decimal_odds": 3.57,
-      "implied_pct": 28.0,
-      "volume": 0,
-      "close_time": "2026-12-22T18:00:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 4.5
-    },
-    {
       "event_title": "Jacksonville vs Houston: Spread",
       "market_title": "Jacksonville wins by over 4.5 points",
       "ticker": "KXNFLSPREAD-26DEC20JACHOU-JAC5",
@@ -8849,6 +8833,22 @@
       "close_time": "2026-12-27T01:15:00Z",
       "series_ticker": "KXNFLGAME",
       "floor_strike": null
+    },
+    {
+      "event_title": "Baltimore vs Pittsburgh: Spread",
+      "market_title": "Baltimore wins by over 4.5 points",
+      "ticker": "KXNFLSPREAD-26DEC20BALPIT-BAL5",
+      "yes_bid": 0.26,
+      "yes_ask": 0.28,
+      "yes_bid_cents": 26,
+      "yes_ask_cents": 28,
+      "price": 0.27,
+      "decimal_odds": 3.7,
+      "implied_pct": 27.0,
+      "volume": 0,
+      "close_time": "2026-12-22T18:00:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 4.5
     },
     {
       "event_title": "Cleveland vs New York G: Spread",
@@ -11844,22 +11844,6 @@
     },
     {
       "event_title": "Dallas vs Los Angeles R: Spread",
-      "market_title": "Los Angeles R wins by over 20.5 points",
-      "ticker": "KXNFLSPREAD-26DEC20DALLAR-LAR21",
-      "yes_bid": 0.1,
-      "yes_ask": 0.12,
-      "yes_bid_cents": 10,
-      "yes_ask_cents": 12,
-      "price": 0.11,
-      "decimal_odds": 9.09,
-      "implied_pct": 11.0,
-      "volume": 0,
-      "close_time": "2026-12-22T21:25:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 20.5
-    },
-    {
-      "event_title": "Dallas vs Los Angeles R: Spread",
       "market_title": "Dallas wins by over 10.5 points",
       "ticker": "KXNFLSPREAD-26DEC20DALLAR-DAL11",
       "yes_bid": 0.1,
@@ -12177,6 +12161,22 @@
       "close_time": "2026-12-22T21:05:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 9.5
+    },
+    {
+      "event_title": "Dallas vs Los Angeles R: Spread",
+      "market_title": "Los Angeles R wins by over 20.5 points",
+      "ticker": "KXNFLSPREAD-26DEC20DALLAR-LAR21",
+      "yes_bid": 0.09,
+      "yes_ask": 0.12,
+      "yes_bid_cents": 9,
+      "yes_ask_cents": 12,
+      "price": 0.1,
+      "decimal_odds": 10.0,
+      "implied_pct": 10.0,
+      "volume": 0,
+      "close_time": "2026-12-22T21:25:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 20.5
     },
     {
       "event_title": "New England vs Kansas City: Spread",
