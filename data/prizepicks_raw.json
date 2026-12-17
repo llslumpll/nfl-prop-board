@@ -35,7 +35,7 @@
     },
     "Deebo Samuel Sr.": {
       "receiving_yards": 38.5,
-      "rushing_yards": 7.5,
+      "rushing_yards": 8.5,
       "receptions": 3.5
     },
     "Keenan Allen": {
@@ -59,18 +59,18 @@
     "Charlie Kolar": {
       "receiving_yards": 8.5
     },
+    "Kyle Juszczyk": {
+      "receiving_yards": 5.5
+    },
     "Keaton Mitchell": {
       "rushing_yards": 5.5,
-      "receiving_yards": 1.5
-    },
-    "Kyle Juszczyk": {
-      "receiving_yards": 4.5
-    },
-    "Luke Farrell": {
-      "receiving_yards": 0.5
+      "receiving_yards": 2.5
     },
     "Jordan Watkins": {
-      "receptions": 0.5,
+      "receiving_yards": 3.5,
+      "receptions": 0.5
+    },
+    "Luke Farrell": {
       "receiving_yards": 0.5
     },
     "Sam Darnold": {
@@ -149,7 +149,7 @@
       "receiving_yards": 61.5
     },
     "Luther Burden III": {
-      "receiving_yards": 60.5,
+      "receiving_yards": 58.5,
       "rushing_yards": 0.5
     },
     "Khalil Shakir": {
@@ -268,20 +268,21 @@
     },
     "Woody Marks": {
       "rushing_yards": 40.5,
-      "receiving_yards": 17.5
+      "receiving_yards": 15.5
     },
     "Xavier Hutchinson": {
-      "receiving_yards": 32.5,
+      "receiving_yards": 34.5,
       "receptions": 3
     },
     "Tank Dell": {
       "receiving_yards": 32.5
     },
-    "Marvin Harrison Jr.": {
-      "receiving_yards": 29.5
-    },
     "Jawhar Jordan": {
       "rushing_yards": 28.5
+    },
+    "Marvin Harrison Jr.": {
+      "receiving_yards": 27.5,
+      "receptions": 2.5
     },
     "J.K. Dobbins": {
       "rushing_yards": 25.5
@@ -297,7 +298,7 @@
       "receiving_yards": 13.5
     },
     "Marlin Klein": {
-      "receiving_yards": 11.5
+      "receiving_yards": 10.5
     },
     "Jacoby Brissett": {
       "passing_yards": 232.5,
@@ -680,7 +681,7 @@
       "receiving_yards": 28.5
     },
     "Mike Washington Jr.": {
-      "rushing_yards": 27.5
+      "rushing_yards": 28.5
     },
     "RJ Harvey": {
       "receiving_yards": 26.5,
@@ -837,7 +838,7 @@
       "receptions": 3
     },
     "DeMario Douglas": {
-      "receiving_yards": 21.5
+      "receiving_yards": 20.5
     },
     "Cyrus Allen": {
       "receiving_yards": 20.5
@@ -863,9 +864,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7476,
-    "matched_props": 393,
-    "excluded_goblin_demon_lines": 6125,
+    "total_projections_returned": 7561,
+    "matched_props": 394,
+    "excluded_goblin_demon_lines": 6185,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -904,5 +905,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-17T19:26:16.803482+00:00"
+  "fetched_at": "2026-12-17T19:41:12.607009+00:00"
 }
