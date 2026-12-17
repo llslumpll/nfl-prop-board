@@ -3389,7 +3389,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-17 18:21 UTC",
+   "updated": "2026-12-17 18:41 UTC",
    "week": 15
   },
   "ml-3": {
@@ -3447,7 +3447,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-17 18:21 UTC",
+   "updated": "2026-12-17 18:41 UTC",
    "week": 15
   },
   "ml-4": {
@@ -3519,7 +3519,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-17 18:21 UTC",
+   "updated": "2026-12-17 18:41 UTC",
    "week": 15
   },
   "props-2": {
@@ -3565,7 +3565,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-17 18:21 UTC",
+   "updated": "2026-12-17 18:41 UTC",
    "week": 15
   },
   "props-3": {
@@ -3626,7 +3626,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-17 18:21 UTC",
+   "updated": "2026-12-17 18:41 UTC",
    "week": 15
   },
   "props-4": {
@@ -3702,7 +3702,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-17 18:21 UTC",
+   "updated": "2026-12-17 18:41 UTC",
    "week": 15
   },
   "td-1": {
@@ -3730,7 +3730,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-17 18:21 UTC",
+   "updated": "2026-12-17 18:41 UTC",
    "week": 15
   },
   "td-2": {
@@ -3770,13 +3770,13 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-17 18:21 UTC",
+   "updated": "2026-12-17 18:41 UTC",
    "week": 15
   },
   "td-3": {
-   "chance": 0.1769,
-   "decimal": 8.734,
-   "ev": 0.545,
+   "chance": 0.1938,
+   "decimal": 10.482,
+   "ev": 1.031,
    "family": "td",
    "good": true,
    "id": "td-3",
@@ -3806,29 +3806,29 @@
      "team": "LA"
     },
     {
-     "chance": 0.503,
-     "decimal": 2.083,
-     "game": "CAR@CIN",
+     "chance": 0.551,
+     "decimal": 2.5,
+     "game": "CLE@NYG",
      "good": true,
      "kickoff": "2026-12-20T18:00:00+00:00",
      "kind": "td",
-     "label": "Tee Higgins anytime TD",
-     "player": "Tee Higgins",
-     "price": 0.48,
-     "team": "CIN"
+     "label": "Cam Skattebo anytime TD",
+     "player": "Cam Skattebo",
+     "price": 0.4,
+     "team": "NYG"
     }
    ],
    "name": "Touchdowns",
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-17 18:21 UTC",
+   "updated": "2026-12-17 18:41 UTC",
    "week": 15
   },
   "td-4": {
-   "chance": 0.0798,
-   "decimal": 21.835,
-   "ev": 0.742,
+   "chance": 0.0975,
+   "decimal": 22.306,
+   "ev": 1.174,
    "family": "td",
    "good": true,
    "id": "td-4",
@@ -3858,35 +3858,35 @@
      "team": "LA"
     },
     {
+     "chance": 0.551,
+     "decimal": 2.5,
+     "game": "CLE@NYG",
+     "good": true,
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "td",
+     "label": "Cam Skattebo anytime TD",
+     "player": "Cam Skattebo",
+     "price": 0.4,
+     "team": "NYG"
+    },
+    {
      "chance": 0.503,
-     "decimal": 2.083,
+     "decimal": 2.128,
      "game": "CAR@CIN",
      "good": true,
      "kickoff": "2026-12-20T18:00:00+00:00",
      "kind": "td",
      "label": "Tee Higgins anytime TD",
      "player": "Tee Higgins",
-     "price": 0.48,
+     "price": 0.47,
      "team": "CIN"
-    },
-    {
-     "chance": 0.451,
-     "decimal": 2.5,
-     "game": "LAC@SF",
-     "good": true,
-     "kickoff": "2026-12-18T01:15:00+00:00",
-     "kind": "td",
-     "label": "Mike Evans anytime TD",
-     "player": "Mike Evans",
-     "price": 0.4,
-     "team": "SF"
     }
    ],
    "name": "Touchdowns",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-17 18:21 UTC",
+   "updated": "2026-12-17 18:41 UTC",
    "week": 15
   }
  },
