@@ -56634,10 +56634,10 @@
     "stat": "receptions",
     "projected": 3.2,
     "tier_at_freeze": "Moderate 2026 sample",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 1.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 1.7,
     "model_prob": null,
     "signals": {
       "usage_trend": "down",
@@ -56648,7 +56648,12 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
+    ],
+    "line_attached_at": "2026-12-17 22:21 UTC",
+    "line_attach_note": "Projection frozen 2026-12-14 00:26 UTC; this prizepicks line was first seen 2026-12-17 22:21 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Laquon Treadwell|receptions|15": {
     "player": "Laquon Treadwell",
@@ -57673,7 +57678,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "Patrick Mahomes|passing_yards|15": {
     "player": "Patrick Mahomes",
@@ -57696,7 +57703,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Brock Purdy|passing_yards|15": {
     "player": "Brock Purdy",
@@ -57862,9 +57871,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "Isaiah Likely|receiving_yards|15": {
     "player": "Isaiah Likely",
@@ -58136,7 +58143,6 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
       "highest_confidence"
     ],
     "line_attached_at": "2026-12-15 23:21 UTC",
@@ -58541,8 +58547,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "DK Metcalf|receiving_yards|15": {
