@@ -10,7 +10,7 @@
       "rushing_yards": 18.5
     },
     "Justin Herbert": {
-      "passing_yards": 220.5,
+      "passing_yards": 222.5,
       "rushing_yards": 25.5
     },
     "Ladd McConkey": {
@@ -59,12 +59,12 @@
     "Charlie Kolar": {
       "receiving_yards": 8.5
     },
+    "Kyle Juszczyk": {
+      "receiving_yards": 6.5
+    },
     "Keaton Mitchell": {
       "rushing_yards": 6.5,
       "receiving_yards": 3.5
-    },
-    "Kyle Juszczyk": {
-      "receiving_yards": 5.5
     },
     "Luke Farrell": {
       "receiving_yards": 0.5
@@ -107,8 +107,7 @@
       "receptions": 2.5
     },
     "AJ Barner": {
-      "receiving_yards": 19.5,
-      "receptions": 2.5
+      "receiving_yards": 19.5
     },
     "Cooper Kupp": {
       "receiving_yards": 17.5
@@ -136,14 +135,14 @@
       "receptions": 1.5
     },
     "Rome Odunze": {
-      "receiving_yards": 64.5,
+      "receiving_yards": 65.5,
       "receptions": 4.5
     },
     "DJ Moore": {
       "receiving_yards": 61.5
     },
     "Luther Burden III": {
-      "receiving_yards": 56.5,
+      "receiving_yards": 57.5,
       "receptions": 4.5,
       "rushing_yards": 0.5
     },
@@ -188,8 +187,8 @@
       "rushing_yards": 2.5
     },
     "Tyrell Shavers": {
-      "receptions": 0.5,
-      "receiving_yards": 0.5
+      "receiving_yards": 1.5,
+      "receptions": 0.5
     },
     "Cam Ward": {
       "passing_yards": 244.5,
@@ -203,7 +202,7 @@
       "receiving_yards": 80.5
     },
     "Jonathan Taylor": {
-      "rushing_yards": 75.5,
+      "rushing_yards": 77.5,
       "receiving_yards": 22.5,
       "receptions": 3.5
     },
@@ -262,10 +261,10 @@
     },
     "Woody Marks": {
       "rushing_yards": 40.5,
-      "receiving_yards": 15.5
+      "receiving_yards": 14.5
     },
     "Tank Dell": {
-      "receiving_yards": 32.5,
+      "receiving_yards": 33.5,
       "receptions": 2.5
     },
     "Xavier Hutchinson": {
@@ -273,10 +272,10 @@
       "receptions": 3
     },
     "Marvin Harrison Jr.": {
-      "receiving_yards": 29.5
+      "receiving_yards": 30.5
     },
     "Jawhar Jordan": {
-      "rushing_yards": 28.5
+      "rushing_yards": 29.5
     },
     "J.K. Dobbins": {
       "rushing_yards": 25.5
@@ -289,7 +288,8 @@
       "receptions": 2.5
     },
     "Kayshon Boutte": {
-      "receiving_yards": 20.5
+      "receiving_yards": 18.5,
+      "receptions": 1.5
     },
     "Marlin Klein": {
       "receiving_yards": 10.5
@@ -356,11 +356,11 @@
       "receptions": 1.5
     },
     "Baker Mayfield": {
-      "passing_yards": 234.5,
+      "passing_yards": 233.5,
       "rushing_yards": 16.5
     },
     "Spencer Rattler": {
-      "passing_yards": 207.5,
+      "passing_yards": 206.5,
       "rushing_yards": 19.5
     },
     "Chris Olave": {
@@ -374,17 +374,17 @@
     },
     "Travis Etienne Jr.": {
       "rushing_yards": 42.5,
-      "receiving_yards": 12.5
+      "receiving_yards": 11.5
     },
     "Ted Hurst III": {
       "receiving_yards": 41.5
     },
     "Jordyn Tyson": {
-      "receiving_yards": 35.5,
+      "receiving_yards": 34.5,
       "receptions": 3.5
     },
     "Cade Otton": {
-      "receiving_yards": 31.5,
+      "receiving_yards": 32.5,
       "receptions": 3.5
     },
     "Chris Godwin Jr.": {
@@ -606,7 +606,7 @@
       "receptions": 1.5
     },
     "Breece Hall": {
-      "rushing_yards": 44.5,
+      "rushing_yards": 45.5,
       "receiving_yards": 24.5,
       "receptions": 3
     },
@@ -852,9 +852,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7279,
+    "total_projections_returned": 7280,
     "matched_props": 390,
-    "excluded_goblin_demon_lines": 5950,
+    "excluded_goblin_demon_lines": 5948,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -893,5 +893,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-17T14:20:46.307890+00:00"
+  "fetched_at": "2026-12-17T14:40:44.893910+00:00"
 }
