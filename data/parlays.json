@@ -3389,7 +3389,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-17 15:01 UTC",
+   "updated": "2026-12-17 15:21 UTC",
    "week": 15
   },
   "ml-3": {
@@ -3447,7 +3447,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-17 15:01 UTC",
+   "updated": "2026-12-17 15:21 UTC",
    "week": 15
   },
   "ml-4": {
@@ -3519,7 +3519,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-17 15:01 UTC",
+   "updated": "2026-12-17 15:21 UTC",
    "week": 15
   },
   "props-2": {
@@ -3565,7 +3565,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-17 15:01 UTC",
+   "updated": "2026-12-17 15:21 UTC",
    "week": 15
   },
   "props-3": {
@@ -3626,7 +3626,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-17 15:01 UTC",
+   "updated": "2026-12-17 15:21 UTC",
    "week": 15
   },
   "props-4": {
@@ -3637,6 +3637,21 @@
    "good": false,
    "id": "props-4",
    "legs": [
+    {
+     "call": "UNDER",
+     "chance": 0.536,
+     "conf": 0.5,
+     "game": "DET@MIN",
+     "kickoff": "2026-12-21T01:20:00+00:00",
+     "kind": "prop",
+     "label": "Justin Jefferson UNDER 7.5 REC",
+     "line": 7.5,
+     "n": 181,
+     "player": "Justin Jefferson",
+     "projected": 5.7,
+     "stat": "receptions",
+     "team": "MIN"
+    },
     {
      "call": "UNDER",
      "chance": 0.536,
@@ -3681,28 +3696,13 @@
      "projected": 3.4,
      "stat": "receptions",
      "team": "CAR"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.536,
-     "conf": 0.5,
-     "game": "LAC@SF",
-     "kickoff": "2026-12-18T01:15:00+00:00",
-     "kind": "prop",
-     "label": "Ladd McConkey UNDER 4.5 REC",
-     "line": 4.5,
-     "n": 181,
-     "player": "Ladd McConkey",
-     "projected": 3.7,
-     "stat": "receptions",
-     "team": "LAC"
     }
    ],
    "name": "Safest props",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-17 15:01 UTC",
+   "updated": "2026-12-17 15:21 UTC",
    "week": 15
   },
   "td-1": {
@@ -3730,7 +3730,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-17 15:01 UTC",
+   "updated": "2026-12-17 15:21 UTC",
    "week": 15
   },
   "td-2": {
@@ -3770,7 +3770,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-17 15:01 UTC",
+   "updated": "2026-12-17 15:21 UTC",
    "week": 15
   },
   "td-3": {
@@ -3822,7 +3822,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-17 15:01 UTC",
+   "updated": "2026-12-17 15:21 UTC",
    "week": 15
   },
   "td-4": {
@@ -3886,7 +3886,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-17 15:01 UTC",
+   "updated": "2026-12-17 15:21 UTC",
    "week": 15
   }
  },
