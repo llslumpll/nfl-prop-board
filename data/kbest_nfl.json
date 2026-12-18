@@ -301,7 +301,7 @@
    ]
   },
   "15": {
-   "built": "2026-12-18 23:01 UTC",
+   "built": "2026-12-18 23:13 UTC",
    "legs": [
     {
      "ask": 0.63,
@@ -323,11 +323,30 @@
      "week": 15
     },
     {
-     "ask": 0.65,
+     "ask": 0.6,
+     "avg5": 66.6,
+     "bid": 0.53,
+     "edge": 0.0675,
+     "est": 0.6675,
+     "event": "KXNFLRSHYDS-26DEC20JACHOU",
+     "g": 11,
+     "game": "JACHOU",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "l5": 0.6,
+     "player": "Bhayshul Tuten",
+     "proj": 29.2,
+     "rung": 59.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-26DEC20JACHOU-JACBTUTEN33-60",
+     "week": 15
+    },
+    {
+     "ask": 0.64,
      "avg5": 52.8,
      "bid": 0.58,
      "edge": 0.0675,
-     "est": 0.7175,
+     "est": 0.7075,
      "event": "KXNFLRSHYDS-26DEC20NYJARI",
      "g": 13,
      "game": "NYJARI",
@@ -342,30 +361,11 @@
      "week": 15
     },
     {
-     "ask": 0.69,
-     "avg5": 180.6,
-     "bid": 0.64,
-     "edge": 0.0562,
-     "est": 0.7462,
-     "event": "KXNFLPASSYDS-26DEC20NYJARI",
-     "g": 13,
-     "game": "NYJARI",
-     "kickoff": "2026-12-20T21:05:00Z",
-     "l5": 0.2,
-     "player": "Geno Smith",
-     "proj": null,
-     "rung": 199.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC20NYJARI-NYJGSMITH7-200",
-     "week": 15
-    },
-    {
-     "ask": 0.61,
+     "ask": 0.62,
      "avg5": 42,
      "bid": 0.58,
      "edge": 0.0561,
-     "est": 0.6661,
+     "est": 0.6761,
      "event": "KXNFLRECYDS-26DEC20NYJARI",
      "g": 4,
      "game": "NYJARI",
@@ -380,11 +380,11 @@
      "week": 15
     },
     {
-     "ask": 0.66,
+     "ask": 0.65,
      "avg5": 64.6,
      "bid": 0.62,
      "edge": 0.0675,
-     "est": 0.7275,
+     "est": 0.7175,
      "event": "KXNFLRSHYDS-26DEC20DENLV",
      "g": 9,
      "game": "DENLV",
@@ -598,7 +598,7 @@
    "quote_est": 3.0
   },
   "15": {
-   "built": "2026-12-18 23:01 UTC",
+   "built": "2026-12-18 23:13 UTC",
    "chance": 0.4069,
    "legs": [
     {
@@ -622,21 +622,21 @@
     },
     {
      "ask": 0.54,
-     "avg5": 283.2,
-     "bid": 0.51,
+     "avg5": 132.2,
+     "bid": 0.53,
      "edge": 0.0831,
      "est": 0.6231,
-     "event": "KXNFLPASSYDS-26DEC20MIAGB",
-     "g": 13,
-     "game": "MIAGB",
+     "event": "KXNFLPASSYDS-26DEC20BALPIT",
+     "g": 6,
+     "game": "BALPIT",
      "kickoff": "2026-12-20T18:00:00Z",
-     "l5": 0.6,
-     "player": "Jordan Love",
-     "proj": 238.8,
-     "rung": 274.5,
+     "l5": 0.4,
+     "player": "Mason Rudolph",
+     "proj": 137.1,
+     "rung": 199.5,
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC20MIAGB-GBJLOVE10-275",
+     "ticker": "KXNFLPASSYDS-26DEC20BALPIT-PITMRUDOLPH2-200",
      "week": 15
     }
    ],
