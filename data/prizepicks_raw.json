@@ -1,7 +1,7 @@
 {
   "props": {
     "Christian McCaffrey": {
-      "rushing_yards": 63.5,
+      "rushing_yards": 62.5,
       "receiving_yards": 33.5,
       "receptions": 4
     },
@@ -14,15 +14,15 @@
       "rushing_yards": 25.5
     },
     "Ladd McConkey": {
-      "receiving_yards": 65.5,
+      "receiving_yards": 66.5,
       "receptions": 5
     },
     "Omarion Hampton": {
-      "rushing_yards": 55.5,
+      "rushing_yards": 54.5,
       "receiving_yards": 9.5
     },
     "George Kittle": {
-      "receiving_yards": 55.5,
+      "receiving_yards": 53.5,
       "receptions": 4
     },
     "Mike Evans": {
@@ -49,7 +49,8 @@
       "receiving_yards": 22.5
     },
     "Derius Davis": {
-      "receiving_yards": 12.5
+      "receiving_yards": 13.5,
+      "receptions": 1.5
     },
     "Oronde Gadsden II": {
       "receiving_yards": 7.5
@@ -490,7 +491,7 @@
       "rushing_yards": 29.5
     },
     "J.J. McCarthy": {
-      "passing_yards": 214.5,
+      "passing_yards": 213.5,
       "rushing_yards": 12.5
     },
     "Malik Nabers": {
@@ -567,12 +568,12 @@
       "receiving_yards": 7.5
     },
     "Jayden Daniels": {
-      "passing_yards": 219.5,
+      "passing_yards": 216.5,
       "rushing_yards": 27.5
     },
     "Andy Dalton": {
       "passing_yards": 211.5,
-      "rushing_yards": 1.5
+      "rushing_yards": 0.5
     },
     "Bijan Robinson": {
       "rushing_yards": 82.5,
@@ -584,11 +585,15 @@
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 60.5,
-      "receiving_yards": 6.5
+      "receiving_yards": 2.5
     },
     "Stefon Diggs": {
       "receiving_yards": 48.5,
       "receptions": 4.5
+    },
+    "Antonio Williams": {
+      "receiving_yards": 43.5,
+      "receptions": 3.5
     },
     "Chig Okonkwo": {
       "receiving_yards": 38.5
@@ -606,6 +611,13 @@
     "Austin Ekeler": {
       "rushing_yards": 17.5,
       "receiving_yards": 10.5
+    },
+    "Rachaad White": {
+      "rushing_yards": 11.5
+    },
+    "Zachariah Branch": {
+      "receiving_yards": 10.5,
+      "receptions": 1.5
     },
     "Geno Smith": {
       "passing_yards": 227.5,
@@ -881,9 +893,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7947,
-    "matched_props": 401,
-    "excluded_goblin_demon_lines": 6432,
+    "total_projections_returned": 8009,
+    "matched_props": 407,
+    "excluded_goblin_demon_lines": 6483,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -922,5 +934,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-18T00:20:49.473067+00:00"
+  "fetched_at": "2026-12-18T00:40:42.267410+00:00"
 }
