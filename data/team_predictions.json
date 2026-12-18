@@ -14036,8 +14036,15 @@
     "reason": "Real net-points-per-game model projects a -8.8-point margin and a 46.9 total. SF's real offensive EPA/play (+0.20) against LAC's real defensive EPA/play allowed (+0.06) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. LAC is carrying real, meaningfully more Out/Doubtful designations than SF this week -- a real health edge favoring SF.",
     "frozen_at": "2026-12-09 00:23 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 21,
+      "away_score": 31,
+      "winner": "AWAY"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "SF@LAC|team_spread|15": {
     "away_team": "SF",
@@ -14058,8 +14065,15 @@
     "reason": "Real net-points-per-game model projects a -8.8-point margin and a 46.9 total. SF's real offensive EPA/play (+0.20) against LAC's real defensive EPA/play allowed (+0.06) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. LAC is carrying real, meaningfully more Out/Doubtful designations than SF this week -- a real health edge favoring SF.",
     "frozen_at": "2026-12-09 00:23 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 21,
+      "away_score": 31,
+      "actual_margin": -10
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "SF@LAC|team_total|15": {
     "away_team": "SF",
@@ -14080,8 +14094,15 @@
     "reason": "Real net-points-per-game model projects a -8.8-point margin and a 46.9 total. SF's real offensive EPA/play (+0.20) against LAC's real defensive EPA/play allowed (+0.06) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. LAC is carrying real, meaningfully more Out/Doubtful designations than SF this week -- a real health edge favoring SF.",
     "frozen_at": "2026-12-09 00:23 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 21,
+      "away_score": 31,
+      "actual_total": 52
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "SEA@PHI|team_moneyline|15": {
     "away_team": "SEA",

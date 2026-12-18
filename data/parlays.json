@@ -3368,6 +3368,7 @@
      "kind": "ml",
      "label": "SF to win",
      "price": -590,
+     "result": "hit",
      "team": "SF"
     },
     {
@@ -3448,7 +3449,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-18 13:41 UTC",
+   "updated": "2026-12-18 13:50 UTC",
    "week": 15
   },
   "ml-4": {
@@ -3520,27 +3521,27 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-18 13:41 UTC",
+   "updated": "2026-12-18 13:50 UTC",
    "week": 15
   },
   "props-2": {
-   "chance": 0.3036,
+   "chance": 0.3069,
    "decimal": 3.0,
-   "ev": -0.089,
+   "ev": -0.079,
    "family": "props",
    "good": false,
    "id": "props-2",
    "legs": [
     {
      "call": "OVER",
-     "chance": 0.551,
+     "chance": 0.554,
      "conf": 0.789,
      "game": "DAL@LA",
      "kickoff": "2026-12-20T21:25:00+00:00",
      "kind": "prop",
      "label": "Matthew Stafford OVER 231.5 PASS YDS",
      "line": 231.5,
-     "n": 147,
+     "n": 148,
      "player": "Matthew Stafford",
      "projected": 287.7,
      "stat": "passing_yards",
@@ -3548,14 +3549,14 @@
     },
     {
      "call": "OVER",
-     "chance": 0.551,
+     "chance": 0.554,
      "conf": 0.727,
      "game": "KC@NE",
      "kickoff": "2026-12-22T01:15:00+00:00",
      "kind": "prop",
      "label": "Patrick Mahomes OVER 234.5 PASS YDS",
      "line": 234.5,
-     "n": 147,
+     "n": 148,
      "player": "Patrick Mahomes",
      "projected": 267.9,
      "stat": "passing_yards",
@@ -3566,7 +3567,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-18 13:41 UTC",
+   "updated": "2026-12-18 13:50 UTC",
    "week": 15
   },
   "props-3": {
@@ -3578,6 +3579,7 @@
    "id": "props-3",
    "legs": [
     {
+     "actual": 327,
      "call": "OVER",
      "chance": 0.551,
      "conf": 0.62,
@@ -3589,6 +3591,7 @@
      "n": 147,
      "player": "Brock Purdy",
      "projected": 282.4,
+     "result": "hit",
      "stat": "passing_yards",
      "team": "SF"
     },
@@ -3632,23 +3635,38 @@
    "week": 15
   },
   "props-4": {
-   "chance": 0.0825,
+   "chance": 0.0863,
    "decimal": 10.0,
-   "ev": -0.175,
+   "ev": -0.137,
    "family": "props",
    "good": false,
    "id": "props-4",
    "legs": [
     {
+     "call": "OVER",
+     "chance": 0.554,
+     "conf": 0.543,
+     "game": "BUF@CHI",
+     "kickoff": "2026-12-20T01:20:00+00:00",
+     "kind": "prop",
+     "label": "Josh Allen OVER 255.5 PASS YDS",
+     "line": 255.5,
+     "n": 148,
+     "player": "Josh Allen",
+     "projected": 263.1,
+     "stat": "passing_yards",
+     "team": "BUF"
+    },
+    {
      "call": "UNDER",
-     "chance": 0.536,
+     "chance": 0.538,
      "conf": 0.5,
      "game": "DET@MIN",
      "kickoff": "2026-12-21T01:20:00+00:00",
      "kind": "prop",
      "label": "Justin Jefferson UNDER 7.5 REC",
      "line": 7.5,
-     "n": 181,
+     "n": 182,
      "player": "Justin Jefferson",
      "projected": 5.7,
      "stat": "receptions",
@@ -3656,14 +3674,14 @@
     },
     {
      "call": "UNDER",
-     "chance": 0.536,
+     "chance": 0.538,
      "conf": 0.5,
      "game": "NO@TB",
      "kickoff": "2026-12-20T18:00:00+00:00",
      "kind": "prop",
      "label": "Cade Otton UNDER 4.5 REC",
      "line": 4.5,
-     "n": 181,
+     "n": 182,
      "player": "Cade Otton",
      "projected": 3.7,
      "stat": "receptions",
@@ -3671,40 +3689,25 @@
     },
     {
      "call": "UNDER",
-     "chance": 0.536,
+     "chance": 0.538,
      "conf": 0.5,
      "game": "ATL@WAS",
      "kickoff": "2026-12-20T18:00:00+00:00",
      "kind": "prop",
      "label": "Drake London UNDER 5.5 REC",
      "line": 5.5,
-     "n": 181,
+     "n": 182,
      "player": "Drake London",
      "projected": 4.8,
      "stat": "receptions",
      "team": "ATL"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.536,
-     "conf": 0.5,
-     "game": "CAR@CIN",
-     "kickoff": "2026-12-20T18:00:00+00:00",
-     "kind": "prop",
-     "label": "Jalen Coker UNDER 4 REC",
-     "line": 4.0,
-     "n": 181,
-     "player": "Jalen Coker",
-     "projected": 3.4,
-     "stat": "receptions",
-     "team": "CAR"
     }
    ],
    "name": "Safest props",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-18 13:41 UTC",
+   "updated": "2026-12-18 13:50 UTC",
    "week": 15
   },
   "td-1": {
@@ -3732,7 +3735,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-18 13:41 UTC",
+   "updated": "2026-12-18 13:50 UTC",
    "week": 15
   },
   "td-2": {
@@ -3772,7 +3775,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-18 13:41 UTC",
+   "updated": "2026-12-18 13:50 UTC",
    "week": 15
   },
   "td-3": {
@@ -3824,7 +3827,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-18 13:41 UTC",
+   "updated": "2026-12-18 13:50 UTC",
    "week": 15
   },
   "td-4": {
@@ -3888,7 +3891,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-18 13:41 UTC",
+   "updated": "2026-12-18 13:50 UTC",
    "week": 15
   }
  },
