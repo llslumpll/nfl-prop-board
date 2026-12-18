@@ -301,7 +301,7 @@
    ]
   },
   "15": {
-   "built": "2026-12-18 21:01 UTC",
+   "built": "2026-12-18 21:21 UTC",
    "legs": [
     {
      "ask": 0.63,
@@ -323,11 +323,30 @@
      "week": 15
     },
     {
-     "ask": 0.65,
+     "ask": 0.7,
+     "avg5": 147,
+     "bid": 0.66,
+     "edge": 0.0576,
+     "est": 0.7576,
+     "event": "KXNFLPASSYDS-26DEC20NOTB",
+     "g": 3,
+     "game": "NOTB",
+     "kickoff": "2026-12-20T18:00:00Z",
+     "l5": 0.3333333333333333,
+     "player": "Spencer Rattler",
+     "proj": 156.3,
+     "rung": 174.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC20NOTB-NOSRATTLER2-175",
+     "week": 15
+    },
+    {
+     "ask": 0.64,
      "avg5": 52.8,
-     "bid": 0.56,
+     "bid": 0.58,
      "edge": 0.0675,
-     "est": 0.7175,
+     "est": 0.7075,
      "event": "KXNFLRSHYDS-26DEC20NYJARI",
      "g": 13,
      "game": "NYJARI",
@@ -339,25 +358,6 @@
      "series": "KXNFLRSHYDS",
      "stat": "rushyd",
      "ticker": "KXNFLRSHYDS-26DEC20NYJARI-NYJBALLEN0-50",
-     "week": 15
-    },
-    {
-     "ask": 0.69,
-     "avg5": 180.6,
-     "bid": 0.64,
-     "edge": 0.0562,
-     "est": 0.7462,
-     "event": "KXNFLPASSYDS-26DEC20NYJARI",
-     "g": 13,
-     "game": "NYJARI",
-     "kickoff": "2026-12-20T21:05:00Z",
-     "l5": 0.2,
-     "player": "Geno Smith",
-     "proj": null,
-     "rung": 199.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC20NYJARI-NYJGSMITH7-200",
      "week": 15
     },
     {
@@ -598,7 +598,7 @@
    "quote_est": 3.0
   },
   "15": {
-   "built": "2026-12-18 21:01 UTC",
+   "built": "2026-12-18 21:21 UTC",
    "chance": 0.4069,
    "legs": [
     {
