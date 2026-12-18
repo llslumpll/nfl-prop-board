@@ -183,13 +183,13 @@
       "passing_yards": 250.5,
       "rushing_yards": 11.5
     },
+    "Nico Collins": {
+      "receiving_yards": 65.5,
+      "receptions": 5
+    },
     "Bhayshul Tuten": {
       "rushing_yards": 65.5,
       "receiving_yards": 11.5
-    },
-    "Nico Collins": {
-      "receiving_yards": 64.5,
-      "receptions": 5
     },
     "Parker Washington": {
       "receiving_yards": 55.5,
@@ -203,13 +203,13 @@
       "receiving_yards": 37.5,
       "receptions": 3.5
     },
+    "Xavier Hutchinson": {
+      "receiving_yards": 33.5,
+      "receptions": 3
+    },
     "Tank Dell": {
       "receiving_yards": 31.5,
       "receptions": 2.5
-    },
-    "Xavier Hutchinson": {
-      "receiving_yards": 30.5,
-      "receptions": 3
     },
     "Marvin Harrison Jr.": {
       "receiving_yards": 28.5,
@@ -405,7 +405,7 @@
       "receiving_yards": 18.5
     },
     "Jonathon Brooks": {
-      "rushing_yards": 13.5,
+      "rushing_yards": 11.5,
       "receiving_yards": 7.5
     },
     "Andrei Iosivas": {
@@ -714,7 +714,7 @@
       "receiving_yards": 9.5
     },
     "Kirk Cousins": {
-      "passing_yards": 244.5,
+      "passing_yards": 245.5,
       "rushing_yards": 0.5
     },
     "Jared Goff": {
@@ -727,7 +727,8 @@
     },
     "Jahmyr Gibbs": {
       "rushing_yards": 87.5,
-      "receiving_yards": 22.5
+      "receiving_yards": 23.5,
+      "receptions": 3.5
     },
     "Amon-Ra St. Brown": {
       "receiving_yards": 72.5
@@ -736,15 +737,15 @@
       "receiving_yards": 49.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 43.5
-    },
-    "Jordan Addison": {
-      "receiving_yards": 43.5,
-      "receptions": 3.5
+      "receiving_yards": 44.5
     },
     "Jordan Mason": {
-      "rushing_yards": 41.5,
+      "rushing_yards": 42.5,
       "receiving_yards": 3.5
+    },
+    "Jordan Addison": {
+      "receiving_yards": 41.5,
+      "receptions": 3.5
     },
     "Sam LaPorta": {
       "receiving_yards": 38.5,
@@ -829,9 +830,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7435,
-    "matched_props": 376,
-    "excluded_goblin_demon_lines": 6006,
+    "total_projections_returned": 7474,
+    "matched_props": 377,
+    "excluded_goblin_demon_lines": 6044,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -843,6 +844,8 @@
       "fg made (combo)",
       "field goal yards (combo)",
       "halves with 100+ pass yards",
+      "halves with 25+ receiving yards",
+      "halves with 25+ rush yards",
       "int",
       "int (combo)",
       "kicking points",
@@ -860,9 +863,7 @@
       "punt touchbacks (combo)",
       "punts",
       "punts (combo)",
-      "punts inside 20",
-      "rec targets",
-      "rec tds"
+      "punts inside 20"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -870,5 +871,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-18T03:20:50.367604+00:00"
+  "fetched_at": "2026-12-18T03:40:51.054107+00:00"
 }
