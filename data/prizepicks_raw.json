@@ -1,7 +1,7 @@
 {
   "props": {
     "Christian McCaffrey": {
-      "rushing_yards": 62.5,
+      "rushing_yards": 61.5,
       "receiving_yards": 33.5,
       "receptions": 4
     },
@@ -10,27 +10,27 @@
       "rushing_yards": 18.5
     },
     "Justin Herbert": {
-      "passing_yards": 222.5,
+      "passing_yards": 225.5,
       "rushing_yards": 25.5
     },
     "Ladd McConkey": {
-      "receiving_yards": 64.5,
+      "receiving_yards": 66.5,
       "receptions": 5
-    },
-    "Omarion Hampton": {
-      "rushing_yards": 55.5,
-      "receiving_yards": 8.5
     },
     "George Kittle": {
       "receiving_yards": 55.5,
       "receptions": 4
+    },
+    "Omarion Hampton": {
+      "rushing_yards": 54.5,
+      "receiving_yards": 9.5
     },
     "Mike Evans": {
       "receiving_yards": 53.5,
       "receptions": 3.5
     },
     "Quentin Johnston": {
-      "receiving_yards": 41.5
+      "receiving_yards": 43.5
     },
     "Deebo Samuel Sr.": {
       "receiving_yards": 39.5,
@@ -44,12 +44,11 @@
     "Kaelon Black": {
       "rushing_yards": 33.5
     },
-    "Tre' Harris": {
-      "receiving_yards": 30.5,
-      "receptions": 3
-    },
     "David Njoku": {
-      "receiving_yards": 21.5
+      "receiving_yards": 22.5
+    },
+    "Derius Davis": {
+      "receiving_yards": 12.5
     },
     "Oronde Gadsden II": {
       "receiving_yards": 7.5
@@ -58,17 +57,13 @@
       "receiving_yards": 6.5
     },
     "Kyle Juszczyk": {
-      "receiving_yards": 4.5
+      "receiving_yards": 5.5
     },
     "Keaton Mitchell": {
       "rushing_yards": 4.5,
       "receiving_yards": 2.5
     },
     "Luke Farrell": {
-      "receiving_yards": 0.5
-    },
-    "Jordan Watkins": {
-      "receptions": 0.5,
       "receiving_yards": 0.5
     },
     "Sam Darnold": {
@@ -214,8 +209,7 @@
     },
     "Jonathan Taylor": {
       "rushing_yards": 75.5,
-      "receiving_yards": 23.5,
-      "receptions": 3.5
+      "receiving_yards": 24.5
     },
     "Tony Pollard": {
       "rushing_yards": 75.5,
@@ -308,11 +302,11 @@
       "receiving_yards": 9.5
     },
     "Jacoby Brissett": {
-      "passing_yards": 232.5,
+      "passing_yards": 231.5,
       "rushing_yards": 4.5
     },
     "Mason Rudolph": {
-      "passing_yards": 203.5,
+      "passing_yards": 204.5,
       "rushing_yards": 5.5
     },
     "Zay Flowers": {
@@ -350,24 +344,24 @@
       "receiving_yards": 22.5,
       "receptions": 1.5
     },
+    "Mark Andrews": {
+      "receiving_yards": 19.5,
+      "receptions": 2.5
+    },
     "Ja'Kobi Lane": {
       "receiving_yards": 19.5,
       "receptions": 1.5
     },
     "Justice Hill": {
-      "receiving_yards": 17.5,
+      "receiving_yards": 16.5,
       "rushing_yards": 14.5
-    },
-    "Mark Andrews": {
-      "receiving_yards": 17.5,
-      "receptions": 2.5
     },
     "Darnell Washington": {
       "receiving_yards": 14.5,
       "receptions": 1.5
     },
     "Josh Cuevas": {
-      "receiving_yards": 12.5
+      "receiving_yards": 11.5
     },
     "Michael Pittman Jr.": {
       "receiving_yards": 10.5
@@ -444,8 +438,7 @@
       "receptions": 3
     },
     "Tee Higgins": {
-      "receiving_yards": 71.5,
-      "receptions": 4.5
+      "receiving_yards": 71.5
     },
     "Tetairoa McMillan": {
       "receiving_yards": 64.5,
@@ -482,7 +475,7 @@
       "receiving_yards": 11.5
     },
     "Jack Endries": {
-      "receiving_yards": 10.5
+      "receiving_yards": 9.5
     },
     "John Metchie III": {
       "receiving_yards": 4.5
@@ -884,9 +877,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7925,
-    "matched_props": 404,
-    "excluded_goblin_demon_lines": 6409,
+    "total_projections_returned": 7916,
+    "matched_props": 399,
+    "excluded_goblin_demon_lines": 6405,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -925,5 +918,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-17T23:40:42.903154+00:00"
+  "fetched_at": "2026-12-18T00:00:59.857759+00:00"
 }
