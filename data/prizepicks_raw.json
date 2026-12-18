@@ -76,7 +76,7 @@
       "receptions": 1.5
     },
     "Rome Odunze": {
-      "receiving_yards": 65.5,
+      "receiving_yards": 64.5,
       "receptions": 4.5
     },
     "DJ Moore": {
@@ -124,7 +124,7 @@
       "receiving_yards": 8.5
     },
     "Tyrell Shavers": {
-      "receiving_yards": 3.5,
+      "receiving_yards": 5.5,
       "receptions": 0.5
     },
     "Ray Davis": {
@@ -173,7 +173,7 @@
     },
     "Seth McGowan": {
       "rushing_yards": 20.5,
-      "receiving_yards": 0.5
+      "receiving_yards": 1.5
     },
     "Deion Burks": {
       "receiving_yards": 13.5
@@ -204,8 +204,7 @@
       "receiving_yards": 12.5
     },
     "Parker Washington": {
-      "receiving_yards": 50.5,
-      "receptions": 3.5
+      "receiving_yards": 48.5
     },
     "Woody Marks": {
       "rushing_yards": 40.5,
@@ -255,7 +254,7 @@
       "rushing_yards": 1.5
     },
     "Jacoby Brissett": {
-      "passing_yards": 230.5,
+      "passing_yards": 231.5,
       "rushing_yards": 4.5
     },
     "Mason Rudolph": {
@@ -299,20 +298,21 @@
       "receiving_yards": 19.5,
       "receptions": 2.5
     },
-    "Justice Hill": {
-      "receiving_yards": 18.5,
-      "rushing_yards": 14.5
-    },
     "Ja'Kobi Lane": {
       "receiving_yards": 18.5,
       "receptions": 1.5
+    },
+    "Justice Hill": {
+      "receiving_yards": 17.5,
+      "rushing_yards": 15.5
     },
     "Darnell Washington": {
       "receiving_yards": 14.5,
       "receptions": 1.5
     },
     "Josh Cuevas": {
-      "receiving_yards": 11.5
+      "receiving_yards": 11.5,
+      "receptions": 1.5
     },
     "Michael Pittman Jr.": {
       "receiving_yards": 10.5
@@ -441,7 +441,7 @@
       "rushing_yards": 29.5
     },
     "J.J. McCarthy": {
-      "passing_yards": 213.5,
+      "passing_yards": 214.5,
       "rushing_yards": 12.5
     },
     "Malik Nabers": {
@@ -449,17 +449,17 @@
     },
     "Cam Skattebo": {
       "rushing_yards": 51.5,
-      "receiving_yards": 6.5
+      "receiving_yards": 5.5
     },
     "Harold Fannin Jr.": {
-      "receiving_yards": 51.5
+      "receiving_yards": 50.5
     },
     "Isaiah Likely": {
       "receiving_yards": 49.5,
       "receptions": 4.5
     },
     "KC Concepcion Jr.": {
-      "receiving_yards": 47.5
+      "receiving_yards": 45.5
     },
     "Denzel Boston": {
       "receiving_yards": 34.5,
@@ -589,7 +589,7 @@
       "rushing_yards": 4.5
     },
     "Kedon Slovis": {
-      "passing_yards": 198.5,
+      "passing_yards": 199.5,
       "rushing_yards": 7.5
     },
     "Trey McBride": {
@@ -609,14 +609,13 @@
       "receiving_yards": 23.5,
       "receptions": 3
     },
-    "Jeremiyah Love": {
-      "rushing_yards": 44.5,
-      "receiving_yards": 7.5,
-      "receptions": 1.5
-    },
     "Harrison Wallace III": {
       "receiving_yards": 43.5,
       "receptions": 4
+    },
+    "Jeremiyah Love": {
+      "rushing_yards": 43.5,
+      "receiving_yards": 7.5
     },
     "Adonai Mitchell": {
       "receiving_yards": 39.5,
@@ -803,7 +802,7 @@
     },
     "Tommy DeVito": {
       "passing_yards": 166.5,
-      "rushing_yards": 14.5
+      "rushing_yards": 13.5
     },
     "Kenneth Walker III": {
       "rushing_yards": 87.5,
@@ -863,9 +862,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8215,
-    "matched_props": 388,
-    "excluded_goblin_demon_lines": 6691,
+    "total_projections_returned": 8236,
+    "matched_props": 387,
+    "excluded_goblin_demon_lines": 6711,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -904,5 +903,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-18T19:40:48.210059+00:00"
+  "fetched_at": "2026-12-18T19:46:43.950741+00:00"
 }
