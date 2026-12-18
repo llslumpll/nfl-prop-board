@@ -122,12 +122,12 @@
     "Zavion Thomas": {
       "receiving_yards": 8.5
     },
+    "Tyrell Shavers": {
+      "receiving_yards": 3.5,
+      "receptions": 0.5
+    },
     "Ray Davis": {
       "rushing_yards": 2.5
-    },
-    "Tyrell Shavers": {
-      "receiving_yards": 1.5,
-      "receptions": 0.5
     },
     "Cam Ward": {
       "passing_yards": 238.5,
@@ -331,7 +331,7 @@
       "receiving_yards": 33.5
     },
     "Cade Otton": {
-      "receiving_yards": 31.5
+      "receiving_yards": 30.5
     },
     "Devaughn Vele": {
       "receiving_yards": 28.5,
@@ -340,13 +340,13 @@
     "Juwan Johnson": {
       "receiving_yards": 25.5
     },
-    "Chris Godwin Jr.": {
-      "receiving_yards": 25.5
-    },
     "Audric Estime": {
       "rushing_yards": 24.5,
       "receiving_yards": 1.5,
       "receptions": 0.5
+    },
+    "Chris Godwin Jr.": {
+      "receiving_yards": 24.5
     },
     "Josh Williams": {
       "rushing_yards": 21.5,
@@ -672,7 +672,7 @@
     },
     "CeeDee Lamb": {
       "receiving_yards": 90.5,
-      "receptions": 7.5
+      "receptions": 7
     },
     "Javonte Williams": {
       "rushing_yards": 63.5,
@@ -822,9 +822,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7483,
+    "total_projections_returned": 7490,
     "matched_props": 371,
-    "excluded_goblin_demon_lines": 6058,
+    "excluded_goblin_demon_lines": 6063,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -863,5 +863,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-18T05:21:06.504133+00:00"
+  "fetched_at": "2026-12-18T05:40:48.843383+00:00"
 }

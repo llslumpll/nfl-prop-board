@@ -57007,7 +57007,10 @@
     "hit": null,
     "graded_at": null,
     "td_rule": "scoring",
-    "best5_tags": []
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Cam Ward|any_td|15": {
     "player": "Cam Ward",
@@ -58286,8 +58289,7 @@
     "market_prob": 60.0,
     "td_rule": "scoring",
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Jordan Love|any_td|15": {
@@ -58466,8 +58468,7 @@
     "graded_at": null,
     "td_rule": "scoring",
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Puka Nacua|any_td|15": {
