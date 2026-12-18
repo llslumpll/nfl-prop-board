@@ -239,7 +239,7 @@
       "rushing_yards": 4.5
     },
     "Mason Rudolph": {
-      "passing_yards": 204.5,
+      "passing_yards": 203.5,
       "rushing_yards": 5.5
     },
     "Zay Flowers": {
@@ -423,19 +423,19 @@
       "rushing_yards": 29.5
     },
     "J.J. McCarthy": {
-      "passing_yards": 214.5,
+      "passing_yards": 213.5,
       "rushing_yards": 12.5
     },
     "Malik Nabers": {
-      "receiving_yards": 64.5,
+      "receiving_yards": 62.5,
       "receptions": 5.5
-    },
-    "Harold Fannin Jr.": {
-      "receiving_yards": 52.5
     },
     "Cam Skattebo": {
       "rushing_yards": 51.5,
       "receiving_yards": 5.5
+    },
+    "Harold Fannin Jr.": {
+      "receiving_yards": 51.5
     },
     "Isaiah Likely": {
       "receiving_yards": 49.5
@@ -468,7 +468,7 @@
     },
     "Josh Jacobs": {
       "rushing_yards": 64.5,
-      "receiving_yards": 19.5,
+      "receiving_yards": 18.5,
       "receptions": 3
     },
     "Ollie Gordon II": {
@@ -482,7 +482,7 @@
     },
     "Savion Williams": {
       "receiving_yards": 22.5,
-      "rushing_yards": 8.5
+      "rushing_yards": 7.5
     },
     "Chris Bell": {
       "receiving_yards": 22.5
@@ -592,7 +592,7 @@
       "receiving_yards": 39.5
     },
     "Omar Cooper Jr.": {
-      "receiving_yards": 35.5
+      "receiving_yards": 34.5
     },
     "Mason Taylor": {
       "receiving_yards": 21.5,
@@ -628,7 +628,8 @@
       "receiving_yards": 61.5
     },
     "Jaylen Waddle": {
-      "receiving_yards": 44.5
+      "receiving_yards": 44.5,
+      "receptions": 3.5
     },
     "Pat Bryant": {
       "receiving_yards": 44.5,
@@ -713,11 +714,11 @@
       "receiving_yards": 9.5
     },
     "Kirk Cousins": {
-      "passing_yards": 244.5,
+      "passing_yards": 243.5,
       "rushing_yards": 0.5
     },
     "Jared Goff": {
-      "passing_yards": 232.5,
+      "passing_yards": 233.5,
       "rushing_yards": 2.5
     },
     "Justin Jefferson": {
@@ -735,14 +736,14 @@
       "receiving_yards": 49.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 43.5
+      "receiving_yards": 44.5
     },
     "Jordan Addison": {
-      "receiving_yards": 43.5,
+      "receiving_yards": 42.5,
       "receptions": 3.5
     },
     "Jordan Mason": {
-      "rushing_yards": 41.5,
+      "rushing_yards": 40.5,
       "receiving_yards": 3.5
     },
     "Sam LaPorta": {
@@ -784,7 +785,7 @@
       "receptions": 4
     },
     "Josh Downs": {
-      "receiving_yards": 41.5
+      "receiving_yards": 40.5
     },
     "Rashee Rice": {
       "receiving_yards": 35.5
@@ -828,9 +829,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7525,
-    "matched_props": 375,
-    "excluded_goblin_demon_lines": 6083,
+    "total_projections_returned": 7528,
+    "matched_props": 376,
+    "excluded_goblin_demon_lines": 6085,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -869,5 +870,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-18T07:40:48.511174+00:00"
+  "fetched_at": "2026-12-18T08:00:57.709973+00:00"
 }
