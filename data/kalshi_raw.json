@@ -1046,9 +1046,9 @@
       "event_title": "Houston vs Philadelphia: Total Points",
       "market_title": "Over 20.5 points",
       "ticker": "KXNFLTOTAL-26DEC24HOUPHI-21",
-      "yes_bid": 0.89,
+      "yes_bid": 0.9,
       "yes_ask": 0.96,
-      "yes_bid_cents": 89,
+      "yes_bid_cents": 90,
       "yes_ask_cents": 96,
       "price": 0.93,
       "decimal_odds": 1.08,
@@ -1171,22 +1171,6 @@
       "floor_strike": 28.5
     },
     {
-      "event_title": "Houston vs Philadelphia: Total Points",
-      "market_title": "Over 23.5 points",
-      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-24",
-      "yes_bid": 0.87,
-      "yes_ask": 0.94,
-      "yes_bid_cents": 87,
-      "yes_ask_cents": 94,
-      "price": 0.91,
-      "decimal_odds": 1.1,
-      "implied_pct": 91.0,
-      "volume": 0,
-      "close_time": "2026-12-27T01:15:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 23.5
-    },
-    {
       "event_title": "Indianapolis vs Tennessee: Total Points",
       "market_title": "Over 31.5 points",
       "ticker": "KXNFLTOTAL-26DEC20INDTEN-32",
@@ -1231,6 +1215,22 @@
       "implied_pct": 90.0,
       "volume": 0,
       "close_time": "2026-12-24T01:15:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 23.5
+    },
+    {
+      "event_title": "Houston vs Philadelphia: Total Points",
+      "market_title": "Over 23.5 points",
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-24",
+      "yes_bid": 0.87,
+      "yes_ask": 0.93,
+      "yes_bid_cents": 87,
+      "yes_ask_cents": 93,
+      "price": 0.9,
+      "decimal_odds": 1.11,
+      "implied_pct": 90.0,
+      "volume": 0,
+      "close_time": "2026-12-27T01:15:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 23.5
     },
@@ -1702,9 +1702,9 @@
       "event_title": "Houston vs Philadelphia: Total Points",
       "market_title": "Over 20.5 points",
       "ticker": "KXNFLTOTAL-26DEC24HOUPHI-21",
-      "yes_bid": 0.89,
+      "yes_bid": 0.9,
       "yes_ask": 0.96,
-      "yes_bid_cents": 89,
+      "yes_bid_cents": 90,
       "yes_ask_cents": 96,
       "price": 0.93,
       "decimal_odds": 1.08,
@@ -1827,22 +1827,6 @@
       "floor_strike": 28.5
     },
     {
-      "event_title": "Houston vs Philadelphia: Total Points",
-      "market_title": "Over 23.5 points",
-      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-24",
-      "yes_bid": 0.87,
-      "yes_ask": 0.94,
-      "yes_bid_cents": 87,
-      "yes_ask_cents": 94,
-      "price": 0.91,
-      "decimal_odds": 1.1,
-      "implied_pct": 91.0,
-      "volume": 0,
-      "close_time": "2026-12-27T01:15:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 23.5
-    },
-    {
       "event_title": "Indianapolis vs Tennessee: Total Points",
       "market_title": "Over 31.5 points",
       "ticker": "KXNFLTOTAL-26DEC20INDTEN-32",
@@ -1887,6 +1871,22 @@
       "implied_pct": 90.0,
       "volume": 0,
       "close_time": "2026-12-24T01:15:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 23.5
+    },
+    {
+      "event_title": "Houston vs Philadelphia: Total Points",
+      "market_title": "Over 23.5 points",
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-24",
+      "yes_bid": 0.87,
+      "yes_ask": 0.93,
+      "yes_bid_cents": 87,
+      "yes_ask_cents": 93,
+      "price": 0.9,
+      "decimal_odds": 1.11,
+      "implied_pct": 90.0,
+      "volume": 0,
+      "close_time": "2026-12-27T01:15:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 23.5
     },
@@ -2275,22 +2275,6 @@
       "floor_strike": 26.5
     },
     {
-      "event_title": "Houston vs Philadelphia: Total Points",
-      "market_title": "Over 29.5 points",
-      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-30",
-      "yes_bid": 0.79,
-      "yes_ask": 0.88,
-      "yes_bid_cents": 79,
-      "yes_ask_cents": 88,
-      "price": 0.83,
-      "decimal_odds": 1.2,
-      "implied_pct": 83.0,
-      "volume": 0,
-      "close_time": "2026-12-27T01:15:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 29.5
-    },
-    {
       "event_title": "Cincinnati vs Indianapolis",
       "market_title": "Cincinnati",
       "ticker": "KXNFLGAME-26DEC26CININD-CIN",
@@ -2433,6 +2417,22 @@
       "close_time": "2026-12-22T18:00:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 31.5
+    },
+    {
+      "event_title": "Houston vs Philadelphia: Total Points",
+      "market_title": "Over 29.5 points",
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-30",
+      "yes_bid": 0.79,
+      "yes_ask": 0.84,
+      "yes_bid_cents": 79,
+      "yes_ask_cents": 84,
+      "price": 0.81,
+      "decimal_odds": 1.23,
+      "implied_pct": 81.0,
+      "volume": 0,
+      "close_time": "2026-12-27T01:15:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 29.5
     },
     {
       "event_title": "New England vs Kansas City: Spread",
@@ -3315,6 +3315,22 @@
       "floor_strike": 45.5
     },
     {
+      "event_title": "Houston vs Philadelphia: Total Points",
+      "market_title": "Over 35.5 points",
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-36",
+      "yes_bid": 0.65,
+      "yes_ask": 0.7,
+      "yes_bid_cents": 65,
+      "yes_ask_cents": 70,
+      "price": 0.68,
+      "decimal_odds": 1.47,
+      "implied_pct": 68.0,
+      "volume": 0,
+      "close_time": "2026-12-27T01:15:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 35.5
+    },
+    {
       "event_title": "Detroit vs Minnesota",
       "market_title": "Minnesota",
       "ticker": "KXNFLGAME-26DEC20DETMIN-MIN",
@@ -3377,22 +3393,6 @@
       "close_time": "2026-12-24T01:15:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 32.5
-    },
-    {
-      "event_title": "Houston vs Philadelphia: Total Points",
-      "market_title": "Over 35.5 points",
-      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-36",
-      "yes_bid": 0.64,
-      "yes_ask": 0.7,
-      "yes_bid_cents": 64,
-      "yes_ask_cents": 70,
-      "price": 0.67,
-      "decimal_odds": 1.49,
-      "implied_pct": 67.0,
-      "volume": 0,
-      "close_time": "2026-12-27T01:15:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 35.5
     },
     {
       "event_title": "Dallas vs Los Angeles R",
@@ -4787,22 +4787,6 @@
       "floor_strike": 43.5
     },
     {
-      "event_title": "Houston vs Philadelphia: Total Points",
-      "market_title": "Over 39.5 points",
-      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-40",
-      "yes_bid": 0.53,
-      "yes_ask": 0.56,
-      "yes_bid_cents": 53,
-      "yes_ask_cents": 56,
-      "price": 0.55,
-      "decimal_odds": 1.82,
-      "implied_pct": 55.0,
-      "volume": 0,
-      "close_time": "2026-12-27T01:15:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 39.5
-    },
-    {
       "event_title": "New Orleans vs Tampa Bay: Spread",
       "market_title": "Tampa Bay wins by over 5.5 points",
       "ticker": "KXNFLSPREAD-26DEC20NOTB-TB6",
@@ -4929,6 +4913,22 @@
       "close_time": "2026-12-24T01:15:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 36.5
+    },
+    {
+      "event_title": "Houston vs Philadelphia: Total Points",
+      "market_title": "Over 39.5 points",
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-40",
+      "yes_bid": 0.52,
+      "yes_ask": 0.56,
+      "yes_bid_cents": 52,
+      "yes_ask_cents": 56,
+      "price": 0.54,
+      "decimal_odds": 1.85,
+      "implied_pct": 54.0,
+      "volume": 0,
+      "close_time": "2026-12-27T01:15:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 39.5
     },
     {
       "event_title": "Seattle vs Philadelphia: Spread",
@@ -6422,9 +6422,9 @@
       "event_title": "Houston vs Philadelphia: Total Points",
       "market_title": "Over 43.5 points",
       "ticker": "KXNFLTOTAL-26DEC24HOUPHI-44",
-      "yes_bid": 0.39,
+      "yes_bid": 0.4,
       "yes_ask": 0.44,
-      "yes_bid_cents": 39,
+      "yes_bid_cents": 40,
       "yes_ask_cents": 44,
       "price": 0.42,
       "decimal_odds": 2.38,
@@ -6899,6 +6899,22 @@
       "floor_strike": 40.5
     },
     {
+      "event_title": "Houston vs Philadelphia: Total Points",
+      "market_title": "Over 44.5 points",
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-45",
+      "yes_bid": 0.38,
+      "yes_ask": 0.42,
+      "yes_bid_cents": 38,
+      "yes_ask_cents": 42,
+      "price": 0.4,
+      "decimal_odds": 2.5,
+      "implied_pct": 40.0,
+      "volume": 0,
+      "close_time": "2026-12-27T01:15:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 44.5
+    },
+    {
       "event_title": "Baltimore vs Pittsburgh: Spread",
       "market_title": "Pittsburgh wins by over 5.5 points",
       "ticker": "KXNFLSPREAD-26DEC20BALPIT-PIT6",
@@ -6961,22 +6977,6 @@
       "close_time": "2026-12-23T01:20:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 48.5
-    },
-    {
-      "event_title": "Houston vs Philadelphia: Total Points",
-      "market_title": "Over 44.5 points",
-      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-45",
-      "yes_bid": 0.35,
-      "yes_ask": 0.42,
-      "yes_bid_cents": 35,
-      "yes_ask_cents": 42,
-      "price": 0.39,
-      "decimal_odds": 2.56,
-      "implied_pct": 39.0,
-      "volume": 0,
-      "close_time": "2026-12-27T01:15:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 44.5
     },
     {
       "event_title": "Seattle vs Philadelphia: Spread",
@@ -9075,22 +9075,6 @@
       "floor_strike": 50.5
     },
     {
-      "event_title": "Houston vs Philadelphia: Total Points",
-      "market_title": "Over 50.5 points",
-      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-51",
-      "yes_bid": 0.23,
-      "yes_ask": 0.27,
-      "yes_bid_cents": 23,
-      "yes_ask_cents": 27,
-      "price": 0.25,
-      "decimal_odds": 4.0,
-      "implied_pct": 25.0,
-      "volume": 0,
-      "close_time": "2026-12-27T01:15:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 50.5
-    },
-    {
       "event_title": "Chicago vs Buffalo: Spread",
       "market_title": "Buffalo wins by over 10.5 points",
       "ticker": "KXNFLSPREAD-26DEC19CHIBUF-BUF11",
@@ -9201,6 +9185,22 @@
       "close_time": "2026-12-22T18:00:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 66.5
+    },
+    {
+      "event_title": "Houston vs Philadelphia: Total Points",
+      "market_title": "Over 50.5 points",
+      "ticker": "KXNFLTOTAL-26DEC24HOUPHI-51",
+      "yes_bid": 0.21,
+      "yes_ask": 0.27,
+      "yes_bid_cents": 21,
+      "yes_ask_cents": 27,
+      "price": 0.24,
+      "decimal_odds": 4.17,
+      "implied_pct": 24.0,
+      "volume": 0,
+      "close_time": "2026-12-27T01:15:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 50.5
     },
     {
       "event_title": "Chicago vs Buffalo: Spread",
