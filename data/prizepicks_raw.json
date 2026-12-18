@@ -173,10 +173,10 @@
     "Seth McGowan": {
       "rushing_yards": 20.5
     },
-    "Deion Burks": {
-      "receiving_yards": 13.5
-    },
     "Ashton Dulin": {
+      "receiving_yards": 14.5
+    },
+    "Deion Burks": {
       "receiving_yards": 13.5
     },
     "Calvin Ridley": {
@@ -452,26 +452,17 @@
       "receiving_yards": 6.5
     },
     "Harold Fannin Jr.": {
-      "receiving_yards": 51.5
+      "receiving_yards": 50.5
     },
     "Isaiah Likely": {
       "receiving_yards": 49.5,
       "receptions": 4.5
     },
     "KC Concepcion Jr.": {
-      "receiving_yards": 47.5,
-      "receptions": 4.5
-    },
-    "Raheim Sanders": {
-      "rushing_yards": 42.5,
-      "receiving_yards": 4.5
+      "receiving_yards": 47.5
     },
     "Malachi Fields": {
       "receiving_yards": 28.5
-    },
-    "Dylan Sampson": {
-      "rushing_yards": 25.5,
-      "receiving_yards": 19.5
     },
     "Tyrone Tracy Jr.": {
       "rushing_yards": 21.5,
@@ -561,8 +552,7 @@
       "receiving_yards": 38.5
     },
     "Antonio Williams": {
-      "receiving_yards": 35.5,
-      "receptions": 3.5
+      "receiving_yards": 35.5
     },
     "Kyle Pitts Sr.": {
       "receiving_yards": 34.5,
@@ -770,16 +760,16 @@
     "Jameson Williams": {
       "receiving_yards": 49.5
     },
-    "Jordan Mason": {
-      "rushing_yards": 44.5,
-      "receiving_yards": 2.5
-    },
     "T.J. Hockenson": {
       "receiving_yards": 43.5
     },
     "Jordan Addison": {
       "receiving_yards": 42.5,
       "receptions": 3.5
+    },
+    "Jordan Mason": {
+      "rushing_yards": 41.5,
+      "receiving_yards": 2.5
     },
     "Sam LaPorta": {
       "receiving_yards": 38.5,
@@ -864,9 +854,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7966,
-    "matched_props": 389,
-    "excluded_goblin_demon_lines": 6484,
+    "total_projections_returned": 7935,
+    "matched_props": 383,
+    "excluded_goblin_demon_lines": 6454,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -905,5 +895,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-18T18:20:48.464109+00:00"
+  "fetched_at": "2026-12-18T18:28:44.297786+00:00"
 }
