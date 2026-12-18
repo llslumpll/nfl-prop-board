@@ -554,7 +554,7 @@
       "rushing_yards": 11.5
     },
     "Geno Smith": {
-      "passing_yards": 227.5,
+      "passing_yards": 229.5,
       "rushing_yards": 4.5
     },
     "Kedon Slovis": {
@@ -567,7 +567,8 @@
     },
     "Braelon Allen": {
       "rushing_yards": 59.5,
-      "receiving_yards": 7.5
+      "receiving_yards": 7.5,
+      "receptions": 1.5
     },
     "Garrett Wilson": {
       "receiving_yards": 57.5,
@@ -588,7 +589,8 @@
       "receptions": 4
     },
     "Adonai Mitchell": {
-      "receiving_yards": 39.5
+      "receiving_yards": 39.5,
+      "receptions": 2.5
     },
     "Omar Cooper Jr.": {
       "receiving_yards": 34.5
@@ -672,7 +674,7 @@
       "passing_yards": 232.5
     },
     "Blake Corum": {
-      "rushing_yards": 100.5,
+      "rushing_yards": 99.5,
       "receiving_yards": 12.5
     },
     "CeeDee Lamb": {
@@ -827,8 +829,8 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7421,
-    "matched_props": 374,
+    "total_projections_returned": 7427,
+    "matched_props": 376,
     "excluded_goblin_demon_lines": 6004,
     "sample_stat_types_seen": [
       "anytime tds",
@@ -868,5 +870,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-18T02:21:45.089055+00:00"
+  "fetched_at": "2026-12-18T02:41:11.187956+00:00"
 }
