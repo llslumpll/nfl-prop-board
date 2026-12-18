@@ -46,6 +46,9 @@
       "receiving_yards": 12.5,
       "receptions": 1.5
     },
+    "Elijah Moore": {
+      "receiving_yards": 11.5
+    },
     "Tank Bigsby": {
       "rushing_yards": 10.5
     },
@@ -53,14 +56,12 @@
       "receiving_yards": 9.5,
       "receptions": 1.5
     },
-    "Elijah Moore": {
-      "receiving_yards": 8.5
-    },
     "Will Shipley": {
       "receiving_yards": 0.5
     },
     "Tory Horton": {
-      "receiving_yards": 0.5
+      "receiving_yards": 0.5,
+      "receptions": 0.5
     },
     "Josh Allen": {
       "passing_yards": 256.5,
@@ -76,14 +77,14 @@
       "receptions": 1.5
     },
     "Rome Odunze": {
-      "receiving_yards": 64.5,
+      "receiving_yards": 65.5,
       "receptions": 4.5
     },
     "DJ Moore": {
       "receiving_yards": 62.5
     },
     "Luther Burden III": {
-      "receiving_yards": 60.5,
+      "receiving_yards": 58.5,
       "rushing_yards": 0.5
     },
     "Khalil Shakir": {
@@ -99,7 +100,7 @@
       "receptions": 3.5
     },
     "Kyle Monangai": {
-      "rushing_yards": 41.5,
+      "rushing_yards": 38.5,
       "receiving_yards": 7.5
     },
     "Kalif Raymond": {
@@ -467,7 +468,8 @@
       "receptions": 3
     },
     "Ollie Gordon II": {
-      "rushing_yards": 60.5
+      "rushing_yards": 60.5,
+      "receiving_yards": 7.5
     },
     "Caleb Douglas": {
       "receiving_yards": 44.5
@@ -475,22 +477,23 @@
     "Greg Dulcich": {
       "receiving_yards": 27.5
     },
+    "Chris Bell": {
+      "receiving_yards": 23.5
+    },
     "Savion Williams": {
       "receiving_yards": 22.5,
       "rushing_yards": 8.5
-    },
-    "Chris Bell": {
-      "receiving_yards": 22.5
     },
     "Jonnu Smith": {
       "receiving_yards": 14.5,
       "receptions": 1.5
     },
     "Kevin Coleman Jr.": {
-      "receiving_yards": 12.5
+      "receiving_yards": 12.5,
+      "receptions": 1.5
     },
     "Chris Brooks": {
-      "receiving_yards": 8.5,
+      "receiving_yards": 9.5,
       "rushing_yards": 7.5,
       "receptions": 1.5
     },
@@ -684,7 +687,7 @@
       "receiving_yards": 63.5
     },
     "Konata Mumpfield": {
-      "receiving_yards": 49.5,
+      "receiving_yards": 50.5,
       "receptions": 3.5
     },
     "Kyren Williams": {
@@ -825,9 +828,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7652,
-    "matched_props": 372,
-    "excluded_goblin_demon_lines": 6187,
+    "total_projections_returned": 7659,
+    "matched_props": 375,
+    "excluded_goblin_demon_lines": 6191,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -866,5 +869,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-18T14:41:06.861484+00:00"
+  "fetched_at": "2026-12-18T14:58:09.125680+00:00"
 }
