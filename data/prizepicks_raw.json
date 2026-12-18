@@ -53,8 +53,7 @@
       "rushing_yards": 10.5
     },
     "Zach Ertz": {
-      "receiving_yards": 9.5,
-      "receptions": 1.5
+      "receiving_yards": 9.5
     },
     "Will Shipley": {
       "receiving_yards": 0.5
@@ -114,7 +113,7 @@
       "receptions": 1.5
     },
     "Ty Johnson": {
-      "receiving_yards": 14.5,
+      "receiving_yards": 15.5,
       "receptions": 2
     },
     "Dawson Knox": {
@@ -185,7 +184,7 @@
       "rushing_yards": 11.5
     },
     "Quinn Ewers": {
-      "passing_yards": 173.5,
+      "passing_yards": 182.5,
       "rushing_yards": 6.5
     },
     "Nico Collins": {
@@ -194,11 +193,12 @@
     },
     "Bhayshul Tuten": {
       "rushing_yards": 65.5,
-      "receiving_yards": 8.5,
+      "receiving_yards": 9.5,
       "receptions": 1.5
     },
     "Parker Washington": {
-      "receiving_yards": 49.5
+      "receiving_yards": 50.5,
+      "receptions": 3.5
     },
     "Woody Marks": {
       "rushing_yards": 40.5,
@@ -213,7 +213,7 @@
       "receptions": 2.5
     },
     "Jakobi Meyers": {
-      "receiving_yards": 31.5
+      "receiving_yards": 30.5
     },
     "Jawhar Jordan": {
       "rushing_yards": 28.5
@@ -226,19 +226,18 @@
       "rushing_yards": 25.5
     },
     "Dalton Schultz": {
-      "receiving_yards": 22.5,
+      "receiving_yards": 23.5,
       "receptions": 2.5
     },
     "Brenton Strange": {
       "receiving_yards": 21.5,
       "receptions": 2.5
     },
-    "Josh Cameron": {
-      "receiving_yards": 14.5,
-      "receptions": 1.5
-    },
     "Kayshon Boutte": {
       "receiving_yards": 13.5
+    },
+    "Josh Cameron": {
+      "receiving_yards": 12.5
     },
     "Marlin Klein": {
       "receiving_yards": 9.5
@@ -325,7 +324,7 @@
       "receiving_yards": 70.5
     },
     "Sean Tucker": {
-      "rushing_yards": 64.5
+      "rushing_yards": 63.5
     },
     "Emeka Egbuka": {
       "receiving_yards": 47.5
@@ -371,7 +370,7 @@
       "receiving_yards": 5.5
     },
     "Joe Burrow": {
-      "passing_yards": 305.5,
+      "passing_yards": 309.5,
       "rushing_yards": 9.5
     },
     "Bryce Young": {
@@ -417,12 +416,12 @@
     "Mitchell Evans": {
       "receiving_yards": 18.5
     },
-    "Andrei Iosivas": {
-      "receiving_yards": 13.5
-    },
     "Jonathon Brooks": {
       "rushing_yards": 11.5,
       "receiving_yards": 7.5
+    },
+    "Andrei Iosivas": {
+      "receiving_yards": 10.5
     },
     "Jack Endries": {
       "receiving_yards": 9.5
@@ -721,10 +720,10 @@
       "receiving_yards": 27.5
     },
     "Tutu Atwell": {
-      "receiving_yards": 18.5
+      "receiving_yards": 17.5
     },
     "Max Klare": {
-      "receiving_yards": 9.5
+      "receiving_yards": 10.5
     },
     "Kirk Cousins": {
       "passing_yards": 245.5,
@@ -753,7 +752,7 @@
       "receiving_yards": 44.5
     },
     "Jordan Addison": {
-      "receiving_yards": 42.5,
+      "receiving_yards": 44.5,
       "receptions": 3.5
     },
     "Jordan Mason": {
@@ -791,7 +790,7 @@
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 44.5,
-      "receiving_yards": 18.5,
+      "receiving_yards": 19.5,
       "receptions": 3
     },
     "Travis Kelce": {
@@ -843,9 +842,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7723,
-    "matched_props": 384,
-    "excluded_goblin_demon_lines": 6250,
+    "total_projections_returned": 7715,
+    "matched_props": 383,
+    "excluded_goblin_demon_lines": 6240,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -884,5 +883,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-18T16:00:52.509008+00:00"
+  "fetched_at": "2026-12-18T16:20:48.466145+00:00"
 }
