@@ -84,9 +84,9 @@
       "event_title": "Miami vs Green Bay: Touchdowns",
       "market_title": "Josh Jacobs: 1+",
       "ticker": "KXNFLTD-26DEC20MIAGB-GBJJACOBS8-1",
-      "yes_bid": 0.6,
+      "yes_bid": 0.61,
       "yes_ask": 0.64,
-      "yes_bid_cents": 60,
+      "yes_bid_cents": 61,
       "yes_ask_cents": 64,
       "price": 0.62,
       "decimal_odds": 1.61,
@@ -8931,22 +8931,6 @@
       "floor_strike": 9.5
     },
     {
-      "event_title": "Baltimore vs Pittsburgh: Spread",
-      "market_title": "Baltimore wins by over 5.5 points",
-      "ticker": "KXNFLSPREAD-26DEC20BALPIT-BAL6",
-      "yes_bid": 0.25,
-      "yes_ask": 0.26,
-      "yes_bid_cents": 25,
-      "yes_ask_cents": 26,
-      "price": 0.26,
-      "decimal_odds": 3.85,
-      "implied_pct": 26.0,
-      "volume": 0,
-      "close_time": "2026-12-22T18:00:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 5.5
-    },
-    {
       "event_title": "Jacksonville vs Houston: Spread",
       "market_title": "Jacksonville wins by over 4.5 points",
       "ticker": "KXNFLSPREAD-26DEC20JACHOU-JAC5",
@@ -9025,6 +9009,22 @@
       "close_time": "2026-12-22T21:05:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 51.5
+    },
+    {
+      "event_title": "Baltimore vs Pittsburgh: Spread",
+      "market_title": "Baltimore wins by over 5.5 points",
+      "ticker": "KXNFLSPREAD-26DEC20BALPIT-BAL6",
+      "yes_bid": 0.24,
+      "yes_ask": 0.26,
+      "yes_bid_cents": 24,
+      "yes_ask_cents": 26,
+      "price": 0.25,
+      "decimal_odds": 4.0,
+      "implied_pct": 25.0,
+      "volume": 0,
+      "close_time": "2026-12-22T18:00:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 5.5
     },
     {
       "event_title": "Jacksonville vs Houston: Spread",
