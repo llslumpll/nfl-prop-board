@@ -57557,7 +57557,6 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
       "best_value"
     ]
   },
@@ -58748,8 +58747,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Sam Darnold|passing_yards|15": {
@@ -59040,5 +59038,32 @@
     "hit": null,
     "graded_at": null,
     "td_rule": "scoring"
+  },
+  "Jakobi Meyers|receiving_yards|15": {
+    "player": "Jakobi Meyers",
+    "team": "JAX",
+    "opponent": "HOU",
+    "week": 15,
+    "stat": "receiving_yards",
+    "projected": 55.4,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 31.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 23.9,
+    "model_prob": 0.8212,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-18 16:01 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   }
 }
