@@ -63,7 +63,7 @@
       "receiving_yards": 0.5
     },
     "Josh Allen": {
-      "passing_yards": 256.5,
+      "passing_yards": 255.5,
       "rushing_yards": 42.5
     },
     "Caleb Williams": {
@@ -200,7 +200,7 @@
       "receiving_yards": 14.5
     },
     "Jakobi Meyers": {
-      "receiving_yards": 37.5,
+      "receiving_yards": 36.5,
       "receptions": 3.5
     },
     "Xavier Hutchinson": {
@@ -286,7 +286,7 @@
       "receptions": 1.5
     },
     "Justice Hill": {
-      "receiving_yards": 16.5,
+      "receiving_yards": 17.5,
       "rushing_yards": 14.5
     },
     "Darnell Washington": {
@@ -294,7 +294,8 @@
       "receptions": 1.5
     },
     "Josh Cuevas": {
-      "receiving_yards": 11.5
+      "receiving_yards": 11.5,
+      "receptions": 1.5
     },
     "Michael Pittman Jr.": {
       "receiving_yards": 10.5
@@ -360,7 +361,7 @@
       "receiving_yards": 6.5
     },
     "Joe Burrow": {
-      "passing_yards": 306.5,
+      "passing_yards": 307.5,
       "rushing_yards": 9.5
     },
     "Bryce Young": {
@@ -427,7 +428,8 @@
       "rushing_yards": 12.5
     },
     "Malik Nabers": {
-      "receiving_yards": 64.5
+      "receiving_yards": 64.5,
+      "receptions": 5.5
     },
     "Harold Fannin Jr.": {
       "receiving_yards": 52.5
@@ -477,14 +479,14 @@
       "receiving_yards": 44.5
     },
     "Greg Dulcich": {
-      "receiving_yards": 26.5
-    },
-    "Chris Bell": {
-      "receiving_yards": 23.5
+      "receiving_yards": 27.5
     },
     "Savion Williams": {
       "receiving_yards": 22.5,
       "rushing_yards": 7.5
+    },
+    "Chris Bell": {
+      "receiving_yards": 22.5
     },
     "Jonnu Smith": {
       "receiving_yards": 14.5,
@@ -492,6 +494,11 @@
     },
     "Kevin Coleman Jr.": {
       "receiving_yards": 12.5,
+      "receptions": 1.5
+    },
+    "Chris Brooks": {
+      "receiving_yards": 9.5,
+      "rushing_yards": 7.5,
       "receptions": 1.5
     },
     "Mark Redman": {
@@ -532,10 +539,10 @@
       "receiving_yards": 34.5,
       "receptions": 3.5
     },
-    "Treylon Burks": {
-      "receiving_yards": 28.5
-    },
     "Jahan Dotson": {
+      "receiving_yards": 27.5
+    },
+    "Treylon Burks": {
       "receiving_yards": 27.5
     },
     "Austin Ekeler": {
@@ -604,7 +611,7 @@
       "receiving_yards": 15.5
     },
     "Elijah Higgins": {
-      "receiving_yards": 8.5
+      "receiving_yards": 9.5
     },
     "Bo Nix": {
       "passing_yards": 230.5,
@@ -651,10 +658,10 @@
       "receiving_yards": 21.5
     },
     "Evan Engram": {
-      "receiving_yards": 19.5
+      "receiving_yards": 18.5
     },
     "Jalen Nailor": {
-      "receiving_yards": 12.5
+      "receiving_yards": 11.5
     },
     "Adam Trautman": {
       "receiving_yards": 8.5
@@ -694,7 +701,7 @@
       "receptions": 3.5
     },
     "Ryan Flournoy": {
-      "receiving_yards": 29.5,
+      "receiving_yards": 27.5,
       "receptions": 3
     },
     "Colby Parkinson": {
@@ -711,7 +718,7 @@
       "rushing_yards": 0.5
     },
     "Jared Goff": {
-      "passing_yards": 233.5,
+      "passing_yards": 232.5,
       "rushing_yards": 2.5
     },
     "Justin Jefferson": {
@@ -732,7 +739,7 @@
       "receiving_yards": 43.5
     },
     "Jordan Addison": {
-      "receiving_yards": 42.5,
+      "receiving_yards": 43.5,
       "receptions": 3.5
     },
     "Jordan Mason": {
@@ -804,10 +811,10 @@
     "Cyrus Allen": {
       "receiving_yards": 19.5
     },
-    "Noah Gray": {
-      "receiving_yards": 15.5
-    },
     "Xavier Worthy": {
+      "receiving_yards": 14.5
+    },
+    "Noah Gray": {
       "receiving_yards": 14.5
     },
     "Emmett Johnson": {
@@ -822,9 +829,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7489,
-    "matched_props": 371,
-    "excluded_goblin_demon_lines": 6062,
+    "total_projections_returned": 7510,
+    "matched_props": 376,
+    "excluded_goblin_demon_lines": 6075,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -863,5 +870,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-18T06:20:46.410079+00:00"
+  "fetched_at": "2026-12-18T06:40:45.734559+00:00"
 }
