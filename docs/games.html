@@ -12,7 +12,7 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>Games — Prop Edge Board</title>
-  <link rel="stylesheet" href="static/style.css?v=1797703229">
+  <link rel="stylesheet" href="static/style.css?v=1797704431">
 </head>
 <body>
   <header class="site-head">
@@ -78,7 +78,7 @@
   <button class="pk-stat-btn" data-gt="moneyline">MONEYLINE</button>
   <button class="pk-stat-btn" data-gt="spread">SPREAD</button>
   <button class="pk-stat-btn" data-gt="total">TOTAL</button>
-  <button class="pk-stat-btn" data-gt="edges">EDGES</button>
+  <button class="pk-stat-btn" data-gt="edges">EDGES (1)</button>
   <button class="pk-stat-btn" data-gt="all">ALL GAMES</button>
   <button class="pk-stat-btn gm-live-btn" data-gt="live"><i class="live-dot"></i>LIVE</button>
 </div>
@@ -601,7 +601,7 @@
     in between. FanDuel updates about once a day here, so prices older than 8 hours are skipped. Treat edges as leads; every one
     is recorded and graded below, 1U each.</div>
   <div class="pz-board gm-board">
-    <div class="pz-fam"><em>EDGES RECORD</em><b>21&ndash;16</b><small>2 pending</small></div>
+    <div class="pz-fam"><em>EDGES RECORD</em><b>21&ndash;16</b><small>3 pending</small></div>
     <div class="pz-fam"><em>UNITS</em><b class="stat-good">+1.70U</b><small>+4.6% per unit</small></div>
     <div class="pz-fam"><em>HIT RATE</em><b>56.8%</b><small>vs 55.7% fair</small></div>
     <div class="pz-fam"><em>MODEL AGREED</em><b>13&ndash;12</b><small>+1.87U</small></div>
@@ -609,19 +609,32 @@
   
 
   <h3>+EV on Kalshi</h3>
-  <p class="notice compact">No +EV prices right now: Kalshi and FanDuel agree within the fee on all 76 matched bets. Refreshes every 20 minutes.</p>
+  
+  <div class="table-wrap"><div class="table-scroll"><table class="stat-table">
+    <thead><tr><th>Bet</th><th class="num">Better than fair</th><th class="num">Real chance</th><th class="hide-sm">Our model</th><th class="hide-sm">Fair from</th></tr></thead>
+    <tbody><tr>
+      <td><b>MIA @ GB: GB wins</b> <span class="gp-chip">GOOD PRICE</span><div class="small dim">Kalshi: YES GB at 89%</div></td>
+      <td class="num stat-good"><b>about 3%</b></td>
+      <td class="num">92%</td>
+      <td class="hide-sm small"><span class="stat-bad">86% disagrees</span></td>
+      <td class="hide-sm small dim">FanDuel +810/-1350</td></tr></tbody>
+  </table></div></div>
+  <p class="small dim">Checked 76 Kalshi bets that FanDuel also prices. Listed: Kalshi's price, fee included, at least 2% cheaper than the bet is really worth. <b>Real chance</b> = FanDuel's odds with their cut removed. <b>Better than fair</b> = roughly what each unit returns on average over many bets.</p>
+  
 
   
 
   <h3>Arbitrage</h3>
-  <p class="small dim">None right now. Closest: 1.5% short of a sure profit.</p>
+  <p class="small dim">None right now. Closest: 0.7% short of a sure profit.</p>
 
   
 
-  <details class="info-collapse"><summary>Recorded edges (39 most recent)</summary>
+  <details class="info-collapse"><summary>Recorded edges (40 most recent)</summary>
   <div class="table-wrap"><div class="table-scroll"><table class="stat-table">
     <thead><tr><th>Week</th><th>Bet</th><th class="num">Edge when seen</th><th>Result</th><th class="num">Units</th></tr></thead>
-    <tbody><tr><td>W15</td><td>NYJ @ ARI: NYJ wins <span class="dim small">YES NYJ at 68%</span></td><td class="num">+2.6%</td>
+    <tbody><tr><td>W15</td><td>MIA @ GB: GB wins <span class="dim small">YES GB at 89%</span></td><td class="num">+2.7%</td>
+      <td class="">PENDING</td>
+      <td class="num">&ndash;</td></tr><tr><td>W15</td><td>NYJ @ ARI: NYJ wins <span class="dim small">YES NYJ at 68%</span></td><td class="num">+2.6%</td>
       <td class="">PENDING</td>
       <td class="num">&ndash;</td></tr><tr><td>W15</td><td>SEA @ PHI: SEA wins <span class="dim small">YES SEA at 85%</span></td><td class="num">+2.4%</td>
       <td class="">PENDING</td>
@@ -3293,7 +3306,7 @@
     </div>
     
     <div class="foot-row foot-dim">
-      BUILD: 2026-12-19 18:00 UTC &middot; BATCH: AUTO &middot; via GitHub Actions
+      BUILD: 2026-12-19 18:20 UTC &middot; BATCH: AUTO &middot; via GitHub Actions
     </div>
   </footer>
 </body>
