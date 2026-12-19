@@ -57699,9 +57699,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Brock Purdy|passing_yards|15": {
     "player": "Brock Purdy",
@@ -57867,7 +57865,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "Isaiah Likely|receiving_yards|15": {
     "player": "Isaiah Likely",
@@ -58545,7 +58545,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
     ]
   },
   "DK Metcalf|receiving_yards|15": {
@@ -58747,8 +58748,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Sam Darnold|passing_yards|15": {
