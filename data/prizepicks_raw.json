@@ -27,7 +27,7 @@
     },
     "Emanuel Wilson": {
       "rushing_yards": 38.5,
-      "receiving_yards": 3.5
+      "receiving_yards": 2.5
     },
     "Makai Lemon": {
       "receiving_yards": 27.5
@@ -65,7 +65,7 @@
       "rushing_yards": 17.5
     },
     "Josh Allen": {
-      "passing_yards": 251.5,
+      "passing_yards": 250.5,
       "rushing_yards": 42.5
     },
     "James Cook III": {
@@ -108,7 +108,7 @@
       "receiving_yards": 22.5
     },
     "Keon Coleman": {
-      "receiving_yards": 18.5,
+      "receiving_yards": 17.5,
       "receptions": 1.5
     },
     "Ty Johnson": {
@@ -190,7 +190,7 @@
       "rushing_yards": 11.5
     },
     "Quinn Ewers": {
-      "passing_yards": 178.5,
+      "passing_yards": 179.5,
       "rushing_yards": 6.5
     },
     "Nico Collins": {
@@ -208,13 +208,13 @@
       "rushing_yards": 38.5,
       "receiving_yards": 14.5
     },
-    "Xavier Hutchinson": {
-      "receiving_yards": 33.5,
-      "receptions": 3
-    },
     "Tank Dell": {
       "receiving_yards": 31.5,
       "receptions": 2.5
+    },
+    "Xavier Hutchinson": {
+      "receiving_yards": 30.5,
+      "receptions": 3
     },
     "Jakobi Meyers": {
       "receiving_yards": 28.5
@@ -273,7 +273,7 @@
       "receptions": 3
     },
     "DK Metcalf": {
-      "receiving_yards": 50.5,
+      "receiving_yards": 49.5,
       "receptions": 3.5
     },
     "Rico Dowdle": {
@@ -289,7 +289,11 @@
       "receiving_yards": 22.5
     },
     "Germie Bernard": {
-      "receiving_yards": 20.5
+      "receiving_yards": 21.5
+    },
+    "Ja'Kobi Lane": {
+      "receiving_yards": 19.5,
+      "receptions": 1.5
     },
     "Justice Hill": {
       "receiving_yards": 18.5,
@@ -298,10 +302,6 @@
     "Mark Andrews": {
       "receiving_yards": 18.5,
       "receptions": 2.5
-    },
-    "Ja'Kobi Lane": {
-      "receiving_yards": 18.5,
-      "receptions": 1.5
     },
     "Darnell Washington": {
       "receiving_yards": 14.5,
@@ -868,9 +868,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8873,
+    "total_projections_returned": 8878,
     "matched_props": 389,
-    "excluded_goblin_demon_lines": 7143,
+    "excluded_goblin_demon_lines": 7149,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -909,5 +909,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-19T15:00:52.609726+00:00"
+  "fetched_at": "2026-12-19T15:20:50.589478+00:00"
 }
