@@ -61,13 +61,13 @@
     "Tory Horton": {
       "receptions": 0.5
     },
-    "Josh Allen": {
-      "passing_yards": 254.5,
-      "rushing_yards": 42.5
-    },
     "Caleb Williams": {
       "passing_yards": 253.5,
       "rushing_yards": 17.5
+    },
+    "Josh Allen": {
+      "passing_yards": 251.5,
+      "rushing_yards": 40.5
     },
     "James Cook III": {
       "rushing_yards": 90.5,
@@ -137,7 +137,8 @@
       "rushing_yards": 48.5
     },
     "Carnell Tate": {
-      "receiving_yards": 80.5
+      "receiving_yards": 80.5,
+      "receptions": 5.5
     },
     "Tony Pollard": {
       "rushing_yards": 76.5,
@@ -205,7 +206,7 @@
     },
     "Woody Marks": {
       "rushing_yards": 38.5,
-      "receiving_yards": 14.5
+      "receiving_yards": 15.5
     },
     "Xavier Hutchinson": {
       "receiving_yards": 32.5,
@@ -223,7 +224,7 @@
       "receiving_yards": 6.5
     },
     "Marvin Harrison Jr.": {
-      "receiving_yards": 26.5,
+      "receiving_yards": 27.5,
       "receptions": 2.5
     },
     "Dalton Schultz": {
@@ -399,7 +400,7 @@
     },
     "Chase Brown": {
       "rushing_yards": 56.5,
-      "receiving_yards": 30.5,
+      "receiving_yards": 29.5,
       "receptions": 4
     },
     "Tommy Tremble": {
@@ -510,25 +511,25 @@
       "rushing_yards": 44.5
     },
     "Chris Bell": {
-      "receiving_yards": 24.5
+      "receiving_yards": 25.5
     },
     "Savion Williams": {
       "receiving_yards": 22.5,
       "rushing_yards": 8.5
     },
-    "Greg Dulcich": {
-      "receiving_yards": 21.5,
-      "receptions": 2.5
-    },
     "Jaylen Wright": {
       "rushing_yards": 21.5,
       "receiving_yards": 3.5
+    },
+    "Greg Dulcich": {
+      "receiving_yards": 20.5,
+      "receptions": 2.5
     },
     "Kevin Coleman Jr.": {
       "receiving_yards": 15.5
     },
     "Jonnu Smith": {
-      "receiving_yards": 15.5
+      "receiving_yards": 14.5
     },
     "Ollie Gordon II": {
       "receiving_yards": 9.5
@@ -536,12 +537,12 @@
     "Mark Redman": {
       "receiving_yards": 7.5
     },
+    "Jalen Tolbert": {
+      "receiving_yards": 7.5
+    },
     "Chris Brooks": {
       "receiving_yards": 6.5,
       "rushing_yards": 5.5
-    },
-    "Jalen Tolbert": {
-      "receiving_yards": 6.5
     },
     "Bo Melton": {
       "receptions": 0.5,
@@ -736,7 +737,7 @@
       "receiving_yards": 12.5
     },
     "Konata Mumpfield": {
-      "receiving_yards": 51.5,
+      "receiving_yards": 49.5,
       "receptions": 3.5
     },
     "Kyren Williams": {
@@ -880,9 +881,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8926,
-    "matched_props": 393,
-    "excluded_goblin_demon_lines": 7194,
+    "total_projections_returned": 9014,
+    "matched_props": 394,
+    "excluded_goblin_demon_lines": 7274,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -921,5 +922,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-19T18:40:50.969388+00:00"
+  "fetched_at": "2026-12-19T19:00:54.462956+00:00"
 }
