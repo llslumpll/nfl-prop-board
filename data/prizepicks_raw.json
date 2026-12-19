@@ -14,15 +14,15 @@
       "receptions": 1.5
     },
     "Rome Odunze": {
-      "receiving_yards": 63.5,
+      "receiving_yards": 64.5,
       "receptions": 4.5
+    },
+    "DJ Moore": {
+      "receiving_yards": 60.5
     },
     "Luther Burden III": {
       "receiving_yards": 59.5,
       "rushing_yards": 0.5
-    },
-    "DJ Moore": {
-      "receiving_yards": 59.5
     },
     "Khalil Shakir": {
       "receiving_yards": 55.5,
@@ -33,13 +33,13 @@
       "receiving_yards": 17.5,
       "receptions": 2.5
     },
-    "Dalton Kincaid": {
-      "receiving_yards": 40.5,
-      "receptions": 3.5
-    },
     "Kyle Monangai": {
-      "rushing_yards": 38.5,
-      "receiving_yards": 7.5
+      "rushing_yards": 39.5,
+      "receiving_yards": 6.5
+    },
+    "Dalton Kincaid": {
+      "receiving_yards": 39.5,
+      "receptions": 3.5
     },
     "Kalif Raymond": {
       "receiving_yards": 28.5
@@ -48,7 +48,7 @@
       "receiving_yards": 21.5
     },
     "Keon Coleman": {
-      "receiving_yards": 17.5,
+      "receiving_yards": 18.5,
       "receptions": 1.5
     },
     "Ty Johnson": {
@@ -61,12 +61,12 @@
     "Zavion Thomas": {
       "receiving_yards": 8.5
     },
+    "Tyrell Shavers": {
+      "receiving_yards": 3.5,
+      "receptions": 0.5
+    },
     "Qadir Ismail": {
       "receiving_yards": 3.5
-    },
-    "Tyrell Shavers": {
-      "receiving_yards": 2.5,
-      "receptions": 0.5
     },
     "Ray Davis": {
       "rushing_yards": 2.5
@@ -128,6 +128,9 @@
     },
     "Daniel Bellinger": {
       "receiving_yards": 9.5
+    },
+    "Nicholas Singleton": {
+      "rushing_yards": 3.5
     },
     "C.J. Stroud": {
       "passing_yards": 250.5,
@@ -192,7 +195,7 @@
     },
     "Travis Hunter": {
       "receiving_yards": 4.5,
-      "rushing_yards": 1.5
+      "rushing_yards": 2.5
     },
     "Nate Boerkircher": {
       "receiving_yards": 3.5
@@ -210,7 +213,7 @@
     },
     "Zay Flowers": {
       "receiving_yards": 78.5,
-      "receptions": 5.5
+      "receptions": 6
     },
     "Derrick Henry": {
       "rushing_yards": 61.5,
@@ -227,7 +230,7 @@
       "receptions": 3.5
     },
     "Rico Dowdle": {
-      "rushing_yards": 28.5,
+      "rushing_yards": 29.5,
       "receiving_yards": 8.5,
       "receptions": 1.5
     },
@@ -382,10 +385,10 @@
     "Andrei Iosivas": {
       "receiving_yards": 10.5
     },
-    "Drew Sample": {
-      "receiving_yards": 8.5
-    },
     "Colbie Young": {
+      "receiving_yards": 7.5
+    },
+    "Drew Sample": {
       "receiving_yards": 7.5
     },
     "Dohnte Meyers": {
@@ -510,7 +513,7 @@
     },
     "Chris Brooks": {
       "receiving_yards": 6.5,
-      "rushing_yards": 5.5
+      "rushing_yards": 3.5
     },
     "Mark Redman": {
       "receiving_yards": 0.5,
@@ -552,7 +555,7 @@
       "receptions": 3.5
     },
     "Antonio Williams": {
-      "receiving_yards": 32.5
+      "receiving_yards": 33.5
     },
     "Treylon Burks": {
       "receiving_yards": 27.5
@@ -623,7 +626,7 @@
       "receptions": 2.5
     },
     "Reggie Virgil": {
-      "receiving_yards": 21.5,
+      "receiving_yards": 20.5,
       "receptions": 1.5
     },
     "Simi Fehoko": {
@@ -777,7 +780,7 @@
       "receptions": 3.5
     },
     "Amon-Ra St. Brown": {
-      "receiving_yards": 74.5,
+      "receiving_yards": 75.5,
       "receptions": 7
     },
     "Jameson Williams": {
@@ -810,8 +813,7 @@
       "receiving_yards": 6.5
     },
     "Cody White": {
-      "receiving_yards": 2.5,
-      "receptions": 0.5
+      "receiving_yards": 2.5
     },
     "Patrick Mahomes": {
       "passing_yards": 225.5,
@@ -881,9 +883,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8898,
+    "total_projections_returned": 8901,
     "matched_props": 394,
-    "excluded_goblin_demon_lines": 7221,
+    "excluded_goblin_demon_lines": 7225,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -922,5 +924,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-19T22:20:44.737992+00:00"
+  "fetched_at": "2026-12-19T22:40:48.687808+00:00"
 }
