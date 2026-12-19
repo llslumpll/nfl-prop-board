@@ -57359,9 +57359,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Saquon Barkley|rushing_yards|15": {
     "player": "Saquon Barkley",
@@ -59063,6 +59061,33 @@
     "graded_at": null,
     "best5_tags": [
       "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Raheim Sanders|rushing_yards|15": {
+    "player": "Raheim Sanders",
+    "team": "CLE",
+    "opponent": "NYG",
+    "week": 15,
+    "stat": "rushing_yards",
+    "projected": 23.5,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 47.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -24.0,
+    "model_prob": 0.1415,
+    "signals": {
+      "injury_flagged": "Limited Participation in Practice",
+      "usage_trend": "up",
+      "opportunity_signal": true
+    },
+    "frozen_at": "2026-12-19 18:41 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
       "highest_confidence"
     ]
   }
