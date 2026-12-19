@@ -26,7 +26,7 @@
       "receiving_yards": 4.5
     },
     "Emanuel Wilson": {
-      "rushing_yards": 37.5,
+      "rushing_yards": 38,
       "receiving_yards": 2.5
     },
     "Makai Lemon": {
@@ -258,7 +258,7 @@
     },
     "Mason Rudolph": {
       "passing_yards": 201.5,
-      "rushing_yards": 4.5
+      "rushing_yards": 5.5
     },
     "Zay Flowers": {
       "receiving_yards": 78.5,
@@ -270,12 +270,12 @@
       "receptions": 1.5
     },
     "Jaylen Warren": {
-      "rushing_yards": 62.5,
-      "receiving_yards": 17.5,
+      "rushing_yards": 59.5,
+      "receiving_yards": 16.5,
       "receptions": 3
     },
     "DK Metcalf": {
-      "receiving_yards": 49.5,
+      "receiving_yards": 48.5,
       "receptions": 3.5
     },
     "Rico Dowdle": {
@@ -291,7 +291,7 @@
       "receiving_yards": 22.5
     },
     "Germie Bernard": {
-      "receiving_yards": 20.5
+      "receiving_yards": 21.5
     },
     "Justice Hill": {
       "receiving_yards": 18.5,
@@ -313,11 +313,11 @@
       "receiving_yards": 11.5,
       "receptions": 1.5
     },
-    "Michael Pittman Jr.": {
-      "receiving_yards": 10.5
-    },
     "Matt Hibner": {
       "receiving_yards": 10.5
+    },
+    "Michael Pittman Jr.": {
+      "receiving_yards": 9.5
     },
     "Baker Mayfield": {
       "passing_yards": 234.5,
@@ -573,7 +573,7 @@
       "receiving_yards": 29.5
     },
     "Jahan Dotson": {
-      "receiving_yards": 23.5
+      "receiving_yards": 24.5
     },
     "Austin Ekeler": {
       "rushing_yards": 17.5,
@@ -867,9 +867,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8700,
+    "total_projections_returned": 8723,
     "matched_props": 390,
-    "excluded_goblin_demon_lines": 7026,
+    "excluded_goblin_demon_lines": 7049,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -885,6 +885,7 @@
       "halves with 150+ pass yards",
       "halves with 25+ receiving yards",
       "halves with 25+ rush yards",
+      "halves with 40+ receiving yards",
       "int",
       "int (combo)",
       "kicking points",
@@ -899,8 +900,7 @@
       "pass tds",
       "pass yards",
       "pass yards (combo)",
-      "pass+rush yds",
-      "pass+rush+rec tds"
+      "pass+rush yds"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -908,5 +908,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-19T04:21:01.441308+00:00"
+  "fetched_at": "2026-12-19T04:40:54.596728+00:00"
 }
