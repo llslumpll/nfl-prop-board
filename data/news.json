@@ -1276,7 +1276,150 @@
    "week": 14
   }
  },
- "15": {},
+ "15": {
+  "Bucky Irving|TB": {
+   "opp": "NO",
+   "out": "Bucky Irving",
+   "plays": [],
+   "pos": "RB",
+   "seen": "2026-12-19 14:51 UTC",
+   "team": "TB",
+   "week": 15
+  },
+  "Quinshon Judkins|CLE": {
+   "opp": "NYG",
+   "out": "Quinshon Judkins",
+   "plays": [
+    {
+     "bump": 174,
+     "call": "OVER",
+     "line": 26.5,
+     "moved": false,
+     "n_wo": 1,
+     "now": 26.5,
+     "player": "Dylan Sampson",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 16.4,
+     "without": 45
+    },
+    {
+     "bump": 120,
+     "call": "OVER",
+     "line": 28.5,
+     "n_wo": 1,
+     "player": "Dylan Sampson",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 25.4,
+     "without": 56
+    },
+    {
+     "bump": 42,
+     "call": "OVER",
+     "line": 18.5,
+     "n_wo": 2,
+     "player": "Jerry Jeudy",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 29.5,
+     "without": 42
+    },
+    {
+     "bump": 1238,
+     "call": "OVER",
+     "line": 45.5,
+     "moved": false,
+     "n_wo": 1,
+     "now": 45.5,
+     "player": "Raheim Sanders",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 8,
+     "without": 107
+    },
+    {
+     "bump": 131,
+     "call": "OVER",
+     "line": 220.5,
+     "moved": false,
+     "n_wo": 1,
+     "now": 220.5,
+     "player": "Shedeur Sanders",
+     "result": null,
+     "short": "PASS YDS",
+     "stat": "passing_yards",
+     "with": 101.6,
+     "without": 235
+    },
+    {
+     "bump": 12,
+     "call": "OVER",
+     "line": 29.5,
+     "n_wo": 1,
+     "player": "Shedeur Sanders",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 20.6,
+     "without": 23
+    }
+   ],
+   "pos": "RB",
+   "seen": "2026-12-19 14:51 UTC",
+   "team": "CLE",
+   "week": 15
+  },
+  "Trevor Lawrence|JAX": {
+   "opp": "HOU",
+   "out": "Trevor Lawrence",
+   "plays": [],
+   "pos": "QB",
+   "seen": "2026-12-19 14:51 UTC",
+   "team": "JAX",
+   "week": 15
+  },
+  "Tyler Shough|NO": {
+   "opp": "TB",
+   "out": "Tyler Shough",
+   "plays": [
+    {
+     "bump": 73,
+     "call": "OVER",
+     "line": 22.5,
+     "n_wo": 2,
+     "player": "Audric Estime",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 33,
+     "without": 57
+    },
+    {
+     "bump": 15,
+     "call": "OVER",
+     "line": 25.5,
+     "moved": false,
+     "n_wo": 2,
+     "now": 25.5,
+     "player": "Juwan Johnson",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 31.7,
+     "without": 36.5
+    }
+   ],
+   "pos": "QB",
+   "seen": "2026-12-19 14:51 UTC",
+   "team": "NO",
+   "week": 15
+  }
+ },
  "9": {
   "Brian Robinson|ATL": {
    "opp": "CIN",
