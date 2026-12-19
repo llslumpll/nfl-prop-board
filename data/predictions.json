@@ -57554,10 +57554,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Andy Dalton|passing_yards|15": {
     "player": "Andy Dalton",
@@ -58544,8 +58541,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "DK Metcalf|receiving_yards|15": {
@@ -58618,7 +58614,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Malik Nabers|receiving_yards|15": {
     "player": "Malik Nabers",
@@ -58669,7 +58667,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
     ]
   },
   "Kedon Slovis|passing_yards|15": {
@@ -58746,7 +58745,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "Sam Darnold|passing_yards|15": {
