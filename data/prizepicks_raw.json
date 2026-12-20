@@ -47,10 +47,10 @@
       "rushing_yards": 23.5,
       "receiving_yards": 0.5
     },
-    "Ashton Dulin": {
-      "receiving_yards": 14.5
-    },
     "Deion Burks": {
+      "receiving_yards": 13.5
+    },
+    "Ashton Dulin": {
       "receiving_yards": 13.5
     },
     "Calvin Ridley": {
@@ -60,7 +60,7 @@
       "receiving_yards": 9.5
     },
     "Nicholas Singleton": {
-      "rushing_yards": 2.5
+      "rushing_yards": 3.5
     },
     "C.J. Stroud": {
       "passing_yards": 250.5,
@@ -157,7 +157,7 @@
       "receptions": 3
     },
     "DK Metcalf": {
-      "receiving_yards": 48.5,
+      "receiving_yards": 51.5,
       "receptions": 3.5
     },
     "Rico Dowdle": {
@@ -602,7 +602,7 @@
       "receptions": 3.5
     },
     "Tre Tucker": {
-      "receiving_yards": 27.5
+      "receiving_yards": 28.5
     },
     "Mike Washington Jr.": {
       "rushing_yards": 27.5
@@ -627,12 +627,12 @@
     "Adam Trautman": {
       "receiving_yards": 7.5
     },
-    "Marvin Mims Jr.": {
-      "receiving_yards": 6.5,
-      "rushing_yards": 1.5
-    },
     "Tyler Badie": {
       "rushing_yards": 5.5
+    },
+    "Marvin Mims Jr.": {
+      "receiving_yards": 5.5,
+      "rushing_yards": 1.5
     },
     "Troy Franklin": {
       "receiving_yards": 5.5
@@ -817,9 +817,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8281,
+    "total_projections_returned": 8285,
     "matched_props": 366,
-    "excluded_goblin_demon_lines": 6709,
+    "excluded_goblin_demon_lines": 6713,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -858,5 +858,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-20T04:00:54.455045+00:00"
+  "fetched_at": "2026-12-20T04:20:53.940653+00:00"
 }
