@@ -3523,7 +3523,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-20 15:04 UTC",
+   "updated": "2026-12-20 15:21 UTC",
    "week": 15
   },
   "props-2": {
@@ -3569,7 +3569,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-20 15:04 UTC",
+   "updated": "2026-12-20 15:21 UTC",
    "week": 15
   },
   "props-3": {
@@ -3742,7 +3742,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-20 15:04 UTC",
+   "updated": "2026-12-20 15:21 UTC",
    "week": 15
   },
   "td-2": {
@@ -3782,7 +3782,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-20 15:04 UTC",
+   "updated": "2026-12-20 15:21 UTC",
    "week": 15
   },
   "td-3": {
@@ -3834,7 +3834,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-20 15:04 UTC",
+   "updated": "2026-12-20 15:21 UTC",
    "week": 15
   },
   "td-4": {
@@ -3898,7 +3898,68 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-20 15:04 UTC",
+   "updated": "2026-12-20 15:21 UTC",
+   "week": 15
+  },
+  "value-3": {
+   "chance": 0.1728,
+   "decimal": 6.0,
+   "ev": 0.037,
+   "family": "value",
+   "good": true,
+   "id": "value-3",
+   "legs": [
+    {
+     "call": "OVER",
+     "chance": 0.557,
+     "conf": 0.697,
+     "game": "IND@TEN",
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "prop",
+     "label": "Anthony Richardson Sr. OVER 196.5 PASS YDS",
+     "line": 196.5,
+     "n": 149,
+     "player": "Anthony Richardson Sr.",
+     "projected": 240.6,
+     "stat": "passing_yards",
+     "team": "IND"
+    },
+    {
+     "call": "OVER",
+     "chance": 0.557,
+     "conf": 0.593,
+     "game": "DET@MIN",
+     "kickoff": "2026-12-21T01:20:00+00:00",
+     "kind": "prop",
+     "label": "Jared Goff OVER 238.5 PASS YDS",
+     "line": 238.5,
+     "n": 149,
+     "player": "Jared Goff",
+     "projected": 254.2,
+     "stat": "passing_yards",
+     "team": "DET"
+    },
+    {
+     "call": "OVER",
+     "chance": 0.557,
+     "conf": 0.579,
+     "game": "NO@TB",
+     "kickoff": "2026-12-20T18:00:00+00:00",
+     "kind": "prop",
+     "label": "Baker Mayfield OVER 229.5 PASS YDS",
+     "line": 229.5,
+     "n": 149,
+     "player": "Baker Mayfield",
+     "projected": 245.0,
+     "stat": "passing_yards",
+     "team": "TB"
+    }
+   ],
+   "name": "Good price",
+   "size": 3,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-20 15:21 UTC",
    "week": 15
   }
  },
