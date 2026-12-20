@@ -24,10 +24,6 @@
       "receiving_yards": 48.5,
       "receptions": 3.5
     },
-    "Jordan Mason": {
-      "rushing_yards": 43.5,
-      "receiving_yards": 2.5
-    },
     "T.J. Hockenson": {
       "receiving_yards": 43.5,
       "receptions": 4.5
@@ -35,6 +31,10 @@
     "Jordan Addison": {
       "receiving_yards": 43.5,
       "receptions": 3.5
+    },
+    "Jordan Mason": {
+      "rushing_yards": 42.5,
+      "receiving_yards": 2.5
     },
     "Sam LaPorta": {
       "receiving_yards": 36.5,
@@ -55,6 +55,10 @@
     },
     "Jacob Saylors": {
       "rushing_yards": 3.5
+    },
+    "Brock Wright": {
+      "receiving_yards": 0.5,
+      "receptions": 0.5
     },
     "Patrick Mahomes": {
       "passing_yards": 225.5,
@@ -122,9 +126,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 1274,
-    "matched_props": 53,
-    "excluded_goblin_demon_lines": 1031,
+    "total_projections_returned": 1284,
+    "matched_props": 55,
+    "excluded_goblin_demon_lines": 1039,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -163,5 +167,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-20T22:01:06.969286+00:00"
+  "fetched_at": "2026-12-20T22:20:54.938142+00:00"
 }
