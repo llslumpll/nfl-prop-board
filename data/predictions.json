@@ -60574,5 +60574,28 @@
     "actual": null,
     "hit": null,
     "graded_at": null
+  },
+  "Jameson Williams|receiving_yards|15": {
+    "player": "Jameson Williams",
+    "team": "DET",
+    "opponent": "MIN",
+    "week": 15,
+    "stat": "receiving_yards",
+    "projected": 53.8,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 48.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 5.3,
+    "model_prob": 0.5513,
+    "signals": {
+      "usage_trend": "up",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-20 21:41 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
