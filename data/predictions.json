@@ -60551,5 +60551,28 @@
     "actual": null,
     "hit": null,
     "graded_at": null
+  },
+  "Mike Washington Jr.|rushing_yards|15": {
+    "player": "Mike Washington Jr.",
+    "team": "LV",
+    "opponent": "DEN",
+    "week": 15,
+    "stat": "rushing_yards",
+    "projected": 37.9,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 26.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 11.4,
+    "model_prob": 0.6949,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-20 21:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
