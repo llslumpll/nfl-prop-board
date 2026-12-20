@@ -946,6 +946,7 @@
    "fair": 0.8731,
    "first_ev": 0.0243,
    "first_seen": "2026-12-16 06:49 UTC",
+   "hit": true,
    "home": "PHI",
    "kalshi": "YES SEA at 84%",
    "kickoff": "2026-12-19T22:00:00+00:00",
@@ -957,7 +958,8 @@
    "model_agrees": false,
    "ref": "FanDuel -820/+570",
    "side": "SEA ML",
-   "status": "pending",
+   "status": "graded",
+   "units": 0.1773,
    "week": 15
   },
   "total|MIA @ GB: UNDER 42.5": {
@@ -989,6 +991,7 @@
    "fair": 0.5116,
    "first_ev": 0.0284,
    "first_seen": "2026-12-19 21:20 UTC",
+   "hit": false,
    "home": "PHI",
    "kalshi": "NO over 39.5 at 47%",
    "kickoff": "2026-12-19T22:00:00+00:00",
@@ -1000,7 +1003,8 @@
    "model_agrees": false,
    "ref": "FanDuel 39.5 (-105/-115)",
    "side": "UNDER 39.5",
-   "status": "pending",
+   "status": "graded",
+   "units": -1.0,
    "week": 15
   }
  }

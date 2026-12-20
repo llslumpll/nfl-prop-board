@@ -14122,8 +14122,15 @@
     "reason": "Real net-points-per-game model projects a -4.1-point margin and a 43.3 total. No other real situational signal stood out beyond the core scoring model this week.",
     "frozen_at": "2026-12-09 00:23 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 17,
+      "away_score": 25,
+      "winner": "AWAY"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "SEA@PHI|team_spread|15": {
     "away_team": "SEA",
@@ -14143,8 +14150,15 @@
     "reason": "Real net-points-per-game model projects a -4.1-point margin and a 43.3 total. No other real situational signal stood out beyond the core scoring model this week. FanDuel's real line is adjacent to the 7-point key number -- a single common scoring play flips who covers.",
     "frozen_at": "2026-12-09 00:23 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 17,
+      "away_score": 25,
+      "actual_margin": -8
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "SEA@PHI|team_total|15": {
     "away_team": "SEA",
@@ -14164,8 +14178,15 @@
     "reason": "Real net-points-per-game model projects a -4.1-point margin and a 43.3 total. No other real situational signal stood out beyond the core scoring model this week.",
     "frozen_at": "2026-12-09 00:23 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 17,
+      "away_score": 25,
+      "actual_total": 42
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "CHI@BUF|team_moneyline|15": {
     "away_team": "CHI",
@@ -14185,8 +14206,15 @@
     "reason": "Real net-points-per-game model projects a +2.6-point margin and a 48.5 total. BUF's real offensive EPA/play (+0.10) against CHI's real defensive EPA/play allowed (-0.04) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. CHI's real record over their last games is trending up relative to their season pace. CHI is carrying real, meaningfully more Out/Doubtful designations than BUF this week -- a real health edge favoring BUF.",
     "frozen_at": "2026-12-09 00:23 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 34,
+      "away_score": 28,
+      "winner": "HOME"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "CHI@BUF|team_spread|15": {
     "away_team": "CHI",
@@ -14206,8 +14234,15 @@
     "reason": "Real net-points-per-game model projects a +2.6-point margin and a 48.5 total. BUF's real offensive EPA/play (+0.10) against CHI's real defensive EPA/play allowed (-0.04) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. CHI's real record over their last games is trending up relative to their season pace. CHI is carrying real, meaningfully more Out/Doubtful designations than BUF this week -- a real health edge favoring BUF. FanDuel's real line is adjacent to the 3-point key number -- a single common scoring play flips who covers.",
     "frozen_at": "2026-12-09 00:23 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 34,
+      "away_score": 28,
+      "actual_margin": 6
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "CHI@BUF|team_total|15": {
     "away_team": "CHI",
@@ -14227,8 +14262,15 @@
     "reason": "Real net-points-per-game model projects a +2.6-point margin and a 48.5 total. BUF's real offensive EPA/play (+0.10) against CHI's real defensive EPA/play allowed (-0.04) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. CHI's real record over their last games is trending up relative to their season pace. CHI is carrying real, meaningfully more Out/Doubtful designations than BUF this week -- a real health edge favoring BUF.",
     "frozen_at": "2026-12-09 00:23 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 34,
+      "away_score": 28,
+      "actual_total": 62
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "CIN@CAR|team_moneyline|15": {
     "away_team": "CIN",
