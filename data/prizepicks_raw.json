@@ -1,7 +1,7 @@
 {
   "props": {
     "Geno Smith": {
-      "passing_yards": 225.5,
+      "passing_yards": 229.5,
       "rushing_yards": 4.5
     },
     "Kedon Slovis": {
@@ -43,7 +43,7 @@
     },
     "Bam Knight": {
       "rushing_yards": 27.5,
-      "receiving_yards": 4.5
+      "receiving_yards": 3.5
     },
     "Mason Taylor": {
       "receiving_yards": 21.5,
@@ -76,7 +76,8 @@
       "receiving_yards": 8.5
     },
     "Brock Bowers": {
-      "receiving_yards": 61.5
+      "receiving_yards": 63.5,
+      "receptions": 5.5
     },
     "Jaylen Waddle": {
       "receiving_yards": 44.5
@@ -196,7 +197,7 @@
       "rushing_yards": 2.5
     },
     "Justin Jefferson": {
-      "receiving_yards": 88.5,
+      "receiving_yards": 90.5,
       "receptions": 7.5
     },
     "Jahmyr Gibbs": {
@@ -257,8 +258,8 @@
       "receptions": 2.5
     },
     "Rhamondre Stevenson": {
-      "rushing_yards": 45.5,
-      "receiving_yards": 18.5,
+      "rushing_yards": 53.5,
+      "receiving_yards": 17.5,
       "receptions": 3
     },
     "Travis Kelce": {
@@ -292,9 +293,6 @@
     "Eli Raridon": {
       "receiving_yards": 17.5
     },
-    "TreVeyon Henderson": {
-      "rushing_yards": 15.5
-    },
     "Xavier Worthy": {
       "receiving_yards": 14.5
     },
@@ -313,9 +311,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 3271,
+    "total_projections_returned": 3270,
     "matched_props": 140,
-    "excluded_goblin_demon_lines": 2657,
+    "excluded_goblin_demon_lines": 2656,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -354,5 +352,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-20T19:00:55.968865+00:00"
+  "fetched_at": "2026-12-20T19:21:11.273858+00:00"
 }
