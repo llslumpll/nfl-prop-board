@@ -109,7 +109,7 @@
       "receiving_yards": 23.5
     },
     "Brenton Strange": {
-      "receiving_yards": 22.5,
+      "receiving_yards": 23.5,
       "receptions": 2.5
     },
     "J.K. Dobbins": {
@@ -172,12 +172,12 @@
     "Rashod Bateman": {
       "receiving_yards": 21.5
     },
+    "Justice Hill": {
+      "receiving_yards": 19.5,
+      "rushing_yards": 16.5
+    },
     "Germie Bernard": {
       "receiving_yards": 19.5
-    },
-    "Justice Hill": {
-      "receiving_yards": 18.5,
-      "rushing_yards": 16.5
     },
     "Mark Andrews": {
       "receiving_yards": 18.5
@@ -444,7 +444,6 @@
       "receiving_yards": 7.5
     },
     "Chris Brooks": {
-      "receiving_yards": 6.5,
       "rushing_yards": 3.5
     },
     "Mark Redman": {
@@ -552,8 +551,7 @@
       "receiving_yards": 34.5
     },
     "Bam Knight": {
-      "rushing_yards": 28.5,
-      "receiving_yards": 4.5
+      "rushing_yards": 28.5
     },
     "Mason Taylor": {
       "receiving_yards": 21.5,
@@ -722,8 +720,7 @@
       "receiving_yards": 47.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 44.5,
-      "receptions": 4.5
+      "receiving_yards": 44.5
     },
     "Jordan Mason": {
       "rushing_yards": 42.5,
@@ -819,8 +816,8 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8396,
-    "matched_props": 368,
+    "total_projections_returned": 8393,
+    "matched_props": 365,
     "excluded_goblin_demon_lines": 6818,
     "sample_stat_types_seen": [
       "anytime tds",
@@ -860,5 +857,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-20T06:00:54.172238+00:00"
+  "fetched_at": "2026-12-20T06:20:46.648148+00:00"
 }
