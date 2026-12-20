@@ -57006,9 +57006,7 @@
     "hit": null,
     "graded_at": null,
     "td_rule": "scoring",
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Cam Ward|any_td|15": {
     "player": "Cam Ward",
@@ -58476,7 +58474,8 @@
     "graded_at": null,
     "td_rule": "scoring",
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
     ]
   },
   "Puka Nacua|any_td|15": {
