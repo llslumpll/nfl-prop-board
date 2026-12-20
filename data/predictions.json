@@ -56464,10 +56464,10 @@
     "stat": "receptions",
     "projected": 4.3,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 4.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -0.2,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Full Participation in Practice",
@@ -56477,7 +56477,9 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "line_attached_at": "2026-12-20 17:01 UTC",
+    "line_attach_note": "Projection frozen 2026-12-14 00:26 UTC; this prizepicks line was first seen 2026-12-20 17:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Ted Hurst III|receptions|15": {
     "player": "Ted Hurst III",
@@ -57364,9 +57366,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Saquon Barkley|rushing_yards|15": {
     "player": "Saquon Barkley",
@@ -58049,7 +58049,8 @@
     "line_attached_at": "2026-12-17 22:01 UTC",
     "line_attach_note": "Projection frozen 2026-12-15 23:06 UTC; this prizepicks line was first seen 2026-12-17 22:01 UTC, before kickoff. Call set from the frozen projection vs this line.",
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
     ]
   },
   "Khalil Shakir|receptions|15": {
@@ -58146,9 +58147,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ],
+    "best5_tags": [],
     "line_attached_at": "2026-12-15 23:21 UTC",
     "line_attach_note": "Projection frozen 2026-12-15 23:06 UTC; this prizepicks line was first seen 2026-12-15 23:21 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -59099,7 +59098,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Joe Burrow|passing_yards|15": {
     "player": "Joe Burrow",
