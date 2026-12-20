@@ -1,26 +1,26 @@
 {
   "props": {
-    "Caleb Williams": {
-      "passing_yards": 252.5,
-      "rushing_yards": 17.5
-    },
     "Josh Allen": {
       "passing_yards": 252.5,
       "rushing_yards": 40.5
     },
+    "Caleb Williams": {
+      "passing_yards": 250.5,
+      "rushing_yards": 17.5
+    },
     "James Cook III": {
       "rushing_yards": 90.5,
-      "receiving_yards": 9.5,
-      "receptions": 1.5
+      "receiving_yards": 9.5
     },
     "Rome Odunze": {
-      "receiving_yards": 63.5
+      "receiving_yards": 63.5,
+      "receptions": 4.5
     },
     "DJ Moore": {
-      "receiving_yards": 61.5
+      "receiving_yards": 60.5
     },
     "Luther Burden III": {
-      "receiving_yards": 60.5,
+      "receiving_yards": 58.5,
       "rushing_yards": 0.5
     },
     "Khalil Shakir": {
@@ -61,14 +61,11 @@
       "receiving_yards": 8.5
     },
     "Tyrell Shavers": {
-      "receiving_yards": 3.5,
+      "receiving_yards": 5.5,
       "receptions": 0.5
     },
     "Ray Davis": {
       "rushing_yards": 2.5
-    },
-    "Qadir Ismail": {
-      "receiving_yards": 2.5
     },
     "Cam Ward": {
       "passing_yards": 237.5,
@@ -274,18 +271,18 @@
       "receptions": 0.5
     },
     "Baker Mayfield": {
-      "passing_yards": 232.5,
+      "passing_yards": 233.5,
       "rushing_yards": 14.5
     },
     "Spencer Rattler": {
-      "passing_yards": 207.5,
+      "passing_yards": 206.5,
       "rushing_yards": 18.5
     },
     "Chris Olave": {
       "receiving_yards": 70.5
     },
     "Sean Tucker": {
-      "rushing_yards": 66.5,
+      "rushing_yards": 67.5,
       "receiving_yards": 6.5
     },
     "Travis Etienne Jr.": {
@@ -302,14 +299,14 @@
       "receiving_yards": 33.5
     },
     "Cade Otton": {
-      "receiving_yards": 30.5
+      "receiving_yards": 31.5
     },
     "Devaughn Vele": {
       "receiving_yards": 28.5,
       "receptions": 3
     },
     "Juwan Johnson": {
-      "receiving_yards": 26.5
+      "receiving_yards": 25.5
     },
     "Chris Godwin Jr.": {
       "receiving_yards": 24.5
@@ -486,7 +483,7 @@
       "receiving_yards": 24.5
     },
     "Savion Williams": {
-      "receiving_yards": 22.5,
+      "receiving_yards": 23.5,
       "rushing_yards": 8.5
     },
     "Greg Dulcich": {
@@ -635,14 +632,14 @@
       "receiving_yards": 15.5
     },
     "Elijah Higgins": {
-      "receiving_yards": 8.5
+      "receiving_yards": 7.5
     },
     "Bo Nix": {
       "passing_yards": 233.5,
       "rushing_yards": 8.5
     },
     "Fernando Mendoza": {
-      "passing_yards": 189.5,
+      "passing_yards": 190.5,
       "rushing_yards": 18.5
     },
     "Jonah Coleman": {
@@ -666,7 +663,7 @@
       "receptions": 3.5
     },
     "Tre Tucker": {
-      "receiving_yards": 28.5
+      "receiving_yards": 27.5
     },
     "Mike Washington Jr.": {
       "rushing_yards": 27.5
@@ -690,18 +687,18 @@
     "Adam Trautman": {
       "receiving_yards": 8.5
     },
+    "Marvin Mims Jr.": {
+      "receiving_yards": 6.5,
+      "rushing_yards": 1.5
+    },
     "Tyler Badie": {
       "rushing_yards": 5.5
-    },
-    "Marvin Mims Jr.": {
-      "receiving_yards": 5.5,
-      "rushing_yards": 1.5
     },
     "Troy Franklin": {
       "receiving_yards": 5.5
     },
     "Nate Adkins": {
-      "receiving_yards": 4.5
+      "receiving_yards": 5.5
     },
     "Dak Prescott": {
       "passing_yards": 260.5,
@@ -745,7 +742,7 @@
       "receiving_yards": 26.5
     },
     "Tutu Atwell": {
-      "receiving_yards": 17.5
+      "receiving_yards": 18.5
     },
     "CJ Daniels": {
       "receiving_yards": 11.5
@@ -881,8 +878,8 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8911,
-    "matched_props": 392,
+    "total_projections_returned": 8913,
+    "matched_props": 391,
     "excluded_goblin_demon_lines": 7235,
     "sample_stat_types_seen": [
       "anytime tds",
@@ -922,5 +919,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-20T01:00:53.785034+00:00"
+  "fetched_at": "2026-12-20T01:20:49.348307+00:00"
 }
