@@ -172,16 +172,16 @@
     "Rashod Bateman": {
       "receiving_yards": 22.5
     },
-    "Ja'Kobi Lane": {
-      "receiving_yards": 19.5,
-      "receptions": 1.5
-    },
     "Justice Hill": {
       "receiving_yards": 18.5,
       "rushing_yards": 17.5
     },
     "Mark Andrews": {
       "receiving_yards": 18.5
+    },
+    "Ja'Kobi Lane": {
+      "receiving_yards": 18.5,
+      "receptions": 1.5
     },
     "Germie Bernard": {
       "receiving_yards": 18.5
@@ -204,7 +204,7 @@
       "receptions": 0.5
     },
     "Baker Mayfield": {
-      "passing_yards": 234.5,
+      "passing_yards": 231.5,
       "rushing_yards": 14.5
     },
     "Spencer Rattler": {
@@ -335,7 +335,7 @@
       "rushing_yards": 29.5
     },
     "J.J. McCarthy": {
-      "passing_yards": 214.5,
+      "passing_yards": 213.5,
       "rushing_yards": 12.5
     },
     "Malik Nabers": {
@@ -508,7 +508,7 @@
       "receiving_yards": 4.5
     },
     "Geno Smith": {
-      "passing_yards": 225.5,
+      "passing_yards": 229.5,
       "rushing_yards": 4.5
     },
     "Kedon Slovis": {
@@ -575,7 +575,7 @@
       "rushing_yards": 8.5
     },
     "Fernando Mendoza": {
-      "passing_yards": 189.5,
+      "passing_yards": 191.5,
       "rushing_yards": 18.5
     },
     "Jonah Coleman": {
@@ -601,13 +601,13 @@
     "Tre Tucker": {
       "receiving_yards": 28.5
     },
+    "Mike Washington Jr.": {
+      "rushing_yards": 27.5
+    },
     "RJ Harvey": {
       "receiving_yards": 26.5,
       "rushing_yards": 15.5,
       "receptions": 3.5
-    },
-    "Mike Washington Jr.": {
-      "rushing_yards": 26.5
     },
     "Michael Mayer": {
       "receiving_yards": 24.5,
@@ -817,9 +817,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8429,
+    "total_projections_returned": 8423,
     "matched_props": 368,
-    "excluded_goblin_demon_lines": 6842,
+    "excluded_goblin_demon_lines": 6840,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -858,5 +858,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-20T13:21:00.818098+00:00"
+  "fetched_at": "2026-12-20T13:40:46.896771+00:00"
 }
