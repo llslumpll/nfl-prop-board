@@ -301,7 +301,7 @@
    ]
   },
   "15": {
-   "built": "2026-12-20 15:02 UTC",
+   "built": "2026-12-20 15:04 UTC",
    "legs": [
     {
      "ask": 0.61,
@@ -342,25 +342,6 @@
      "week": 15
     },
     {
-     "ask": 0.64,
-     "avg5": 104,
-     "bid": 0.63,
-     "edge": 0.0602,
-     "est": 0.7002,
-     "event": "KXNFLPASSYDS-26DEC20INDTEN",
-     "g": 4,
-     "game": "INDTEN",
-     "kickoff": "2026-12-20T18:00:00Z",
-     "l5": 0.5,
-     "player": "Anthony Richardson Sr.",
-     "proj": 240.6,
-     "rung": 174.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC20INDTEN-INDARICHARDSON5-175",
-     "week": 15
-    },
-    {
      "ask": 0.6,
      "avg5": 52.8,
      "bid": 0.59,
@@ -396,6 +377,25 @@
      "series": "KXNFLRSHYDS",
      "stat": "rushyd",
      "ticker": "KXNFLRSHYDS-26DEC20DENLV-DENJCOLEMAN20-60",
+     "week": 15
+    },
+    {
+     "ask": 0.68,
+     "avg5": 195.8,
+     "bid": 0.67,
+     "edge": 0.0602,
+     "est": 0.7402,
+     "event": "KXNFLPASSYDS-26DEC20DALLAR",
+     "g": 13,
+     "game": "DALLAR",
+     "kickoff": "2026-12-20T21:25:00Z",
+     "l5": 0.6,
+     "player": "Matthew Stafford",
+     "proj": 287.7,
+     "rung": 199.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC20DALLAR-LARMSTAFFORD9-200",
      "week": 15
     }
    ]
@@ -598,18 +598,18 @@
    "quote_est": 3.0
   },
   "15": {
-   "built": "2026-12-20 15:02 UTC",
-   "chance": 0.4127,
+   "built": "2026-12-20 15:04 UTC",
+   "chance": 0.4069,
    "legs": [
     {
-     "ask": 0.59,
-     "avg5": 227.6,
-     "bid": 0.57,
+     "ask": 0.57,
+     "avg5": 167.7,
+     "bid": 0.56,
      "edge": 0.0831,
-     "est": 0.6731,
-     "event": "KXNFLPASSYDS-26DEC20CLENYG",
-     "g": 9,
-     "game": "CLENYG",
+     "est": 0.6531,
+     "event": "KXNFLPASSYDS-26DEC20ATLWAS",
+     "g": 3,
+     "game": "ATLWAS",
      "kickoff": "2026-12-20T18:00:00Z",
      "l5": 0.6,
      "player": "J.J. McCarthy",
@@ -621,11 +621,11 @@
      "week": 15
     },
     {
-     "ask": 0.53,
+     "ask": 0.54,
      "avg5": 283.2,
      "bid": 0.52,
      "edge": 0.0831,
-     "est": 0.6131,
+     "est": 0.6231,
      "event": "KXNFLPASSYDS-26DEC20MIAGB",
      "g": 13,
      "game": "MIAGB",
@@ -640,8 +640,8 @@
      "week": 15
     }
    ],
-   "pays_k": 3.2,
-   "quote_est": 3.02
+   "pays_k": 3.25,
+   "quote_est": 3.07
   }
  }
 }
