@@ -39,13 +39,13 @@
       "receiving_yards": 28.5
     },
     "DeMario Douglas": {
-      "receiving_yards": 21.5
+      "receiving_yards": 22.5
     },
     "Cyrus Allen": {
       "receiving_yards": 19.5
     },
     "Eli Raridon": {
-      "receiving_yards": 16.5
+      "receiving_yards": 18.5
     },
     "Xavier Worthy": {
       "receiving_yards": 14.5
@@ -68,10 +68,10 @@
       "passing_yards": 192.5,
       "rushing_yards": 3.5
     },
-    "DeVonta Smith": {
-      "receiving_yards": 55.5
-    },
     "Nico Collins": {
+      "receiving_yards": 56.5
+    },
+    "DeVonta Smith": {
       "receiving_yards": 54.5
     },
     "Woody Marks": {
@@ -86,25 +86,25 @@
       "receptions": 2.5
     },
     "Marvin Harrison Jr.": {
-      "receiving_yards": 27.5
+      "receiving_yards": 28.5
     },
     "Jawhar Jordan": {
-      "rushing_yards": 25.5,
+      "rushing_yards": 24.5,
       "receiving_yards": 4.5
     },
     "Dalton Schultz": {
       "receiving_yards": 23.5
     },
     "Jordan Love": {
-      "passing_yards": 259.5,
+      "passing_yards": 261.5,
       "rushing_yards": 4.5
     },
     "Caleb Williams": {
       "passing_yards": 239.5,
-      "rushing_yards": 18.5
+      "rushing_yards": 19.5
     },
     "Christian Watson": {
-      "receiving_yards": 73.5,
+      "receiving_yards": 75.5,
       "receptions": 4.5
     },
     "Matthew Golden": {
@@ -125,7 +125,7 @@
       "receiving_yards": 15.5
     },
     "Kyle Monangai": {
-      "rushing_yards": 42.5,
+      "rushing_yards": 43.5,
       "receiving_yards": 6.5
     },
     "Kalif Raymond": {
@@ -165,7 +165,7 @@
       "receptions": 4.5
     },
     "Pat Bryant": {
-      "receiving_yards": 56.5,
+      "receiving_yards": 55.5,
       "receptions": 4.5
     },
     "Khalil Shakir": {
@@ -234,12 +234,11 @@
       "receptions": 2.5
     },
     "Cooper Kupp": {
-      "receiving_yards": 22.5,
+      "receiving_yards": 23.5,
       "receptions": 2.5
     },
     "AJ Barner": {
-      "receiving_yards": 20.5,
-      "receptions": 2.5
+      "receiving_yards": 20.5
     },
     "Rashid Shaheed": {
       "receiving_yards": 18.5
@@ -253,29 +252,48 @@
     },
     "Anthony Richardson Sr.": {
       "passing_yards": 202.5,
-      "rushing_yards": 49.5
+      "rushing_yards": 37.5
     },
     "Ja'Marr Chase": {
       "receiving_yards": 92.5,
-      "receptions": 7.5
+      "receptions": 7
     },
     "Tee Higgins": {
-      "receiving_yards": 72.5
+      "receiving_yards": 72.5,
+      "receptions": 4.5
     },
     "Jonathan Taylor": {
-      "rushing_yards": 67.5
+      "rushing_yards": 62.5,
+      "receiving_yards": 25.5,
+      "receptions": 3.5
     },
     "Tyler Warren": {
-      "receiving_yards": 41.5
+      "receiving_yards": 41.5,
+      "receptions": 4.5
+    },
+    "Anthony Gould": {
+      "receiving_yards": 32.5,
+      "receptions": 2.5
+    },
+    "Laquon Treadwell": {
+      "receiving_yards": 32.5,
+      "receptions": 2.5
+    },
+    "Seth McGowan": {
+      "rushing_yards": 24.5
     },
     "Mike Gesicki": {
-      "receiving_yards": 18.5
+      "receiving_yards": 22.5
     },
-    "Jack Endries": {
-      "receiving_yards": 11.5
+    "Ashton Dulin": {
+      "receiving_yards": 15.5
     },
     "Andrei Iosivas": {
       "receiving_yards": 10.5
+    },
+    "Jack Endries": {
+      "receiving_yards": 9.5,
+      "receptions": 1.5
     },
     "Colbie Young": {
       "receiving_yards": 9.5
@@ -300,7 +318,7 @@
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 53.5,
-      "receiving_yards": 5.5
+      "receiving_yards": 4.5
     },
     "T.J. Hockenson": {
       "receiving_yards": 44.5,
@@ -326,9 +344,6 @@
     "Chig Okonkwo": {
       "receiving_yards": 26.5
     },
-    "Treylon Burks": {
-      "receiving_yards": 24.5
-    },
     "Austin Ekeler": {
       "rushing_yards": 15.5,
       "receiving_yards": 7.5,
@@ -338,6 +353,7 @@
       "receiving_yards": 11.5
     },
     "Rachaad White": {
+      "rushing_yards": 10.5,
       "receiving_yards": 5.5
     },
     "Baker Mayfield": {
@@ -410,9 +426,6 @@
     },
     "Bryce Young": {
       "passing_yards": 226.5
-    },
-    "Mason Rudolph": {
-      "passing_yards": 212.5
     },
     "Tetairoa McMillan": {
       "receiving_yards": 67.5
@@ -558,9 +571,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 3231,
-    "matched_props": 237,
-    "excluded_goblin_demon_lines": 2758,
+    "total_projections_returned": 3402,
+    "matched_props": 246,
+    "excluded_goblin_demon_lines": 2920,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -599,5 +612,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-21T20:01:06.296228+00:00"
+  "fetched_at": "2026-12-21T20:21:17.861721+00:00"
 }
