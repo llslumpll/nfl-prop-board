@@ -1411,6 +1411,7 @@
      "without": 42
     },
     {
+     "actual": 28,
      "bump": 1238,
      "call": "OVER",
      "line": 45.5,
@@ -1418,13 +1419,14 @@
      "n_wo": 1,
      "now": 46.5,
      "player": "Raheim Sanders",
-     "result": null,
+     "result": "miss",
      "short": "RUSH YDS",
      "stat": "rushing_yards",
      "with": 8,
      "without": 107
     },
     {
+     "actual": 208,
      "bump": 131,
      "call": "OVER",
      "line": 220.5,
@@ -1432,7 +1434,7 @@
      "n_wo": 1,
      "now": 201.5,
      "player": "Shedeur Sanders",
-     "result": null,
+     "result": "miss",
      "short": "PASS YDS",
      "stat": "passing_yards",
      "with": 101.6,
@@ -1482,6 +1484,7 @@
      "without": 57
     },
     {
+     "actual": 55,
      "bump": 15,
      "call": "OVER",
      "line": 25.5,
@@ -1489,7 +1492,7 @@
      "n_wo": 2,
      "now": 26.5,
      "player": "Juwan Johnson",
-     "result": null,
+     "result": "hit",
      "short": "REC YDS",
      "stat": "receiving_yards",
      "with": 31.7,
