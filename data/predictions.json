@@ -60739,7 +60739,6 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
       "highest_confidence"
     ]
   },
@@ -60767,6 +60766,32 @@
     "graded_at": null,
     "best5_tags": [
       "highest_confidence"
+    ]
+  },
+  "DJ Moore|receiving_yards|16": {
+    "player": "DJ Moore",
+    "team": "BUF",
+    "opponent": "DEN",
+    "week": 16,
+    "stat": "receiving_yards",
+    "projected": 62.3,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 50.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 11.8,
+    "model_prob": 0.6124,
+    "signals": {
+      "injury_flagged": "Limited Participation in Practice",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-21 05:01 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
     ]
   }
 }
