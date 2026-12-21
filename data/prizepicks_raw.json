@@ -97,7 +97,7 @@
       "rushing_yards": 18.5
     },
     "Jordan Love": {
-      "passing_yards": 248.5,
+      "passing_yards": 254.5,
       "rushing_yards": 3.5
     },
     "Caleb Williams": {
@@ -105,7 +105,8 @@
       "rushing_yards": 19.5
     },
     "Christian Watson": {
-      "receiving_yards": 74.5
+      "receiving_yards": 73.5,
+      "receptions": 4.5
     },
     "Matthew Golden": {
       "receiving_yards": 73.5
@@ -136,7 +137,7 @@
       "receptions": 2.5
     },
     "Jonnu Smith": {
-      "receiving_yards": 18.5
+      "receiving_yards": 15.5
     },
     "Bo Nix": {
       "passing_yards": 228.5,
@@ -218,8 +219,8 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 1757,
-    "matched_props": 93,
+    "total_projections_returned": 1758,
+    "matched_props": 94,
     "excluded_goblin_demon_lines": 1514,
     "sample_stat_types_seen": [
       "anytime tds",
@@ -259,5 +260,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-21T10:40:58.266787+00:00"
+  "fetched_at": "2026-12-21T11:01:22.312768+00:00"
 }
