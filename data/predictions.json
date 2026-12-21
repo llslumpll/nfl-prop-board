@@ -60638,7 +60638,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
     ]
   },
   "Josh Allen|passing_yards|16": {
@@ -60663,8 +60664,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Rome Odunze|receiving_yards|16": {
@@ -60713,7 +60713,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "Khalil Shakir|receiving_yards|16": {
     "player": "Khalil Shakir",
@@ -60765,8 +60767,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "DJ Moore|receiving_yards|16": {
