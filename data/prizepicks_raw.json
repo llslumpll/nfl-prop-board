@@ -1,7 +1,7 @@
 {
   "props": {
     "Patrick Mahomes": {
-      "passing_yards": 225.5,
+      "passing_yards": 228.5,
       "rushing_yards": 7.5
     },
     "Tommy DeVito": {
@@ -52,7 +52,7 @@
     },
     "Emmett Johnson": {
       "receiving_yards": 13.5,
-      "rushing_yards": 12.5
+      "rushing_yards": 13.5
     },
     "Noah Gray": {
       "receiving_yards": 10.5
@@ -65,7 +65,8 @@
       "rushing_yards": 12.5
     },
     "Tanner McKee": {
-      "passing_yards": 192.5
+      "passing_yards": 192.5,
+      "rushing_yards": 3.5
     },
     "Nico Collins": {
       "receiving_yards": 56.5
@@ -73,16 +74,16 @@
     "DeVonta Smith": {
       "receiving_yards": 55.5
     },
+    "Tank Dell": {
+      "receiving_yards": 31.5,
+      "receptions": 2.5
+    },
     "Xavier Hutchinson": {
       "receiving_yards": 30.5
     },
     "Woody Marks": {
       "rushing_yards": 30.5,
       "receiving_yards": 14.5,
-      "receptions": 2.5
-    },
-    "Tank Dell": {
-      "receiving_yards": 27.5,
       "receptions": 2.5
     },
     "Marvin Harrison Jr.": {
@@ -93,7 +94,8 @@
       "receptions": 2.5
     },
     "Jawhar Jordan": {
-      "rushing_yards": 18.5
+      "rushing_yards": 18.5,
+      "receiving_yards": 4.5
     },
     "Jordan Love": {
       "passing_yards": 257.5,
@@ -103,15 +105,15 @@
       "passing_yards": 239.5,
       "rushing_yards": 18.5
     },
-    "Matthew Golden": {
-      "receiving_yards": 77.5
-    },
     "Christian Watson": {
       "receiving_yards": 73.5,
       "receptions": 4.5
     },
+    "Matthew Golden": {
+      "receiving_yards": 73.5
+    },
     "Rome Odunze": {
-      "receiving_yards": 59.5
+      "receiving_yards": 60.5
     },
     "Luther Burden III": {
       "receiving_yards": 57.5
@@ -156,7 +158,8 @@
       "receptions": 1.5
     },
     "Pat Bryant": {
-      "receiving_yards": 57.5
+      "receiving_yards": 57.5,
+      "receptions": 4.5
     },
     "DJ Moore": {
       "receiving_yards": 52.5
@@ -176,21 +179,21 @@
       "rushing_yards": 14.5,
       "receptions": 3.5
     },
+    "Keon Coleman": {
+      "receiving_yards": 19.5,
+      "receptions": 1.5
+    },
     "Courtland Sutton": {
       "receiving_yards": 19.5
     },
-    "Keon Coleman": {
-      "receiving_yards": 16.5,
-      "receptions": 1.5
-    },
     "Ty Johnson": {
-      "receiving_yards": 16.5
+      "receiving_yards": 15.5
     },
     "Evan Engram": {
       "receiving_yards": 13.5
     },
     "Dawson Knox": {
-      "receiving_yards": 10.5
+      "receiving_yards": 9.5
     },
     "Adam Trautman": {
       "receiving_yards": 7.5
@@ -206,7 +209,7 @@
       "passing_yards": 203.5
     },
     "Jaxon Smith-Njigba": {
-      "receiving_yards": 93.5,
+      "receiving_yards": 92.5,
       "receptions": 6.5
     },
     "Blake Corum": {
@@ -220,7 +223,7 @@
       "receptions": 2.5
     },
     "Cooper Kupp": {
-      "receiving_yards": 22.5,
+      "receiving_yards": 21.5,
       "receptions": 2.5
     },
     "AJ Barner": {
@@ -238,9 +241,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 2207,
-    "matched_props": 103,
-    "excluded_goblin_demon_lines": 1955,
+    "total_projections_returned": 2237,
+    "matched_props": 106,
+    "excluded_goblin_demon_lines": 1982,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -279,5 +282,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-21T14:41:06.236434+00:00"
+  "fetched_at": "2026-12-21T15:00:59.203261+00:00"
 }
