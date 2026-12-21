@@ -16,7 +16,7 @@
     "Rhamondre Stevenson": {
       "rushing_yards": 49.5,
       "receiving_yards": 18.5,
-      "receptions": 3
+      "receptions": 3.5
     },
     "Josh Downs": {
       "receiving_yards": 42.5,
@@ -68,10 +68,10 @@
       "passing_yards": 192.5,
       "rushing_yards": 3.5
     },
-    "Nico Collins": {
-      "receiving_yards": 56.5
-    },
     "DeVonta Smith": {
+      "receiving_yards": 54.5
+    },
+    "Nico Collins": {
       "receiving_yards": 54.5
     },
     "Woody Marks": {
@@ -101,14 +101,14 @@
     },
     "Caleb Williams": {
       "passing_yards": 239.5,
-      "rushing_yards": 19.5
+      "rushing_yards": 18.5
+    },
+    "Matthew Golden": {
+      "receiving_yards": 76.5
     },
     "Christian Watson": {
       "receiving_yards": 75.5,
       "receptions": 4.5
-    },
-    "Matthew Golden": {
-      "receiving_yards": 73.5
     },
     "Rome Odunze": {
       "receiving_yards": 60.5
@@ -125,7 +125,7 @@
       "receiving_yards": 15.5
     },
     "Kyle Monangai": {
-      "rushing_yards": 43.5,
+      "rushing_yards": 42.5,
       "receiving_yards": 6.5
     },
     "Kalif Raymond": {
@@ -153,7 +153,7 @@
     },
     "James Cook III": {
       "rushing_yards": 85.5,
-      "receiving_yards": 8.5
+      "receiving_yards": 7.5
     },
     "Jonah Coleman": {
       "rushing_yards": 57.5,
@@ -184,7 +184,7 @@
       "receptions": 3.5
     },
     "Courtland Sutton": {
-      "receiving_yards": 20.5
+      "receiving_yards": 21.5
     },
     "Keon Coleman": {
       "receiving_yards": 16.5,
@@ -291,12 +291,12 @@
     "Andrei Iosivas": {
       "receiving_yards": 10.5
     },
+    "Colbie Young": {
+      "receiving_yards": 10.5
+    },
     "Jack Endries": {
       "receiving_yards": 9.5,
       "receptions": 1.5
-    },
-    "Colbie Young": {
-      "receiving_yards": 9.5
     },
     "Drew Sample": {
       "receiving_yards": 6.5
@@ -318,14 +318,15 @@
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 53.5,
-      "receiving_yards": 4.5
+      "receiving_yards": 5.5
     },
     "T.J. Hockenson": {
       "receiving_yards": 44.5,
       "receptions": 4.5
     },
     "Jordan Mason": {
-      "rushing_yards": 43.5
+      "rushing_yards": 43.5,
+      "receiving_yards": 1.5
     },
     "Jordan Addison": {
       "receiving_yards": 42.5
@@ -338,7 +339,7 @@
     },
     "Aaron Jones Sr.": {
       "rushing_yards": 35.5,
-      "receiving_yards": 16.5,
+      "receiving_yards": 13.5,
       "receptions": 2.5
     },
     "Chig Okonkwo": {
@@ -346,14 +347,13 @@
     },
     "Austin Ekeler": {
       "rushing_yards": 15.5,
-      "receiving_yards": 7.5,
-      "receptions": 1.5
+      "receiving_yards": 7.5
     },
     "Myles Price": {
       "receiving_yards": 11.5
     },
     "Rachaad White": {
-      "rushing_yards": 10.5,
+      "rushing_yards": 9.5,
       "receiving_yards": 5.5
     },
     "Baker Mayfield": {
@@ -571,9 +571,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 3402,
+    "total_projections_returned": 3415,
     "matched_props": 246,
-    "excluded_goblin_demon_lines": 2920,
+    "excluded_goblin_demon_lines": 2936,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -612,5 +612,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-21T20:21:17.861721+00:00"
+  "fetched_at": "2026-12-21T20:41:19.210231+00:00"
 }
