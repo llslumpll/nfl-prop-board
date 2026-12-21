@@ -72,7 +72,7 @@
       "receiving_yards": 57.5
     },
     "Nico Collins": {
-      "receiving_yards": 56.5
+      "receiving_yards": 54.5
     },
     "Xavier Hutchinson": {
       "receiving_yards": 29.5
@@ -94,7 +94,7 @@
     },
     "Jawhar Jordan": {
       "rushing_yards": 18.5,
-      "receiving_yards": 5.5
+      "receiving_yards": 4.5
     },
     "Jordan Love": {
       "passing_yards": 254.5,
@@ -115,7 +115,7 @@
       "receiving_yards": 60.5
     },
     "Luther Burden III": {
-      "receiving_yards": 55.5
+      "receiving_yards": 57.5
     },
     "Josh Jacobs": {
       "rushing_yards": 54.5,
@@ -134,7 +134,7 @@
     },
     "Savion Williams": {
       "receiving_yards": 22.5,
-      "rushing_yards": 4.5,
+      "rushing_yards": 3.5,
       "receptions": 2.5
     },
     "Jonnu Smith": {
@@ -222,9 +222,19 @@
       "receiving_yards": 10.5,
       "receptions": 1.5
     },
+    "Konata Mumpfield": {
+      "receiving_yards": 41.5,
+      "receptions": 3.5
+    },
+    "Colby Parkinson": {
+      "receiving_yards": 35.5
+    },
+    "Tyler Higbee": {
+      "receiving_yards": 29.5
+    },
     "Kyren Williams": {
       "rushing_yards": 23.5,
-      "receiving_yards": 14.5,
+      "receiving_yards": 15.5,
       "receptions": 2.5
     },
     "Cooper Kupp": {
@@ -232,7 +242,7 @@
       "receptions": 2.5
     },
     "AJ Barner": {
-      "receiving_yards": 19.5,
+      "receiving_yards": 20.5,
       "receptions": 2.5
     },
     "Rashid Shaheed": {
@@ -246,9 +256,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 2319,
-    "matched_props": 109,
-    "excluded_goblin_demon_lines": 2057,
+    "total_projections_returned": 2399,
+    "matched_props": 113,
+    "excluded_goblin_demon_lines": 2133,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -287,5 +297,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-21T16:20:55.972202+00:00"
+  "fetched_at": "2026-12-21T16:40:57.731879+00:00"
 }
