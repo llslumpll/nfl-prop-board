@@ -1,7 +1,7 @@
 {
   "props": {
     "Patrick Mahomes": {
-      "passing_yards": 226.5,
+      "passing_yards": 227.5,
       "rushing_yards": 7.5
     },
     "Tommy DeVito": {
@@ -65,7 +65,7 @@
       "rushing_yards": 12.5
     },
     "Tanner McKee": {
-      "passing_yards": 189.5,
+      "passing_yards": 190.5,
       "rushing_yards": 3.5
     },
     "DeVonta Smith": {
@@ -162,7 +162,7 @@
       "receptions": 1.5
     },
     "Pat Bryant": {
-      "receiving_yards": 57.5,
+      "receiving_yards": 55.5,
       "receptions": 4.5
     },
     "DJ Moore": {
@@ -179,7 +179,7 @@
       "receiving_yards": 37.5
     },
     "RJ Harvey": {
-      "receiving_yards": 29.5,
+      "receiving_yards": 28.5,
       "rushing_yards": 14.5,
       "receptions": 3.5
     },
@@ -191,7 +191,8 @@
       "receiving_yards": 19.5
     },
     "Ty Johnson": {
-      "receiving_yards": 14.5
+      "receiving_yards": 14.5,
+      "rushing_yards": 0.5
     },
     "Evan Engram": {
       "receiving_yards": 13.5
@@ -245,9 +246,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 2286,
-    "matched_props": 108,
-    "excluded_goblin_demon_lines": 2027,
+    "total_projections_returned": 2319,
+    "matched_props": 109,
+    "excluded_goblin_demon_lines": 2057,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -286,5 +287,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-21T16:04:10.554902+00:00"
+  "fetched_at": "2026-12-21T16:20:55.972202+00:00"
 }
