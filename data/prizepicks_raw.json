@@ -12,8 +12,7 @@
       "receiving_yards": 57.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 52.5,
-      "receptions": 4.5
+      "receiving_yards": 54.5
     },
     "Woody Marks": {
       "rushing_yards": 34.5,
@@ -97,6 +96,10 @@
       "rushing_yards": 87.5,
       "receiving_yards": 8.5
     },
+    "Pat Bryant": {
+      "receiving_yards": 58.5,
+      "receptions": 4.5
+    },
     "Jonah Coleman": {
       "rushing_yards": 57.5,
       "receiving_yards": 8.5,
@@ -105,15 +108,11 @@
     "DJ Moore": {
       "receiving_yards": 54.5
     },
-    "Pat Bryant": {
-      "receiving_yards": 54.5,
-      "receptions": 4.5
-    },
     "Khalil Shakir": {
       "receiving_yards": 46.5
     },
     "Jaylen Waddle": {
-      "receiving_yards": 40.5,
+      "receiving_yards": 39.5,
       "receptions": 3.5
     },
     "Dalton Kincaid": {
@@ -124,7 +123,7 @@
       "rushing_yards": 15.5
     },
     "Courtland Sutton": {
-      "receiving_yards": 21.5
+      "receiving_yards": 20.5
     },
     "Keon Coleman": {
       "receiving_yards": 18.5,
@@ -420,7 +419,7 @@
       "rushing_yards": 3.5
     },
     "Will Howard": {
-      "passing_yards": 181.5,
+      "passing_yards": 179.5,
       "rushing_yards": 12.5
     },
     "Tetairoa McMillan": {
@@ -620,7 +619,7 @@
     },
     "Cam Skattebo": {
       "rushing_yards": 49.5,
-      "receiving_yards": 9.5,
+      "receiving_yards": 10.5,
       "receptions": 1.5
     },
     "Isaiah Likely": {
@@ -643,9 +642,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 4438,
-    "matched_props": 284,
-    "excluded_goblin_demon_lines": 3891,
+    "total_projections_returned": 4475,
+    "matched_props": 283,
+    "excluded_goblin_demon_lines": 3926,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -684,5 +683,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-22T13:21:02.640669+00:00"
+  "fetched_at": "2026-12-22T13:41:03.088670+00:00"
 }
