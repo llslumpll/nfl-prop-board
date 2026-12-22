@@ -399,6 +399,106 @@
      "week": 15
     }
    ]
+  },
+  "16": {
+   "built": "2026-12-22 16:27 UTC",
+   "legs": [
+    {
+     "ask": 0.61,
+     "avg5": 274.6,
+     "bid": 0.58,
+     "edge": 0.0491,
+     "est": 0.6591,
+     "event": "KXNFLPASSYDS-26DEC25GBCHI",
+     "g": 11,
+     "game": "GBCHI",
+     "kickoff": "2026-12-25T18:00:00Z",
+     "l5": 0.6,
+     "player": "Caleb Williams",
+     "proj": null,
+     "rung": 224.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC25GBCHI-CHICWILLIAMS18-225",
+     "week": 16
+    },
+    {
+     "ask": 0.73,
+     "avg5": 251.8,
+     "bid": 0.68,
+     "edge": 0.0484,
+     "est": 0.7784,
+     "event": "KXNFLPASSYDS-26DEC25GBCHI",
+     "g": 14,
+     "game": "GBCHI",
+     "kickoff": "2026-12-25T18:00:00Z",
+     "l5": 0.4,
+     "player": "Jordan Love",
+     "proj": 241.3,
+     "rung": 224.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC25GBCHI-GBJLOVE10-225",
+     "week": 16
+    },
+    {
+     "ask": 0.69,
+     "avg5": 70.4,
+     "bid": 0.62,
+     "edge": 0.0561,
+     "est": 0.7461,
+     "event": "KXNFLRECYDS-26DEC25BUFDEN",
+     "g": 12,
+     "game": "BUFDEN",
+     "kickoff": "2026-12-25T21:30:00Z",
+     "l5": 0.6,
+     "player": "DJ Moore",
+     "proj": 62.3,
+     "rung": 39.5,
+     "series": "KXNFLRECYDS",
+     "stat": "recyd",
+     "ticker": "KXNFLRECYDS-26DEC25BUFDEN-BUFDMOORE2-40",
+     "week": 16
+    },
+    {
+     "ask": 0.65,
+     "avg5": 244.2,
+     "bid": 0.56,
+     "edge": 0.0491,
+     "est": 0.6991,
+     "event": "KXNFLPASSYDS-26DEC26CININD",
+     "g": 14,
+     "game": "CININD",
+     "kickoff": "2026-12-26T21:30:00Z",
+     "l5": 0.4,
+     "player": "Joe Burrow",
+     "proj": null,
+     "rung": 274.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC26CININD-CINJBURROW9-275",
+     "week": 16
+    },
+    {
+     "ask": 0.6,
+     "avg5": 0.6,
+     "bid": 0.57,
+     "edge": 0.0479,
+     "est": 0.6479,
+     "event": "KXNFLTD-26DEC26CININD",
+     "g": 14,
+     "game": "CININD",
+     "kickoff": "2026-12-26T21:30:00Z",
+     "l5": 0.4,
+     "player": "Jonathan Taylor",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC26CININD-INDJTAYLOR28-1",
+     "week": 16
+    }
+   ]
   }
  },
  "triple": {
@@ -642,6 +742,52 @@
    ],
    "pays_k": 3.19,
    "quote_est": 3.01
+  },
+  "16": {
+   "built": "2026-12-22 16:27 UTC",
+   "chance": 0.3879,
+   "legs": [
+    {
+     "ask": 0.59,
+     "avg5": 230.8,
+     "bid": 0.55,
+     "edge": 0.0608,
+     "est": 0.6508,
+     "event": "KXNFLPASSYDS-26DEC25BUFDEN",
+     "g": 14,
+     "game": "BUFDEN",
+     "kickoff": "2026-12-25T21:30:00Z",
+     "l5": 0.6,
+     "player": "Josh Allen",
+     "proj": 248.1,
+     "rung": 224.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC25BUFDEN-BUFJALLEN17-225",
+     "week": 16
+    },
+    {
+     "ask": 0.52,
+     "avg5": 198.2,
+     "bid": 0.45,
+     "edge": 0.076,
+     "est": 0.596,
+     "event": "KXNFLPASSYDS-26DEC25LARSEA",
+     "g": 11,
+     "game": "LARSEA",
+     "kickoff": "2026-12-26T01:15:00Z",
+     "l5": 0.2,
+     "player": "Sam Darnold",
+     "proj": 194.3,
+     "rung": 224.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC25LARSEA-SEASDARNOLD14-225",
+     "week": 16
+    }
+   ],
+   "pays_k": 3.26,
+   "quote_est": 3.08
   }
  }
 }

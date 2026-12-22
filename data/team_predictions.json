@@ -15386,8 +15386,15 @@
     "reason": "Real net-points-per-game model projects a +6.2-point margin and a 43.4 total. KC enters with a real rest advantage (18 real days for KC vs 15 for NE). KC is carrying real, meaningfully more Out/Doubtful designations than NE this week -- a real health edge favoring NE.",
     "frozen_at": "2026-12-09 00:23 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 23,
+      "winner": "AWAY"
+    },
+    "our_correct": false,
+    "market_correct": false
   },
   "NE@KC|team_spread|15": {
     "away_team": "NE",
@@ -15411,8 +15418,15 @@
     "reason": "Real net-points-per-game model projects a +6.2-point margin and a 43.4 total. KC enters with a real rest advantage (18 real days for KC vs 15 for NE). KC is carrying real, meaningfully more Out/Doubtful designations than NE this week -- a real health edge favoring NE.",
     "frozen_at": "2026-12-09 00:23 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 23,
+      "actual_margin": -3
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "NE@KC|team_total|15": {
     "away_team": "NE",
@@ -15436,8 +15450,15 @@
     "reason": "Real net-points-per-game model projects a +6.2-point margin and a 43.4 total. KC enters with a real rest advantage (18 real days for KC vs 15 for NE). KC is carrying real, meaningfully more Out/Doubtful designations than NE this week -- a real health edge favoring NE.",
     "frozen_at": "2026-12-09 00:23 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 23,
+      "actual_total": 43
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "HOU@PHI|team_moneyline|16": {
     "away_team": "HOU",

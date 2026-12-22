@@ -1315,12 +1315,13 @@
      "without": 65
     },
     {
+     "actual": 81,
      "bump": 94,
      "call": "OVER",
      "line": 45.5,
      "n_wo": 3,
      "player": "Rhamondre Stevenson",
-     "result": null,
+     "result": "hit",
      "short": "RUSH YDS",
      "stat": "rushing_yards",
      "with": 40.3,
@@ -1339,12 +1340,13 @@
      "without": 4
     },
     {
+     "actual": 255,
      "bump": 367,
      "call": "OVER",
      "line": 162.5,
      "n_wo": 3,
      "player": "Tommy DeVito",
-     "result": null,
+     "result": "hit",
      "short": "PASS YDS",
      "stat": "passing_yards",
      "with": 44,
@@ -1505,6 +1507,7 @@
    "week": 15
   }
  },
+ "16": {},
  "9": {
   "Brian Robinson|ATL": {
    "opp": "CIN",

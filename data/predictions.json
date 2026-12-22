@@ -56201,10 +56201,10 @@
       "target_share_trend": "up"
     },
     "frozen_at": "2026-12-14 00:26 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null,
+    "graded": true,
+    "actual": 5,
+    "hit": true,
+    "graded_at": "2026-12-22 16:27 UTC",
     "line_attached_at": "2026-12-14 21:01 UTC",
     "line_attach_note": "Projection frozen 2026-12-14 00:26 UTC; this prizepicks line was first seen 2026-12-14 21:01 UTC, before kickoff. Call set from the frozen projection vs this line.",
     "best5_tags": []
@@ -56553,10 +56553,11 @@
       "opportunity_signal": true
     },
     "frozen_at": "2026-12-14 00:26 UTC",
-    "graded": false,
+    "graded": true,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": "2026-12-22 16:27 UTC",
+    "void": "did not play"
   },
   "Michael Mayer|receptions|15": {
     "player": "Michael Mayer",
@@ -56830,11 +56831,12 @@
       "xtd_debt": "negative"
     },
     "frozen_at": "2026-12-14 00:26 UTC",
-    "graded": false,
+    "graded": true,
     "actual": null,
     "hit": null,
-    "graded_at": null,
-    "td_rule": "scoring"
+    "graded_at": "2026-12-22 16:27 UTC",
+    "td_rule": "scoring",
+    "void": "did not play"
   },
   "Sterling Shepard|any_td|15": {
     "player": "Sterling Shepard",
@@ -56877,10 +56879,10 @@
       "injury_flagged": "Full Participation in Practice"
     },
     "frozen_at": "2026-12-14 00:26 UTC",
-    "graded": false,
-    "actual": null,
+    "graded": true,
+    "actual": 0,
     "hit": null,
-    "graded_at": null,
+    "graded_at": "2026-12-22 16:27 UTC",
     "td_rule": "scoring"
   },
   "Tony Pollard|any_td|15": {
@@ -57660,10 +57662,10 @@
       "usage_trend": "up"
     },
     "frozen_at": "2026-12-14 23:40 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null,
+    "graded": true,
+    "actual": 113,
+    "hit": false,
+    "graded_at": "2026-12-22 16:27 UTC",
     "best5_tags": []
   },
   "Travis Kelce|receiving_yards|15": {
@@ -57684,10 +57686,10 @@
       "target_share_trend": "up"
     },
     "frozen_at": "2026-12-15 05:40 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null,
+    "graded": true,
+    "actual": 62,
+    "hit": true,
+    "graded_at": "2026-12-22 16:27 UTC",
     "best5_tags": []
   },
   "Patrick Mahomes|passing_yards|15": {
@@ -57707,10 +57709,10 @@
       "injury_flagged": "Full Participation in Practice"
     },
     "frozen_at": "2026-12-15 17:01 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null,
+    "graded": true,
+    "actual": 109,
+    "hit": false,
+    "graded_at": "2026-12-22 16:27 UTC",
     "best5_tags": []
   },
   "Brock Purdy|passing_yards|15": {
@@ -60814,10 +60816,10 @@
       "opponent_recent_form": "better"
     },
     "frozen_at": "2026-12-21 19:07 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null
+    "graded": true,
+    "actual": 255,
+    "hit": false,
+    "graded_at": "2026-12-22 16:27 UTC"
   },
   "Rhamondre Stevenson|rushing_yards|15": {
     "player": "Rhamondre Stevenson",
@@ -60837,10 +60839,10 @@
       "opponent_recent_form": "worse"
     },
     "frozen_at": "2026-12-21 19:07 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null
+    "graded": true,
+    "actual": 81,
+    "hit": false,
+    "graded_at": "2026-12-22 16:27 UTC"
   },
   "Romeo Doubs|receiving_yards|15": {
     "player": "Romeo Doubs",
@@ -60862,10 +60864,10 @@
       "target_share_trend": "up"
     },
     "frozen_at": "2026-12-21 19:07 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null
+    "graded": true,
+    "actual": 27,
+    "hit": false,
+    "graded_at": "2026-12-22 16:27 UTC"
   },
   "Rashee Rice|receiving_yards|15": {
     "player": "Rashee Rice",
@@ -60884,10 +60886,10 @@
       "injury_flagged": "Full Participation in Practice"
     },
     "frozen_at": "2026-12-21 19:07 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null
+    "graded": true,
+    "actual": 7,
+    "hit": false,
+    "graded_at": "2026-12-22 16:27 UTC"
   },
   "Mason Rudolph|passing_yards|16": {
     "player": "Mason Rudolph",
@@ -60933,10 +60935,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Shedeur Sanders|passing_yards|16": {
     "player": "Shedeur Sanders",
@@ -60984,7 +60983,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "Bryce Young|passing_yards|16": {
@@ -61009,7 +61009,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Tank Dell|receiving_yards|16": {
     "player": "Tank Dell",
@@ -61088,7 +61090,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "George Pickens|receiving_yards|16": {
     "player": "George Pickens",
@@ -61138,9 +61143,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Pat Bryant|receptions|16": {
     "player": "Pat Bryant",
@@ -61212,7 +61215,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "DK Metcalf|receptions|16": {
     "player": "DK Metcalf",
@@ -61340,9 +61346,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "Bhayshul Tuten|rushing_yards|16": {
     "player": "Bhayshul Tuten",
@@ -61367,7 +61371,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "Braelon Allen|rushing_yards|16": {
@@ -61439,7 +61444,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Brock Bowers|receptions|16": {
     "player": "Brock Bowers",
@@ -61562,10 +61570,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ],
+    "best5_tags": [],
     "line_attached_at": "2026-12-22 05:01 UTC",
     "line_attach_note": "Projection frozen 2026-12-21 19:07 UTC; this prizepicks line was first seen 2026-12-22 05:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -61867,7 +61872,11 @@
     "hit": null,
     "graded_at": null,
     "line_attached_at": "2026-12-22 05:41 UTC",
-    "line_attach_note": "Projection frozen 2026-12-21 19:07 UTC; this prizepicks line was first seen 2026-12-22 05:41 UTC, before kickoff. Call set from the frozen projection vs this line."
+    "line_attach_note": "Projection frozen 2026-12-21 19:07 UTC; this prizepicks line was first seen 2026-12-22 05:41 UTC, before kickoff. Call set from the frozen projection vs this line.",
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Elic Ayomanor|receptions|16": {
     "player": "Elic Ayomanor",
@@ -61890,10 +61899,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ],
+    "best5_tags": [],
     "line_attached_at": "2026-12-22 05:01 UTC",
     "line_attach_note": "Projection frozen 2026-12-21 19:07 UTC; this prizepicks line was first seen 2026-12-22 05:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -62057,10 +62063,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence",
-      "best_value"
-    ],
+    "best5_tags": [],
     "line_attached_at": "2026-12-21 20:21 UTC",
     "line_attach_note": "Projection frozen 2026-12-21 19:07 UTC; this prizepicks line was first seen 2026-12-21 20:21 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -62740,7 +62743,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Spencer Rattler|passing_yards|16": {
     "player": "Spencer Rattler",
@@ -62789,7 +62794,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Xavier Restrepo|receiving_yards|16": {
     "player": "Xavier Restrepo",
@@ -62814,10 +62822,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Elic Ayomanor|receiving_yards|16": {
     "player": "Elic Ayomanor",
@@ -62841,9 +62846,308 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
+  },
+  "C.J. Stroud|passing_yards|16": {
+    "player": "C.J. Stroud",
+    "team": "HOU",
+    "opponent": "PHI",
+    "week": 16,
+    "stat": "passing_yards",
+    "projected": 246.1,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 226.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 19.6,
+    "model_prob": 0.6007,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-22 16:27 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Woody Marks|rushing_yards|16": {
+    "player": "Woody Marks",
+    "team": "HOU",
+    "opponent": "PHI",
+    "week": 16,
+    "stat": "rushing_yards",
+    "projected": 48.7,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 35.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 13.2,
+    "model_prob": 0.6785,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "worse"
+    },
+    "frozen_at": "2026-12-22 16:27 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Nico Collins|receiving_yards|16": {
+    "player": "Nico Collins",
+    "team": "HOU",
+    "opponent": "PHI",
+    "week": 16,
+    "stat": "receiving_yards",
+    "projected": 78.7,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 56.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 22.2,
+    "model_prob": 0.6896,
+    "signals": {
+      "injury_flagged": "Limited Participation in Practice"
+    },
+    "frozen_at": "2026-12-22 16:27 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Joe Milton III|passing_yards|16": {
+    "player": "Joe Milton III",
+    "team": "PHI",
+    "opponent": "HOU",
+    "week": 16,
+    "stat": "passing_yards",
+    "projected": 91.9,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-22 16:27 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Saquon Barkley|rushing_yards|16": {
+    "player": "Saquon Barkley",
+    "team": "PHI",
+    "opponent": "HOU",
+    "week": 16,
+    "stat": "rushing_yards",
+    "projected": 74.0,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "worse",
+      "usage_trend": "down"
+    },
+    "frozen_at": "2026-12-22 16:27 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "DeVonta Smith|receiving_yards|16": {
+    "player": "DeVonta Smith",
+    "team": "PHI",
+    "opponent": "HOU",
+    "week": 16,
+    "stat": "receiving_yards",
+    "projected": 58.8,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 54.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 4.3,
+    "model_prob": 0.546,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better",
+      "usage_trend": "up",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-22 16:27 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Tyquan Thornton|receptions|16": {
+    "player": "Tyquan Thornton",
+    "team": "KC",
+    "opponent": "SF",
+    "week": 16,
+    "stat": "receptions",
+    "projected": 1.8,
+    "tier_at_freeze": "Moderate 2026 sample",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "usage_trend": "up",
+      "target_share_trend": "up",
+      "opportunity_signal": true
+    },
+    "frozen_at": "2026-12-22 16:27 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Travis Kelce|receptions|16": {
+    "player": "Travis Kelce",
+    "team": "KC",
+    "opponent": "SF",
+    "week": 16,
+    "stat": "receptions",
+    "projected": 5.5,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-22 16:27 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Hunter Henry|receptions|16": {
+    "player": "Hunter Henry",
+    "team": "NE",
+    "opponent": "NYJ",
+    "week": 16,
+    "stat": "receptions",
+    "projected": 3.3,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "injury_flagged": "Limited Participation in Practice"
+    },
+    "frozen_at": "2026-12-22 16:27 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Mack Hollins|receptions|16": {
+    "player": "Mack Hollins",
+    "team": "NE",
+    "opponent": "NYJ",
+    "week": 16,
+    "stat": "receptions",
+    "projected": 2.4,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-22 16:27 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Tyquan Thornton|any_td|16": {
+    "player": "Tyquan Thornton",
+    "team": "KC",
+    "opponent": "SF",
+    "week": 16,
+    "stat": "any_td",
+    "projected": 0.2,
+    "tier_at_freeze": "Building 2026 sample",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "usage_trend": "up",
+      "target_share_trend": "up",
+      "xtd_debt": "negative"
+    },
+    "frozen_at": "2026-12-22 16:27 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "td_rule": "scoring"
+  },
+  "Kenneth Walker III|any_td|16": {
+    "player": "Kenneth Walker III",
+    "team": "KC",
+    "opponent": "SF",
+    "week": 16,
+    "stat": "any_td",
+    "projected": 0.7,
+    "tier_at_freeze": "Building 2026 sample",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "red_zone_rush_share_high": true,
+      "goal_line_rush_share_high": true
+    },
+    "frozen_at": "2026-12-22 16:27 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "td_rule": "scoring"
+  },
+  "Tommy DeVito|any_td|16": {
+    "player": "Tommy DeVito",
+    "team": "NE",
+    "opponent": "NYJ",
+    "week": 16,
+    "stat": "any_td",
+    "projected": 0.1,
+    "tier_at_freeze": "Building 2026 sample",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "injury_flagged": "Questionable"
+    },
+    "frozen_at": "2026-12-22 16:27 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "td_rule": "scoring"
   }
 }

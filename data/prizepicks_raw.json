@@ -19,13 +19,12 @@
       "receiving_yards": 15.5,
       "receptions": 2.5
     },
-    "Makai Lemon": {
-      "receiving_yards": 31.5,
-      "receptions": 3.5
-    },
     "Tank Dell": {
       "receiving_yards": 30.5,
       "receptions": 2.5
+    },
+    "Makai Lemon": {
+      "receiving_yards": 30.5
     },
     "Xavier Hutchinson": {
       "receiving_yards": 29.5
@@ -78,8 +77,7 @@
     },
     "Savion Williams": {
       "receiving_yards": 26.5,
-      "rushing_yards": 4.5,
-      "receptions": 2.5
+      "rushing_yards": 4.5
     },
     "Kalif Raymond": {
       "receiving_yards": 25.5
@@ -168,14 +166,8 @@
       "receiving_yards": 10.5,
       "receptions": 1.5
     },
-    "Colby Parkinson": {
-      "receiving_yards": 33.5
-    },
-    "Tyler Higbee": {
-      "receiving_yards": 26.5
-    },
     "Kyren Williams": {
-      "rushing_yards": 24.5,
+      "rushing_yards": 23.5,
       "receiving_yards": 17.5,
       "receptions": 2.5
     },
@@ -305,23 +297,11 @@
     "Sean Tucker": {
       "rushing_yards": 71.5
     },
-    "Kyle Pitts Sr.": {
-      "receiving_yards": 47.5,
-      "receptions": 4.5
-    },
     "Emeka Egbuka": {
       "receiving_yards": 42.5
     },
-    "Ted Hurst III": {
-      "receiving_yards": 36.5,
-      "receptions": 2.5
-    },
     "Cade Otton": {
-      "receiving_yards": 31.5,
-      "receptions": 3.5
-    },
-    "Jalen McMillan": {
-      "receiving_yards": 26.5
+      "receiving_yards": 31.5
     },
     "Geno Smith": {
       "passing_yards": 212.5,
@@ -435,7 +415,7 @@
       "receptions": 2.5
     },
     "Jalen Coker": {
-      "receiving_yards": 45.5
+      "receiving_yards": 46.5
     },
     "DK Metcalf": {
       "receiving_yards": 43.5,
@@ -461,28 +441,21 @@
     "Darnell Washington": {
       "receiving_yards": 10.5
     },
-    "Roman Wilson": {
-      "receiving_yards": 7.5
-    },
     "Jacoby Brissett": {
-      "passing_yards": 228.5,
-      "rushing_yards": 2.5
+      "passing_yards": 228.5
     },
     "Shedeur Sanders": {
-      "passing_yards": 209.5,
-      "rushing_yards": 27.5
+      "passing_yards": 209.5
     },
     "Zay Flowers": {
       "receiving_yards": 66.5,
       "receptions": 5.5
     },
     "Derrick Henry": {
-      "rushing_yards": 59.5,
-      "receiving_yards": 7.5,
-      "receptions": 1.5
+      "rushing_yards": 59.5
     },
     "Harold Fannin Jr.": {
-      "receiving_yards": 47.5,
+      "receiving_yards": 48.5,
       "receptions": 4.5
     },
     "KC Concepcion Jr.": {
@@ -495,54 +468,23 @@
       "receiving_yards": 24.5
     },
     "Justice Hill": {
-      "receiving_yards": 21.5,
       "rushing_yards": 21.5
-    },
-    "Matt Hibner": {
-      "receiving_yards": 9.5
-    },
-    "Cam Ward": {
-      "passing_yards": 246.5,
-      "rushing_yards": 14.5
     },
     "Fernando Mendoza": {
       "passing_yards": 219.5,
       "rushing_yards": 18.5
     },
     "Tony Pollard": {
-      "rushing_yards": 82.5,
-      "receiving_yards": 18.5
+      "rushing_yards": 82.5
     },
     "Brock Bowers": {
       "receiving_yards": 72.5
     },
     "Ashton Jeanty": {
-      "rushing_yards": 56.5,
       "receiving_yards": 32.5
     },
-    "Xavier Restrepo": {
-      "receiving_yards": 54.5,
-      "receptions": 5.5
-    },
-    "Elic Ayomanor": {
-      "receiving_yards": 53.5,
-      "receptions": 4.5
-    },
-    "Gunnar Helm": {
-      "receiving_yards": 46.5
-    },
-    "Mike Washington Jr.": {
-      "rushing_yards": 36.5
-    },
-    "Michael Mayer": {
-      "receiving_yards": 27.5
-    },
-    "Calvin Ridley": {
-      "receiving_yards": 26.5
-    },
-    "Daniel Bellinger": {
-      "receiving_yards": 11.5,
-      "receptions": 1.5
+    "Cam Ward": {
+      "rushing_yards": 14.5
     },
     "Brock Purdy": {
       "passing_yards": 260.5,
@@ -681,9 +623,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 5011,
-    "matched_props": 296,
-    "excluded_goblin_demon_lines": 4318,
+    "total_projections_returned": 4594,
+    "matched_props": 266,
+    "excluded_goblin_demon_lines": 3934,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -722,5 +664,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-22T16:21:01.963000+00:00"
+  "fetched_at": "2026-12-22T16:27:17.194923+00:00"
 }
