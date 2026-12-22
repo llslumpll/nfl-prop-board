@@ -401,12 +401,12 @@
    ]
   },
   "16": {
-   "built": "2026-12-22 18:21 UTC",
+   "built": "2026-12-22 18:41 UTC",
    "legs": [
     {
      "ask": 0.68,
      "avg5": 59,
-     "bid": 0.67,
+     "bid": 0.64,
      "edge": 0.0679,
      "est": 0.7479,
      "event": "KXNFLRECYDS-26DEC24HOUPHI",
@@ -442,11 +442,11 @@
      "week": 16
     },
     {
-     "ask": 0.61,
+     "ask": 0.6,
      "avg5": 0.6,
      "bid": 0.56,
      "edge": 0.0678,
-     "est": 0.6778,
+     "est": 0.6678,
      "event": "KXNFLTD-26DEC26CININD",
      "g": 14,
      "game": "CININD",
@@ -461,11 +461,11 @@
      "week": 16
     },
     {
-     "ask": 0.65,
+     "ask": 0.64,
      "avg5": 0.2,
      "bid": 0.61,
      "edge": 0.0576,
-     "est": 0.7076,
+     "est": 0.6976,
      "event": "KXNFLTD-26DEC26CININD",
      "g": 14,
      "game": "CININD",
@@ -480,22 +480,22 @@
      "week": 16
     },
     {
-     "ask": 0.63,
-     "avg5": 1,
-     "bid": 0.33,
-     "edge": 0.0542,
-     "est": 0.6842,
-     "event": "KXNFLTD-26DEC27CLEBAL",
+     "ask": 0.66,
+     "avg5": 51,
+     "bid": 0.4,
+     "edge": 0.0679,
+     "est": 0.7279,
+     "event": "KXNFLRECYDS-26DEC27CARPIT",
      "g": 14,
-     "game": "CLEBAL",
+     "game": "CARPIT",
      "kickoff": "2026-12-27T18:00:00Z",
-     "l5": 0.8,
-     "player": "Derrick Henry",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-26DEC27CLEBAL-BALDHENRY22-1",
+     "l5": 0.6,
+     "player": "DK Metcalf",
+     "proj": 63.3,
+     "rung": 39.5,
+     "series": "KXNFLRECYDS",
+     "stat": "recyd",
+     "ticker": "KXNFLRECYDS-26DEC27CARPIT-PITDMETCALF4-40",
      "week": 16
     }
    ]
@@ -744,13 +744,13 @@
    "quote_est": 3.01
   },
   "16": {
-   "built": "2026-12-22 18:21 UTC",
-   "chance": 0.4011,
+   "built": "2026-12-22 18:41 UTC",
+   "chance": 0.3954,
    "legs": [
     {
      "ask": 0.68,
      "avg5": 59,
-     "bid": 0.67,
+     "bid": 0.64,
      "edge": 0.0679,
      "est": 0.7479,
      "event": "KXNFLRECYDS-26DEC24HOUPHI",
@@ -786,11 +786,11 @@
      "week": 16
     },
     {
-     "ask": 0.65,
+     "ask": 0.64,
      "avg5": 0.2,
      "bid": 0.61,
      "edge": 0.0576,
-     "est": 0.7076,
+     "est": 0.6976,
      "event": "KXNFLTD-26DEC26CININD",
      "g": 14,
      "game": "CININD",
@@ -805,8 +805,8 @@
      "week": 16
     }
    ],
-   "pays_k": 3.28,
-   "quote_est": 3.0
+   "pays_k": 3.33,
+   "quote_est": 3.05
   }
  }
 }
