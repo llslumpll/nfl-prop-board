@@ -34,10 +34,10 @@
       "receiving_yards": 28.5,
       "receptions": 2.5
     },
-    "Xavier Hutchinson": {
-      "receiving_yards": 27.5
-    },
     "Dallas Goedert": {
+      "receiving_yards": 28.5
+    },
+    "Xavier Hutchinson": {
       "receiving_yards": 27.5
     },
     "Dalton Schultz": {
@@ -79,7 +79,7 @@
     },
     "Savion Williams": {
       "receiving_yards": 29.5,
-      "rushing_yards": 3.5
+      "rushing_yards": 4.5
     },
     "Kalif Raymond": {
       "receiving_yards": 26.5
@@ -215,7 +215,7 @@
       "receiving_yards": 72.5
     },
     "Jonathan Taylor": {
-      "rushing_yards": 61.5,
+      "rushing_yards": 60.5,
       "receiving_yards": 25.5,
       "receptions": 3.5
     },
@@ -227,7 +227,7 @@
       "receiving_yards": 33.5
     },
     "Anthony Gould": {
-      "receiving_yards": 31.5,
+      "receiving_yards": 32.5,
       "receptions": 2.5
     },
     "Seth McGowan": {
@@ -238,7 +238,7 @@
       "receiving_yards": 22.5
     },
     "Ashton Dulin": {
-      "receiving_yards": 14.5
+      "receiving_yards": 15.5
     },
     "Andrei Iosivas": {
       "receiving_yards": 11.5
@@ -265,7 +265,8 @@
       "rushing_yards": 28.5
     },
     "Justin Jefferson": {
-      "receiving_yards": 77.5
+      "receiving_yards": 77.5,
+      "receptions": 7
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 49.5,
@@ -281,15 +282,16 @@
     "Stefon Diggs": {
       "receiving_yards": 41.5
     },
+    "Jordan Mason": {
+      "rushing_yards": 41.5,
+      "receiving_yards": 0.5
+    },
     "Antonio Williams": {
       "receiving_yards": 40.5
     },
-    "Jordan Mason": {
-      "rushing_yards": 40.5
-    },
     "Aaron Jones Sr.": {
       "rushing_yards": 35.5,
-      "receiving_yards": 14.5,
+      "receiving_yards": 16.5,
       "receptions": 2.5
     },
     "Chig Okonkwo": {
@@ -348,8 +350,7 @@
       "receiving_yards": 22.5
     },
     "Garrett Wilson": {
-      "receiving_yards": 58.5,
-      "receptions": 4.5
+      "receiving_yards": 58.5
     },
     "Braelon Allen": {
       "rushing_yards": 54.5,
@@ -555,7 +556,7 @@
       "receiving_yards": 9.5
     },
     "Cam Ward": {
-      "passing_yards": 225.5,
+      "passing_yards": 229.5,
       "rushing_yards": 14.5
     },
     "Fernando Mendoza": {
@@ -582,7 +583,7 @@
       "receiving_yards": 47.5
     },
     "Ashton Jeanty": {
-      "rushing_yards": 41.5,
+      "rushing_yards": 43.5,
       "receiving_yards": 26.5
     },
     "Mike Washington Jr.": {
@@ -611,7 +612,7 @@
     },
     "Kenneth Walker III": {
       "rushing_yards": 82.5,
-      "receiving_yards": 15.5
+      "receiving_yards": 16.5
     },
     "Mike Evans": {
       "receiving_yards": 62.5
@@ -745,9 +746,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 5921,
-    "matched_props": 326,
-    "excluded_goblin_demon_lines": 5032,
+    "total_projections_returned": 5946,
+    "matched_props": 327,
+    "excluded_goblin_demon_lines": 5050,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -786,5 +787,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-22T23:21:07.692634+00:00"
+  "fetched_at": "2026-12-22T23:41:10.291835+00:00"
 }
