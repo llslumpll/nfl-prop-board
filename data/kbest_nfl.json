@@ -401,7 +401,7 @@
    ]
   },
   "16": {
-   "built": "2026-12-22 22:21 UTC",
+   "built": "2026-12-22 22:34 UTC",
    "legs": [
     {
      "ask": 0.66,
@@ -442,6 +442,25 @@
      "week": 16
     },
     {
+     "ask": 0.62,
+     "avg5": 1,
+     "bid": 0.61,
+     "edge": 0.0542,
+     "est": 0.6742,
+     "event": "KXNFLTD-26DEC25BUFDEN",
+     "g": 14,
+     "game": "BUFDEN",
+     "kickoff": "2026-12-25T21:30:00Z",
+     "l5": 0.8,
+     "player": "James Cook III",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC25BUFDEN-BUFJCOOK4-1",
+     "week": 16
+    },
+    {
      "ask": 0.63,
      "avg5": 0.2,
      "bid": 0.62,
@@ -461,28 +480,9 @@
      "week": 16
     },
     {
-     "ask": 0.6,
-     "avg5": 51,
-     "bid": 0.51,
-     "edge": 0.0679,
-     "est": 0.6679,
-     "event": "KXNFLRECYDS-26DEC27CARPIT",
-     "g": 14,
-     "game": "CARPIT",
-     "kickoff": "2026-12-27T18:00:00Z",
-     "l5": 0.6,
-     "player": "DK Metcalf",
-     "proj": 63.3,
-     "rung": 39.5,
-     "series": "KXNFLRECYDS",
-     "stat": "recyd",
-     "ticker": "KXNFLRECYDS-26DEC27CARPIT-PITDMETCALF4-40",
-     "week": 16
-    },
-    {
      "ask": 0.64,
      "avg5": 0.8,
-     "bid": 0.43,
+     "bid": 0.49,
      "edge": 0.0542,
      "est": 0.6942,
      "event": "KXNFLTD-26DEC27SFKC",
@@ -744,8 +744,8 @@
    "quote_est": 3.01
   },
   "16": {
-   "built": "2026-12-22 22:21 UTC",
-   "chance": 0.4009,
+   "built": "2026-12-22 22:34 UTC",
+   "chance": 0.3938,
    "legs": [
     {
      "ask": 0.52,
@@ -767,27 +767,27 @@
      "week": 16
     },
     {
-     "ask": 0.6,
-     "avg5": 51,
-     "bid": 0.51,
-     "edge": 0.0679,
-     "est": 0.6679,
-     "event": "KXNFLRECYDS-26DEC27CARPIT",
-     "g": 14,
-     "game": "CARPIT",
+     "ask": 0.59,
+     "avg5": 189.8,
+     "bid": 0.54,
+     "edge": 0.0661,
+     "est": 0.6561,
+     "event": "KXNFLPASSYDS-26DEC27CLEBAL",
+     "g": 7,
+     "game": "CLEBAL",
      "kickoff": "2026-12-27T18:00:00Z",
-     "l5": 0.6,
-     "player": "DK Metcalf",
-     "proj": 63.3,
-     "rung": 39.5,
-     "series": "KXNFLRECYDS",
-     "stat": "recyd",
-     "ticker": "KXNFLRECYDS-26DEC27CARPIT-PITDMETCALF4-40",
+     "l5": 0.8,
+     "player": "Shedeur Sanders",
+     "proj": 164.4,
+     "rung": 199.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC27CLEBAL-CLESSANDERS2-200",
      "week": 16
     }
    ],
-   "pays_k": 3.21,
-   "quote_est": 3.03
+   "pays_k": 3.26,
+   "quote_est": 3.08
   }
  }
 }
