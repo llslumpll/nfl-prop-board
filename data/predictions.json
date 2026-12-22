@@ -60313,7 +60313,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [],
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ],
     "line_attached_at": "2026-12-21 12:43 UTC",
     "line_attach_note": "Projection frozen 2026-12-20 15:02 UTC; this prizepicks line was first seen 2026-12-21 12:43 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -60350,10 +60353,10 @@
     "stat": "receptions",
     "projected": 3.7,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 4.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -0.8,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Full Participation in Practice"
@@ -60362,7 +60365,9 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "line_attached_at": "2026-12-22 19:21 UTC",
+    "line_attach_note": "Projection frozen 2026-12-20 15:02 UTC; this prizepicks line was first seen 2026-12-22 19:21 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Tommy Tremble|receptions|15": {
     "player": "Tommy Tremble",
@@ -61035,8 +61040,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Pat Bryant|receiving_yards|16": {
@@ -61212,9 +61216,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "DK Metcalf|receptions|16": {
     "player": "DK Metcalf",
@@ -61440,9 +61442,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "Brock Bowers|receptions|16": {
     "player": "Brock Bowers",
@@ -62799,7 +62799,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Xavier Restrepo|receiving_yards|16": {
     "player": "Xavier Restrepo",
