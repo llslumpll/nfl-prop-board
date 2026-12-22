@@ -9,7 +9,7 @@
       "rushing_yards": 6.5
     },
     "Nico Collins": {
-      "receiving_yards": 57.5
+      "receiving_yards": 56.5
     },
     "DeVonta Smith": {
       "receiving_yards": 54.5
@@ -26,12 +26,12 @@
       "receiving_yards": 29.5,
       "receptions": 2.5
     },
-    "Marvin Harrison Jr.": {
-      "receiving_yards": 28.5
-    },
     "Jawhar Jordan": {
       "rushing_yards": 27.5,
       "receiving_yards": 4.5
+    },
+    "Marvin Harrison Jr.": {
+      "receiving_yards": 27.5
     },
     "Dalton Schultz": {
       "receiving_yards": 24.5,
@@ -54,12 +54,12 @@
     "Rome Odunze": {
       "receiving_yards": 62.5
     },
+    "Josh Jacobs": {
+      "rushing_yards": 57.5,
+      "receiving_yards": 18.5
+    },
     "Luther Burden III": {
       "receiving_yards": 57.5
-    },
-    "Josh Jacobs": {
-      "rushing_yards": 54.5,
-      "receiving_yards": 18.5
     },
     "D'Andre Swift": {
       "rushing_yards": 47.5,
@@ -202,18 +202,17 @@
     },
     "Jonathan Taylor": {
       "rushing_yards": 64.5,
-      "receiving_yards": 25.5,
+      "receiving_yards": 24.5,
       "receptions": 3.5
     },
     "Tyler Warren": {
       "receiving_yards": 42.5
     },
+    "Laquon Treadwell": {
+      "receiving_yards": 33.5
+    },
     "Anthony Gould": {
       "receiving_yards": 31.5,
-      "receptions": 2.5
-    },
-    "Laquon Treadwell": {
-      "receiving_yards": 30.5,
       "receptions": 2.5
     },
     "Seth McGowan": {
@@ -223,7 +222,7 @@
       "receiving_yards": 22.5
     },
     "Ashton Dulin": {
-      "receiving_yards": 15.5
+      "receiving_yards": 16.5
     },
     "Andrei Iosivas": {
       "receiving_yards": 10.5
@@ -250,8 +249,7 @@
       "rushing_yards": 28.5
     },
     "Justin Jefferson": {
-      "receiving_yards": 77.5,
-      "receptions": 6.5
+      "receiving_yards": 77.5
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 53.5,
@@ -276,11 +274,11 @@
     },
     "Aaron Jones Sr.": {
       "rushing_yards": 35.5,
-      "receiving_yards": 15.5,
+      "receiving_yards": 14.5,
       "receptions": 2.5
     },
     "Chig Okonkwo": {
-      "receiving_yards": 28.5
+      "receiving_yards": 27.5
     },
     "Austin Ekeler": {
       "rushing_yards": 15.5,
@@ -426,8 +424,8 @@
       "receiving_yards": 65.5
     },
     "Jaylen Warren": {
-      "rushing_yards": 60.5,
-      "receiving_yards": 15.5,
+      "rushing_yards": 65.5,
+      "receiving_yards": 17.5,
       "receptions": 2.5
     },
     "Jalen Coker": {
@@ -446,7 +444,7 @@
       "receiving_yards": 30.5
     },
     "Germie Bernard": {
-      "receiving_yards": 29.5
+      "receiving_yards": 27.5
     },
     "Chuba Hubbard": {
       "receiving_yards": 19.5
@@ -557,8 +555,7 @@
       "rushing_yards": 11.5
     },
     "CeeDee Lamb": {
-      "receiving_yards": 85.5,
-      "receptions": 6.5
+      "receiving_yards": 85.5
     },
     "Parker Washington": {
       "receiving_yards": 72.5
@@ -568,7 +565,7 @@
     },
     "Bhayshul Tuten": {
       "rushing_yards": 64.5,
-      "receiving_yards": 13.5
+      "receiving_yards": 14.5
     },
     "Javonte Williams": {
       "rushing_yards": 59.5,
@@ -642,12 +639,13 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 4475,
-    "matched_props": 283,
-    "excluded_goblin_demon_lines": 3926,
+    "total_projections_returned": 4573,
+    "matched_props": 280,
+    "excluded_goblin_demon_lines": 3974,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
+      "completions in first 10 pass attempts",
       "fantasy score",
       "fg made",
       "fg made (combo)",
@@ -674,8 +672,7 @@
       "rush yards per carry",
       "rush+rec yds",
       "sacks",
-      "shortest fg made yds (combo)",
-      "tackles+ast"
+      "shortest fg made yds (combo)"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -683,5 +680,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-22T13:41:03.088670+00:00"
+  "fetched_at": "2026-12-22T14:01:30.687881+00:00"
 }
