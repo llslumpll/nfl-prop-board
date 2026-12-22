@@ -15,7 +15,7 @@
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 49.5,
-      "receiving_yards": 19.5,
+      "receiving_yards": 20.5,
       "receptions": 3.5
     },
     "Josh Downs": {
@@ -74,7 +74,7 @@
       "receiving_yards": 54.5
     },
     "Woody Marks": {
-      "rushing_yards": 34.5,
+      "rushing_yards": 31.5,
       "receiving_yards": 15.5,
       "receptions": 2.5
     },
@@ -567,7 +567,7 @@
       "receiving_yards": 13.5
     },
     "George Pickens": {
-      "receiving_yards": 62.5,
+      "receiving_yards": 64.5,
       "receptions": 5.5
     },
     "Javonte Williams": {
@@ -578,7 +578,7 @@
       "receiving_yards": 45.5
     },
     "J.K. Dobbins": {
-      "rushing_yards": 29.5
+      "rushing_yards": 31.5
     },
     "Ryan Flournoy": {
       "receiving_yards": 26.5,
@@ -622,11 +622,12 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 4032,
+    "total_projections_returned": 4067,
     "matched_props": 271,
-    "excluded_goblin_demon_lines": 3478,
+    "excluded_goblin_demon_lines": 3502,
     "sample_stat_types_seen": [
       "anytime tds",
+      "anytime tds (combo)",
       "completion percentage",
       "completions in first 10 pass attempts",
       "consecutive pass completions",
@@ -654,8 +655,7 @@
       "quarters with 1+ reception",
       "quarters with 25+ pass yards",
       "quarters with 5+ rush yards",
-      "rec targets",
-      "rec tds"
+      "rec targets"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -663,5 +663,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-21T23:40:56.228723+00:00"
+  "fetched_at": "2026-12-22T00:01:07.803048+00:00"
 }
