@@ -268,12 +268,12 @@
     "Jordan Addison": {
       "receiving_yards": 42.5
     },
+    "Jordan Mason": {
+      "rushing_yards": 42.5,
+      "receiving_yards": 2.5
+    },
     "Stefon Diggs": {
       "receiving_yards": 41.5
-    },
-    "Jordan Mason": {
-      "rushing_yards": 39.5,
-      "receiving_yards": 2.5
     },
     "Antonio Williams": {
       "receiving_yards": 37.5
@@ -643,9 +643,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 4236,
+    "total_projections_returned": 4269,
     "matched_props": 284,
-    "excluded_goblin_demon_lines": 3702,
+    "excluded_goblin_demon_lines": 3733,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -683,5 +683,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-22T08:40:59.534921+00:00"
+  "fetched_at": "2026-12-22T09:01:05.671418+00:00"
 }
