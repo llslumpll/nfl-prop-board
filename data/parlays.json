@@ -4040,8 +4040,8 @@
  "16": {
   "ml-2": {
    "chance": 0.5641,
-   "decimal": 1.732,
-   "ev": -0.023,
+   "decimal": 1.728,
+   "ev": -0.025,
    "family": "ml",
    "good": false,
    "id": "ml-2",
@@ -4050,28 +4050,28 @@
      "away": "CIN",
      "call": "AWAY",
      "chance": 0.777,
-     "decimal": 1.299,
+     "decimal": 1.267,
      "game": "CIN@IND",
-     "good": true,
+     "good": false,
      "home": "IND",
      "kickoff": "2026-12-26T21:30:00+00:00",
      "kind": "ml",
      "label": "CIN to win",
-     "price": -335,
+     "price": -375,
      "team": "CIN"
     },
     {
      "away": "NYG",
      "call": "HOME",
      "chance": 0.726,
-     "decimal": 1.333,
+     "decimal": 1.364,
      "game": "NYG@DET",
      "good": false,
      "home": "DET",
      "kickoff": "2026-12-29T01:15:00+00:00",
      "kind": "ml",
      "label": "DET to win",
-     "price": -300,
+     "price": -275,
      "team": "DET"
     }
    ],
@@ -4079,13 +4079,13 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-22 20:01 UTC",
+   "updated": "2026-12-22 20:04 UTC",
    "week": 16
   },
   "ml-3": {
    "chance": 0.3381,
-   "decimal": 2.481,
-   "ev": -0.161,
+   "decimal": 2.489,
+   "ev": -0.158,
    "family": "ml",
    "good": false,
    "id": "ml-3",
@@ -4108,14 +4108,14 @@
      "away": "GB",
      "call": "HOME",
      "chance": 0.696,
-     "decimal": 1.5,
+     "decimal": 1.505,
      "game": "GB@CHI",
      "good": true,
      "home": "CHI",
      "kickoff": "2026-12-25T18:00:00+00:00",
      "kind": "ml",
      "label": "CHI to win",
-     "price": -200,
+     "price": -198,
      "team": "CHI"
     },
     {
@@ -4137,12 +4137,12 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-22 20:01 UTC",
+   "updated": "2026-12-22 20:04 UTC",
    "week": 16
   },
   "ml-4": {
    "chance": 0.1596,
-   "decimal": 4.915,
+   "decimal": 4.916,
    "ev": -0.215,
    "family": "ml",
    "good": false,
@@ -4152,56 +4152,56 @@
      "away": "LA",
      "call": "HOME",
      "chance": 0.654,
-     "decimal": 1.488,
+     "decimal": 1.526,
      "game": "LA@SEA",
      "good": false,
      "home": "SEA",
      "kickoff": "2026-12-26T01:15:00+00:00",
      "kind": "ml",
      "label": "SEA to win",
-     "price": -205,
+     "price": -190,
      "team": "SEA"
     },
     {
      "away": "JAX",
      "call": "AWAY",
      "chance": 0.631,
-     "decimal": 1.505,
+     "decimal": 1.488,
      "game": "JAX@DAL",
      "good": false,
      "home": "DAL",
      "kickoff": "2026-12-28T01:20:00+00:00",
      "kind": "ml",
      "label": "JAX to win",
-     "price": -198,
+     "price": -205,
      "team": "JAX"
     },
     {
      "away": "TB",
      "call": "AWAY",
      "chance": 0.628,
-     "decimal": 1.602,
+     "decimal": 1.617,
      "game": "TB@ATL",
      "good": true,
      "home": "ATL",
      "kickoff": "2026-12-27T18:00:00+00:00",
      "kind": "ml",
      "label": "TB to win",
-     "price": -166,
+     "price": -162,
      "team": "TB"
     },
     {
      "away": "ARI",
      "call": "HOME",
      "chance": 0.616,
-     "decimal": 1.37,
+     "decimal": 1.339,
      "game": "ARI@NO",
      "good": false,
      "home": "NO",
      "kickoff": "2026-12-27T18:00:00+00:00",
      "kind": "ml",
      "label": "NO to win",
-     "price": -270,
+     "price": -295,
      "team": "NO"
     }
    ],
@@ -4209,7 +4209,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-22 20:01 UTC",
+   "updated": "2026-12-22 20:04 UTC",
    "week": 16
   },
   "props-2": {
@@ -4255,7 +4255,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-22 20:01 UTC",
+   "updated": "2026-12-22 20:04 UTC",
    "week": 16
   },
   "props-3": {
@@ -4316,7 +4316,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-22 20:01 UTC",
+   "updated": "2026-12-22 20:04 UTC",
    "week": 16
   },
   "props-4": {
@@ -4392,7 +4392,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-22 20:01 UTC",
+   "updated": "2026-12-22 20:04 UTC",
    "week": 16
   },
   "td-1": {
@@ -4420,7 +4420,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-22 20:01 UTC",
+   "updated": "2026-12-22 20:04 UTC",
    "week": 16
   },
   "td-2": {
@@ -4460,7 +4460,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-22 20:01 UTC",
+   "updated": "2026-12-22 20:04 UTC",
    "week": 16
   },
   "td-3": {
@@ -4512,7 +4512,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-22 20:01 UTC",
+   "updated": "2026-12-22 20:04 UTC",
    "week": 16
   },
   "td-4": {
@@ -4576,7 +4576,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-22 20:01 UTC",
+   "updated": "2026-12-22 20:04 UTC",
    "week": 16
   }
  },
