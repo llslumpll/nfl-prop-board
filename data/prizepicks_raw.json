@@ -193,7 +193,7 @@
     },
     "Anthony Richardson Sr.": {
       "passing_yards": 202.5,
-      "rushing_yards": 37.5
+      "rushing_yards": 40.5
     },
     "Ja'Marr Chase": {
       "receiving_yards": 92.5,
@@ -204,20 +204,20 @@
       "receptions": 4.5
     },
     "Jonathan Taylor": {
-      "rushing_yards": 62.5,
-      "receiving_yards": 25.5,
+      "rushing_yards": 61.5,
+      "receiving_yards": 24.5,
       "receptions": 3.5
     },
     "Tyler Warren": {
       "receiving_yards": 41.5,
       "receptions": 4.5
     },
-    "Laquon Treadwell": {
-      "receiving_yards": 33.5,
+    "Anthony Gould": {
+      "receiving_yards": 32.5,
       "receptions": 2.5
     },
-    "Anthony Gould": {
-      "receiving_yards": 30.5,
+    "Laquon Treadwell": {
+      "receiving_yards": 32.5,
       "receptions": 2.5
     },
     "Seth McGowan": {
@@ -366,17 +366,56 @@
     "Kevin Coleman Jr.": {
       "receiving_yards": 13.5
     },
+    "Spencer Rattler": {
+      "passing_yards": 243.5,
+      "rushing_yards": 21.5
+    },
+    "Carson Beck": {
+      "passing_yards": 211.5,
+      "rushing_yards": 4.5
+    },
     "Chris Olave": {
       "receiving_yards": 71.5
     },
     "Trey McBride": {
-      "receiving_yards": 62.5
+      "receiving_yards": 62.5,
+      "receptions": 6.5
+    },
+    "Travis Etienne Jr.": {
+      "rushing_yards": 51.5,
+      "receiving_yards": 12.5
     },
     "Harrison Wallace III": {
       "receiving_yards": 47.5
     },
     "Jordyn Tyson": {
       "receiving_yards": 36.5
+    },
+    "Audric Estime": {
+      "rushing_yards": 32.5,
+      "receiving_yards": 7.5
+    },
+    "Reggie Virgil": {
+      "receiving_yards": 30.5
+    },
+    "Juwan Johnson": {
+      "receiving_yards": 29.5
+    },
+    "Devaughn Vele": {
+      "receiving_yards": 26.5
+    },
+    "Simi Fehoko": {
+      "receiving_yards": 20.5
+    },
+    "Noah Fant": {
+      "receiving_yards": 11.5
+    },
+    "Elijah Higgins": {
+      "receiving_yards": 6.5
+    },
+    "Alvin Kamara": {
+      "receiving_yards": 5.5,
+      "rushing_yards": 4.5
     },
     "Bryce Young": {
       "passing_yards": 226.5,
@@ -563,9 +602,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 3454,
-    "matched_props": 246,
-    "excluded_goblin_demon_lines": 3016,
+    "total_projections_returned": 3711,
+    "matched_props": 263,
+    "excluded_goblin_demon_lines": 3252,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -599,5 +638,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-22T02:01:01.188801+00:00"
+  "fetched_at": "2026-12-22T02:21:09.433361+00:00"
 }
