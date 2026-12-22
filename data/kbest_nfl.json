@@ -401,7 +401,7 @@
    ]
   },
   "16": {
-   "built": "2026-12-22 18:01 UTC",
+   "built": "2026-12-22 18:21 UTC",
    "legs": [
     {
      "ask": 0.68,
@@ -443,27 +443,8 @@
     },
     {
      "ask": 0.61,
-     "avg5": 1,
-     "bid": 0.59,
-     "edge": 0.0542,
-     "est": 0.6642,
-     "event": "KXNFLTD-26DEC25BUFDEN",
-     "g": 14,
-     "game": "BUFDEN",
-     "kickoff": "2026-12-25T21:30:00Z",
-     "l5": 0.8,
-     "player": "James Cook III",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-26DEC25BUFDEN-BUFJCOOK4-1",
-     "week": 16
-    },
-    {
-     "ask": 0.61,
      "avg5": 0.6,
-     "bid": 0.57,
+     "bid": 0.56,
      "edge": 0.0678,
      "est": 0.6778,
      "event": "KXNFLTD-26DEC26CININD",
@@ -496,6 +477,25 @@
      "series": "KXNFLTD",
      "stat": "td",
      "ticker": "KXNFLTD-26DEC26CININD-CINJCHASE1-1",
+     "week": 16
+    },
+    {
+     "ask": 0.63,
+     "avg5": 1,
+     "bid": 0.33,
+     "edge": 0.0542,
+     "est": 0.6842,
+     "event": "KXNFLTD-26DEC27CLEBAL",
+     "g": 14,
+     "game": "CLEBAL",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "l5": 0.8,
+     "player": "Derrick Henry",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC27CLEBAL-BALDHENRY22-1",
      "week": 16
     }
    ]
@@ -744,7 +744,7 @@
    "quote_est": 3.01
   },
   "16": {
-   "built": "2026-12-22 18:01 UTC",
+   "built": "2026-12-22 18:21 UTC",
    "chance": 0.4011,
    "legs": [
     {
