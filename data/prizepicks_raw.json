@@ -278,7 +278,7 @@
     },
     "Aaron Jones Sr.": {
       "rushing_yards": 35.5,
-      "receiving_yards": 14.5,
+      "receiving_yards": 16.5,
       "receptions": 2.5
     },
     "Chig Okonkwo": {
@@ -600,17 +600,20 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 3721,
+    "total_projections_returned": 3744,
     "matched_props": 261,
-    "excluded_goblin_demon_lines": 3263,
+    "excluded_goblin_demon_lines": 3280,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
       "fantasy score",
       "fg made",
+      "fg made (combo)",
+      "field goal yards (combo)",
       "int",
       "kicking points",
       "longest completion",
+      "longest fg made yds (combo)",
       "longest reception",
       "pass attempts",
       "pass completions",
@@ -628,6 +631,7 @@
       "rush yards per carry",
       "rush+rec yds",
       "sacks",
+      "shortest fg made yds (combo)",
       "tackles+ast"
     ],
     "sample_odds_types_seen": [
@@ -636,5 +640,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-22T03:01:01.352389+00:00"
+  "fetched_at": "2026-12-22T03:20:54.360568+00:00"
 }
