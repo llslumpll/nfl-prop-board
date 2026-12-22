@@ -9,7 +9,7 @@
       "rushing_yards": 6.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 56.5
+      "receiving_yards": 55.5
     },
     "Nico Collins": {
       "receiving_yards": 53.5,
@@ -77,19 +77,22 @@
       "rushing_yards": 44.5,
       "receiving_yards": 6.5
     },
+    "Savion Williams": {
+      "receiving_yards": 29.5,
+      "rushing_yards": 3.5
+    },
     "Kalif Raymond": {
       "receiving_yards": 27.5
     },
-    "Savion Williams": {
-      "receiving_yards": 25.5,
-      "rushing_yards": 3.5
-    },
     "Jonnu Smith": {
-      "receiving_yards": 15.5
+      "receiving_yards": 14.5
     },
     "Chris Brooks": {
-      "receiving_yards": 12.5,
+      "receiving_yards": 13.5,
       "rushing_yards": 6.5
+    },
+    "Zavion Thomas": {
+      "receiving_yards": 6.5
     },
     "Josh Allen": {
       "passing_yards": 237.5,
@@ -169,11 +172,15 @@
       "receiving_yards": 10.5,
       "receptions": 1.5
     },
+    "Davante Adams": {
+      "receiving_yards": 44.5
+    },
     "Colby Parkinson": {
       "receiving_yards": 32.5
     },
     "Tyler Higbee": {
-      "receiving_yards": 25.5
+      "receiving_yards": 25.5,
+      "receptions": 2.5
     },
     "Kyren Williams": {
       "rushing_yards": 23.5,
@@ -181,7 +188,7 @@
       "receptions": 2.5
     },
     "Cooper Kupp": {
-      "receiving_yards": 22.5,
+      "receiving_yards": 21.5,
       "receptions": 2.5
     },
     "AJ Barner": {
@@ -334,8 +341,8 @@
       "rushing_yards": 3.5
     },
     "Tommy DeVito": {
-      "passing_yards": 181.5,
-      "rushing_yards": 12.5
+      "passing_yards": 185.5,
+      "rushing_yards": 11.5
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 67.5,
@@ -395,14 +402,14 @@
       "receiving_yards": 61.5
     },
     "Ollie Gordon II": {
-      "rushing_yards": 56.5,
-      "receiving_yards": 12.5
+      "rushing_yards": 55.5,
+      "receiving_yards": 13.5
     },
     "Caleb Douglas": {
       "receiving_yards": 43.5
     },
     "Chris Bell": {
-      "receiving_yards": 31.5
+      "receiving_yards": 30.5
     },
     "Greg Dulcich": {
       "receiving_yards": 27.5
@@ -411,7 +418,7 @@
       "receiving_yards": 12.5
     },
     "Spencer Rattler": {
-      "passing_yards": 239.5,
+      "passing_yards": 240.5,
       "rushing_yards": 21.5
     },
     "Carson Beck": {
@@ -427,7 +434,7 @@
     },
     "Travis Etienne Jr.": {
       "rushing_yards": 51.5,
-      "receiving_yards": 13.5
+      "receiving_yards": 12.5
     },
     "Harrison Wallace III": {
       "receiving_yards": 47.5
@@ -439,29 +446,27 @@
       "rushing_yards": 32.5,
       "receiving_yards": 6.5
     },
-    "Reggie Virgil": {
-      "receiving_yards": 31.5,
-      "receptions": 2.5
-    },
     "Juwan Johnson": {
-      "receiving_yards": 29.5
+      "receiving_yards": 30.5
+    },
+    "Reggie Virgil": {
+      "receiving_yards": 30.5
     },
     "Devaughn Vele": {
-      "receiving_yards": 26.5
+      "receiving_yards": 25.5
     },
     "Simi Fehoko": {
       "receiving_yards": 20.5
     },
     "Noah Fant": {
-      "receiving_yards": 11.5,
-      "receptions": 1.5
+      "receiving_yards": 11.5
     },
     "Elijah Higgins": {
       "receiving_yards": 6.5
     },
     "Alvin Kamara": {
-      "receiving_yards": 6.5,
-      "rushing_yards": 4.5
+      "receiving_yards": 5.5,
+      "rushing_yards": 3.5
     },
     "Bryce Young": {
       "passing_yards": 228.5,
@@ -522,12 +527,12 @@
       "receptions": 5.5
     },
     "Derrick Henry": {
-      "rushing_yards": 59.5,
+      "rushing_yards": 60.5,
       "receiving_yards": 6.5,
       "receptions": 1.5
     },
     "Harold Fannin Jr.": {
-      "receiving_yards": 48.5,
+      "receiving_yards": 47.5,
       "receptions": 4.5
     },
     "KC Concepcion Jr.": {
@@ -736,9 +741,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 5846,
-    "matched_props": 323,
-    "excluded_goblin_demon_lines": 4966,
+    "total_projections_returned": 5882,
+    "matched_props": 324,
+    "excluded_goblin_demon_lines": 5004,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -777,5 +782,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-22T21:41:09.355988+00:00"
+  "fetched_at": "2026-12-22T22:01:30.713063+00:00"
 }
