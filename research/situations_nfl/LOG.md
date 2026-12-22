@@ -78,3 +78,59 @@ Walk-forward: each tag uses only earlier seasons / weeks. Points vs price paid, 
 
 ### Next week
 Re-grade week 14 from the history file, then week 15; wind and first-start backups OOS. Untested: referee crews (2026 referee column is blank), travel distance, divisional rematches, Thursday underdogs.
+
+## Dec 22, 2026: week 15 (OOS now weeks 14-15, 31 games)
+
+**Nothing CONFIRMED.** One new weak LEAD (long-trip road underdogs). The Kalshi green-tag lead faded.
+
+### Data notes
+- `data/kalshi_history_nfl.json` now has weeks 14 and 15, so both are graded from Kalshi's own results (week 14 is no longer from box scores).
+- Beat-reporter logging is running again (posts Dec 15-22, 589 total). Kalshi snapshots rebuilt with `kalshi_snaps.py` (2,007 snapshots).
+- Wind OOS still can't be graded: nflverse has no 2026 wind/temp after week 4 and no weather source is reachable from the research run.
+- `nfl_lib.py` now also holds stadium coordinates and `miles()` (used by `ideas_wk15.py`).
+
+### 1. Trap factors, favorites, OOS weeks 14-15 (`grade_trap.py`): won vs no-vig price, ROI, ATS
+| Factor | OOS n | Won vs no-vig | ROI | ATS |
+|---|---|---|---|---|
+| All favorites | 31 | 62.9% vs 67.7% (-4.8) | -11.2% | 13-18 |
+| Short rest | 6 | 66.7% vs 67.4% (-0.7) | -2.3% | 3-3 |
+| Opponent off bye | 4 | 75.0% vs 63.3% (+11.7) | +11.1% | 2-2 |
+| Letdown | 3 | 3-0 (+24.6) | +29.7% | 1-2 |
+| Lookahead | 15 | 60.0% vs 68.5% (-8.5) | -18.9% | 5-10 |
+| West coast 1 PM | 1 | 1-0 | | 0-1 |
+| Division road | 1 | 1-0 | | 0-1 |
+| 4+ win streak | 3 | 3-0 (+20.3) | +22.3% | 2-1 |
+| Opponent off a 21+ loss | 4 | 4-0 (+22.0) | +25.2% | 1-3 |
+All still DEAD END on history; OOS counts are far too small to say anything. Favorites as a group lost to the price both OOS weeks.
+
+### 2. "WON / HITS above price" tags (`grade_pricetags.py`), points vs price paid
+| Sample | History beat the price | History did not |
+|---|---|---|
+| Moneylines OOS wk 14-15 | -3.7 +/-23.3 (n 17) | -1.4 +/-9.2 (43) |
+| Kalshi sides OOS wk 14-15 | -1.8 +/-1.4 (3,592) | -0.7 +/-0.4 (16,048) |
+| Kalshi strict green tag OOS wk 14-15 | 61.0% vs 65.6% (-4.6 +/-11.1, n 41) | |
+- Verdict: **DEAD END** confirmed. Bands that beat their price before did slightly WORSE out of sample (-1.8 vs -0.7).
+- The green-tag weak LEAD from week 14 (+14.0 on n 11 from box scores) is now -4.6 on n 41 with Kalshi's own results: **downgraded to DEAD END**.
+
+### 3. Beat-reporter timing (`grade_beat.py`, weeks 14-15)
+- 45 QB/RB/WR/TE player-weeks with a pre-game OUT/inactive post. 7 also in `news.json`: reporters first in 6 of 7, median 23.3 h earlier (mean 34.8 h).
+- Teammates' rungs after the post: +0.1c in 1 h and +0.3c by kickoff for posts more than 2 h before kickoff (other teams: +0.0c / +0.3c): priced.
+- Posts under 2 h before kickoff (mostly the official inactives list, 15 players): teammates' rungs +0.3c in 1 h (other teams +0.0c), +0.4c by kickoff.
+  Buying every teammate YES (10-90c) at the first ask after the post: **+5.6 points (1,792 rungs)** vs -2.2 (3,647 rungs) for earlier posts.
+  Only 15 players and rungs within a team are strongly correlated, so this is a watch item, not a lead. All weeks 13-15: -0.7 (n 6,534, 54 players).
+
+### 4. New ideas (`ideas_wk15.py`, re-checked with separate code in `recheck_wk15.py`)
+- **Road underdog traveling 2000+ miles (moneyline): weak LEAD.** vs price paid: 2010-17 34.3% vs 31.5% (+2.8, ROI +1.5%, n 137);
+  2018-25 40.5% vs 34.1% (+6.4, ROI +26.6%, n 121); 2026 wk 1-13 -1.0 (n 12); OOS 0-1. By 4-season block +1.7, +3.8, +10.9, +1.2 (ROI -3.5% in 2014-17).
+  ATS 54.1% / 53.8%. Cautions: threshold-sensitive (1500+ mi loses in 2010-17: -1.6; 2200+ holds: +5.0 / +4.7 but n 87 / 67);
+  95% ranges (about +/-6 points per half) include zero; most of 2018-25 comes from 2018-21. Both directions (west->east +3.3, east->west +4.9) and both kickoff windows are positive.
+  The home side of these games: -2.3 / -10.5 vs price.
+- **Thursday-night underdogs: DEAD END.** -5.3 (n 122) and -3.7 (n 144) vs price paid; road dogs worse. ATS 45.8% / 52.2%. (2026 wk 1-13 +13.5 on n 14 is noise.)
+- **Divisional rematches: DEAD END.** Team that lost the first meeting: -0.0 (n 378) / -0.6 (n 374) vs price paid, ROI -5.6% / -4.2%; ATS 54.1% / 51.6% (not both halves above 52.4%).
+  Lost by 14+: -5.6 / -0.1. Lost first meeting and favored now: +4.8 then -1.0. Won first meeting, favored: +0.2 / -3.1.
+- **Favorite facing a backup QB's first start (week-14 weak LEAD):** no OOS game in weeks 14-15 (2 pending in week 16: CAR vs PIT, TB vs ATL). History unchanged
+  (+3.0 / +2.4 vs price paid, n 138 / 178 with neutral-site games now excluded).
+
+### Next week
+Grade week 16: the 2000+ mile road underdogs, backup-QB first starts (CAR, TB), late-inactive teammate rungs. Re-run the Kalshi last-2-hour move test with weeks 12-16.
+Still untested: referee crews (2026 referee column blank), Kalshi passing rungs vs wind (needs a forecast source).

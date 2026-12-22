@@ -5,6 +5,22 @@ NOTE trap.py used F.div, which pandas reads as the DataFrame.div METHOD, so its 
 always empty. Here the column is called isdiv.
 """
 import numpy as np, pandas as pd
+# approximate home-stadium coordinates (lat, lon); relocated teams keyed by abbreviation used in nflverse
+LL = {"ARI": (33.53, -112.26), "ATL": (33.76, -84.40), "BAL": (39.28, -76.62), "BUF": (42.77, -78.79), "CAR": (35.23, -80.85),
+      "CHI": (41.86, -87.62), "CIN": (39.10, -84.52), "CLE": (41.51, -81.70), "DAL": (32.75, -97.09), "DEN": (39.74, -105.02),
+      "DET": (42.34, -83.05), "GB": (44.50, -88.06), "HOU": (29.68, -95.41), "IND": (39.76, -86.16), "JAX": (30.32, -81.64),
+      "KC": (39.05, -94.48), "LA": (33.95, -118.34), "STL": (38.63, -90.19), "LAC": (33.95, -118.34), "SD": (32.78, -117.12),
+      "LV": (36.09, -115.18), "OAK": (37.75, -122.20), "MIA": (25.96, -80.24), "MIN": (44.97, -93.26), "NE": (42.09, -71.26),
+      "NO": (29.95, -90.08), "NYG": (40.81, -74.07), "NYJ": (40.81, -74.07), "PHI": (39.90, -75.17), "PIT": (40.45, -80.02),
+      "SEA": (47.60, -122.33), "SF": (37.40, -121.97), "TB": (27.98, -82.50), "TEN": (36.17, -86.77), "WAS": (38.91, -76.86)}
+
+
+def miles(a, b):
+    (la1, lo1), (la2, lo2) = np.radians(LL[a]), np.radians(LL[b])
+    h = np.sin((la2 - la1) / 2) ** 2 + np.cos(la1) * np.cos(la2) * np.sin((lo2 - lo1) / 2) ** 2
+    return 3959 * 2 * np.arcsin(np.sqrt(h))
+
+
 WEST = {"SEA", "SF", "LA", "LAC", "LV", "OAK", "SD", "ARI", "DEN"}
 
 
