@@ -58,20 +58,20 @@
     "Christian Watson": {
       "receiving_yards": 74.5
     },
-    "Rome Odunze": {
-      "receiving_yards": 58.5
-    },
     "Josh Jacobs": {
       "rushing_yards": 57.5,
       "receiving_yards": 18.5
     },
+    "Rome Odunze": {
+      "receiving_yards": 57.5
+    },
     "Luther Burden III": {
-      "receiving_yards": 55.5,
+      "receiving_yards": 54.5,
       "receptions": 4.5
     },
     "D'Andre Swift": {
       "rushing_yards": 46.5,
-      "receiving_yards": 16.5
+      "receiving_yards": 15.5
     },
     "Kyle Monangai": {
       "rushing_yards": 44.5,
@@ -105,7 +105,8 @@
     },
     "Jonah Coleman": {
       "rushing_yards": 57.5,
-      "receiving_yards": 8.5
+      "receiving_yards": 8.5,
+      "receptions": 1.5
     },
     "Pat Bryant": {
       "receiving_yards": 57.5,
@@ -126,7 +127,7 @@
       "receiving_yards": 38.5
     },
     "RJ Harvey": {
-      "receiving_yards": 30.5,
+      "receiving_yards": 31.5,
       "rushing_yards": 15.5
     },
     "Courtland Sutton": {
@@ -169,7 +170,7 @@
       "receptions": 1.5
     },
     "Colby Parkinson": {
-      "receiving_yards": 34.5
+      "receiving_yards": 32.5
     },
     "Tyler Higbee": {
       "receiving_yards": 25.5
@@ -208,7 +209,7 @@
       "receiving_yards": 72.5
     },
     "Jonathan Taylor": {
-      "rushing_yards": 61.5,
+      "rushing_yards": 60.5,
       "receiving_yards": 25.5,
       "receptions": 3.5
     },
@@ -234,7 +235,7 @@
       "receiving_yards": 14.5
     },
     "Andrei Iosivas": {
-      "receiving_yards": 11.5
+      "receiving_yards": 10.5
     },
     "Jack Endries": {
       "receiving_yards": 9.5,
@@ -334,14 +335,15 @@
     },
     "Tommy DeVito": {
       "passing_yards": 181.5,
-      "rushing_yards": 11.5
+      "rushing_yards": 12.5
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 67.5,
-      "receiving_yards": 23.5
+      "receiving_yards": 22.5
     },
     "Garrett Wilson": {
-      "receiving_yards": 58.5
+      "receiving_yards": 58.5,
+      "receptions": 4.5
     },
     "Braelon Allen": {
       "rushing_yards": 54.5,
@@ -354,13 +356,13 @@
     "Adonai Mitchell": {
       "receiving_yards": 31.5
     },
+    "Hunter Henry": {
+      "receiving_yards": 30.5
+    },
     "Mack Hollins": {
-      "receiving_yards": 28.5
+      "receiving_yards": 30.5
     },
     "Omar Cooper Jr.": {
-      "receiving_yards": 27.5
-    },
-    "Hunter Henry": {
       "receiving_yards": 27.5
     },
     "Eli Raridon": {
@@ -369,18 +371,14 @@
     "Romeo Doubs": {
       "receiving_yards": 23.5
     },
+    "DeMario Douglas": {
+      "receiving_yards": 23.5
+    },
     "Mason Taylor": {
       "receiving_yards": 21.5
     },
-    "DeMario Douglas": {
-      "receiving_yards": 20.5
-    },
     "Kenyon Sadiq": {
-      "receiving_yards": 17.5
-    },
-    "Kyle Williams": {
-      "receptions": 0.5,
-      "receiving_yards": 0.5
+      "receiving_yards": 20.5
     },
     "Justin Herbert": {
       "passing_yards": 231.5,
@@ -466,7 +464,7 @@
       "rushing_yards": 4.5
     },
     "Bryce Young": {
-      "passing_yards": 226.5,
+      "passing_yards": 228.5,
       "rushing_yards": 3.5
     },
     "Will Howard": {
@@ -524,7 +522,7 @@
       "receptions": 5.5
     },
     "Derrick Henry": {
-      "rushing_yards": 60.5,
+      "rushing_yards": 59.5,
       "receiving_yards": 6.5,
       "receptions": 1.5
     },
@@ -604,10 +602,10 @@
     },
     "Kenneth Walker III": {
       "rushing_yards": 82.5,
-      "receiving_yards": 15.5
+      "receiving_yards": 16.5
     },
     "Mike Evans": {
-      "receiving_yards": 61.5
+      "receiving_yards": 62.5
     },
     "Travis Kelce": {
       "receiving_yards": 58.5
@@ -731,16 +729,16 @@
       "receiving_yards": 7.5
     },
     "Jameis Winston": {
-      "rushing_yards": 2.5
+      "rushing_yards": 1.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 5776,
+    "total_projections_returned": 5846,
     "matched_props": 323,
-    "excluded_goblin_demon_lines": 4902,
+    "excluded_goblin_demon_lines": 4966,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -779,5 +777,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-22T21:21:06.829216+00:00"
+  "fetched_at": "2026-12-22T21:41:09.355988+00:00"
 }
