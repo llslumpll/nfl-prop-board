@@ -60650,9 +60650,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "Josh Allen|passing_yards|16": {
     "player": "Josh Allen",
@@ -61194,10 +61192,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Zay Flowers|receptions|16": {
     "player": "Zay Flowers",
@@ -62037,7 +62032,10 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [],
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ],
     "line_attached_at": "2026-12-22 00:21 UTC",
     "line_attach_note": "Projection frozen 2026-12-21 19:07 UTC; this prizepicks line was first seen 2026-12-22 00:21 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -62667,7 +62665,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "Fernando Mendoza|rushing_yards|16": {
