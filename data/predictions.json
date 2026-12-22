@@ -60992,7 +60992,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Bryce Young|passing_yards|16": {
     "player": "Bryce Young",
@@ -62675,9 +62677,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Fernando Mendoza|rushing_yards|16": {
     "player": "Fernando Mendoza",
@@ -63137,7 +63137,11 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "td_rule": "scoring"
+    "td_rule": "scoring",
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Tommy DeVito|any_td|16": {
     "player": "Tommy DeVito",
