@@ -60312,8 +60312,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ],
     "line_attached_at": "2026-12-21 12:43 UTC",
     "line_attach_note": "Projection frozen 2026-12-20 15:02 UTC; this prizepicks line was first seen 2026-12-21 12:43 UTC, before kickoff. Call set from the frozen projection vs this line."
@@ -61039,8 +61038,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Pat Bryant|receiving_yards|16": {
@@ -61093,8 +61091,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "George Pickens|receiving_yards|16": {
@@ -61219,9 +61216,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "DK Metcalf|receptions|16": {
     "player": "DK Metcalf",
@@ -61448,9 +61443,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "Brock Bowers|receptions|16": {
     "player": "Brock Bowers",
@@ -61559,10 +61552,10 @@
     "stat": "receptions",
     "projected": 1.9,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 5.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -3.6,
     "model_prob": null,
     "signals": {
       "usage_trend": "up",
@@ -61572,7 +61565,13 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ],
+    "line_attached_at": "2026-12-22 05:01 UTC",
+    "line_attach_note": "Projection frozen 2026-12-21 19:07 UTC; this prizepicks line was first seen 2026-12-22 05:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Jordan Addison|receptions|16": {
     "player": "Jordan Addison",
@@ -61878,10 +61877,10 @@
     "stat": "receptions",
     "projected": 2.6,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 4.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -1.9,
     "model_prob": null,
     "signals": {
       "usage_trend": "up"
@@ -61890,7 +61889,13 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ],
+    "line_attached_at": "2026-12-22 05:01 UTC",
+    "line_attach_note": "Projection frozen 2026-12-21 19:07 UTC; this prizepicks line was first seen 2026-12-22 05:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Konata Mumpfield|receptions|16": {
     "player": "Konata Mumpfield",
@@ -62053,7 +62058,6 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
       "highest_confidence"
     ],
     "line_attached_at": "2026-12-21 20:21 UTC",
@@ -62633,9 +62637,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value"
-    ]
+    "best5_tags": []
   },
   "Jordan Love|passing_yards|16": {
     "player": "Jordan Love",
@@ -62779,6 +62781,60 @@
       "injury_flagged": "Full Participation in Practice"
     },
     "frozen_at": "2026-12-22 02:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "highest_confidence"
+    ]
+  },
+  "Xavier Restrepo|receiving_yards|16": {
+    "player": "Xavier Restrepo",
+    "team": "TEN",
+    "opponent": "LV",
+    "week": 16,
+    "stat": "receiving_yards",
+    "projected": 23.7,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 53.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -29.8,
+    "model_prob": 0.0959,
+    "signals": {
+      "opponent_recent_form": "worse",
+      "usage_trend": "up",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-22 05:01 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Elic Ayomanor|receiving_yards|16": {
+    "player": "Elic Ayomanor",
+    "team": "TEN",
+    "opponent": "LV",
+    "week": 16,
+    "stat": "receiving_yards",
+    "projected": 35.2,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 55.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -20.3,
+    "model_prob": 0.1254,
+    "signals": {
+      "opponent_recent_form": "worse",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-12-22 05:01 UTC",
     "graded": false,
     "actual": null,
     "hit": null,
