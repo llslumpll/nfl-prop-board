@@ -5,7 +5,7 @@
       "rushing_yards": 11.5
     },
     "Tanner McKee": {
-      "passing_yards": 182.5,
+      "passing_yards": 180.5,
       "rushing_yards": 6.5
     },
     "DeVonta Smith": {
@@ -16,9 +16,13 @@
       "receptions": 4.5
     },
     "Woody Marks": {
-      "rushing_yards": 35.5,
+      "rushing_yards": 36.5,
       "receiving_yards": 15.5,
       "receptions": 2.5
+    },
+    "Jawhar Jordan": {
+      "rushing_yards": 33.5,
+      "receiving_yards": 4.5
     },
     "Tank Dell": {
       "receiving_yards": 31.5,
@@ -27,12 +31,9 @@
     "Makai Lemon": {
       "receiving_yards": 30.5
     },
-    "Jawhar Jordan": {
-      "rushing_yards": 28.5,
-      "receiving_yards": 4.5
-    },
     "Marvin Harrison Jr.": {
-      "receiving_yards": 28.5
+      "receiving_yards": 28.5,
+      "receptions": 2.5
     },
     "Dallas Goedert": {
       "receiving_yards": 28.5
@@ -108,12 +109,12 @@
       "receiving_yards": 8.5,
       "receptions": 1.5
     },
+    "Pat Bryant": {
+      "receiving_yards": 56.5,
+      "receptions": 4.5
+    },
     "DJ Moore": {
       "receiving_yards": 55.5
-    },
-    "Pat Bryant": {
-      "receiving_yards": 55.5,
-      "receptions": 4.5
     },
     "Khalil Shakir": {
       "receiving_yards": 46.5
@@ -127,7 +128,7 @@
     },
     "RJ Harvey": {
       "receiving_yards": 31.5,
-      "rushing_yards": 14.5
+      "rushing_yards": 15.5
     },
     "Courtland Sutton": {
       "receiving_yards": 21.5
@@ -208,7 +209,7 @@
       "receiving_yards": 72.5
     },
     "Jonathan Taylor": {
-      "rushing_yards": 60.5,
+      "rushing_yards": 61.5,
       "receiving_yards": 25.5,
       "receptions": 3.5
     },
@@ -556,7 +557,7 @@
       "receiving_yards": 9.5
     },
     "Cam Ward": {
-      "passing_yards": 246.5,
+      "passing_yards": 248.5,
       "rushing_yards": 14.5
     },
     "Fernando Mendoza": {
@@ -571,7 +572,7 @@
       "receiving_yards": 72.5
     },
     "Ashton Jeanty": {
-      "rushing_yards": 56.5,
+      "rushing_yards": 55.5,
       "receiving_yards": 32.5
     },
     "Xavier Restrepo": {
@@ -583,10 +584,10 @@
       "receptions": 4.5
     },
     "Gunnar Helm": {
-      "receiving_yards": 46.5
+      "receiving_yards": 47.5
     },
     "Mike Washington Jr.": {
-      "rushing_yards": 36.5
+      "rushing_yards": 35.5
     },
     "Michael Mayer": {
       "receiving_yards": 27.5
@@ -600,7 +601,7 @@
     },
     "Brock Purdy": {
       "passing_yards": 260.5,
-      "rushing_yards": 17.5
+      "rushing_yards": 16.5
     },
     "Patrick Mahomes": {
       "passing_yards": 242.5,
@@ -631,7 +632,7 @@
       "receiving_yards": 36.5
     },
     "Kaelon Black": {
-      "rushing_yards": 26.5,
+      "rushing_yards": 25.5,
       "receptions": 0.5,
       "receiving_yards": 0.5
     },
@@ -744,9 +745,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 5437,
-    "matched_props": 329,
-    "excluded_goblin_demon_lines": 4678,
+    "total_projections_returned": 5586,
+    "matched_props": 330,
+    "excluded_goblin_demon_lines": 4712,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -769,6 +770,7 @@
       "pass yards (combo)",
       "pass+rush yds",
       "passer rating",
+      "rec targets",
       "receiving yards",
       "receiving yards (combo)",
       "receptions",
@@ -776,8 +778,7 @@
       "rush yards",
       "rush yards (combo)",
       "rush yards in first 5 attempts",
-      "rush yards per carry",
-      "rush+rec yds"
+      "rush yards per carry"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -785,5 +786,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-22T19:21:24.867696+00:00"
+  "fetched_at": "2026-12-22T19:41:10.756566+00:00"
 }

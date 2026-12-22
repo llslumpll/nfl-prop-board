@@ -401,7 +401,7 @@
    ]
   },
   "16": {
-   "built": "2026-12-22 19:21 UTC",
+   "built": "2026-12-22 19:41 UTC",
    "legs": [
     {
      "ask": 0.66,
@@ -442,11 +442,11 @@
      "week": 16
     },
     {
-     "ask": 0.61,
+     "ask": 0.62,
      "avg5": 1,
-     "bid": 0.6,
+     "bid": 0.61,
      "edge": 0.0542,
-     "est": 0.6642,
+     "est": 0.6742,
      "event": "KXNFLTD-26DEC25BUFDEN",
      "g": 14,
      "game": "BUFDEN",
@@ -744,28 +744,9 @@
    "quote_est": 3.01
   },
   "16": {
-   "built": "2026-12-22 19:21 UTC",
-   "chance": 0.392,
+   "built": "2026-12-22 19:41 UTC",
+   "chance": 0.3912,
    "legs": [
-    {
-     "ask": 0.61,
-     "avg5": 1,
-     "bid": 0.6,
-     "edge": 0.0542,
-     "est": 0.6642,
-     "event": "KXNFLTD-26DEC25BUFDEN",
-     "g": 14,
-     "game": "BUFDEN",
-     "kickoff": "2026-12-25T21:30:00Z",
-     "l5": 0.8,
-     "player": "James Cook III",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-26DEC25BUFDEN-BUFJCOOK4-1",
-     "week": 16
-    },
     {
      "ask": 0.51,
      "avg5": 198.2,
@@ -783,6 +764,25 @@
      "series": "KXNFLPASSYDS",
      "stat": "passyd",
      "ticker": "KXNFLPASSYDS-26DEC25LARSEA-SEASDARNOLD14-225",
+     "week": 16
+    },
+    {
+     "ask": 0.61,
+     "avg5": 126.6,
+     "bid": 0.56,
+     "edge": 0.0529,
+     "est": 0.6629,
+     "event": "KXNFLRSHYDS-26DEC25LARSEA",
+     "g": 14,
+     "game": "LARSEA",
+     "kickoff": "2026-12-26T01:15:00Z",
+     "l5": 1.0,
+     "player": "Blake Corum",
+     "proj": 37.1,
+     "rung": 69.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-26DEC25LARSEA-LARBCORUM24-70",
      "week": 16
     }
    ],
