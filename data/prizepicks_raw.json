@@ -1,7 +1,7 @@
 {
   "props": {
     "C.J. Stroud": {
-      "passing_yards": 226.5,
+      "passing_yards": 225.5,
       "rushing_yards": 12.5
     },
     "Tanner McKee": {
@@ -24,20 +24,20 @@
       "receiving_yards": 4.5
     },
     "Tank Dell": {
-      "receiving_yards": 31.5,
+      "receiving_yards": 29.5,
       "receptions": 2.5
     },
     "Makai Lemon": {
-      "receiving_yards": 30.5
+      "receiving_yards": 29.5
     },
     "Marvin Harrison Jr.": {
       "receiving_yards": 28.5,
       "receptions": 2.5
     },
-    "Dallas Goedert": {
-      "receiving_yards": 28.5
-    },
     "Xavier Hutchinson": {
+      "receiving_yards": 27.5
+    },
+    "Dallas Goedert": {
       "receiving_yards": 27.5
     },
     "Dalton Schultz": {
@@ -244,7 +244,7 @@
       "receiving_yards": 11.5
     },
     "Jack Endries": {
-      "receiving_yards": 9.5,
+      "receiving_yards": 10.5,
       "receptions": 1.5
     },
     "Colbie Young": {
@@ -341,7 +341,7 @@
     },
     "Tommy DeVito": {
       "passing_yards": 185.5,
-      "rushing_yards": 11.5
+      "rushing_yards": 12.5
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 67.5,
@@ -505,10 +505,10 @@
     "Chuba Hubbard": {
       "receiving_yards": 19.5
     },
-    "Michael Pittman Jr.": {
-      "receiving_yards": 10.5
-    },
     "Darnell Washington": {
+      "receiving_yards": 11.5
+    },
+    "Michael Pittman Jr.": {
       "receiving_yards": 10.5
     },
     "Roman Wilson": {
@@ -564,14 +564,11 @@
     },
     "Tony Pollard": {
       "rushing_yards": 82.5,
-      "receiving_yards": 18.5
+      "receiving_yards": 14.5
     },
     "Brock Bowers": {
-      "receiving_yards": 72.5
-    },
-    "Ashton Jeanty": {
-      "rushing_yards": 57.5,
-      "receiving_yards": 32.5
+      "receiving_yards": 72.5,
+      "receptions": 5.5
     },
     "Elic Ayomanor": {
       "receiving_yards": 54.5,
@@ -584,13 +581,20 @@
     "Gunnar Helm": {
       "receiving_yards": 47.5
     },
+    "Ashton Jeanty": {
+      "rushing_yards": 41.5,
+      "receiving_yards": 26.5
+    },
     "Mike Washington Jr.": {
       "rushing_yards": 37.5
     },
-    "Calvin Ridley": {
-      "receiving_yards": 27.5
-    },
     "Michael Mayer": {
+      "receiving_yards": 29.5
+    },
+    "Tre Tucker": {
+      "receiving_yards": 28.5
+    },
+    "Calvin Ridley": {
       "receiving_yards": 27.5
     },
     "Daniel Bellinger": {
@@ -607,7 +611,7 @@
     },
     "Kenneth Walker III": {
       "rushing_yards": 82.5,
-      "receiving_yards": 16.5
+      "receiving_yards": 15.5
     },
     "Mike Evans": {
       "receiving_yards": 62.5
@@ -741,9 +745,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 5889,
-    "matched_props": 324,
-    "excluded_goblin_demon_lines": 5007,
+    "total_projections_returned": 5921,
+    "matched_props": 326,
+    "excluded_goblin_demon_lines": 5032,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -782,5 +786,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-22T23:01:15.682899+00:00"
+  "fetched_at": "2026-12-22T23:21:07.692634+00:00"
 }
