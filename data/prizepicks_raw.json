@@ -64,7 +64,7 @@
       "receptions": 5
     },
     "Christian Watson": {
-      "receiving_yards": 75.5,
+      "receiving_yards": 74.5,
       "receptions": 5
     },
     "Rome Odunze": {
@@ -85,7 +85,7 @@
       "receiving_yards": 15.5
     },
     "Kyle Monangai": {
-      "rushing_yards": 45.5,
+      "rushing_yards": 44.5,
       "receiving_yards": 6.5
     },
     "Colston Loveland": {
@@ -105,19 +105,19 @@
       "receptions": 1.5
     },
     "Chris Brooks": {
-      "receiving_yards": 10.5,
+      "receiving_yards": 9.5,
       "rushing_yards": 7.5
     },
     "Zavion Thomas": {
       "receiving_yards": 6.5
     },
-    "Bo Melton": {
-      "receiving_yards": 1.5,
-      "receptions": 0.5
-    },
     "Mark Redman": {
       "receiving_yards": 0.5,
       "receptions": 0.5
+    },
+    "Bo Melton": {
+      "receptions": 0.5,
+      "receiving_yards": 0.5
     },
     "Josh Allen": {
       "passing_yards": 237.5,
@@ -357,7 +357,7 @@
       "rushing_yards": 8.5
     },
     "Sean Tucker": {
-      "rushing_yards": 71.5,
+      "rushing_yards": 75.5,
       "receiving_yards": 6.5
     },
     "Kyle Pitts Sr.": {
@@ -372,7 +372,7 @@
       "receptions": 3.5
     },
     "Jalen McMillan": {
-      "receiving_yards": 29.5,
+      "receiving_yards": 28.5,
       "receptions": 2.5
     },
     "Cade Otton": {
@@ -529,12 +529,12 @@
       "rushing_yards": 4.5
     },
     "Bryce Young": {
-      "passing_yards": 229.5,
+      "passing_yards": 230.5,
       "rushing_yards": 3.5
     },
     "Will Howard": {
-      "passing_yards": 183.5,
-      "rushing_yards": 15.5
+      "passing_yards": 185.5,
+      "rushing_yards": 16.5
     },
     "Chuba Hubbard": {
       "rushing_yards": 86.5,
@@ -547,7 +547,7 @@
     },
     "Jaylen Warren": {
       "rushing_yards": 62.5,
-      "receiving_yards": 18.5,
+      "receiving_yards": 19.5,
       "receptions": 2.5
     },
     "Jalen Coker": {
@@ -559,7 +559,7 @@
     },
     "Rico Dowdle": {
       "rushing_yards": 35.5,
-      "receiving_yards": 7.5,
+      "receiving_yards": 8.5,
       "receptions": 1.5
     },
     "Germie Bernard": {
@@ -838,9 +838,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7251,
+    "total_projections_returned": 7253,
     "matched_props": 389,
-    "excluded_goblin_demon_lines": 5955,
+    "excluded_goblin_demon_lines": 5957,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -879,5 +879,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-23T19:41:16.302149+00:00"
+  "fetched_at": "2026-12-23T19:44:40.622732+00:00"
 }
