@@ -401,7 +401,7 @@
    ]
   },
   "16": {
-   "built": "2026-12-23 00:01 UTC",
+   "built": "2026-12-23 00:21 UTC",
    "legs": [
     {
      "ask": 0.67,
@@ -442,30 +442,11 @@
      "week": 16
     },
     {
-     "ask": 0.62,
-     "avg5": 1,
-     "bid": 0.61,
-     "edge": 0.0542,
-     "est": 0.6742,
-     "event": "KXNFLTD-26DEC25BUFDEN",
-     "g": 14,
-     "game": "BUFDEN",
-     "kickoff": "2026-12-25T21:30:00Z",
-     "l5": 0.8,
-     "player": "James Cook III",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-26DEC25BUFDEN-BUFJCOOK4-1",
-     "week": 16
-    },
-    {
-     "ask": 0.63,
+     "ask": 0.64,
      "avg5": 0.2,
      "bid": 0.61,
      "edge": 0.0576,
-     "est": 0.6876,
+     "est": 0.6976,
      "event": "KXNFLTD-26DEC26CININD",
      "g": 14,
      "game": "CININD",
@@ -480,22 +461,41 @@
      "week": 16
     },
     {
-     "ask": 0.61,
-     "avg5": 0.8,
-     "bid": 0.57,
-     "edge": 0.0542,
-     "est": 0.6642,
-     "event": "KXNFLTD-26DEC27SFKC",
+     "ask": 0.63,
+     "avg5": 0.4,
+     "bid": 0.46,
+     "edge": 0.0678,
+     "est": 0.6978,
+     "event": "KXNFLTD-26DEC27TENLV",
      "g": 14,
-     "game": "SFKC",
-     "kickoff": "2026-12-27T21:25:00Z",
-     "l5": 0.8,
-     "player": "Christian McCaffrey",
+     "game": "TENLV",
+     "kickoff": "2026-12-27T21:05:00Z",
+     "l5": 0.4,
+     "player": "Ashton Jeanty",
      "proj": null,
      "rung": 0.5,
      "series": "KXNFLTD",
      "stat": "td",
-     "ticker": "KXNFLTD-26DEC27SFKC-SFCMCCAFFREY23-1",
+     "ticker": "KXNFLTD-26DEC27TENLV-LVAJEANTY2-1",
+     "week": 16
+    },
+    {
+     "ask": 0.68,
+     "avg5": 0.4,
+     "bid": 0.48,
+     "edge": 0.0576,
+     "est": 0.7376,
+     "event": "KXNFLTD-26DEC27TENLV",
+     "g": 14,
+     "game": "TENLV",
+     "kickoff": "2026-12-27T21:05:00Z",
+     "l5": 0.2,
+     "player": "Tony Pollard",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC27TENLV-TENTPOLLARD20-1",
      "week": 16
     }
    ]
@@ -744,15 +744,15 @@
    "quote_est": 3.01
   },
   "16": {
-   "built": "2026-12-23 00:01 UTC",
-   "chance": 0.3938,
+   "built": "2026-12-23 00:21 UTC",
+   "chance": 0.392,
    "legs": [
     {
-     "ask": 0.52,
+     "ask": 0.51,
      "avg5": 198.2,
      "bid": 0.45,
      "edge": 0.0802,
-     "est": 0.6002,
+     "est": 0.5902,
      "event": "KXNFLPASSYDS-26DEC25LARSEA",
      "g": 11,
      "game": "LARSEA",
@@ -767,27 +767,27 @@
      "week": 16
     },
     {
-     "ask": 0.59,
-     "avg5": 189.8,
-     "bid": 0.54,
-     "edge": 0.0661,
-     "est": 0.6561,
-     "event": "KXNFLPASSYDS-26DEC27CLEBAL",
-     "g": 7,
-     "game": "CLEBAL",
-     "kickoff": "2026-12-27T18:00:00Z",
+     "ask": 0.61,
+     "avg5": 0.8,
+     "bid": 0.57,
+     "edge": 0.0542,
+     "est": 0.6642,
+     "event": "KXNFLTD-26DEC27SFKC",
+     "g": 14,
+     "game": "SFKC",
+     "kickoff": "2026-12-27T21:25:00Z",
      "l5": 0.8,
-     "player": "Shedeur Sanders",
-     "proj": 164.4,
-     "rung": 199.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC27CLEBAL-CLESSANDERS2-200",
+     "player": "Christian McCaffrey",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC27SFKC-SFCMCCAFFREY23-1",
      "week": 16
     }
    ],
-   "pays_k": 3.26,
-   "quote_est": 3.08
+   "pays_k": 3.21,
+   "quote_est": 3.03
   }
  }
 }
