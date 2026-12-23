@@ -5,7 +5,7 @@
       "rushing_yards": 12.5
     },
     "Tanner McKee": {
-      "passing_yards": 175.5,
+      "passing_yards": 174.5,
       "rushing_yards": 6.5
     },
     "Tank Bigsby": {
@@ -13,7 +13,7 @@
       "receiving_yards": 8.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 54.5,
+      "receiving_yards": 55.5,
       "receptions": 5
     },
     "Nico Collins": {
@@ -21,24 +21,24 @@
       "receptions": 4.5
     },
     "Woody Marks": {
-      "rushing_yards": 35.5,
+      "rushing_yards": 36.5,
       "receiving_yards": 11.5
     },
     "Jawhar Jordan": {
-      "rushing_yards": 31.5,
+      "rushing_yards": 33.5,
       "receiving_yards": 4.5
     },
     "Tank Dell": {
       "receiving_yards": 30.5,
       "receptions": 2.5
     },
+    "Makai Lemon": {
+      "receiving_yards": 30.5,
+      "receptions": 3.5
+    },
     "Xavier Hutchinson": {
       "receiving_yards": 29.5,
       "receptions": 3
-    },
-    "Makai Lemon": {
-      "receiving_yards": 28.5,
-      "receptions": 3.5
     },
     "Marvin Harrison Jr.": {
       "receiving_yards": 27.5,
@@ -54,6 +54,9 @@
     "Eli Stowers": {
       "receiving_yards": 10.5,
       "receptions": 1.5
+    },
+    "A.J. Dillon": {
+      "rushing_yards": 9.5
     },
     "Zach Ertz": {
       "receiving_yards": 7.5
@@ -150,7 +153,7 @@
       "receptions": 4.5
     },
     "DJ Moore": {
-      "receiving_yards": 53.5
+      "receiving_yards": 54.5
     },
     "Jonah Coleman": {
       "rushing_yards": 50.5,
@@ -264,7 +267,8 @@
     },
     "Chase Brown": {
       "rushing_yards": 57.5,
-      "receiving_yards": 25.5
+      "receiving_yards": 24.5,
+      "receptions": 3.5
     },
     "Tyler Warren": {
       "receiving_yards": 42.5,
@@ -300,10 +304,10 @@
     "Colbie Young": {
       "receiving_yards": 8.5
     },
-    "Deion Burks": {
-      "receiving_yards": 8.5
-    },
     "Dohnte Meyers": {
+      "receiving_yards": 7.5
+    },
+    "Deion Burks": {
       "receiving_yards": 7.5
     },
     "Kirk Cousins": {
@@ -413,7 +417,7 @@
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 72.5,
-      "receiving_yards": 23.5,
+      "receiving_yards": 24.5,
       "receptions": 3.5
     },
     "Braelon Allen": {
@@ -426,7 +430,7 @@
     },
     "Breece Hall": {
       "rushing_yards": 44.5,
-      "receiving_yards": 16.5
+      "receiving_yards": 15.5
     },
     "Mack Hollins": {
       "receiving_yards": 32.5
@@ -489,7 +493,7 @@
       "receiving_yards": 21.5
     },
     "Kevin Coleman Jr.": {
-      "receiving_yards": 12.5
+      "receiving_yards": 13.5
     },
     "Spencer Rattler": {
       "passing_yards": 242.5,
@@ -614,12 +618,12 @@
       "receptions": 5.5
     },
     "Derrick Henry": {
-      "rushing_yards": 60.5,
+      "rushing_yards": 59.5,
       "receiving_yards": 7.5,
       "receptions": 1.5
     },
     "Harold Fannin Jr.": {
-      "receiving_yards": 48.5,
+      "receiving_yards": 50.5,
       "receptions": 4.5
     },
     "KC Concepcion Jr.": {
@@ -858,9 +862,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7387,
-    "matched_props": 399,
-    "excluded_goblin_demon_lines": 6025,
+    "total_projections_returned": 7396,
+    "matched_props": 401,
+    "excluded_goblin_demon_lines": 6031,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -899,5 +903,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-23T21:21:14.579747+00:00"
+  "fetched_at": "2026-12-23T21:32:39.617740+00:00"
 }
