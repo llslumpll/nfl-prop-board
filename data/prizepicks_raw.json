@@ -5,7 +5,7 @@
       "rushing_yards": 12.5
     },
     "Tanner McKee": {
-      "passing_yards": 174.5,
+      "passing_yards": 176.5,
       "rushing_yards": 6.5
     },
     "DeVonta Smith": {
@@ -85,7 +85,7 @@
       "receiving_yards": 6.5
     },
     "Savion Williams": {
-      "receiving_yards": 30.5,
+      "receiving_yards": 29.5,
       "rushing_yards": 4.5
     },
     "Kalif Raymond": {
@@ -109,20 +109,20 @@
     },
     "Bo Nix": {
       "passing_yards": 227.5,
-      "rushing_yards": 8.5
+      "rushing_yards": 9.5
     },
     "James Cook III": {
       "rushing_yards": 86.5,
       "receiving_yards": 8.5
     },
+    "Pat Bryant": {
+      "receiving_yards": 59.5,
+      "receptions": 4.5
+    },
     "Jonah Coleman": {
       "rushing_yards": 57.5,
       "receiving_yards": 8.5,
       "receptions": 1.5
-    },
-    "Pat Bryant": {
-      "receiving_yards": 57.5,
-      "receptions": 4.5
     },
     "DJ Moore": {
       "receiving_yards": 53.5
@@ -141,10 +141,10 @@
     },
     "RJ Harvey": {
       "receiving_yards": 31.5,
-      "rushing_yards": 14.5
+      "rushing_yards": 15.5
     },
     "Courtland Sutton": {
-      "receiving_yards": 21.5,
+      "receiving_yards": 20.5,
       "receptions": 2
     },
     "Keon Coleman": {
@@ -157,13 +157,13 @@
       "receptions": 2
     },
     "Evan Engram": {
-      "receiving_yards": 14.5
+      "receiving_yards": 13.5
     },
     "Dawson Knox": {
       "receiving_yards": 10.5
     },
     "Adam Trautman": {
-      "receiving_yards": 7.5
+      "receiving_yards": 8.5
     },
     "Troy Franklin": {
       "receiving_yards": 6.5
@@ -184,15 +184,14 @@
     },
     "Blake Corum": {
       "rushing_yards": 76.5,
-      "receiving_yards": 12.5,
-      "receptions": 1.5
+      "receiving_yards": 11.5
     },
     "Davante Adams": {
-      "receiving_yards": 41.5,
+      "receiving_yards": 40.5,
       "receptions": 3.5
     },
     "Colby Parkinson": {
-      "receiving_yards": 34.5
+      "receiving_yards": 33.5
     },
     "Tyler Higbee": {
       "receiving_yards": 25.5,
@@ -259,12 +258,12 @@
     "Ashton Dulin": {
       "receiving_yards": 16.5
     },
-    "Andrei Iosivas": {
-      "receiving_yards": 11.5
-    },
     "Jack Endries": {
       "receiving_yards": 10.5,
       "receptions": 1.5
+    },
+    "Andrei Iosivas": {
+      "receiving_yards": 10.5
     },
     "Colbie Young": {
       "receiving_yards": 9.5
@@ -341,10 +340,11 @@
     },
     "Daniel Jones": {
       "passing_yards": 205.5,
-      "rushing_yards": 8.5
+      "rushing_yards": 7.5
     },
     "Sean Tucker": {
-      "rushing_yards": 71.5
+      "rushing_yards": 71.5,
+      "receptions": 1.5
     },
     "Kyle Pitts Sr.": {
       "receiving_yards": 44.5
@@ -433,27 +433,29 @@
       "rushing_yards": 29.5
     },
     "Omarion Hampton": {
-      "rushing_yards": 64.5
+      "rushing_yards": 64.5,
+      "receiving_yards": 8.5,
+      "receptions": 1.5
     },
     "Ladd McConkey": {
       "receiving_yards": 61.5,
       "receptions": 5
     },
     "Ollie Gordon II": {
-      "rushing_yards": 56.5,
-      "receiving_yards": 12.5
+      "rushing_yards": 57.5,
+      "receiving_yards": 13.5
     },
     "Caleb Douglas": {
       "receiving_yards": 43.5
     },
     "Chris Bell": {
-      "receiving_yards": 30.5
+      "receiving_yards": 27.5
     },
     "Greg Dulcich": {
       "receiving_yards": 27.5
     },
     "Kevin Coleman Jr.": {
-      "receiving_yards": 12.5
+      "receiving_yards": 13.5
     },
     "Spencer Rattler": {
       "passing_yards": 243.5,
@@ -518,7 +520,7 @@
     },
     "Will Howard": {
       "passing_yards": 183.5,
-      "rushing_yards": 11.5
+      "rushing_yards": 14.5
     },
     "Chuba Hubbard": {
       "rushing_yards": 86.5,
@@ -553,7 +555,8 @@
       "receiving_yards": 26.5
     },
     "Jonathon Brooks": {
-      "rushing_yards": 16.5
+      "rushing_yards": 16.5,
+      "receiving_yards": 3.5
     },
     "Darnell Washington": {
       "receiving_yards": 11.5
@@ -678,7 +681,7 @@
       "receptions": 5
     },
     "George Kittle": {
-      "receiving_yards": 51.5,
+      "receiving_yards": 52.5,
       "receptions": 4
     },
     "Rashee Rice": {
@@ -809,9 +812,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6989,
-    "matched_props": 378,
-    "excluded_goblin_demon_lines": 5728,
+    "total_projections_returned": 7057,
+    "matched_props": 381,
+    "excluded_goblin_demon_lines": 5785,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -823,6 +826,7 @@
       "fg made (combo)",
       "field goal yards (combo)",
       "first fg distance (combo)",
+      "halves with 100+ pass yards",
       "int",
       "int (combo)",
       "kicking points",
@@ -841,8 +845,7 @@
       "passer rating",
       "pat made (combo)",
       "punt touchbacks (combo)",
-      "punts",
-      "punts (combo)"
+      "punts"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -850,5 +853,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-23T15:41:09.799267+00:00"
+  "fetched_at": "2026-12-23T15:58:08.173923+00:00"
 }
