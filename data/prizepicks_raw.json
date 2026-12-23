@@ -5,14 +5,15 @@
       "rushing_yards": 12.5
     },
     "Tanner McKee": {
-      "passing_yards": 176.5,
+      "passing_yards": 175.5,
       "rushing_yards": 6.5
     },
     "Tank Bigsby": {
-      "rushing_yards": 56.5
+      "rushing_yards": 58.5,
+      "receiving_yards": 8.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 55.5,
+      "receiving_yards": 54.5,
       "receptions": 5
     },
     "Nico Collins": {
@@ -24,8 +25,8 @@
       "receiving_yards": 11.5
     },
     "Jawhar Jordan": {
-      "rushing_yards": 33.5,
-      "receiving_yards": 5.5
+      "rushing_yards": 31.5,
+      "receiving_yards": 4.5
     },
     "Tank Dell": {
       "receiving_yards": 30.5,
@@ -53,6 +54,12 @@
     "Eli Stowers": {
       "receiving_yards": 10.5,
       "receptions": 1.5
+    },
+    "Zach Ertz": {
+      "receiving_yards": 7.5
+    },
+    "Elijah Moore": {
+      "receiving_yards": 6.5
     },
     "Jordan Love": {
       "passing_yards": 263.5,
@@ -172,8 +179,8 @@
     },
     "Ty Johnson": {
       "receiving_yards": 15.5,
-      "receptions": 2,
-      "rushing_yards": 1.5
+      "rushing_yards": 2.5,
+      "receptions": 2
     },
     "Evan Engram": {
       "receiving_yards": 14.5
@@ -256,7 +263,7 @@
       "receiving_yards": 25.5
     },
     "Chase Brown": {
-      "rushing_yards": 56.5,
+      "rushing_yards": 57.5,
       "receiving_yards": 25.5
     },
     "Tyler Warren": {
@@ -386,11 +393,12 @@
       "receiving_yards": 27.5
     },
     "Josh Williams": {
-      "receiving_yards": 17.5,
+      "receiving_yards": 16.5,
       "rushing_yards": 10.5
     },
     "Chris Godwin Jr.": {
-      "receiving_yards": 12.5
+      "receiving_yards": 11.5,
+      "receptions": 1.5
     },
     "Tez Johnson": {
       "receiving_yards": 10.5
@@ -404,8 +412,9 @@
       "rushing_yards": 11.5
     },
     "Rhamondre Stevenson": {
-      "rushing_yards": 71.5,
-      "receiving_yards": 22.5
+      "rushing_yards": 72.5,
+      "receiving_yards": 23.5,
+      "receptions": 3.5
     },
     "Braelon Allen": {
       "rushing_yards": 58.5,
@@ -417,7 +426,7 @@
     },
     "Breece Hall": {
       "rushing_yards": 44.5,
-      "receiving_yards": 15.5
+      "receiving_yards": 16.5
     },
     "Mack Hollins": {
       "receiving_yards": 32.5
@@ -432,9 +441,6 @@
     "Omar Cooper Jr.": {
       "receiving_yards": 27.5
     },
-    "Mason Taylor": {
-      "receiving_yards": 23.5
-    },
     "Eli Raridon": {
       "receiving_yards": 22.5
     },
@@ -443,6 +449,9 @@
     },
     "DeMario Douglas": {
       "receiving_yards": 22.5
+    },
+    "Mason Taylor": {
+      "receiving_yards": 21.5
     },
     "Kenyon Sadiq": {
       "receiving_yards": 20.5
@@ -529,7 +538,8 @@
       "receiving_yards": 17.5
     },
     "Noah Fant": {
-      "receiving_yards": 11.5
+      "receiving_yards": 11.5,
+      "receptions": 1.5
     },
     "Elijah Higgins": {
       "receiving_yards": 6.5
@@ -604,7 +614,7 @@
       "receptions": 5.5
     },
     "Derrick Henry": {
-      "rushing_yards": 59.5,
+      "rushing_yards": 60.5,
       "receiving_yards": 7.5,
       "receptions": 1.5
     },
@@ -711,12 +721,12 @@
       "receiving_yards": 56.5,
       "receptions": 5
     },
-    "Josh Downs": {
-      "receiving_yards": 36.5
-    },
     "Rashee Rice": {
-      "receiving_yards": 35.5,
+      "receiving_yards": 36.5,
       "receptions": 3.5
+    },
+    "Josh Downs": {
+      "receiving_yards": 35.5
     },
     "Kaelon Black": {
       "rushing_yards": 26.5,
@@ -784,13 +794,13 @@
       "receptions": 2
     },
     "Brevyn Spann-Ford": {
-      "receiving_yards": 15.5
+      "receiving_yards": 16.5
+    },
+    "Chris Rodriguez Jr.": {
+      "rushing_yards": 14.5
     },
     "Brian Thomas Jr.": {
       "receiving_yards": 13.5
-    },
-    "Chris Rodriguez Jr.": {
-      "rushing_yards": 13.5
     },
     "Nate Boerkircher": {
       "receiving_yards": 8.5
@@ -848,9 +858,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7351,
-    "matched_props": 393,
-    "excluded_goblin_demon_lines": 5996,
+    "total_projections_returned": 7387,
+    "matched_props": 399,
+    "excluded_goblin_demon_lines": 6025,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -889,5 +899,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-23T21:01:39.317270+00:00"
+  "fetched_at": "2026-12-23T21:21:14.579747+00:00"
 }
