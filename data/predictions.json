@@ -63257,5 +63257,28 @@
     "best5_tags": [
       "best_value"
     ]
+  },
+  "Tanner McKee|passing_yards|16": {
+    "player": "Tanner McKee",
+    "team": "PHI",
+    "opponent": "HOU",
+    "week": 16,
+    "stat": "passing_yards",
+    "projected": 92.9,
+    "tier_at_freeze": "Moderate 2026 sample",
+    "market_line": 174.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -81.6,
+    "model_prob": 0.17,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-23 17:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
