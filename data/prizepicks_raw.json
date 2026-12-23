@@ -18,7 +18,8 @@
     },
     "Woody Marks": {
       "rushing_yards": 36.5,
-      "receiving_yards": 15.5
+      "receiving_yards": 15.5,
+      "receptions": 2.5
     },
     "Jawhar Jordan": {
       "rushing_yards": 33.5,
@@ -84,7 +85,7 @@
       "receiving_yards": 6.5
     },
     "Savion Williams": {
-      "receiving_yards": 29.5,
+      "receiving_yards": 30.5,
       "rushing_yards": 4.5
     },
     "Kalif Raymond": {
@@ -649,7 +650,7 @@
       "rushing_yards": 11.5
     },
     "Kenneth Walker III": {
-      "rushing_yards": 82.5,
+      "rushing_yards": 80.5,
       "receiving_yards": 16.5,
       "receptions": 2.5
     },
@@ -690,12 +691,11 @@
       "receptions": 1.5
     },
     "Xavier Worthy": {
-      "receiving_yards": 14.5
+      "receiving_yards": 13.5
     },
     "Emmett Johnson": {
       "rushing_yards": 10.5,
-      "receiving_yards": 8.5,
-      "receptions": 1.5
+      "receiving_yards": 7.5
     },
     "Dak Prescott": {
       "passing_yards": 258.5,
@@ -798,9 +798,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6502,
+    "total_projections_returned": 6501,
     "matched_props": 373,
-    "excluded_goblin_demon_lines": 5423,
+    "excluded_goblin_demon_lines": 5421,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -839,5 +839,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-23T04:41:16.104668+00:00"
+  "fetched_at": "2026-12-23T05:01:41.660985+00:00"
 }
