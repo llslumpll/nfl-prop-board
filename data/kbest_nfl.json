@@ -401,7 +401,7 @@
    ]
   },
   "16": {
-   "built": "2026-12-23 00:21 UTC",
+   "built": "2026-12-23 00:41 UTC",
    "legs": [
     {
      "ask": 0.67,
@@ -463,7 +463,7 @@
     {
      "ask": 0.63,
      "avg5": 0.4,
-     "bid": 0.46,
+     "bid": 0.56,
      "edge": 0.0678,
      "est": 0.6978,
      "event": "KXNFLTD-26DEC27TENLV",
@@ -480,11 +480,11 @@
      "week": 16
     },
     {
-     "ask": 0.68,
+     "ask": 0.65,
      "avg5": 0.4,
-     "bid": 0.48,
+     "bid": 0.6,
      "edge": 0.0576,
-     "est": 0.7376,
+     "est": 0.7076,
      "event": "KXNFLTD-26DEC27TENLV",
      "g": 14,
      "game": "TENLV",
@@ -744,8 +744,8 @@
    "quote_est": 3.01
   },
   "16": {
-   "built": "2026-12-23 00:21 UTC",
-   "chance": 0.392,
+   "built": "2026-12-23 00:41 UTC",
+   "chance": 0.3912,
    "legs": [
     {
      "ask": 0.51,
@@ -768,21 +768,21 @@
     },
     {
      "ask": 0.61,
-     "avg5": 0.8,
-     "bid": 0.57,
-     "edge": 0.0542,
-     "est": 0.6642,
-     "event": "KXNFLTD-26DEC27SFKC",
+     "avg5": 63.4,
+     "bid": 0.3,
+     "edge": 0.0529,
+     "est": 0.6629,
+     "event": "KXNFLRSHYDS-26DEC27NENYJ",
      "g": 14,
-     "game": "SFKC",
-     "kickoff": "2026-12-27T21:25:00Z",
+     "game": "NENYJ",
+     "kickoff": "2026-12-27T18:00:00Z",
      "l5": 0.8,
-     "player": "Christian McCaffrey",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-26DEC27SFKC-SFCMCCAFFREY23-1",
+     "player": "Braelon Allen",
+     "proj": 29.3,
+     "rung": 49.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-26DEC27NENYJ-NYJBALLEN0-50",
      "week": 16
     }
    ],
