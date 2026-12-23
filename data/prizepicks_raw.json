@@ -344,6 +344,7 @@
     },
     "Sean Tucker": {
       "rushing_yards": 71.5,
+      "receiving_yards": 8.5,
       "receptions": 1.5
     },
     "Kyle Pitts Sr.": {
@@ -360,8 +361,7 @@
       "receiving_yards": 31.5
     },
     "Jalen McMillan": {
-      "receiving_yards": 28.5,
-      "receptions": 2.5
+      "receiving_yards": 28.5
     },
     "Josh Williams": {
       "receiving_yards": 16.5,
@@ -625,15 +625,15 @@
       "receptions": 5.5
     },
     "Xavier Restrepo": {
-      "receiving_yards": 54.5,
+      "receiving_yards": 53.5,
       "receptions": 5.5
     },
     "Elic Ayomanor": {
-      "receiving_yards": 54.5,
+      "receiving_yards": 53.5,
       "receptions": 4.5
     },
     "Gunnar Helm": {
-      "receiving_yards": 46.5
+      "receiving_yards": 47.5
     },
     "Ashton Jeanty": {
       "rushing_yards": 44.5,
@@ -650,7 +650,7 @@
       "receiving_yards": 29.5
     },
     "Calvin Ridley": {
-      "receiving_yards": 27.5
+      "receiving_yards": 26.5
     },
     "Daniel Bellinger": {
       "receiving_yards": 11.5,
@@ -812,9 +812,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7057,
+    "total_projections_returned": 7060,
     "matched_props": 381,
-    "excluded_goblin_demon_lines": 5785,
+    "excluded_goblin_demon_lines": 5788,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -853,5 +853,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-23T15:58:08.173923+00:00"
+  "fetched_at": "2026-12-23T16:01:23.999872+00:00"
 }
