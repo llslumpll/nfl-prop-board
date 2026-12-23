@@ -41,7 +41,7 @@
       "receptions": 2.5
     },
     "Dallas Goedert": {
-      "receiving_yards": 25.5
+      "receiving_yards": 26.5
     },
     "Dalton Schultz": {
       "receiving_yards": 23.5,
@@ -73,11 +73,11 @@
     },
     "Josh Jacobs": {
       "rushing_yards": 56.5,
-      "receiving_yards": 21.5,
+      "receiving_yards": 18.5,
       "receptions": 3
     },
     "Luther Burden III": {
-      "receiving_yards": 53.5,
+      "receiving_yards": 54.5,
       "receptions": 4.5
     },
     "D'Andre Swift": {
@@ -85,16 +85,16 @@
       "receiving_yards": 15.5
     },
     "Kyle Monangai": {
-      "rushing_yards": 44.5,
+      "rushing_yards": 45.5,
       "receiving_yards": 6.5
-    },
-    "Colston Loveland": {
-      "receiving_yards": 32.5,
-      "receptions": 3.5
     },
     "Savion Williams": {
       "receiving_yards": 30.5,
       "rushing_yards": 5.5
+    },
+    "Colston Loveland": {
+      "receiving_yards": 29.5,
+      "receptions": 3.5
     },
     "Kalif Raymond": {
       "receiving_yards": 24.5,
@@ -106,18 +106,18 @@
     },
     "Chris Brooks": {
       "receiving_yards": 9.5,
-      "rushing_yards": 7.5
+      "rushing_yards": 6.5
     },
     "Zavion Thomas": {
       "receiving_yards": 6.5
     },
+    "Bo Melton": {
+      "receiving_yards": 1.5,
+      "receptions": 0.5
+    },
     "Mark Redman": {
       "receiving_yards": 0.5,
       "receptions": 0.5
-    },
-    "Bo Melton": {
-      "receptions": 0.5,
-      "receiving_yards": 0.5
     },
     "Josh Allen": {
       "passing_yards": 237.5,
@@ -157,7 +157,7 @@
     },
     "RJ Harvey": {
       "receiving_yards": 31.5,
-      "rushing_yards": 19.5
+      "rushing_yards": 17.5
     },
     "Courtland Sutton": {
       "receiving_yards": 20.5,
@@ -189,7 +189,7 @@
     },
     "Sam Darnold": {
       "passing_yards": 223.5,
-      "rushing_yards": 4.5
+      "rushing_yards": 5.5
     },
     "Matthew Stafford": {
       "passing_yards": 208.5
@@ -200,7 +200,7 @@
     },
     "Blake Corum": {
       "rushing_yards": 76.5,
-      "receiving_yards": 11.5,
+      "receiving_yards": 10.5,
       "receptions": 1.5
     },
     "Davante Adams": {
@@ -397,16 +397,16 @@
       "rushing_yards": 11.5
     },
     "Rhamondre Stevenson": {
-      "rushing_yards": 67.5,
-      "receiving_yards": 21.5
+      "rushing_yards": 71.5,
+      "receiving_yards": 22.5
+    },
+    "Braelon Allen": {
+      "rushing_yards": 58.5,
+      "receiving_yards": 6.5
     },
     "Garrett Wilson": {
       "receiving_yards": 58.5,
       "receptions": 5
-    },
-    "Braelon Allen": {
-      "rushing_yards": 54.5,
-      "receiving_yards": 6.5
     },
     "Breece Hall": {
       "rushing_yards": 44.5,
@@ -435,7 +435,7 @@
       "receiving_yards": 23.5
     },
     "DeMario Douglas": {
-      "receiving_yards": 23.5
+      "receiving_yards": 21.5
     },
     "Kenyon Sadiq": {
       "receiving_yards": 20.5
@@ -529,11 +529,11 @@
       "rushing_yards": 4.5
     },
     "Bryce Young": {
-      "passing_yards": 230.5,
+      "passing_yards": 228.5,
       "rushing_yards": 3.5
     },
     "Will Howard": {
-      "passing_yards": 185.5,
+      "passing_yards": 184.5,
       "rushing_yards": 16.5
     },
     "Chuba Hubbard": {
@@ -542,7 +542,7 @@
       "receptions": 3
     },
     "Tetairoa McMillan": {
-      "receiving_yards": 67.5,
+      "receiving_yards": 64.5,
       "receptions": 5
     },
     "Jaylen Warren": {
@@ -626,7 +626,7 @@
       "receiving_yards": 9.5
     },
     "Cam Ward": {
-      "passing_yards": 232.5,
+      "passing_yards": 231.5,
       "rushing_yards": 14.5
     },
     "Fernando Mendoza": {
@@ -710,6 +710,7 @@
     },
     "Kaelon Black": {
       "rushing_yards": 26.5,
+      "receptions": 0.5,
       "receiving_yards": 0.5
     },
     "Noah Gray": {
@@ -763,7 +764,7 @@
       "rushing_yards": 32.5
     },
     "Ryan Flournoy": {
-      "receiving_yards": 28.5
+      "receiving_yards": 29.5
     },
     "Brenton Strange": {
       "receiving_yards": 27.5,
@@ -774,7 +775,7 @@
       "receptions": 2
     },
     "Brevyn Spann-Ford": {
-      "receiving_yards": 16.5
+      "receiving_yards": 15.5
     },
     "Brian Thomas Jr.": {
       "receiving_yards": 13.5
@@ -838,9 +839,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7253,
-    "matched_props": 389,
-    "excluded_goblin_demon_lines": 5957,
+    "total_projections_returned": 7261,
+    "matched_props": 390,
+    "excluded_goblin_demon_lines": 5961,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -879,5 +880,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-23T19:44:40.622732+00:00"
+  "fetched_at": "2026-12-23T20:01:18.137096+00:00"
 }
