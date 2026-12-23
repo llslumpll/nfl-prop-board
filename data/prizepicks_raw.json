@@ -59,7 +59,7 @@
       "receptions": 5
     },
     "Christian Watson": {
-      "receiving_yards": 74.5,
+      "receiving_yards": 73.5,
       "receptions": 5
     },
     "Rome Odunze": {
@@ -165,6 +165,9 @@
     },
     "Troy Franklin": {
       "receiving_yards": 6.5
+    },
+    "Ray Davis": {
+      "rushing_yards": 3.5
     },
     "Sam Darnold": {
       "passing_yards": 223.5,
@@ -386,7 +389,7 @@
     },
     "Breece Hall": {
       "rushing_yards": 44.5,
-      "receiving_yards": 16.5
+      "receiving_yards": 17.5
     },
     "Adonai Mitchell": {
       "receiving_yards": 31.5
@@ -403,7 +406,7 @@
       "receptions": 2.5
     },
     "Romeo Doubs": {
-      "receiving_yards": 23.5
+      "receiving_yards": 24.5
     },
     "DeMario Douglas": {
       "receiving_yards": 23.5
@@ -658,8 +661,7 @@
     },
     "Kenneth Walker III": {
       "rushing_yards": 82.5,
-      "receiving_yards": 16.5,
-      "receptions": 2.5
+      "receiving_yards": 16.5
     },
     "Mike Evans": {
       "receiving_yards": 61.5
@@ -689,13 +691,13 @@
       "receptions": 0.5,
       "receiving_yards": 0.5
     },
-    "Noah Gray": {
-      "receiving_yards": 17.5,
-      "receptions": 2
-    },
     "Cyrus Allen": {
       "receiving_yards": 17.5,
       "receptions": 1.5
+    },
+    "Noah Gray": {
+      "receiving_yards": 16.5,
+      "receptions": 2
     },
     "Xavier Worthy": {
       "receiving_yards": 14.5
@@ -714,7 +716,7 @@
     },
     "CeeDee Lamb": {
       "receiving_yards": 85.5,
-      "receptions": 6.5
+      "receptions": 7
     },
     "Parker Washington": {
       "receiving_yards": 72.5
@@ -806,9 +808,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6631,
+    "total_projections_returned": 6643,
     "matched_props": 377,
-    "excluded_goblin_demon_lines": 5532,
+    "excluded_goblin_demon_lines": 5544,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -847,5 +849,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-23T12:41:13.120394+00:00"
+  "fetched_at": "2026-12-23T13:01:20.568979+00:00"
 }
