@@ -5,16 +5,16 @@
       "rushing_yards": 12.5
     },
     "Tanner McKee": {
-      "passing_yards": 171.5,
+      "passing_yards": 170.5,
       "rushing_yards": 7.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 55.5,
+      "receiving_yards": 56.5,
       "receptions": 5
     },
     "Tank Bigsby": {
       "rushing_yards": 55.5,
-      "receiving_yards": 9.5,
+      "receiving_yards": 8.5,
       "receptions": 2
     },
     "Nico Collins": {
@@ -40,12 +40,12 @@
       "receiving_yards": 28.5,
       "receptions": 2.5
     },
+    "Dallas Goedert": {
+      "receiving_yards": 27.5,
+      "receptions": 3
+    },
     "Makai Lemon": {
       "receiving_yards": 27.5
-    },
-    "Dallas Goedert": {
-      "receiving_yards": 25.5,
-      "receptions": 3
     },
     "Dalton Schultz": {
       "receiving_yards": 21.5,
@@ -65,7 +65,7 @@
     },
     "Jordan Love": {
       "passing_yards": 266.5,
-      "rushing_yards": 4.5
+      "rushing_yards": 3.5
     },
     "Caleb Williams": {
       "passing_yards": 237.5,
@@ -97,7 +97,7 @@
       "receiving_yards": 15.5
     },
     "Kyle Monangai": {
-      "rushing_yards": 45.5,
+      "rushing_yards": 46.5,
       "receiving_yards": 7.5
     },
     "Savion Williams": {
@@ -130,10 +130,6 @@
       "receiving_yards": 0.5,
       "receptions": 0.5
     },
-    "Bo Melton": {
-      "receptions": 0.5,
-      "receiving_yards": 0.5
-    },
     "Josh Allen": {
       "passing_yards": 237.5,
       "rushing_yards": 42.5
@@ -143,7 +139,7 @@
       "rushing_yards": 8.5
     },
     "James Cook III": {
-      "rushing_yards": 91.5,
+      "rushing_yards": 92.5,
       "receiving_yards": 8.5
     },
     "Pat Bryant": {
@@ -162,7 +158,7 @@
       "receptions": 1.5
     },
     "Dalton Kincaid": {
-      "receiving_yards": 39.5,
+      "receiving_yards": 40.5,
       "receptions": 3
     },
     "Jaylen Waddle": {
@@ -200,7 +196,7 @@
       "receiving_yards": 6.5
     },
     "Ray Davis": {
-      "rushing_yards": 1.5
+      "rushing_yards": 2.5
     },
     "Sam Darnold": {
       "passing_yards": 214.5,
@@ -330,8 +326,7 @@
       "receiving_yards": 7.5
     },
     "Deion Burks": {
-      "receiving_yards": 4.5,
-      "receptions": 0.5
+      "receiving_yards": 4.5
     },
     "Kirk Cousins": {
       "passing_yards": 244.5,
@@ -414,7 +409,7 @@
       "receptions": 4.5
     },
     "Ted Hurst III": {
-      "receiving_yards": 41.5
+      "receiving_yards": 39.5
     },
     "Emeka Egbuka": {
       "receiving_yards": 36.5,
@@ -471,7 +466,7 @@
       "receiving_yards": 31.5
     },
     "Hunter Henry": {
-      "receiving_yards": 29.5,
+      "receiving_yards": 28.5,
       "receptions": 3
     },
     "Omar Cooper Jr.": {
@@ -479,7 +474,7 @@
       "receptions": 2.5
     },
     "DeMario Douglas": {
-      "receiving_yards": 25.5,
+      "receiving_yards": 24.5,
       "receptions": 2.5
     },
     "Mason Taylor": {
@@ -490,11 +485,11 @@
       "receiving_yards": 22.5,
       "receptions": 2
     },
-    "Eli Raridon": {
-      "receiving_yards": 21.5
-    },
     "Kenyon Sadiq": {
       "receiving_yards": 21.5
+    },
+    "Eli Raridon": {
+      "receiving_yards": 20.5
     },
     "Justin Herbert": {
       "passing_yards": 219.5,
@@ -587,7 +582,7 @@
       "rushing_yards": 4.5
     },
     "Bryce Young": {
-      "passing_yards": 231.5,
+      "passing_yards": 228.5,
       "rushing_yards": 3.5
     },
     "Will Howard": {
@@ -694,7 +689,7 @@
       "rushing_yards": 12.5
     },
     "Matt Hibner": {
-      "receiving_yards": 10.5
+      "receiving_yards": 9.5
     },
     "Cam Ward": {
       "passing_yards": 230.5,
@@ -912,9 +907,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8385,
-    "matched_props": 431,
-    "excluded_goblin_demon_lines": 6678,
+    "total_projections_returned": 8387,
+    "matched_props": 428,
+    "excluded_goblin_demon_lines": 6683,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -953,5 +948,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-24T18:41:18.361756+00:00"
+  "fetched_at": "2026-12-24T19:01:26.440434+00:00"
 }
