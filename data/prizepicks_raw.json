@@ -198,7 +198,7 @@
       "passing_yards": 201.5
     },
     "Jaxon Smith-Njigba": {
-      "receiving_yards": 97.5
+      "receiving_yards": 96.5
     },
     "Blake Corum": {
       "rushing_yards": 76.5,
@@ -220,13 +220,13 @@
     "Cooper Kupp": {
       "receiving_yards": 21.5
     },
-    "AJ Barner": {
-      "receiving_yards": 20.5,
-      "receptions": 2.5
-    },
     "Kyren Williams": {
       "rushing_yards": 20.5,
       "receiving_yards": 15.5,
+      "receptions": 2.5
+    },
+    "AJ Barner": {
+      "receiving_yards": 19.5,
       "receptions": 2.5
     },
     "Rashid Shaheed": {
@@ -326,13 +326,13 @@
       "receiving_yards": 44.5,
       "receptions": 4.5
     },
+    "Jordan Mason": {
+      "rushing_yards": 42.5,
+      "receiving_yards": 0.5
+    },
     "Stefon Diggs": {
       "receiving_yards": 41.5,
       "receptions": 4
-    },
-    "Jordan Mason": {
-      "rushing_yards": 41.5,
-      "receiving_yards": 0.5
     },
     "Antonio Williams": {
       "receiving_yards": 40.5,
@@ -661,7 +661,7 @@
       "rushing_yards": 16.5
     },
     "Patrick Mahomes": {
-      "passing_yards": 242.5,
+      "passing_yards": 241.5,
       "rushing_yards": 11.5
     },
     "Kenneth Walker III": {
@@ -669,7 +669,7 @@
       "receiving_yards": 16.5
     },
     "Mike Evans": {
-      "receiving_yards": 63.5
+      "receiving_yards": 62.5
     },
     "George Kittle": {
       "receiving_yards": 60.5,
@@ -812,9 +812,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7339,
+    "total_projections_returned": 7338,
     "matched_props": 383,
-    "excluded_goblin_demon_lines": 5802,
+    "excluded_goblin_demon_lines": 5801,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -853,5 +853,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-24T11:41:34.018013+00:00"
+  "fetched_at": "2026-12-24T12:01:21.465358+00:00"
 }
