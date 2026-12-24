@@ -61092,8 +61092,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "George Pickens|receiving_yards|16": {
@@ -61144,7 +61143,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Pat Bryant|receptions|16": {
     "player": "Pat Bryant",
@@ -61292,8 +61293,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Blake Corum|rushing_yards|16": {
@@ -61394,8 +61394,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Puka Nacua|receptions|16": {
@@ -63309,5 +63308,33 @@
     "actual": null,
     "hit": null,
     "graded_at": null
+  },
+  "Emanuel Wilson|rushing_yards|16": {
+    "player": "Emanuel Wilson",
+    "team": "SEA",
+    "opponent": "LA",
+    "week": 16,
+    "stat": "rushing_yards",
+    "projected": 32.9,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 71.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -38.6,
+    "model_prob": 0.0531,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "worse",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-12-24 15:01 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   }
 }
