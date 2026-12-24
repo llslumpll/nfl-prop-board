@@ -5,15 +5,15 @@
       "rushing_yards": 12.5
     },
     "Tanner McKee": {
-      "passing_yards": 174.5,
+      "passing_yards": 173.5,
       "rushing_yards": 7.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 57.5,
+      "receiving_yards": 55.5,
       "receptions": 5
     },
     "Tank Bigsby": {
-      "rushing_yards": 54.5,
+      "rushing_yards": 55.5,
       "receiving_yards": 8.5,
       "receptions": 2
     },
@@ -40,11 +40,11 @@
       "receiving_yards": 28.5,
       "receptions": 2.5
     },
-    "Dallas Goedert": {
-      "receiving_yards": 27.5
-    },
     "Makai Lemon": {
       "receiving_yards": 26.5
+    },
+    "Dallas Goedert": {
+      "receiving_yards": 25.5
     },
     "Dalton Schultz": {
       "receiving_yards": 22.5,
@@ -68,7 +68,7 @@
     },
     "Caleb Williams": {
       "passing_yards": 239.5,
-      "rushing_yards": 21.5
+      "rushing_yards": 20.5
     },
     "Matthew Golden": {
       "receiving_yards": 76.5,
@@ -222,13 +222,13 @@
     "Cooper Kupp": {
       "receiving_yards": 21.5
     },
+    "AJ Barner": {
+      "receiving_yards": 20.5,
+      "receptions": 2.5
+    },
     "Kyren Williams": {
       "rushing_yards": 20.5,
       "receiving_yards": 15.5,
-      "receptions": 2.5
-    },
-    "AJ Barner": {
-      "receiving_yards": 19.5,
       "receptions": 2.5
     },
     "Rashid Shaheed": {
@@ -290,7 +290,7 @@
       "rushing_yards": 22.5
     },
     "Ashton Dulin": {
-      "receiving_yards": 15.5
+      "receiving_yards": 16.5
     },
     "Andrei Iosivas": {
       "receiving_yards": 11.5
@@ -372,7 +372,7 @@
     },
     "Daniel Jones": {
       "passing_yards": 209.5,
-      "rushing_yards": 7.5
+      "rushing_yards": 8.5
     },
     "Sean Tucker": {
       "rushing_yards": 75.5
@@ -821,9 +821,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7403,
+    "total_projections_returned": 7415,
     "matched_props": 388,
-    "excluded_goblin_demon_lines": 5861,
+    "excluded_goblin_demon_lines": 5870,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -862,5 +862,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-24T13:01:52.242356+00:00"
+  "fetched_at": "2026-12-24T13:21:17.273937+00:00"
 }
