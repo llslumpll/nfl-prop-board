@@ -401,7 +401,7 @@
    ]
   },
   "16": {
-   "built": "2026-12-24 17:22 UTC",
+   "built": "2026-12-24 17:41 UTC",
    "legs": [
     {
      "ask": 0.62,
@@ -744,9 +744,28 @@
    "quote_est": 3.01
   },
   "16": {
-   "built": "2026-12-24 17:22 UTC",
-   "chance": 0.4026,
+   "built": "2026-12-24 17:41 UTC",
+   "chance": 0.3943,
    "legs": [
+    {
+     "ask": 0.64,
+     "avg5": 140.8,
+     "bid": 0.63,
+     "edge": 0.0531,
+     "est": 0.6931,
+     "event": "KXNFLPASSYDS-26DEC24HOUPHI",
+     "g": 5,
+     "game": "HOUPHI",
+     "kickoff": "2026-12-25T01:15:00Z",
+     "l5": 0.6,
+     "player": "Tanner McKee",
+     "proj": 92.9,
+     "rung": 149.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC24HOUPHI-PHITMCKEE16-150",
+     "week": 16
+    },
     {
      "ask": 0.68,
      "avg5": 70.4,
@@ -764,25 +783,6 @@
      "series": "KXNFLRECYDS",
      "stat": "recyd",
      "ticker": "KXNFLRECYDS-26DEC25BUFDEN-BUFDMOORE2-40",
-     "week": 16
-    },
-    {
-     "ask": 0.65,
-     "avg5": 0.4,
-     "bid": 0.64,
-     "edge": 0.0576,
-     "est": 0.7076,
-     "event": "KXNFLTD-26DEC27TENLV",
-     "g": 14,
-     "game": "TENLV",
-     "kickoff": "2026-12-27T21:05:00Z",
-     "l5": 0.2,
-     "player": "Tony Pollard",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-26DEC27TENLV-TENTPOLLARD20-1",
      "week": 16
     },
     {
@@ -805,8 +805,8 @@
      "week": 16
     }
    ],
-   "pays_k": 3.28,
-   "quote_est": 3.0
+   "pays_k": 3.33,
+   "quote_est": 3.05
   }
  }
 }
