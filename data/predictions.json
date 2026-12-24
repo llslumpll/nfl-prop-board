@@ -60653,7 +60653,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "Josh Allen|passing_yards|16": {
     "player": "Josh Allen",
@@ -60937,8 +60939,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Shedeur Sanders|passing_yards|16": {
@@ -63282,6 +63283,29 @@
       "opponent_recent_form": "better"
     },
     "frozen_at": "2026-12-23 17:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Tank Bigsby|rushing_yards|16": {
+    "player": "Tank Bigsby",
+    "team": "PHI",
+    "opponent": "HOU",
+    "week": 16,
+    "stat": "rushing_yards",
+    "projected": 22.4,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 54.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -32.1,
+    "model_prob": 0.1572,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "opponent_recent_form": "worse"
+    },
+    "frozen_at": "2026-12-24 07:21 UTC",
     "graded": false,
     "actual": null,
     "hit": null,
