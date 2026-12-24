@@ -1507,7 +1507,148 @@
    "week": 15
   }
  },
- "16": {},
+ "16": {
+  "Joe Milton III|PHI": {
+   "opp": "HOU",
+   "out": "Joe Milton III",
+   "plays": [
+    {
+     "bump": 33,
+     "call": "OVER",
+     "line": 25.5,
+     "n_wo": 6,
+     "player": "Dallas Goedert",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 32.3,
+     "without": 43
+    },
+    {
+     "bump": 35,
+     "call": "OVER",
+     "line": 5,
+     "n_wo": 4,
+     "player": "DeVonta Smith",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 4.8,
+     "without": 6.5
+    },
+    {
+     "bump": 93,
+     "call": "OVER",
+     "line": 11.5,
+     "n_wo": 2,
+     "player": "Eli Stowers",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 13.8,
+     "without": 26.5
+    },
+    {
+     "bump": 153,
+     "call": "OVER",
+     "line": 54.5,
+     "n_wo": 4,
+     "player": "Tank Bigsby",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 9,
+     "without": 22.8
+    },
+    {
+     "bump": 250,
+     "call": "OVER",
+     "line": 8.5,
+     "n_wo": 4,
+     "player": "Tank Bigsby",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 0,
+     "without": 2.5
+    },
+    {
+     "bump": 75,
+     "call": "OVER",
+     "line": 2,
+     "n_wo": 4,
+     "player": "Tank Bigsby",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 0,
+     "without": 0.8
+    },
+    {
+     "bump": 544,
+     "call": "OVER",
+     "line": 175.5,
+     "n_wo": 3,
+     "player": "Tanner McKee",
+     "result": null,
+     "short": "PASS YDS",
+     "stat": "passing_yards",
+     "with": 33,
+     "without": 212.7
+    }
+   ],
+   "pos": "QB",
+   "seen": "2026-12-24 16:04 UTC",
+   "team": "PHI",
+   "week": 16
+  },
+  "Saquon Barkley|PHI": {
+   "opp": "HOU",
+   "out": "Saquon Barkley",
+   "plays": [
+    {
+     "bump": 35,
+     "call": "OVER",
+     "line": 25.5,
+     "n_wo": 2,
+     "player": "Dallas Goedert",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 36.6,
+     "without": 49.5
+    },
+    {
+     "bump": 30,
+     "call": "OVER",
+     "line": 5,
+     "n_wo": 1,
+     "player": "DeVonta Smith",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 5.4,
+     "without": 7
+    },
+    {
+     "bump": 76,
+     "call": "OVER",
+     "line": 175.5,
+     "n_wo": 1,
+     "player": "Tanner McKee",
+     "result": null,
+     "short": "PASS YDS",
+     "stat": "passing_yards",
+     "with": 122.2,
+     "without": 215
+    }
+   ],
+   "pos": "RB",
+   "seen": "2026-12-24 16:04 UTC",
+   "team": "PHI",
+   "week": 16
+  }
+ },
  "9": {
   "Brian Robinson|ATL": {
    "opp": "CIN",
