@@ -401,7 +401,7 @@
    ]
   },
   "16": {
-   "built": "2026-12-24 17:41 UTC",
+   "built": "2026-12-24 18:01 UTC",
    "legs": [
     {
      "ask": 0.62,
@@ -744,28 +744,9 @@
    "quote_est": 3.01
   },
   "16": {
-   "built": "2026-12-24 17:41 UTC",
+   "built": "2026-12-24 18:01 UTC",
    "chance": 0.3943,
    "legs": [
-    {
-     "ask": 0.64,
-     "avg5": 140.8,
-     "bid": 0.63,
-     "edge": 0.0531,
-     "est": 0.6931,
-     "event": "KXNFLPASSYDS-26DEC24HOUPHI",
-     "g": 5,
-     "game": "HOUPHI",
-     "kickoff": "2026-12-25T01:15:00Z",
-     "l5": 0.6,
-     "player": "Tanner McKee",
-     "proj": 92.9,
-     "rung": 149.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC24HOUPHI-PHITMCKEE16-150",
-     "week": 16
-    },
     {
      "ask": 0.68,
      "avg5": 70.4,
@@ -783,6 +764,25 @@
      "series": "KXNFLRECYDS",
      "stat": "recyd",
      "ticker": "KXNFLRECYDS-26DEC25BUFDEN-BUFDMOORE2-40",
+     "week": 16
+    },
+    {
+     "ask": 0.64,
+     "avg5": 170.5,
+     "bid": 0.59,
+     "edge": 0.0531,
+     "est": 0.6931,
+     "event": "KXNFLPASSYDS-26DEC27ARINO",
+     "g": 4,
+     "game": "ARINO",
+     "kickoff": "2026-12-27T18:00:00Z",
+     "l5": 0.5,
+     "player": "Spencer Rattler",
+     "proj": 194.4,
+     "rung": 224.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-26DEC27ARINO-NOSRATTLER2-225",
      "week": 16
     },
     {
