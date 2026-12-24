@@ -401,12 +401,12 @@
    ]
   },
   "16": {
-   "built": "2026-12-24 23:02 UTC",
+   "built": "2026-12-24 23:21 UTC",
    "legs": [
     {
      "ask": 0.63,
      "avg5": 59,
-     "bid": 0.62,
+     "bid": 0.61,
      "edge": 0.0679,
      "est": 0.6979,
      "event": "KXNFLRECYDS-26DEC24HOUPHI",
@@ -425,7 +425,7 @@
     {
      "ask": 0.67,
      "avg5": 70.4,
-     "bid": 0.64,
+     "bid": 0.66,
      "edge": 0.0679,
      "est": 0.7379,
      "event": "KXNFLRECYDS-26DEC25BUFDEN",
@@ -744,15 +744,15 @@
    "quote_est": 3.01
   },
   "16": {
-   "built": "2026-12-24 23:02 UTC",
-   "chance": 0.4033,
+   "built": "2026-12-24 23:21 UTC",
+   "chance": 0.402,
    "legs": [
     {
-     "ask": 0.82,
+     "ask": 0.83,
      "avg5": 31,
      "bid": 0.81,
      "edge": 0.0542,
-     "est": 0.8742,
+     "est": 0.8842,
      "event": "KXNFLRSHYDS-26DEC24HOUPHI",
      "g": 13,
      "game": "HOUPHI",
@@ -764,25 +764,6 @@
      "series": "KXNFLRSHYDS",
      "stat": "rushyd",
      "ticker": "KXNFLRSHYDS-26DEC24HOUPHI-HOUWMARKS4-30",
-     "week": 16
-    },
-    {
-     "ask": 0.62,
-     "avg5": 0.4,
-     "bid": 0.61,
-     "edge": 0.0678,
-     "est": 0.6878,
-     "event": "KXNFLTD-26DEC27TENLV",
-     "g": 14,
-     "game": "TENLV",
-     "kickoff": "2026-12-27T21:05:00Z",
-     "l5": 0.4,
-     "player": "Ashton Jeanty",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-26DEC27TENLV-LVAJEANTY2-1",
      "week": 16
     },
     {
@@ -803,10 +784,29 @@
      "stat": "rushyd",
      "ticker": "KXNFLRSHYDS-26DEC27JACDAL-JACBTUTEN33-60",
      "week": 16
+    },
+    {
+     "ask": 0.61,
+     "avg5": 1,
+     "bid": 0.6,
+     "edge": 0.0678,
+     "est": 0.6778,
+     "event": "KXNFLTD-26DEC27JACDAL",
+     "g": 14,
+     "game": "JACDAL",
+     "kickoff": "2026-12-28T01:20:00Z",
+     "l5": 0.4,
+     "player": "Javonte Williams",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-26DEC27JACDAL-DALJWILLIAMS33-1",
+     "week": 16
     }
    ],
-   "pays_k": 3.28,
-   "quote_est": 3.0
+   "pays_k": 3.29,
+   "quote_est": 3.02
   }
  }
 }
