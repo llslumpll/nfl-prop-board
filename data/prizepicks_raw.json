@@ -14,7 +14,7 @@
       "receptions": 2
     },
     "DeVonta Smith": {
-      "receiving_yards": 55.5,
+      "receiving_yards": 53.5,
       "receptions": 5
     },
     "Woody Marks": {
@@ -48,7 +48,7 @@
       "receptions": 2.5
     },
     "Emari Demercado": {
-      "rushing_yards": 16.5,
+      "rushing_yards": 17.5,
       "receiving_yards": 0.5
     },
     "A.J. Dillon": {
@@ -58,10 +58,10 @@
     "Eli Stowers": {
       "receiving_yards": 10.5
     },
-    "Zach Ertz": {
-      "receiving_yards": 8.5
-    },
     "Elijah Moore": {
+      "receiving_yards": 7.5
+    },
+    "Zach Ertz": {
       "receiving_yards": 7.5
     },
     "Joshua Pitsenberger": {
@@ -98,7 +98,8 @@
     },
     "Luther Burden III": {
       "receiving_yards": 52.5,
-      "receptions": 4.5
+      "receptions": 4.5,
+      "rushing_yards": 1.5
     },
     "D'Andre Swift": {
       "rushing_yards": 48.5,
@@ -106,7 +107,7 @@
       "receptions": 2.5
     },
     "Kyle Monangai": {
-      "rushing_yards": 45.5,
+      "rushing_yards": 46.5,
       "receiving_yards": 7.5
     },
     "Savion Williams": {
@@ -125,7 +126,7 @@
       "receiving_yards": 15.5
     },
     "Chris Brooks": {
-      "receiving_yards": 9.5,
+      "receiving_yards": 11.5,
       "rushing_yards": 6.5,
       "receptions": 1.5
     },
@@ -140,6 +141,7 @@
       "receptions": 0.5
     },
     "Mark Redman": {
+      "receiving_yards": 0.5,
       "receptions": 0.5
     },
     "Josh Allen": {
@@ -166,7 +168,7 @@
     },
     "Jonah Coleman": {
       "rushing_yards": 49.5,
-      "receiving_yards": 9.5
+      "receiving_yards": 10.5
     },
     "Dalton Kincaid": {
       "receiving_yards": 42.5
@@ -694,7 +696,7 @@
       "receptions": 4
     },
     "Quinshon Judkins": {
-      "rushing_yards": 36.5,
+      "rushing_yards": 38.5,
       "receiving_yards": 6.5
     },
     "Denzel Boston": {
@@ -713,7 +715,7 @@
       "receiving_yards": 19.5
     },
     "Dylan Sampson": {
-      "receiving_yards": 18.5,
+      "receiving_yards": 19.5,
       "rushing_yards": 11.5,
       "receptions": 2.5
     },
@@ -944,9 +946,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8715,
-    "matched_props": 441,
-    "excluded_goblin_demon_lines": 6985,
+    "total_projections_returned": 8745,
+    "matched_props": 443,
+    "excluded_goblin_demon_lines": 7014,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -985,5 +987,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-24T23:21:13.125483+00:00"
+  "fetched_at": "2026-12-24T23:41:14.848368+00:00"
 }
