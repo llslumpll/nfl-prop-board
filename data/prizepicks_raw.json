@@ -13,7 +13,7 @@
       "receptions": 5
     },
     "Tank Bigsby": {
-      "rushing_yards": 54.5,
+      "rushing_yards": 55.5,
       "receiving_yards": 8.5,
       "receptions": 2
     },
@@ -40,10 +40,10 @@
       "receiving_yards": 28.5,
       "receptions": 2.5
     },
-    "Dallas Goedert": {
-      "receiving_yards": 26.5
-    },
     "Makai Lemon": {
+      "receiving_yards": 27.5
+    },
+    "Dallas Goedert": {
       "receiving_yards": 26.5
     },
     "Dalton Schultz": {
@@ -68,7 +68,7 @@
     },
     "Caleb Williams": {
       "passing_yards": 239.5,
-      "rushing_yards": 20.5
+      "rushing_yards": 21.5
     },
     "Matthew Golden": {
       "receiving_yards": 76.5,
@@ -124,6 +124,14 @@
     },
     "Zavion Thomas": {
       "receiving_yards": 6.5
+    },
+    "Mark Redman": {
+      "receiving_yards": 0.5,
+      "receptions": 0.5
+    },
+    "Bo Melton": {
+      "receptions": 0.5,
+      "receiving_yards": 0.5
     },
     "Josh Allen": {
       "passing_yards": 237.5,
@@ -233,7 +241,7 @@
       "receptions": 2.5
     },
     "Rashid Shaheed": {
-      "receiving_yards": 18.5
+      "receiving_yards": 17.5
     },
     "Tutu Atwell": {
       "receiving_yards": 10.5
@@ -526,7 +534,8 @@
       "receptions": 3.5
     },
     "Audric Estime": {
-      "rushing_yards": 30.5
+      "rushing_yards": 30.5,
+      "receiving_yards": 5.5
     },
     "Reggie Virgil": {
       "receiving_yards": 30.5
@@ -600,7 +609,7 @@
       "rushing_yards": 26.5
     },
     "Zay Flowers": {
-      "receiving_yards": 68.5,
+      "receiving_yards": 70.5,
       "receptions": 5.5
     },
     "Derrick Henry": {
@@ -609,8 +618,7 @@
       "receptions": 1.5
     },
     "Harold Fannin Jr.": {
-      "receiving_yards": 50.5,
-      "receptions": 4.5
+      "receiving_yards": 51.5
     },
     "KC Concepcion Jr.": {
       "receiving_yards": 44.5,
@@ -635,7 +643,7 @@
       "rushing_yards": 12.5
     },
     "Cam Ward": {
-      "passing_yards": 232.5,
+      "passing_yards": 235.5,
       "rushing_yards": 14.5
     },
     "Fernando Mendoza": {
@@ -652,7 +660,7 @@
       "receptions": 6
     },
     "Ashton Jeanty": {
-      "rushing_yards": 43.5,
+      "rushing_yards": 44.5,
       "receiving_yards": 35.5
     },
     "Mike Washington Jr.": {
@@ -705,13 +713,13 @@
     "Kaelon Black": {
       "rushing_yards": 26.5
     },
-    "Noah Gray": {
-      "receiving_yards": 17.5,
-      "receptions": 2
-    },
     "Cyrus Allen": {
       "receiving_yards": 17.5,
       "receptions": 1.5
+    },
+    "Noah Gray": {
+      "receiving_yards": 16.5,
+      "receptions": 2
     },
     "Xavier Worthy": {
       "receiving_yards": 12.5
@@ -822,9 +830,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7424,
-    "matched_props": 389,
-    "excluded_goblin_demon_lines": 5878,
+    "total_projections_returned": 7485,
+    "matched_props": 393,
+    "excluded_goblin_demon_lines": 5899,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -863,5 +871,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-24T14:01:22.553399+00:00"
+  "fetched_at": "2026-12-24T14:21:17.241603+00:00"
 }
