@@ -5,11 +5,11 @@
       "rushing_yards": 12.5
     },
     "Tanner McKee": {
-      "passing_yards": 173.5,
+      "passing_yards": 174.5,
       "rushing_yards": 7.5
     },
     "DeVonta Smith": {
-      "receiving_yards": 55.5,
+      "receiving_yards": 56.5,
       "receptions": 5
     },
     "Tank Bigsby": {
@@ -54,7 +54,7 @@
       "rushing_yards": 16.5
     },
     "Eli Stowers": {
-      "receiving_yards": 10.5
+      "receiving_yards": 11.5
     },
     "Elijah Moore": {
       "receiving_yards": 7.5
@@ -165,7 +165,7 @@
       "receptions": 3
     },
     "Jaylen Waddle": {
-      "receiving_yards": 37.5,
+      "receiving_yards": 38.5,
       "receptions": 3.5
     },
     "RJ Harvey": {
@@ -209,7 +209,7 @@
       "passing_yards": 199.5
     },
     "Jaxon Smith-Njigba": {
-      "receiving_yards": 96.5
+      "receiving_yards": 97.5
     },
     "Blake Corum": {
       "rushing_yards": 76.5,
@@ -372,7 +372,7 @@
     },
     "Myles Price": {
       "receiving_yards": 13.5,
-      "receptions": 1.5
+      "receptions": 2
     },
     "Rachaad White": {
       "receiving_yards": 5.5,
@@ -509,7 +509,7 @@
       "rushing_yards": 20.5
     },
     "Carson Beck": {
-      "passing_yards": 210.5,
+      "passing_yards": 211.5,
       "rushing_yards": 4.5
     },
     "Chris Olave": {
@@ -638,15 +638,14 @@
       "receptions": 3
     },
     "Ja'Kobi Lane": {
-      "receiving_yards": 32.5,
-      "receptions": 2.5
+      "receiving_yards": 31.5
     },
     "Mark Andrews": {
       "receiving_yards": 23.5
     },
     "Justice Hill": {
       "rushing_yards": 23.5,
-      "receiving_yards": 18.5
+      "receiving_yards": 19.5
     },
     "Jerry Jeudy": {
       "receiving_yards": 17.5
@@ -802,7 +801,7 @@
       "receiving_yards": 8.5
     },
     "KaVontae Turpin": {
-      "receiving_yards": 5.5
+      "receiving_yards": 6.5
     },
     "Jared Goff": {
       "passing_yards": 257.5,
@@ -847,9 +846,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7659,
-    "matched_props": 402,
-    "excluded_goblin_demon_lines": 6032,
+    "total_projections_returned": 7689,
+    "matched_props": 401,
+    "excluded_goblin_demon_lines": 6059,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -864,6 +863,7 @@
       "halves with 100+ pass yards",
       "halves with 150+ pass yards",
       "halves with 25+ receiving yards",
+      "halves with 25+ rush yards",
       "halves with 40+ receiving yards",
       "halves with 50+ receiving yards",
       "int",
@@ -879,8 +879,7 @@
       "pass completions",
       "pass tds",
       "pass yards",
-      "pass yards (combo)",
-      "pass+rush yds"
+      "pass yards (combo)"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -888,5 +887,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-24T15:01:23.732405+00:00"
+  "fetched_at": "2026-12-24T15:19:19.496313+00:00"
 }
