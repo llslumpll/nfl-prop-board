@@ -5,17 +5,17 @@
       "rushing_yards": 12.5
     },
     "Tanner McKee": {
-      "passing_yards": 170.5,
+      "passing_yards": 168.5,
       "rushing_yards": 7.5
-    },
-    "DeVonta Smith": {
-      "receiving_yards": 55.5,
-      "receptions": 5
     },
     "Tank Bigsby": {
       "rushing_yards": 55.5,
       "receiving_yards": 9.5,
       "receptions": 2
+    },
+    "DeVonta Smith": {
+      "receiving_yards": 54.5,
+      "receptions": 5
     },
     "Woody Marks": {
       "rushing_yards": 50.5,
@@ -84,7 +84,7 @@
       "receptions": 5
     },
     "Christian Watson": {
-      "receiving_yards": 72.5,
+      "receiving_yards": 73.5,
       "receptions": 5
     },
     "Rome Odunze": {
@@ -102,12 +102,12 @@
     },
     "D'Andre Swift": {
       "rushing_yards": 48.5,
-      "receiving_yards": 16.5,
+      "receiving_yards": 15.5,
       "receptions": 2.5
     },
     "Kyle Monangai": {
       "rushing_yards": 45.5,
-      "receiving_yards": 6.5
+      "receiving_yards": 7.5
     },
     "Savion Williams": {
       "receiving_yards": 34.5,
@@ -125,7 +125,7 @@
       "receiving_yards": 15.5
     },
     "Chris Brooks": {
-      "receiving_yards": 10.5,
+      "receiving_yards": 9.5,
       "rushing_yards": 6.5,
       "receptions": 1.5
     },
@@ -150,7 +150,7 @@
       "rushing_yards": 8.5
     },
     "James Cook III": {
-      "rushing_yards": 92.5,
+      "rushing_yards": 93.5,
       "receiving_yards": 8.5
     },
     "Pat Bryant": {
@@ -226,7 +226,7 @@
     },
     "Emanuel Wilson": {
       "rushing_yards": 63.5,
-      "receiving_yards": 12.5
+      "receiving_yards": 13.5
     },
     "Konata Mumpfield": {
       "receiving_yards": 42.5,
@@ -289,7 +289,7 @@
     "Jonathan Taylor": {
       "rushing_yards": 57.5,
       "receiving_yards": 24.5,
-      "receptions": 3
+      "receptions": 3.5
     },
     "Chase Brown": {
       "rushing_yards": 54.5,
@@ -300,7 +300,7 @@
       "receiving_yards": 42.5
     },
     "Laquon Treadwell": {
-      "receiving_yards": 32.5,
+      "receiving_yards": 31.5,
       "receptions": 2.5
     },
     "Anthony Gould": {
@@ -521,12 +521,11 @@
       "receptions": 5
     },
     "Ollie Gordon II": {
-      "rushing_yards": 53.5,
+      "rushing_yards": 52.5,
       "receiving_yards": 13.5
     },
     "Quentin Johnston": {
-      "receiving_yards": 45.5,
-      "receptions": 3.5
+      "receiving_yards": 45.5
     },
     "Caleb Douglas": {
       "receiving_yards": 43.5
@@ -542,7 +541,7 @@
       "receiving_yards": 20.5
     },
     "Charlie Kolar": {
-      "receiving_yards": 15.5
+      "receiving_yards": 14.5
     },
     "Kevin Coleman Jr.": {
       "receiving_yards": 13.5,
@@ -552,7 +551,7 @@
       "receiving_yards": 5.5
     },
     "Spencer Rattler": {
-      "passing_yards": 244.5,
+      "passing_yards": 243.5,
       "rushing_yards": 18.5
     },
     "Carson Beck": {
@@ -587,15 +586,15 @@
     "Juwan Johnson": {
       "receiving_yards": 33.5
     },
-    "Reggie Virgil": {
-      "receiving_yards": 31.5
-    },
     "Audric Estime": {
       "rushing_yards": 30.5,
       "receiving_yards": 6.5
     },
+    "Reggie Virgil": {
+      "receiving_yards": 30.5
+    },
     "Devaughn Vele": {
-      "receiving_yards": 26.5,
+      "receiving_yards": 25.5,
       "receptions": 2.5
     },
     "Simi Fehoko": {
@@ -645,7 +644,7 @@
     },
     "Rico Dowdle": {
       "rushing_yards": 35.5,
-      "receiving_yards": 7.5
+      "receiving_yards": 8.5
     },
     "Germie Bernard": {
       "receiving_yards": 28.5
@@ -936,15 +935,18 @@
     },
     "Darnell Mooney": {
       "receiving_yards": 14.5
+    },
+    "Jameis Winston": {
+      "rushing_yards": 1.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8657,
+    "total_projections_returned": 8684,
     "matched_props": 441,
-    "excluded_goblin_demon_lines": 6925,
+    "excluded_goblin_demon_lines": 6956,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -983,5 +985,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-24T22:21:12.926755+00:00"
+  "fetched_at": "2026-12-24T22:41:14.356461+00:00"
 }
