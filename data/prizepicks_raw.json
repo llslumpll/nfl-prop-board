@@ -32,7 +32,7 @@
     },
     "D'Andre Swift": {
       "rushing_yards": 48.5,
-      "receiving_yards": 16.5,
+      "receiving_yards": 15.5,
       "receptions": 2.5
     },
     "Kyle Monangai": {
@@ -45,7 +45,8 @@
       "receptions": 3
     },
     "Colston Loveland": {
-      "receiving_yards": 27.5
+      "receiving_yards": 27.5,
+      "receptions": 3
     },
     "Kalif Raymond": {
       "receiving_yards": 22.5,
@@ -86,7 +87,8 @@
       "receiving_yards": 8.5
     },
     "Pat Bryant": {
-      "receiving_yards": 60.5
+      "receiving_yards": 60.5,
+      "receptions": 4.5
     },
     "Khalil Shakir": {
       "receiving_yards": 56.5,
@@ -97,10 +99,12 @@
     },
     "Jonah Coleman": {
       "rushing_yards": 49.5,
-      "receiving_yards": 10.5
+      "receiving_yards": 10.5,
+      "receptions": 1.5
     },
     "Dalton Kincaid": {
-      "receiving_yards": 41.5
+      "receiving_yards": 41.5,
+      "receptions": 3.5
     },
     "Jaylen Waddle": {
       "receiving_yards": 38.5,
@@ -108,7 +112,7 @@
     },
     "RJ Harvey": {
       "receiving_yards": 33.5,
-      "rushing_yards": 21.5,
+      "rushing_yards": 20.5,
       "receptions": 4
     },
     "Courtland Sutton": {
@@ -157,7 +161,8 @@
     },
     "Emanuel Wilson": {
       "rushing_yards": 63.5,
-      "receiving_yards": 13.5
+      "receiving_yards": 13.5,
+      "receptions": 2
     },
     "Konata Mumpfield": {
       "receiving_yards": 41.5,
@@ -228,7 +233,8 @@
       "receptions": 3.5
     },
     "Tyler Warren": {
-      "receiving_yards": 42.5
+      "receiving_yards": 42.5,
+      "receptions": 4.5
     },
     "Laquon Treadwell": {
       "receiving_yards": 31.5,
@@ -404,7 +410,7 @@
       "receiving_yards": 15.5
     },
     "Mack Hollins": {
-      "receiving_yards": 31.5
+      "receiving_yards": 32.5
     },
     "Adonai Mitchell": {
       "receiving_yards": 31.5
@@ -432,7 +438,7 @@
       "receptions": 2
     },
     "Kenyon Sadiq": {
-      "receiving_yards": 22.5
+      "receiving_yards": 21.5
     },
     "Justin Herbert": {
       "passing_yards": 219.5,
@@ -459,7 +465,8 @@
       "receiving_yards": 44.5
     },
     "Caleb Douglas": {
-      "receiving_yards": 43.5
+      "receiving_yards": 43.5,
+      "receptions": 3.5
     },
     "Chris Bell": {
       "receiving_yards": 28.5,
@@ -564,7 +571,8 @@
       "receptions": 2.5
     },
     "Jalen Coker": {
-      "receiving_yards": 45.5
+      "receiving_yards": 45.5,
+      "receptions": 3.5
     },
     "DK Metcalf": {
       "receiving_yards": 43.5,
@@ -581,7 +589,8 @@
       "receiving_yards": 28.5
     },
     "Pat Freiermuth": {
-      "receiving_yards": 26.5
+      "receiving_yards": 26.5,
+      "receptions": 2.5
     },
     "Jonathon Brooks": {
       "rushing_yards": 17.5,
@@ -605,8 +614,8 @@
       "rushing_yards": 5.5
     },
     "Shedeur Sanders": {
-      "passing_yards": 210.5,
-      "rushing_yards": 26.5
+      "passing_yards": 208.5,
+      "rushing_yards": 27.5
     },
     "Zay Flowers": {
       "receiving_yards": 70.5,
@@ -618,7 +627,8 @@
       "receptions": 1.5
     },
     "Harold Fannin Jr.": {
-      "receiving_yards": 52.5
+      "receiving_yards": 52.5,
+      "receptions": 5
     },
     "KC Concepcion Jr.": {
       "receiving_yards": 44.5,
@@ -637,11 +647,12 @@
       "receptions": 2.5
     },
     "Mark Andrews": {
-      "receiving_yards": 23.5
+      "receiving_yards": 24.5
     },
     "Justice Hill": {
       "rushing_yards": 23.5,
-      "receiving_yards": 17.5
+      "receiving_yards": 17.5,
+      "receptions": 2.5
     },
     "Dylan Sampson": {
       "receiving_yards": 19.5,
@@ -649,13 +660,14 @@
       "receptions": 2.5
     },
     "Jerry Jeudy": {
-      "receiving_yards": 17.5
+      "receiving_yards": 17.5,
+      "receptions": 2
+    },
+    "Raheim Sanders": {
+      "rushing_yards": 12.5
     },
     "Matt Hibner": {
       "receiving_yards": 10.5
-    },
-    "Raheim Sanders": {
-      "rushing_yards": 10.5
     },
     "Cam Ward": {
       "passing_yards": 232.5,
@@ -781,8 +793,7 @@
       "receiving_yards": 72.5
     },
     "George Pickens": {
-      "receiving_yards": 72.5,
-      "receptions": 5.5
+      "receiving_yards": 72.5
     },
     "Bhayshul Tuten": {
       "rushing_yards": 64.5,
@@ -813,7 +824,8 @@
       "receptions": 1.5
     },
     "Brevyn Spann-Ford": {
-      "receiving_yards": 16.5
+      "receiving_yards": 16.5,
+      "receptions": 2
     },
     "Chris Rodriguez Jr.": {
       "rushing_yards": 16.5
@@ -876,9 +888,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8176,
-    "matched_props": 411,
-    "excluded_goblin_demon_lines": 6522,
+    "total_projections_returned": 8234,
+    "matched_props": 423,
+    "excluded_goblin_demon_lines": 6542,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -917,5 +929,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-25T03:01:18.857758+00:00"
+  "fetched_at": "2026-12-25T03:21:15.858502+00:00"
 }
