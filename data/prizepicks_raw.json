@@ -2,7 +2,7 @@
   "props": {
     "Jordan Love": {
       "passing_yards": 266.5,
-      "rushing_yards": 5.5
+      "rushing_yards": 6.5
     },
     "Caleb Williams": {
       "passing_yards": 237.5,
@@ -22,7 +22,7 @@
     },
     "Josh Jacobs": {
       "rushing_yards": 55.5,
-      "receiving_yards": 18.5,
+      "receiving_yards": 17.5,
       "receptions": 3
     },
     "Luther Burden III": {
@@ -78,7 +78,7 @@
       "rushing_yards": 43.5
     },
     "Bo Nix": {
-      "passing_yards": 233.5,
+      "passing_yards": 232.5,
       "rushing_yards": 8.5
     },
     "James Cook III": {
@@ -97,7 +97,7 @@
       "receiving_yards": 54.5
     },
     "Jonah Coleman": {
-      "rushing_yards": 47.5,
+      "rushing_yards": 48.5,
       "receiving_yards": 9.5,
       "receptions": 1.5
     },
@@ -111,7 +111,7 @@
     },
     "RJ Harvey": {
       "receiving_yards": 34.5,
-      "rushing_yards": 21.5,
+      "rushing_yards": 19.5,
       "receptions": 4
     },
     "Courtland Sutton": {
@@ -160,7 +160,7 @@
     },
     "Emanuel Wilson": {
       "rushing_yards": 46.5,
-      "receiving_yards": 12.5,
+      "receiving_yards": 13.5,
       "receptions": 2
     },
     "Konata Mumpfield": {
@@ -176,15 +176,15 @@
       "receptions": 3
     },
     "Joe Mixon": {
-      "rushing_yards": 22.5,
-      "receptions": 0.5
+      "rushing_yards": 25.5,
+      "receiving_yards": 1.5
     },
     "Cooper Kupp": {
       "receiving_yards": 20.5
     },
     "Kyren Williams": {
       "rushing_yards": 20.5,
-      "receiving_yards": 15.5,
+      "receiving_yards": 14.5,
       "receptions": 2.5
     },
     "AJ Barner": {
@@ -231,7 +231,7 @@
       "receptions": 3
     },
     "Chase Brown": {
-      "rushing_yards": 54.5,
+      "rushing_yards": 53.5,
       "receiving_yards": 19.5,
       "receptions": 3.5
     },
@@ -279,7 +279,7 @@
       "receiving_yards": 7.5
     },
     "Deion Burks": {
-      "receiving_yards": 3.5
+      "receiving_yards": 4.5
     },
     "Kirk Cousins": {
       "passing_yards": 244.5,
@@ -670,6 +670,9 @@
     "Matt Hibner": {
       "receiving_yards": 10.5
     },
+    "Elijah Sarratt": {
+      "receiving_yards": 9.5
+    },
     "Cam Ward": {
       "passing_yards": 232.5,
       "rushing_yards": 14.5
@@ -688,7 +691,7 @@
       "receptions": 6
     },
     "Xavier Restrepo": {
-      "receiving_yards": 54.5,
+      "receiving_yards": 53.5,
       "receptions": 5.5
     },
     "Elic Ayomanor": {
@@ -709,12 +712,12 @@
       "receiving_yards": 29.5,
       "receptions": 2.5
     },
+    "Calvin Ridley": {
+      "receiving_yards": 27.5
+    },
     "Michael Mayer": {
       "receiving_yards": 27.5,
       "receptions": 3
-    },
-    "Calvin Ridley": {
-      "receiving_yards": 26.5
     },
     "Daniel Bellinger": {
       "receiving_yards": 11.5,
@@ -890,9 +893,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8446,
-    "matched_props": 423,
-    "excluded_goblin_demon_lines": 6747,
+    "total_projections_returned": 8459,
+    "matched_props": 424,
+    "excluded_goblin_demon_lines": 6760,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -931,5 +934,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-25T15:01:20.317723+00:00"
+  "fetched_at": "2026-12-25T15:21:13.513168+00:00"
 }
