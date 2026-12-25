@@ -63747,5 +63747,27 @@
     "hit": null,
     "graded_at": null,
     "td_rule": "scoring"
+  },
+  "Jahan Dotson|receiving_yards|16": {
+    "player": "Jahan Dotson",
+    "team": "ATL",
+    "opponent": "TB",
+    "week": 16,
+    "stat": "receiving_yards",
+    "projected": 25.5,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 39.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -14.0,
+    "model_prob": 0.2815,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-25 21:41 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
