@@ -16,14 +16,14 @@
       "receiving_yards": 74.5,
       "receptions": 5
     },
-    "Josh Jacobs": {
-      "rushing_yards": 58.5,
-      "receiving_yards": 17.5,
-      "receptions": 3
-    },
     "Rome Odunze": {
       "receiving_yards": 57.5,
       "receptions": 4
+    },
+    "Josh Jacobs": {
+      "rushing_yards": 56.5,
+      "receiving_yards": 17.5,
+      "receptions": 3
     },
     "Luther Burden III": {
       "receiving_yards": 55.5,
@@ -36,7 +36,7 @@
       "receptions": 2.5
     },
     "Kyle Monangai": {
-      "rushing_yards": 47.5,
+      "rushing_yards": 46.5,
       "receiving_yards": 6.5
     },
     "Savion Williams": {
@@ -53,11 +53,12 @@
       "receptions": 2.5
     },
     "Jonnu Smith": {
-      "receiving_yards": 14.5
+      "receiving_yards": 13.5,
+      "receptions": 1.5
     },
     "Chris Brooks": {
       "receiving_yards": 11.5,
-      "rushing_yards": 6.5
+      "rushing_yards": 5.5
     },
     "Zavion Thomas": {
       "receiving_yards": 6.5
@@ -68,13 +69,13 @@
     "MarShawn Lloyd": {
       "rushing_yards": 3.5
     },
-    "Bo Melton": {
-      "receiving_yards": 2.5,
-      "receptions": 0.5
-    },
     "Mark Redman": {
       "receiving_yards": 0.5,
       "receptions": 0.5
+    },
+    "Bo Melton": {
+      "receptions": 0.5,
+      "receiving_yards": 0.5
     },
     "Bo Nix": {
       "passing_yards": 240.5,
@@ -157,7 +158,7 @@
     },
     "Blake Corum": {
       "rushing_yards": 73.5,
-      "receiving_yards": 10.5,
+      "receiving_yards": 9.5,
       "receptions": 1.5
     },
     "Emanuel Wilson": {
@@ -895,9 +896,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8486,
-    "matched_props": 424,
-    "excluded_goblin_demon_lines": 6784,
+    "total_projections_returned": 8474,
+    "matched_props": 425,
+    "excluded_goblin_demon_lines": 6773,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -936,5 +937,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-25T17:41:07.769331+00:00"
+  "fetched_at": "2026-12-25T18:01:19.392305+00:00"
 }
