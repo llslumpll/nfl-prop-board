@@ -10,7 +10,7 @@
     },
     "James Cook III": {
       "rushing_yards": 94.5,
-      "receiving_yards": 8.5
+      "receiving_yards": 7.5
     },
     "Pat Bryant": {
       "receiving_yards": 60.5,
@@ -51,7 +51,7 @@
       "receiving_yards": 15.5
     },
     "Ty Johnson": {
-      "receiving_yards": 15.5,
+      "receiving_yards": 14.5,
       "rushing_yards": 2.5,
       "receptions": 2
     },
@@ -72,11 +72,11 @@
       "rushing_yards": 5.5
     },
     "Matthew Stafford": {
-      "passing_yards": 195.5,
+      "passing_yards": 197.5,
       "rushing_yards": 0.5
     },
     "Jaxon Smith-Njigba": {
-      "receiving_yards": 94.5,
+      "receiving_yards": 95.5,
       "receptions": 7
     },
     "Blake Corum": {
@@ -89,7 +89,7 @@
       "receptions": 2
     },
     "Konata Mumpfield": {
-      "receiving_yards": 42.5,
+      "receiving_yards": 43.5,
       "receptions": 3.5
     },
     "Colby Parkinson": {
@@ -97,7 +97,7 @@
       "receptions": 4
     },
     "Tyler Higbee": {
-      "receiving_yards": 27.5,
+      "receiving_yards": 26.5,
       "receptions": 3
     },
     "Joe Mixon": {
@@ -128,12 +128,12 @@
     "CJ Daniels": {
       "receiving_yards": 5.5
     },
+    "Tory Horton": {
+      "receiving_yards": 4.5,
+      "receptions": 0.5
+    },
     "Xavier Smith": {
       "receiving_yards": 2.5
-    },
-    "Tory Horton": {
-      "receiving_yards": 0.5,
-      "receptions": 0.5
     },
     "Joe Burrow": {
       "passing_yards": 297.5,
@@ -275,26 +275,32 @@
     },
     "Daniel Jones": {
       "passing_yards": 204.5,
-      "rushing_yards": 7.5
+      "rushing_yards": 9.5
     },
     "Sean Tucker": {
       "rushing_yards": 75.5,
       "receiving_yards": 6.5
     },
     "Brian Robinson Jr.": {
-      "rushing_yards": 53.5,
-      "receiving_yards": 14.5
+      "rushing_yards": 55.5,
+      "receiving_yards": 11.5
     },
     "Ted Hurst III": {
       "receiving_yards": 41.5
+    },
+    "Kyle Pitts Sr.": {
+      "receiving_yards": 41.5,
+      "receptions": 4.5
+    },
+    "Jahan Dotson": {
+      "receiving_yards": 39.5
     },
     "Emeka Egbuka": {
       "receiving_yards": 37.5,
       "receptions": 3.5
     },
-    "Kyle Pitts Sr.": {
-      "receiving_yards": 35.5,
-      "receptions": 4.5
+    "Zachariah Branch": {
+      "receiving_yards": 37.5
     },
     "Cade Otton": {
       "receiving_yards": 27.5,
@@ -309,8 +315,20 @@
       "rushing_yards": 10.5,
       "receptions": 2.5
     },
+    "Chris Blair": {
+      "receiving_yards": 14.5,
+      "receptions": 1.5
+    },
+    "Olamide Zaccheaus": {
+      "receiving_yards": 12.5
+    },
     "Chris Godwin Jr.": {
       "receiving_yards": 10.5
+    },
+    "Khalil Herbert": {
+      "rushing_yards": 9.5,
+      "receiving_yards": 8.5,
+      "receptions": 1.5
     },
     "Tez Johnson": {
       "receiving_yards": 7.5
@@ -341,7 +359,7 @@
       "receiving_yards": 15.5
     },
     "Mack Hollins": {
-      "receiving_yards": 34.5
+      "receiving_yards": 32.5
     },
     "Adonai Mitchell": {
       "receiving_yards": 31.5
@@ -609,7 +627,7 @@
       "receiving_yards": 9.5
     },
     "Cam Ward": {
-      "passing_yards": 237.5,
+      "passing_yards": 232.5,
       "rushing_yards": 14.5
     },
     "Fernando Mendoza": {
@@ -660,7 +678,7 @@
     },
     "Brock Purdy": {
       "passing_yards": 260.5,
-      "rushing_yards": 16.5
+      "rushing_yards": 15.5
     },
     "Patrick Mahomes": {
       "passing_yards": 241.5,
@@ -678,7 +696,7 @@
       "receptions": 5
     },
     "Travis Kelce": {
-      "receiving_yards": 57.5,
+      "receiving_yards": 56.5,
       "receptions": 5
     },
     "Christian McCaffrey": {
@@ -828,9 +846,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7890,
-    "matched_props": 389,
-    "excluded_goblin_demon_lines": 6343,
+    "total_projections_returned": 7942,
+    "matched_props": 397,
+    "excluded_goblin_demon_lines": 6392,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -869,5 +887,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-25T20:41:24.746976+00:00"
+  "fetched_at": "2026-12-25T21:01:37.706843+00:00"
 }

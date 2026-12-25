@@ -60469,9 +60469,7 @@
     "hit": null,
     "graded_at": null,
     "td_rule": "scoring",
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Joe Milton III|any_td|16": {
     "player": "Joe Milton III",
@@ -60659,7 +60657,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "Josh Allen|passing_yards|16": {
     "player": "Josh Allen",
@@ -60943,8 +60943,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Shedeur Sanders|passing_yards|16": {
@@ -62492,7 +62491,8 @@
     "graded_at": null,
     "td_rule": "scoring",
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
     ]
   },
   "Cam Ward|any_td|16": {
