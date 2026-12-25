@@ -8,18 +8,18 @@
       "passing_yards": 170.5,
       "rushing_yards": 7.5
     },
-    "DeVonta Smith": {
-      "receiving_yards": 56.5,
-      "receptions": 5
-    },
     "Tank Bigsby": {
       "rushing_yards": 56.5,
       "receiving_yards": 9.5,
       "receptions": 2
     },
+    "DeVonta Smith": {
+      "receiving_yards": 55.5,
+      "receptions": 5
+    },
     "Woody Marks": {
       "rushing_yards": 52.5,
-      "receiving_yards": 11.5
+      "receiving_yards": 12.5
     },
     "Nico Collins": {
       "receiving_yards": 50.5,
@@ -34,7 +34,7 @@
       "receptions": 3
     },
     "Makai Lemon": {
-      "receiving_yards": 27.5
+      "receiving_yards": 28.5
     },
     "Dallas Goedert": {
       "receiving_yards": 26.5,
@@ -47,13 +47,12 @@
       "rushing_yards": 17.5,
       "receiving_yards": 0.5
     },
-    "Kayshon Boutte": {
-      "receiving_yards": 15.5,
-      "receptions": 1.5
-    },
     "A.J. Dillon": {
       "rushing_yards": 14.5,
       "receiving_yards": 2.5
+    },
+    "Kayshon Boutte": {
+      "receiving_yards": 14.5
     },
     "Eli Stowers": {
       "receiving_yards": 10.5
@@ -178,8 +177,8 @@
       "receptions": 3.5
     },
     "RJ Harvey": {
-      "receiving_yards": 33.5,
-      "rushing_yards": 20.5,
+      "receiving_yards": 34.5,
+      "rushing_yards": 21.5,
       "receptions": 4
     },
     "Courtland Sutton": {
@@ -187,7 +186,7 @@
       "receptions": 2
     },
     "Keon Coleman": {
-      "receiving_yards": 17.5,
+      "receiving_yards": 16.5,
       "receptions": 1.5
     },
     "Evan Engram": {
@@ -852,7 +851,8 @@
       "receiving_yards": 72.5
     },
     "George Pickens": {
-      "receiving_yards": 72.5
+      "receiving_yards": 72.5,
+      "receptions": 5.5
     },
     "Bhayshul Tuten": {
       "rushing_yards": 64.5,
@@ -895,7 +895,7 @@
       "receiving_yards": 8.5
     },
     "KaVontae Turpin": {
-      "receiving_yards": 5.5
+      "receiving_yards": 6.5
     },
     "Jared Goff": {
       "passing_yards": 257.5,
@@ -911,7 +911,7 @@
       "receptions": 4.5
     },
     "Amon-Ra St. Brown": {
-      "receiving_yards": 72.5,
+      "receiving_yards": 73.5,
       "receptions": 6.5
     },
     "Malik Nabers": {
@@ -946,9 +946,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8731,
+    "total_projections_returned": 8753,
     "matched_props": 443,
-    "excluded_goblin_demon_lines": 7002,
+    "excluded_goblin_demon_lines": 7019,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -987,5 +987,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-25T00:01:16.766621+00:00"
+  "fetched_at": "2026-12-25T00:21:15.168182+00:00"
 }
