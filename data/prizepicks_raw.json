@@ -66,7 +66,7 @@
       "receiving_yards": 6.5
     },
     "Bo Melton": {
-      "receiving_yards": 2.5,
+      "receiving_yards": 3.5,
       "receptions": 0.5
     },
     "Mark Redman": {
@@ -86,7 +86,7 @@
       "receiving_yards": 8.5
     },
     "Pat Bryant": {
-      "receiving_yards": 59.5,
+      "receiving_yards": 60.5,
       "receptions": 4.5
     },
     "Khalil Shakir": {
@@ -126,7 +126,7 @@
       "receiving_yards": 15.5
     },
     "Ty Johnson": {
-      "receiving_yards": 14.5,
+      "receiving_yards": 13.5,
       "rushing_yards": 2.5,
       "receptions": 2
     },
@@ -140,7 +140,7 @@
       "receiving_yards": 7.5
     },
     "Ray Davis": {
-      "rushing_yards": 2.5
+      "rushing_yards": 1.5
     },
     "Sam Darnold": {
       "passing_yards": 223.5,
@@ -159,8 +159,8 @@
       "receptions": 1.5
     },
     "Emanuel Wilson": {
-      "rushing_yards": 63.5,
-      "receiving_yards": 13.5,
+      "rushing_yards": 62.5,
+      "receiving_yards": 14.5,
       "receptions": 2
     },
     "Konata Mumpfield": {
@@ -188,7 +188,7 @@
       "receptions": 2.5
     },
     "Rashid Shaheed": {
-      "receiving_yards": 16.5
+      "receiving_yards": 17.5
     },
     "Tutu Atwell": {
       "receiving_yards": 9.5
@@ -428,16 +428,16 @@
     "Kenyon Sadiq": {
       "receiving_yards": 23.5
     },
-    "Mason Taylor": {
-      "receiving_yards": 23.5,
-      "receptions": 2.5
-    },
     "Eli Raridon": {
       "receiving_yards": 22.5
     },
     "Romeo Doubs": {
       "receiving_yards": 22.5,
       "receptions": 2
+    },
+    "Mason Taylor": {
+      "receiving_yards": 22.5,
+      "receptions": 2.5
     },
     "Justin Herbert": {
       "passing_yards": 219.5,
@@ -579,7 +579,8 @@
     },
     "Rico Dowdle": {
       "rushing_yards": 37.5,
-      "receiving_yards": 8.5
+      "receiving_yards": 8.5,
+      "receptions": 1.5
     },
     "Tommy Tremble": {
       "receiving_yards": 37.5
@@ -888,9 +889,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8436,
-    "matched_props": 423,
-    "excluded_goblin_demon_lines": 6736,
+    "total_projections_returned": 8435,
+    "matched_props": 424,
+    "excluded_goblin_demon_lines": 6735,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -929,5 +930,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-25T11:01:16.634656+00:00"
+  "fetched_at": "2026-12-25T11:21:12.782669+00:00"
 }
