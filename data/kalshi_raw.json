@@ -148,9 +148,9 @@
       "event_title": "Cincinnati vs Indianapolis: Touchdowns",
       "market_title": "Jonathan Taylor: 1+",
       "ticker": "KXNFLTD-26DEC26CININD-INDJTAYLOR28-1",
-      "yes_bid": 0.55,
+      "yes_bid": 0.56,
       "yes_ask": 0.57,
-      "yes_bid_cents": 55,
+      "yes_bid_cents": 56,
       "yes_ask_cents": 57,
       "price": 0.56,
       "decimal_odds": 1.79,
@@ -228,13 +228,13 @@
       "event_title": "Cincinnati vs Indianapolis: Touchdowns",
       "market_title": "Tee Higgins: 1+",
       "ticker": "KXNFLTD-26DEC26CININD-CINTHIGGINS5-1",
-      "yes_bid": 0.51,
+      "yes_bid": 0.5,
       "yes_ask": 0.52,
-      "yes_bid_cents": 51,
+      "yes_bid_cents": 50,
       "yes_ask_cents": 52,
-      "price": 0.52,
-      "decimal_odds": 1.92,
-      "implied_pct": 52.0,
+      "price": 0.51,
+      "decimal_odds": 1.96,
+      "implied_pct": 51.0,
       "volume": 0,
       "close_time": "2026-12-28T21:30:00Z",
       "series_ticker": "KXNFLTD",
@@ -309,12 +309,12 @@
       "market_title": "Travis Etienne Jr.: 1+",
       "ticker": "KXNFLTD-26DEC27ARINO-NOTETIENNE3-1",
       "yes_bid": 0.47,
-      "yes_ask": 0.48,
+      "yes_ask": 0.49,
       "yes_bid_cents": 47,
-      "yes_ask_cents": 48,
-      "price": 0.47,
-      "decimal_odds": 2.13,
-      "implied_pct": 47.0,
+      "yes_ask_cents": 49,
+      "price": 0.48,
+      "decimal_odds": 2.08,
+      "implied_pct": 48.0,
       "volume": 0,
       "close_time": "2026-12-29T18:00:00Z",
       "series_ticker": "KXNFLTD",
@@ -643,20 +643,20 @@
   ],
   "game_props": [
     {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 26.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-27",
-      "yes_bid": 0.97,
+      "event_title": "Cleveland vs Baltimore: Total Points",
+      "market_title": "Over 19.5 points",
+      "ticker": "KXNFLTOTAL-26DEC27CLEBAL-20",
+      "yes_bid": 0.96,
       "yes_ask": 0.98,
-      "yes_bid_cents": 97,
+      "yes_bid_cents": 96,
       "yes_ask_cents": 98,
       "price": 0.97,
       "decimal_odds": 1.03,
       "implied_pct": 97.0,
       "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
+      "close_time": "2026-12-29T18:00:00Z",
       "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 26.5
+      "floor_strike": 19.5
     },
     {
       "event_title": "Cincinnati vs Indianapolis: Total Points",
@@ -723,22 +723,6 @@
       "floor_strike": 22.5
     },
     {
-      "event_title": "Cleveland vs Baltimore: Total Points",
-      "market_title": "Over 19.5 points",
-      "ticker": "KXNFLTOTAL-26DEC27CLEBAL-20",
-      "yes_bid": 0.95,
-      "yes_ask": 0.98,
-      "yes_bid_cents": 95,
-      "yes_ask_cents": 98,
-      "price": 0.96,
-      "decimal_odds": 1.04,
-      "implied_pct": 96.0,
-      "volume": 0,
-      "close_time": "2026-12-29T18:00:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 19.5
-    },
-    {
       "event_title": "Los Angeles C vs Miami: Total Points",
       "market_title": "Over 20.5 points",
       "ticker": "KXNFLTOTAL-26DEC27LACMIA-21",
@@ -785,6 +769,22 @@
       "close_time": "2026-12-30T01:20:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 32.5
+    },
+    {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 26.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-27",
+      "yes_bid": 0.95,
+      "yes_ask": 0.96,
+      "yes_bid_cents": 95,
+      "yes_ask_cents": 96,
+      "price": 0.95,
+      "decimal_odds": 1.05,
+      "implied_pct": 95.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 26.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Total Points",
@@ -899,22 +899,6 @@
       "floor_strike": 29.5
     },
     {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 29.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-30",
-      "yes_bid": 0.93,
-      "yes_ask": 0.94,
-      "yes_bid_cents": 93,
-      "yes_ask_cents": 94,
-      "price": 0.94,
-      "decimal_odds": 1.06,
-      "implied_pct": 94.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 29.5
-    },
-    {
       "event_title": "Cincinnati vs Indianapolis: Total Points",
       "market_title": "Over 33.5 points",
       "ticker": "KXNFLTOTAL-26DEC26CININD-34",
@@ -1025,6 +1009,22 @@
       "close_time": "2026-12-30T01:20:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 35.5
+    },
+    {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 29.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-30",
+      "yes_bid": 0.92,
+      "yes_ask": 0.93,
+      "yes_bid_cents": 92,
+      "yes_ask_cents": 93,
+      "price": 0.93,
+      "decimal_odds": 1.08,
+      "implied_pct": 93.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 29.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Total Points",
@@ -1201,22 +1201,6 @@
       "close_time": "2026-12-29T21:25:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 30.5
-    },
-    {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 32.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-33",
-      "yes_bid": 0.89,
-      "yes_ask": 0.9,
-      "yes_bid_cents": 89,
-      "yes_ask_cents": 90,
-      "price": 0.9,
-      "decimal_odds": 1.11,
-      "implied_pct": 90.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 32.5
     },
     {
       "event_title": "Arizona vs New Orleans: Total Points",
@@ -1281,6 +1265,22 @@
       "close_time": "2026-12-30T01:20:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 38.5
+    },
+    {
+      "event_title": "Washington vs Minnesota: Total Points",
+      "market_title": "Over 28.5 points",
+      "ticker": "KXNFLTOTAL-26DEC26WASMIN-29",
+      "yes_bid": 0.88,
+      "yes_ask": 0.89,
+      "yes_bid_cents": 88,
+      "yes_ask_cents": 89,
+      "price": 0.89,
+      "decimal_odds": 1.12,
+      "implied_pct": 89.0,
+      "volume": 0,
+      "close_time": "2026-12-29T01:00:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 28.5
     }
   ],
   "error": null,
@@ -1289,30 +1289,30 @@
       "KXNFLGAME": "30 event(s), 60 market(s)",
       "KXNFLSPREAD": "15 event(s), 382 market(s)",
       "KXNFLTOTAL": "15 event(s), 285 market(s)",
-      "KXNFLTD": "14 event(s), 634 market(s)",
-      "KXNFLFIRSTTD": "13 event(s), 310 market(s)"
+      "KXNFLTD": "14 event(s), 638 market(s)",
+      "KXNFLFIRSTTD": "13 event(s), 312 market(s)"
     },
-    "total_touchdown_props_found": 944,
+    "total_touchdown_props_found": 950,
     "total_game_props_found": 727,
-    "touchdown_props_with_a_quote": 944,
+    "touchdown_props_with_a_quote": 950,
     "game_props_with_a_quote": 727
   },
   "game_all": [
     {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 26.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-27",
-      "yes_bid": 0.97,
+      "event_title": "Cleveland vs Baltimore: Total Points",
+      "market_title": "Over 19.5 points",
+      "ticker": "KXNFLTOTAL-26DEC27CLEBAL-20",
+      "yes_bid": 0.96,
       "yes_ask": 0.98,
-      "yes_bid_cents": 97,
+      "yes_bid_cents": 96,
       "yes_ask_cents": 98,
       "price": 0.97,
       "decimal_odds": 1.03,
       "implied_pct": 97.0,
       "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
+      "close_time": "2026-12-29T18:00:00Z",
       "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 26.5
+      "floor_strike": 19.5
     },
     {
       "event_title": "Cincinnati vs Indianapolis: Total Points",
@@ -1379,22 +1379,6 @@
       "floor_strike": 22.5
     },
     {
-      "event_title": "Cleveland vs Baltimore: Total Points",
-      "market_title": "Over 19.5 points",
-      "ticker": "KXNFLTOTAL-26DEC27CLEBAL-20",
-      "yes_bid": 0.95,
-      "yes_ask": 0.98,
-      "yes_bid_cents": 95,
-      "yes_ask_cents": 98,
-      "price": 0.96,
-      "decimal_odds": 1.04,
-      "implied_pct": 96.0,
-      "volume": 0,
-      "close_time": "2026-12-29T18:00:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 19.5
-    },
-    {
       "event_title": "Los Angeles C vs Miami: Total Points",
       "market_title": "Over 20.5 points",
       "ticker": "KXNFLTOTAL-26DEC27LACMIA-21",
@@ -1441,6 +1425,22 @@
       "close_time": "2026-12-30T01:20:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 32.5
+    },
+    {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 26.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-27",
+      "yes_bid": 0.95,
+      "yes_ask": 0.96,
+      "yes_bid_cents": 95,
+      "yes_ask_cents": 96,
+      "price": 0.95,
+      "decimal_odds": 1.05,
+      "implied_pct": 95.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 26.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Total Points",
@@ -1555,22 +1555,6 @@
       "floor_strike": 29.5
     },
     {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 29.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-30",
-      "yes_bid": 0.93,
-      "yes_ask": 0.94,
-      "yes_bid_cents": 93,
-      "yes_ask_cents": 94,
-      "price": 0.94,
-      "decimal_odds": 1.06,
-      "implied_pct": 94.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 29.5
-    },
-    {
       "event_title": "Cincinnati vs Indianapolis: Total Points",
       "market_title": "Over 33.5 points",
       "ticker": "KXNFLTOTAL-26DEC26CININD-34",
@@ -1681,6 +1665,22 @@
       "close_time": "2026-12-30T01:20:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 35.5
+    },
+    {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 29.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-30",
+      "yes_bid": 0.92,
+      "yes_ask": 0.93,
+      "yes_bid_cents": 92,
+      "yes_ask_cents": 93,
+      "price": 0.93,
+      "decimal_odds": 1.08,
+      "implied_pct": 93.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 29.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Total Points",
@@ -1857,22 +1857,6 @@
       "close_time": "2026-12-29T21:25:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 30.5
-    },
-    {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 32.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-33",
-      "yes_bid": 0.89,
-      "yes_ask": 0.9,
-      "yes_bid_cents": 89,
-      "yes_ask_cents": 90,
-      "price": 0.9,
-      "decimal_odds": 1.11,
-      "implied_pct": 90.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 32.5
     },
     {
       "event_title": "Arizona vs New Orleans: Total Points",
@@ -2067,6 +2051,22 @@
       "floor_strike": 28.5
     },
     {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 32.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-33",
+      "yes_bid": 0.86,
+      "yes_ask": 0.87,
+      "yes_bid_cents": 86,
+      "yes_ask_cents": 87,
+      "price": 0.86,
+      "decimal_odds": 1.16,
+      "implied_pct": 86.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 32.5
+    },
+    {
       "event_title": "New England vs New York J: Total Points",
       "market_title": "Over 28.5 points",
       "ticker": "KXNFLTOTAL-26DEC27NENYJ-29",
@@ -2161,22 +2161,6 @@
       "close_time": "2026-12-30T01:20:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 41.5
-    },
-    {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 35.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-36",
-      "yes_bid": 0.83,
-      "yes_ask": 0.84,
-      "yes_bid_cents": 83,
-      "yes_ask_cents": 84,
-      "price": 0.83,
-      "decimal_odds": 1.2,
-      "implied_pct": 83.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 35.5
     },
     {
       "event_title": "Washington vs Minnesota: Total Points",
@@ -2291,22 +2275,6 @@
       "floor_strike": 38.5
     },
     {
-      "event_title": "Kansas City vs Los Angeles C",
-      "market_title": "Kansas City",
-      "ticker": "KXNFLGAME-27JAN02KCLAC-KC",
-      "yes_bid": 0.79,
-      "yes_ask": 0.8,
-      "yes_bid_cents": 79,
-      "yes_ask_cents": 80,
-      "price": 0.8,
-      "decimal_odds": 1.25,
-      "implied_pct": 80.0,
-      "volume": 0,
-      "close_time": "2027-01-05T01:00:00Z",
-      "series_ticker": "KXNFLGAME",
-      "floor_strike": null
-    },
-    {
       "event_title": "Cleveland vs Baltimore: Total Points",
       "market_title": "Over 31.5 points",
       "ticker": "KXNFLTOTAL-26DEC27CLEBAL-32",
@@ -2353,6 +2321,38 @@
       "close_time": "2026-12-28T21:30:00Z",
       "series_ticker": "KXNFLGAME",
       "floor_strike": null
+    },
+    {
+      "event_title": "Kansas City vs Los Angeles C",
+      "market_title": "Kansas City",
+      "ticker": "KXNFLGAME-27JAN02KCLAC-KC",
+      "yes_bid": 0.78,
+      "yes_ask": 0.8,
+      "yes_bid_cents": 78,
+      "yes_ask_cents": 80,
+      "price": 0.79,
+      "decimal_odds": 1.27,
+      "implied_pct": 79.0,
+      "volume": 0,
+      "close_time": "2027-01-05T01:00:00Z",
+      "series_ticker": "KXNFLGAME",
+      "floor_strike": null
+    },
+    {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 35.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-36",
+      "yes_bid": 0.78,
+      "yes_ask": 0.79,
+      "yes_bid_cents": 78,
+      "yes_ask_cents": 79,
+      "price": 0.79,
+      "decimal_odds": 1.27,
+      "implied_pct": 79.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 35.5
     },
     {
       "event_title": "San Francisco vs Kansas City: Total Points",
@@ -2423,9 +2423,9 @@
       "market_title": "Jacksonville",
       "ticker": "KXNFLGAME-27JAN02WASJAC-JAC",
       "yes_bid": 0.76,
-      "yes_ask": 0.78,
+      "yes_ask": 0.77,
       "yes_bid_cents": 76,
-      "yes_ask_cents": 78,
+      "yes_ask_cents": 77,
       "price": 0.77,
       "decimal_odds": 1.3,
       "implied_pct": 77.0,
@@ -2497,22 +2497,6 @@
       "close_time": "2026-12-29T01:00:00Z",
       "series_ticker": "KXNFLGAME",
       "floor_strike": null
-    },
-    {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 38.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-39",
-      "yes_bid": 0.75,
-      "yes_ask": 0.76,
-      "yes_bid_cents": 75,
-      "yes_ask_cents": 76,
-      "price": 0.76,
-      "decimal_odds": 1.32,
-      "implied_pct": 76.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 38.5
     },
     {
       "event_title": "Washington vs Minnesota: Total Points",
@@ -2627,22 +2611,6 @@
       "floor_strike": null
     },
     {
-      "event_title": "Los Angeles R vs Seattle: Total Points",
-      "market_title": "Over 31.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25LARSEA-32",
-      "yes_bid": 0.73,
-      "yes_ask": 0.74,
-      "yes_bid_cents": 73,
-      "yes_ask_cents": 74,
-      "price": 0.73,
-      "decimal_odds": 1.37,
-      "implied_pct": 73.0,
-      "volume": 0,
-      "close_time": "2026-12-28T01:15:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 31.5
-    },
-    {
       "event_title": "Cincinnati vs Indianapolis: Total Points",
       "market_title": "Over 45.5 points",
       "ticker": "KXNFLTOTAL-26DEC26CININD-46",
@@ -2691,6 +2659,22 @@
       "floor_strike": null
     },
     {
+      "event_title": "Los Angeles R vs Seattle: Total Points",
+      "market_title": "Over 31.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25LARSEA-32",
+      "yes_bid": 0.72,
+      "yes_ask": 0.73,
+      "yes_bid_cents": 72,
+      "yes_ask_cents": 73,
+      "price": 0.72,
+      "decimal_odds": 1.39,
+      "implied_pct": 72.0,
+      "volume": 0,
+      "close_time": "2026-12-28T01:15:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 31.5
+    },
+    {
       "event_title": "New York G vs Detroit",
       "market_title": "Detroit",
       "ticker": "KXNFLGAME-26DEC28NYGDET-DET",
@@ -2705,22 +2689,6 @@
       "close_time": "2026-12-31T01:15:00Z",
       "series_ticker": "KXNFLGAME",
       "floor_strike": null
-    },
-    {
-      "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Buffalo wins by over 1.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF2",
-      "yes_bid": 0.71,
-      "yes_ask": 0.72,
-      "yes_bid_cents": 71,
-      "yes_ask_cents": 72,
-      "price": 0.71,
-      "decimal_odds": 1.41,
-      "implied_pct": 71.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 1.5
     },
     {
       "event_title": "Washington vs Minnesota: Spread",
@@ -2868,8 +2836,8 @@
     },
     {
       "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Buffalo wins by over 2.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF3",
+      "market_title": "Buffalo wins by over 1.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF2",
       "yes_bid": 0.68,
       "yes_ask": 0.69,
       "yes_bid_cents": 68,
@@ -2880,16 +2848,16 @@
       "volume": 0,
       "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 2.5
+      "floor_strike": 1.5
     },
     {
       "event_title": "Tennessee vs Las Vegas: Total Points",
       "market_title": "Over 45.5 points",
       "ticker": "KXNFLTOTAL-26DEC27TENLV-46",
       "yes_bid": 0.68,
-      "yes_ask": 0.7,
+      "yes_ask": 0.69,
       "yes_bid_cents": 68,
-      "yes_ask_cents": 70,
+      "yes_ask_cents": 69,
       "price": 0.69,
       "decimal_odds": 1.45,
       "implied_pct": 69.0,
@@ -2931,6 +2899,22 @@
       "floor_strike": 1.5
     },
     {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 38.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-39",
+      "yes_bid": 0.67,
+      "yes_ask": 0.68,
+      "yes_bid_cents": 67,
+      "yes_ask_cents": 68,
+      "price": 0.68,
+      "decimal_odds": 1.47,
+      "implied_pct": 68.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 38.5
+    },
+    {
       "event_title": "Los Angeles C vs Miami",
       "market_title": "Los Angeles C",
       "ticker": "KXNFLGAME-26DEC27LACMIA-LAC",
@@ -2961,6 +2945,22 @@
       "close_time": "2027-01-07T01:15:00Z",
       "series_ticker": "KXNFLGAME",
       "floor_strike": null
+    },
+    {
+      "event_title": "Buffalo vs Denver: Spread",
+      "market_title": "Buffalo wins by over 2.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF3",
+      "yes_bid": 0.66,
+      "yes_ask": 0.67,
+      "yes_bid_cents": 66,
+      "yes_ask_cents": 67,
+      "price": 0.67,
+      "decimal_odds": 1.49,
+      "implied_pct": 67.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 2.5
     },
     {
       "event_title": "Cincinnati vs Indianapolis: Spread",
@@ -3139,22 +3139,6 @@
       "floor_strike": 44.5
     },
     {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 41.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-42",
-      "yes_bid": 0.64,
-      "yes_ask": 0.65,
-      "yes_bid_cents": 64,
-      "yes_ask_cents": 65,
-      "price": 0.65,
-      "decimal_odds": 1.54,
-      "implied_pct": 65.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 41.5
-    },
-    {
       "event_title": "Cincinnati vs Indianapolis: Total Points",
       "market_title": "Over 48.5 points",
       "ticker": "KXNFLTOTAL-26DEC26CININD-49",
@@ -3315,6 +3299,22 @@
       "floor_strike": 49.5
     },
     {
+      "event_title": "Detroit vs Chicago",
+      "market_title": "Chicago",
+      "ticker": "KXNFLGAME-27JAN03DETCHI-CHI",
+      "yes_bid": 0.62,
+      "yes_ask": 0.64,
+      "yes_bid_cents": 62,
+      "yes_ask_cents": 64,
+      "price": 0.63,
+      "decimal_odds": 1.59,
+      "implied_pct": 63.0,
+      "volume": 0,
+      "close_time": "2027-01-05T21:25:00Z",
+      "series_ticker": "KXNFLGAME",
+      "floor_strike": null
+    },
+    {
       "event_title": "Las Vegas vs Arizona",
       "market_title": "Las Vegas",
       "ticker": "KXNFLGAME-27JAN03LVARI-LV",
@@ -3327,22 +3327,6 @@
       "implied_pct": 62.0,
       "volume": 0,
       "close_time": "2027-01-05T21:05:00Z",
-      "series_ticker": "KXNFLGAME",
-      "floor_strike": null
-    },
-    {
-      "event_title": "Detroit vs Chicago",
-      "market_title": "Chicago",
-      "ticker": "KXNFLGAME-27JAN03DETCHI-CHI",
-      "yes_bid": 0.61,
-      "yes_ask": 0.63,
-      "yes_bid_cents": 61,
-      "yes_ask_cents": 63,
-      "price": 0.62,
-      "decimal_odds": 1.61,
-      "implied_pct": 62.0,
-      "volume": 0,
-      "close_time": "2027-01-05T21:25:00Z",
       "series_ticker": "KXNFLGAME",
       "floor_strike": null
     },
@@ -3571,6 +3555,22 @@
       "floor_strike": 2.5
     },
     {
+      "event_title": "Cincinnati vs Indianapolis: Total Points",
+      "market_title": "Over 50.5 points",
+      "ticker": "KXNFLTOTAL-26DEC26CININD-51",
+      "yes_bid": 0.6,
+      "yes_ask": 0.61,
+      "yes_bid_cents": 60,
+      "yes_ask_cents": 61,
+      "price": 0.6,
+      "decimal_odds": 1.67,
+      "implied_pct": 60.0,
+      "volume": 0,
+      "close_time": "2026-12-28T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 50.5
+    },
+    {
       "event_title": "Tennessee vs Las Vegas: Total Points",
       "market_title": "Over 48.5 points",
       "ticker": "KXNFLTOTAL-26DEC27TENLV-49",
@@ -3590,9 +3590,9 @@
       "event_title": "Jacksonville vs Dallas: Total Points",
       "market_title": "Over 51.5 points",
       "ticker": "KXNFLTOTAL-26DEC27JACDAL-52",
-      "yes_bid": 0.6,
+      "yes_bid": 0.59,
       "yes_ask": 0.61,
-      "yes_bid_cents": 60,
+      "yes_bid_cents": 59,
       "yes_ask_cents": 61,
       "price": 0.6,
       "decimal_odds": 1.67,
@@ -3667,22 +3667,6 @@
       "floor_strike": 3.5
     },
     {
-      "event_title": "Cincinnati vs Indianapolis: Total Points",
-      "market_title": "Over 50.5 points",
-      "ticker": "KXNFLTOTAL-26DEC26CININD-51",
-      "yes_bid": 0.59,
-      "yes_ask": 0.6,
-      "yes_bid_cents": 59,
-      "yes_ask_cents": 60,
-      "price": 0.59,
-      "decimal_odds": 1.69,
-      "implied_pct": 59.0,
-      "volume": 0,
-      "close_time": "2026-12-28T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 50.5
-    },
-    {
       "event_title": "Arizona vs New Orleans: Total Points",
       "market_title": "Over 42.5 points",
       "ticker": "KXNFLTOTAL-26DEC27ARINO-43",
@@ -3713,22 +3697,6 @@
       "close_time": "2026-12-29T18:00:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 38.5
-    },
-    {
-      "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Buffalo wins by over 3.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF4",
-      "yes_bid": 0.58,
-      "yes_ask": 0.59,
-      "yes_bid_cents": 58,
-      "yes_ask_cents": 59,
-      "price": 0.58,
-      "decimal_odds": 1.72,
-      "implied_pct": 58.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 3.5
     },
     {
       "event_title": "Washington vs Minnesota: Spread",
@@ -3775,6 +3743,22 @@
       "implied_pct": 58.0,
       "volume": 0,
       "close_time": "2026-12-29T01:00:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 40.5
+    },
+    {
+      "event_title": "Carolina vs Pittsburgh: Total Points",
+      "market_title": "Over 40.5 points",
+      "ticker": "KXNFLTOTAL-26DEC27CARPIT-41",
+      "yes_bid": 0.57,
+      "yes_ask": 0.59,
+      "yes_bid_cents": 57,
+      "yes_ask_cents": 59,
+      "price": 0.58,
+      "decimal_odds": 1.72,
+      "implied_pct": 58.0,
+      "volume": 0,
+      "close_time": "2026-12-29T18:00:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 40.5
     },
@@ -3891,22 +3875,6 @@
       "floor_strike": 1.5
     },
     {
-      "event_title": "San Francisco vs Kansas City: Spread",
-      "market_title": "San Francisco wins by over 1.5 points",
-      "ticker": "KXNFLSPREAD-26DEC27SFKC-SF2",
-      "yes_bid": 0.56,
-      "yes_ask": 0.58,
-      "yes_bid_cents": 56,
-      "yes_ask_cents": 58,
-      "price": 0.57,
-      "decimal_odds": 1.75,
-      "implied_pct": 57.0,
-      "volume": 0,
-      "close_time": "2026-12-29T21:25:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 1.5
-    },
-    {
       "event_title": "New York G vs Detroit: Spread",
       "market_title": "Detroit wins by over 3.5 points",
       "ticker": "KXNFLSPREAD-26DEC28NYGDET-DET4",
@@ -3921,22 +3889,6 @@
       "close_time": "2026-12-31T01:15:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 3.5
-    },
-    {
-      "event_title": "Carolina vs Pittsburgh: Total Points",
-      "market_title": "Over 40.5 points",
-      "ticker": "KXNFLTOTAL-26DEC27CARPIT-41",
-      "yes_bid": 0.57,
-      "yes_ask": 0.58,
-      "yes_bid_cents": 57,
-      "yes_ask_cents": 58,
-      "price": 0.57,
-      "decimal_odds": 1.75,
-      "implied_pct": 57.0,
-      "volume": 0,
-      "close_time": "2026-12-29T18:00:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 40.5
     },
     {
       "event_title": "Jacksonville vs Dallas: Total Points",
@@ -4099,6 +4051,22 @@
       "floor_strike": 2.5
     },
     {
+      "event_title": "San Francisco vs Kansas City: Spread",
+      "market_title": "San Francisco wins by over 1.5 points",
+      "ticker": "KXNFLSPREAD-26DEC27SFKC-SF2",
+      "yes_bid": 0.56,
+      "yes_ask": 0.57,
+      "yes_bid_cents": 56,
+      "yes_ask_cents": 57,
+      "price": 0.56,
+      "decimal_odds": 1.79,
+      "implied_pct": 56.0,
+      "volume": 0,
+      "close_time": "2026-12-29T21:25:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 1.5
+    },
+    {
       "event_title": "Baltimore vs Cincinnati: Spread",
       "market_title": "Cincinnati wins by over 3.5 points",
       "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN4",
@@ -4113,6 +4081,22 @@
       "close_time": "2027-01-03T01:15:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 3.5
+    },
+    {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 41.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-42",
+      "yes_bid": 0.56,
+      "yes_ask": 0.57,
+      "yes_bid_cents": 56,
+      "yes_ask_cents": 57,
+      "price": 0.56,
+      "decimal_odds": 1.79,
+      "implied_pct": 56.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 41.5
     },
     {
       "event_title": "Cincinnati vs Indianapolis: Total Points",
@@ -4275,6 +4259,22 @@
       "floor_strike": null
     },
     {
+      "event_title": "Buffalo vs Denver: Spread",
+      "market_title": "Buffalo wins by over 3.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF4",
+      "yes_bid": 0.54,
+      "yes_ask": 0.55,
+      "yes_bid_cents": 54,
+      "yes_ask_cents": 55,
+      "price": 0.55,
+      "decimal_odds": 1.82,
+      "implied_pct": 55.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 3.5
+    },
+    {
       "event_title": "Carolina vs Pittsburgh: Spread",
       "market_title": "Carolina wins by over 2.5 points",
       "ticker": "KXNFLSPREAD-26DEC27CARPIT-CAR3",
@@ -4335,6 +4335,22 @@
       "implied_pct": 55.0,
       "volume": 0,
       "close_time": "2026-12-29T01:00:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 41.5
+    },
+    {
+      "event_title": "Carolina vs Pittsburgh: Total Points",
+      "market_title": "Over 41.5 points",
+      "ticker": "KXNFLTOTAL-26DEC27CARPIT-42",
+      "yes_bid": 0.54,
+      "yes_ask": 0.55,
+      "yes_bid_cents": 54,
+      "yes_ask_cents": 55,
+      "price": 0.55,
+      "decimal_odds": 1.82,
+      "implied_pct": 55.0,
+      "volume": 0,
+      "close_time": "2026-12-29T18:00:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 41.5
     },
@@ -4467,22 +4483,6 @@
       "floor_strike": 52.5
     },
     {
-      "event_title": "Carolina vs Pittsburgh: Total Points",
-      "market_title": "Over 41.5 points",
-      "ticker": "KXNFLTOTAL-26DEC27CARPIT-42",
-      "yes_bid": 0.53,
-      "yes_ask": 0.55,
-      "yes_bid_cents": 53,
-      "yes_ask_cents": 55,
-      "price": 0.54,
-      "decimal_odds": 1.85,
-      "implied_pct": 54.0,
-      "volume": 0,
-      "close_time": "2026-12-29T18:00:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 41.5
-    },
-    {
       "event_title": "Tampa Bay vs Atlanta: Total Points",
       "market_title": "Over 40.5 points",
       "ticker": "KXNFLTOTAL-26DEC27TBATL-41",
@@ -4529,22 +4529,6 @@
       "close_time": "2027-01-05T18:00:00Z",
       "series_ticker": "KXNFLGAME",
       "floor_strike": null
-    },
-    {
-      "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Buffalo wins by over 4.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF5",
-      "yes_bid": 0.52,
-      "yes_ask": 0.53,
-      "yes_bid_cents": 52,
-      "yes_ask_cents": 53,
-      "price": 0.53,
-      "decimal_odds": 1.89,
-      "implied_pct": 53.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 4.5
     },
     {
       "event_title": "Los Angeles C vs Miami: Spread",
@@ -4675,22 +4659,6 @@
       "floor_strike": 49.5
     },
     {
-      "event_title": "Baltimore vs Cincinnati: Total Points",
-      "market_title": "Over 49.5 points",
-      "ticker": "KXNFLTOTAL-26DEC31BALCIN-50",
-      "yes_bid": 0.48,
-      "yes_ask": 0.58,
-      "yes_bid_cents": 48,
-      "yes_ask_cents": 58,
-      "price": 0.53,
-      "decimal_odds": 1.89,
-      "implied_pct": 53.0,
-      "volume": 0,
-      "close_time": "2027-01-03T01:15:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 49.5
-    },
-    {
       "event_title": "Los Angeles R vs Seattle: Spread",
       "market_title": "Seattle wins by over 3.5 points",
       "ticker": "KXNFLSPREAD-26DEC25LARSEA-SEA4",
@@ -4737,22 +4705,6 @@
       "close_time": "2026-12-31T01:15:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 5.5
-    },
-    {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 44.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-45",
-      "yes_bid": 0.51,
-      "yes_ask": 0.52,
-      "yes_bid_cents": 51,
-      "yes_ask_cents": 52,
-      "price": 0.52,
-      "decimal_odds": 1.92,
-      "implied_pct": 52.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 44.5
     },
     {
       "event_title": "Washington vs Minnesota: Total Points",
@@ -4819,20 +4771,20 @@
       "floor_strike": 41.5
     },
     {
-      "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Buffalo wins by over 5.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF6",
-      "yes_bid": 0.5,
-      "yes_ask": 0.51,
-      "yes_bid_cents": 50,
-      "yes_ask_cents": 51,
-      "price": 0.51,
-      "decimal_odds": 1.96,
-      "implied_pct": 51.0,
+      "event_title": "Baltimore vs Cincinnati: Total Points",
+      "market_title": "Over 49.5 points",
+      "ticker": "KXNFLTOTAL-26DEC31BALCIN-50",
+      "yes_bid": 0.47,
+      "yes_ask": 0.58,
+      "yes_bid_cents": 47,
+      "yes_ask_cents": 58,
+      "price": 0.52,
+      "decimal_odds": 1.92,
+      "implied_pct": 52.0,
       "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 5.5
+      "close_time": "2027-01-03T01:15:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 49.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Total Points",
@@ -4881,22 +4833,6 @@
       "close_time": "2026-12-29T21:05:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 51.5
-    },
-    {
-      "event_title": "Baltimore vs Cincinnati: Total Points",
-      "market_title": "Over 50.5 points",
-      "ticker": "KXNFLTOTAL-26DEC31BALCIN-51",
-      "yes_bid": 0.48,
-      "yes_ask": 0.52,
-      "yes_bid_cents": 48,
-      "yes_ask_cents": 52,
-      "price": 0.5,
-      "decimal_odds": 2.0,
-      "implied_pct": 50.0,
-      "volume": 0,
-      "close_time": "2027-01-03T01:15:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 50.5
     },
     {
       "event_title": "Arizona vs New Orleans: Spread",
@@ -4977,6 +4913,38 @@
       "close_time": "2026-12-31T01:15:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 50.5
+    },
+    {
+      "event_title": "Baltimore vs Cincinnati: Total Points",
+      "market_title": "Over 50.5 points",
+      "ticker": "KXNFLTOTAL-26DEC31BALCIN-51",
+      "yes_bid": 0.47,
+      "yes_ask": 0.52,
+      "yes_bid_cents": 47,
+      "yes_ask_cents": 52,
+      "price": 0.49,
+      "decimal_odds": 2.04,
+      "implied_pct": 49.0,
+      "volume": 0,
+      "close_time": "2027-01-03T01:15:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 50.5
+    },
+    {
+      "event_title": "Buffalo vs Denver: Spread",
+      "market_title": "Buffalo wins by over 4.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF5",
+      "yes_bid": 0.48,
+      "yes_ask": 0.49,
+      "yes_bid_cents": 48,
+      "yes_ask_cents": 49,
+      "price": 0.48,
+      "decimal_odds": 2.08,
+      "implied_pct": 48.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 4.5
     },
     {
       "event_title": "Los Angeles C vs Miami: Spread",
@@ -5121,22 +5089,6 @@
       "close_time": "2026-12-28T21:30:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 9.5
-    },
-    {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 45.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-46",
-      "yes_bid": 0.47,
-      "yes_ask": 0.48,
-      "yes_bid_cents": 47,
-      "yes_ask_cents": 48,
-      "price": 0.47,
-      "decimal_odds": 2.13,
-      "implied_pct": 47.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 45.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Total Points",
@@ -5284,19 +5236,19 @@
     },
     {
       "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Buffalo wins by over 6.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF7",
-      "yes_bid": 0.46,
-      "yes_ask": 0.47,
-      "yes_bid_cents": 46,
-      "yes_ask_cents": 47,
+      "market_title": "Buffalo wins by over 5.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF6",
+      "yes_bid": 0.45,
+      "yes_ask": 0.46,
+      "yes_bid_cents": 45,
+      "yes_ask_cents": 46,
       "price": 0.46,
       "decimal_odds": 2.17,
       "implied_pct": 46.0,
       "volume": 0,
       "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 6.5
+      "floor_strike": 5.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Spread",
@@ -5523,6 +5475,22 @@
       "floor_strike": 51.5
     },
     {
+      "event_title": "Buffalo vs Denver: Spread",
+      "market_title": "Buffalo wins by over 6.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF7",
+      "yes_bid": 0.44,
+      "yes_ask": 0.45,
+      "yes_bid_cents": 44,
+      "yes_ask_cents": 45,
+      "price": 0.45,
+      "decimal_odds": 2.22,
+      "implied_pct": 45.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 6.5
+    },
+    {
       "event_title": "Carolina vs Pittsburgh: Spread",
       "market_title": "Carolina wins by over 3.5 points",
       "ticker": "KXNFLSPREAD-26DEC27CARPIT-CAR4",
@@ -5585,22 +5553,6 @@
       "close_time": "2026-12-30T01:20:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 5.5
-    },
-    {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 46.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-47",
-      "yes_bid": 0.44,
-      "yes_ask": 0.45,
-      "yes_bid_cents": 44,
-      "yes_ask_cents": 45,
-      "price": 0.45,
-      "decimal_odds": 2.22,
-      "implied_pct": 45.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 46.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Total Points",
@@ -5715,6 +5667,22 @@
       "floor_strike": 6.5
     },
     {
+      "event_title": "New York G vs Detroit: Spread",
+      "market_title": "Detroit wins by over 7.5 points",
+      "ticker": "KXNFLSPREAD-26DEC28NYGDET-DET8",
+      "yes_bid": 0.42,
+      "yes_ask": 0.44,
+      "yes_bid_cents": 42,
+      "yes_ask_cents": 44,
+      "price": 0.43,
+      "decimal_odds": 2.33,
+      "implied_pct": 43.0,
+      "volume": 0,
+      "close_time": "2026-12-31T01:15:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 7.5
+    },
+    {
       "event_title": "Cleveland vs Baltimore: Total Points",
       "market_title": "Over 43.5 points",
       "ticker": "KXNFLTOTAL-26DEC27CLEBAL-44",
@@ -5827,22 +5795,6 @@
       "floor_strike": 4.5
     },
     {
-      "event_title": "New York G vs Detroit: Spread",
-      "market_title": "Detroit wins by over 7.5 points",
-      "ticker": "KXNFLSPREAD-26DEC28NYGDET-DET8",
-      "yes_bid": 0.42,
-      "yes_ask": 0.43,
-      "yes_bid_cents": 42,
-      "yes_ask_cents": 43,
-      "price": 0.42,
-      "decimal_odds": 2.38,
-      "implied_pct": 42.0,
-      "volume": 0,
-      "close_time": "2026-12-31T01:15:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 7.5
-    },
-    {
       "event_title": "Baltimore vs Cincinnati: Spread",
       "market_title": "Cincinnati wins by over 7.5 points",
       "ticker": "KXNFLSPREAD-26DEC31BALCIN-CIN8",
@@ -5857,6 +5809,22 @@
       "close_time": "2027-01-03T01:15:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 7.5
+    },
+    {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 44.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-45",
+      "yes_bid": 0.42,
+      "yes_ask": 0.43,
+      "yes_bid_cents": 42,
+      "yes_ask_cents": 43,
+      "price": 0.42,
+      "decimal_odds": 2.38,
+      "implied_pct": 42.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 44.5
     },
     {
       "event_title": "Washington vs Minnesota: Total Points",
@@ -6099,6 +6067,22 @@
       "floor_strike": 6.5
     },
     {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 45.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-46",
+      "yes_bid": 0.4,
+      "yes_ask": 0.41,
+      "yes_bid_cents": 40,
+      "yes_ask_cents": 41,
+      "price": 0.41,
+      "decimal_odds": 2.44,
+      "implied_pct": 41.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 45.5
+    },
+    {
       "event_title": "Los Angeles R vs Seattle: Total Points",
       "market_title": "Over 41.5 points",
       "ticker": "KXNFLTOTAL-26DEC25LARSEA-42",
@@ -6247,9 +6231,9 @@
       "market_title": "New England",
       "ticker": "KXNFLGAME-27JAN03DENNE-NE",
       "yes_bid": 0.39,
-      "yes_ask": 0.4,
+      "yes_ask": 0.41,
       "yes_bid_cents": 39,
-      "yes_ask_cents": 40,
+      "yes_ask_cents": 41,
       "price": 0.4,
       "decimal_odds": 2.5,
       "implied_pct": 40.0,
@@ -6257,22 +6241,6 @@
       "close_time": "2027-01-06T01:20:00Z",
       "series_ticker": "KXNFLGAME",
       "floor_strike": null
-    },
-    {
-      "event_title": "Arizona vs New Orleans: Spread",
-      "market_title": "New Orleans wins by over 9.5 points",
-      "ticker": "KXNFLSPREAD-26DEC27ARINO-NO10",
-      "yes_bid": 0.39,
-      "yes_ask": 0.4,
-      "yes_bid_cents": 39,
-      "yes_ask_cents": 40,
-      "price": 0.4,
-      "decimal_odds": 2.5,
-      "implied_pct": 40.0,
-      "volume": 0,
-      "close_time": "2026-12-29T18:00:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 9.5
     },
     {
       "event_title": "Cleveland vs Baltimore: Spread",
@@ -6323,38 +6291,6 @@
       "floor_strike": 5.5
     },
     {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 47.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-48",
-      "yes_bid": 0.39,
-      "yes_ask": 0.4,
-      "yes_bid_cents": 39,
-      "yes_ask_cents": 40,
-      "price": 0.4,
-      "decimal_odds": 2.5,
-      "implied_pct": 40.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 47.5
-    },
-    {
-      "event_title": "Carolina vs Pittsburgh: Total Points",
-      "market_title": "Over 46.5 points",
-      "ticker": "KXNFLTOTAL-26DEC27CARPIT-47",
-      "yes_bid": 0.39,
-      "yes_ask": 0.4,
-      "yes_bid_cents": 39,
-      "yes_ask_cents": 40,
-      "price": 0.4,
-      "decimal_odds": 2.5,
-      "implied_pct": 40.0,
-      "volume": 0,
-      "close_time": "2026-12-29T18:00:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 46.5
-    },
-    {
       "event_title": "Baltimore vs Cincinnati: Total Points",
       "market_title": "Over 53.5 points",
       "ticker": "KXNFLTOTAL-26DEC31BALCIN-54",
@@ -6385,6 +6321,22 @@
       "close_time": "2026-12-29T01:00:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 10.5
+    },
+    {
+      "event_title": "Arizona vs New Orleans: Spread",
+      "market_title": "New Orleans wins by over 9.5 points",
+      "ticker": "KXNFLSPREAD-26DEC27ARINO-NO10",
+      "yes_bid": 0.38,
+      "yes_ask": 0.4,
+      "yes_bid_cents": 38,
+      "yes_ask_cents": 40,
+      "price": 0.39,
+      "decimal_odds": 2.56,
+      "implied_pct": 39.0,
+      "volume": 0,
+      "close_time": "2026-12-29T18:00:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 9.5
     },
     {
       "event_title": "Carolina vs Pittsburgh: Spread",
@@ -6451,6 +6403,22 @@
       "floor_strike": 46.5
     },
     {
+      "event_title": "Carolina vs Pittsburgh: Total Points",
+      "market_title": "Over 46.5 points",
+      "ticker": "KXNFLTOTAL-26DEC27CARPIT-47",
+      "yes_bid": 0.38,
+      "yes_ask": 0.4,
+      "yes_bid_cents": 38,
+      "yes_ask_cents": 40,
+      "price": 0.39,
+      "decimal_odds": 2.56,
+      "implied_pct": 39.0,
+      "volume": 0,
+      "close_time": "2026-12-29T18:00:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 46.5
+    },
+    {
       "event_title": "Tampa Bay vs Atlanta: Total Points",
       "market_title": "Over 44.5 points",
       "ticker": "KXNFLTOTAL-26DEC27TBATL-45",
@@ -6487,22 +6455,6 @@
       "market_title": "Detroit",
       "ticker": "KXNFLGAME-27JAN03DETCHI-DET",
       "yes_bid": 0.37,
-      "yes_ask": 0.39,
-      "yes_bid_cents": 37,
-      "yes_ask_cents": 39,
-      "price": 0.38,
-      "decimal_odds": 2.63,
-      "implied_pct": 38.0,
-      "volume": 0,
-      "close_time": "2027-01-05T21:25:00Z",
-      "series_ticker": "KXNFLGAME",
-      "floor_strike": null
-    },
-    {
-      "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Buffalo wins by over 7.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF8",
-      "yes_bid": 0.37,
       "yes_ask": 0.38,
       "yes_bid_cents": 37,
       "yes_ask_cents": 38,
@@ -6510,9 +6462,9 @@
       "decimal_odds": 2.63,
       "implied_pct": 38.0,
       "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 7.5
+      "close_time": "2027-01-05T21:25:00Z",
+      "series_ticker": "KXNFLGAME",
+      "floor_strike": null
     },
     {
       "event_title": "Cincinnati vs Indianapolis: Spread",
@@ -6643,22 +6595,6 @@
       "floor_strike": 9.5
     },
     {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 48.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-49",
-      "yes_bid": 0.37,
-      "yes_ask": 0.38,
-      "yes_bid_cents": 37,
-      "yes_ask_cents": 38,
-      "price": 0.38,
-      "decimal_odds": 2.63,
-      "implied_pct": 38.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 48.5
-    },
-    {
       "event_title": "Los Angeles R vs Seattle: Total Points",
       "market_title": "Over 42.5 points",
       "ticker": "KXNFLTOTAL-26DEC25LARSEA-43",
@@ -6758,9 +6694,9 @@
       "event_title": "Seattle vs Carolina",
       "market_title": "Carolina",
       "ticker": "KXNFLGAME-27JAN03SEACAR-CAR",
-      "yes_bid": 0.36,
+      "yes_bid": 0.35,
       "yes_ask": 0.37,
-      "yes_bid_cents": 36,
+      "yes_bid_cents": 35,
       "yes_ask_cents": 37,
       "price": 0.36,
       "decimal_odds": 2.78,
@@ -6867,6 +6803,22 @@
       "floor_strike": 7.5
     },
     {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 46.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-47",
+      "yes_bid": 0.36,
+      "yes_ask": 0.37,
+      "yes_bid_cents": 36,
+      "yes_ask_cents": 37,
+      "price": 0.36,
+      "decimal_odds": 2.78,
+      "implied_pct": 36.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 46.5
+    },
+    {
       "event_title": "Tampa Bay vs Atlanta: Total Points",
       "market_title": "Over 45.5 points",
       "ticker": "KXNFLTOTAL-26DEC27TBATL-46",
@@ -6886,9 +6838,9 @@
       "event_title": "San Francisco vs Kansas City: Total Points",
       "market_title": "Over 51.5 points",
       "ticker": "KXNFLTOTAL-26DEC27SFKC-52",
-      "yes_bid": 0.36,
+      "yes_bid": 0.35,
       "yes_ask": 0.37,
-      "yes_bid_cents": 36,
+      "yes_bid_cents": 35,
       "yes_ask_cents": 37,
       "price": 0.36,
       "decimal_odds": 2.78,
@@ -6913,6 +6865,22 @@
       "close_time": "2026-12-30T01:20:00Z",
       "series_ticker": "KXNFLGAME",
       "floor_strike": null
+    },
+    {
+      "event_title": "Buffalo vs Denver: Spread",
+      "market_title": "Buffalo wins by over 7.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF8",
+      "yes_bid": 0.35,
+      "yes_ask": 0.36,
+      "yes_bid_cents": 35,
+      "yes_ask_cents": 36,
+      "price": 0.35,
+      "decimal_odds": 2.86,
+      "implied_pct": 35.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 7.5
     },
     {
       "event_title": "Arizona vs New Orleans: Spread",
@@ -7043,22 +7011,6 @@
       "floor_strike": null
     },
     {
-      "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Buffalo wins by over 9.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF10",
-      "yes_bid": 0.33,
-      "yes_ask": 0.34,
-      "yes_bid_cents": 33,
-      "yes_ask_cents": 34,
-      "price": 0.34,
-      "decimal_odds": 2.94,
-      "implied_pct": 34.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 9.5
-    },
-    {
       "event_title": "Los Angeles R vs Seattle: Spread",
       "market_title": "Seattle wins by over 7.5 points",
       "ticker": "KXNFLSPREAD-26DEC25LARSEA-SEA8",
@@ -7110,9 +7062,9 @@
       "event_title": "Tampa Bay vs Atlanta: Spread",
       "market_title": "Atlanta wins by over 2.5 points",
       "ticker": "KXNFLSPREAD-26DEC27TBATL-ATL3",
-      "yes_bid": 0.33,
+      "yes_bid": 0.34,
       "yes_ask": 0.35,
-      "yes_bid_cents": 33,
+      "yes_bid_cents": 34,
       "yes_ask_cents": 35,
       "price": 0.34,
       "decimal_odds": 2.94,
@@ -7153,22 +7105,6 @@
       "close_time": "2026-12-31T01:15:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 10.5
-    },
-    {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 49.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-50",
-      "yes_bid": 0.33,
-      "yes_ask": 0.34,
-      "yes_bid_cents": 33,
-      "yes_ask_cents": 34,
-      "price": 0.34,
-      "decimal_odds": 2.94,
-      "implied_pct": 34.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 49.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Total Points",
@@ -7350,9 +7286,9 @@
       "event_title": "New York G vs Detroit: Total Points",
       "market_title": "Over 55.5 points",
       "ticker": "KXNFLTOTAL-26DEC28NYGDET-56",
-      "yes_bid": 0.32,
+      "yes_bid": 0.31,
       "yes_ask": 0.35,
-      "yes_bid_cents": 32,
+      "yes_bid_cents": 31,
       "yes_ask_cents": 35,
       "price": 0.33,
       "decimal_odds": 3.03,
@@ -7443,6 +7379,22 @@
       "floor_strike": 1.5
     },
     {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 47.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-48",
+      "yes_bid": 0.31,
+      "yes_ask": 0.32,
+      "yes_bid_cents": 31,
+      "yes_ask_cents": 32,
+      "price": 0.32,
+      "decimal_odds": 3.12,
+      "implied_pct": 32.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 47.5
+    },
+    {
       "event_title": "Cincinnati vs Indianapolis: Total Points",
       "market_title": "Over 60.5 points",
       "ticker": "KXNFLTOTAL-26DEC26CININD-61",
@@ -7524,8 +7476,8 @@
     },
     {
       "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Buffalo wins by over 10.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF11",
+      "market_title": "Buffalo wins by over 9.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF10",
       "yes_bid": 0.3,
       "yes_ask": 0.31,
       "yes_bid_cents": 30,
@@ -7536,7 +7488,7 @@
       "volume": 0,
       "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 10.5
+      "floor_strike": 9.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Spread",
@@ -7601,22 +7553,6 @@
       "close_time": "2026-12-30T01:20:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 2.5
-    },
-    {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 50.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-51",
-      "yes_bid": 0.3,
-      "yes_ask": 0.31,
-      "yes_bid_cents": 30,
-      "yes_ask_cents": 31,
-      "price": 0.3,
-      "decimal_odds": 3.33,
-      "implied_pct": 30.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 50.5
     },
     {
       "event_title": "Carolina vs Pittsburgh: Total Points",
@@ -7827,6 +7763,22 @@
       "floor_strike": 13.5
     },
     {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 48.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-49",
+      "yes_bid": 0.29,
+      "yes_ask": 0.3,
+      "yes_bid_cents": 29,
+      "yes_ask_cents": 30,
+      "price": 0.29,
+      "decimal_odds": 3.45,
+      "implied_pct": 29.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 48.5
+    },
+    {
       "event_title": "Washington vs Minnesota: Total Points",
       "market_title": "Over 49.5 points",
       "ticker": "KXNFLTOTAL-26DEC26WASMIN-50",
@@ -8023,9 +7975,9 @@
       "market_title": "Baltimore",
       "ticker": "KXNFLGAME-26DEC31BALCIN-BAL",
       "yes_bid": 0.26,
-      "yes_ask": 0.27,
+      "yes_ask": 0.28,
       "yes_bid_cents": 26,
-      "yes_ask_cents": 27,
+      "yes_ask_cents": 28,
       "price": 0.27,
       "decimal_odds": 3.7,
       "implied_pct": 27.0,
@@ -8033,6 +7985,22 @@
       "close_time": "2027-01-03T01:15:00Z",
       "series_ticker": "KXNFLGAME",
       "floor_strike": null
+    },
+    {
+      "event_title": "Buffalo vs Denver: Spread",
+      "market_title": "Buffalo wins by over 10.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF11",
+      "yes_bid": 0.26,
+      "yes_ask": 0.27,
+      "yes_bid_cents": 26,
+      "yes_ask_cents": 27,
+      "price": 0.27,
+      "decimal_odds": 3.7,
+      "implied_pct": 27.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 10.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Spread",
@@ -8065,22 +8033,6 @@
       "close_time": "2026-12-28T21:30:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 17.5
-    },
-    {
-      "event_title": "Carolina vs Pittsburgh: Spread",
-      "market_title": "Carolina wins by over 9.5 points",
-      "ticker": "KXNFLSPREAD-26DEC27CARPIT-CAR10",
-      "yes_bid": 0.26,
-      "yes_ask": 0.27,
-      "yes_bid_cents": 26,
-      "yes_ask_cents": 27,
-      "price": 0.27,
-      "decimal_odds": 3.7,
-      "implied_pct": 27.0,
-      "volume": 0,
-      "close_time": "2026-12-29T18:00:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 9.5
     },
     {
       "event_title": "Tampa Bay vs Atlanta: Spread",
@@ -8119,9 +8071,9 @@
       "market_title": "Baltimore wins by over 1.5 points",
       "ticker": "KXNFLSPREAD-26DEC31BALCIN-BAL2",
       "yes_bid": 0.24,
-      "yes_ask": 0.3,
+      "yes_ask": 0.29,
       "yes_bid_cents": 24,
-      "yes_ask_cents": 30,
+      "yes_ask_cents": 29,
       "price": 0.27,
       "decimal_odds": 3.7,
       "implied_pct": 27.0,
@@ -8163,6 +8115,22 @@
       "floor_strike": 49.5
     },
     {
+      "event_title": "Buffalo vs Denver: Spread",
+      "market_title": "Denver wins by over 1.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-DEN2",
+      "yes_bid": 0.25,
+      "yes_ask": 0.26,
+      "yes_bid_cents": 25,
+      "yes_ask_cents": 26,
+      "price": 0.26,
+      "decimal_odds": 3.85,
+      "implied_pct": 26.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 1.5
+    },
+    {
       "event_title": "Arizona vs New Orleans: Spread",
       "market_title": "New Orleans wins by over 14.5 points",
       "ticker": "KXNFLSPREAD-26DEC27ARINO-NO15",
@@ -8193,6 +8161,22 @@
       "close_time": "2026-12-29T18:00:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 4.5
+    },
+    {
+      "event_title": "Carolina vs Pittsburgh: Spread",
+      "market_title": "Carolina wins by over 9.5 points",
+      "ticker": "KXNFLSPREAD-26DEC27CARPIT-CAR10",
+      "yes_bid": 0.25,
+      "yes_ask": 0.27,
+      "yes_bid_cents": 25,
+      "yes_ask_cents": 27,
+      "price": 0.26,
+      "decimal_odds": 3.85,
+      "implied_pct": 26.0,
+      "volume": 0,
+      "close_time": "2026-12-29T18:00:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 9.5
     },
     {
       "event_title": "Cleveland vs Baltimore: Spread",
@@ -8257,6 +8241,22 @@
       "close_time": "2026-12-31T01:15:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 1.5
+    },
+    {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 49.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-50",
+      "yes_bid": 0.25,
+      "yes_ask": 0.26,
+      "yes_bid_cents": 25,
+      "yes_ask_cents": 26,
+      "price": 0.26,
+      "decimal_odds": 3.85,
+      "implied_pct": 26.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 49.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Total Points",
@@ -8355,6 +8355,22 @@
       "floor_strike": 4.5
     },
     {
+      "event_title": "Baltimore vs Cincinnati: Spread",
+      "market_title": "Baltimore wins by over 2.5 points",
+      "ticker": "KXNFLSPREAD-26DEC31BALCIN-BAL3",
+      "yes_bid": 0.22,
+      "yes_ask": 0.28,
+      "yes_bid_cents": 22,
+      "yes_ask_cents": 28,
+      "price": 0.25,
+      "decimal_odds": 4.0,
+      "implied_pct": 25.0,
+      "volume": 0,
+      "close_time": "2027-01-03T01:15:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 2.5
+    },
+    {
       "event_title": "New England vs New York J: Total Points",
       "market_title": "Over 49.5 points",
       "ticker": "KXNFLTOTAL-26DEC27NENYJ-50",
@@ -8383,22 +8399,6 @@
       "implied_pct": 24.0,
       "volume": 0,
       "close_time": "2026-12-29T01:00:00Z",
-      "series_ticker": "KXNFLGAME",
-      "floor_strike": null
-    },
-    {
-      "event_title": "Washington vs Jacksonville",
-      "market_title": "Washington",
-      "ticker": "KXNFLGAME-27JAN02WASJAC-WAS",
-      "yes_bid": 0.23,
-      "yes_ask": 0.25,
-      "yes_bid_cents": 23,
-      "yes_ask_cents": 25,
-      "price": 0.24,
-      "decimal_odds": 4.17,
-      "implied_pct": 24.0,
-      "volume": 0,
-      "close_time": "2027-01-04T21:30:00Z",
       "series_ticker": "KXNFLGAME",
       "floor_strike": null
     },
@@ -8515,22 +8515,6 @@
       "floor_strike": 14.5
     },
     {
-      "event_title": "Baltimore vs Cincinnati: Spread",
-      "market_title": "Baltimore wins by over 2.5 points",
-      "ticker": "KXNFLSPREAD-26DEC31BALCIN-BAL3",
-      "yes_bid": 0.22,
-      "yes_ask": 0.27,
-      "yes_bid_cents": 22,
-      "yes_ask_cents": 27,
-      "price": 0.24,
-      "decimal_odds": 4.17,
-      "implied_pct": 24.0,
-      "volume": 0,
-      "close_time": "2027-01-03T01:15:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 2.5
-    },
-    {
       "event_title": "Cincinnati vs Indianapolis: Total Points",
       "market_title": "Over 63.5 points",
       "ticker": "KXNFLTOTAL-26DEC26CININD-64",
@@ -8563,9 +8547,25 @@
       "floor_strike": 59.5
     },
     {
+      "event_title": "Washington vs Jacksonville",
+      "market_title": "Washington",
+      "ticker": "KXNFLGAME-27JAN02WASJAC-WAS",
+      "yes_bid": 0.23,
+      "yes_ask": 0.24,
+      "yes_bid_cents": 23,
+      "yes_ask_cents": 24,
+      "price": 0.23,
+      "decimal_odds": 4.35,
+      "implied_pct": 23.0,
+      "volume": 0,
+      "close_time": "2027-01-04T21:30:00Z",
+      "series_ticker": "KXNFLGAME",
+      "floor_strike": null
+    },
+    {
       "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Buffalo wins by over 13.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF14",
+      "market_title": "Denver wins by over 2.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-DEN3",
       "yes_bid": 0.22,
       "yes_ask": 0.23,
       "yes_bid_cents": 22,
@@ -8576,7 +8576,7 @@
       "volume": 0,
       "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 13.5
+      "floor_strike": 2.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Spread",
@@ -8835,6 +8835,22 @@
       "floor_strike": 3.5
     },
     {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 50.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-51",
+      "yes_bid": 0.22,
+      "yes_ask": 0.23,
+      "yes_bid_cents": 22,
+      "yes_ask_cents": 23,
+      "price": 0.23,
+      "decimal_odds": 4.35,
+      "implied_pct": 23.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 50.5
+    },
+    {
       "event_title": "Washington vs Minnesota: Total Points",
       "market_title": "Over 52.5 points",
       "ticker": "KXNFLTOTAL-26DEC26WASMIN-53",
@@ -9027,38 +9043,6 @@
       "floor_strike": null
     },
     {
-      "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Denver wins by over 2.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-DEN3",
-      "yes_bid": 0.2,
-      "yes_ask": 0.21,
-      "yes_bid_cents": 20,
-      "yes_ask_cents": 21,
-      "price": 0.21,
-      "decimal_odds": 4.76,
-      "implied_pct": 21.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 2.5
-    },
-    {
-      "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Denver wins by over 1.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-DEN2",
-      "yes_bid": 0.21,
-      "yes_ask": 0.22,
-      "yes_bid_cents": 21,
-      "yes_ask_cents": 22,
-      "price": 0.21,
-      "decimal_odds": 4.76,
-      "implied_pct": 21.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 1.5
-    },
-    {
       "event_title": "Los Angeles R vs Seattle: Spread",
       "market_title": "Seattle wins by over 13.5 points",
       "ticker": "KXNFLSPREAD-26DEC25LARSEA-SEA14",
@@ -9089,22 +9073,6 @@
       "close_time": "2026-12-28T01:15:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 4.5
-    },
-    {
-      "event_title": "Cincinnati vs Indianapolis: Spread",
-      "market_title": "Indianapolis wins by over 2.5 points",
-      "ticker": "KXNFLSPREAD-26DEC26CININD-IND3",
-      "yes_bid": 0.2,
-      "yes_ask": 0.21,
-      "yes_bid_cents": 20,
-      "yes_ask_cents": 21,
-      "price": 0.21,
-      "decimal_odds": 4.76,
-      "implied_pct": 21.0,
-      "volume": 0,
-      "close_time": "2026-12-28T21:30:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 2.5
     },
     {
       "event_title": "Cincinnati vs Indianapolis: Spread",
@@ -9171,6 +9139,22 @@
       "floor_strike": 6.5
     },
     {
+      "event_title": "Los Angeles C vs Miami: Spread",
+      "market_title": "Los Angeles C wins by over 14.5 points",
+      "ticker": "KXNFLSPREAD-26DEC27LACMIA-LAC15",
+      "yes_bid": 0.2,
+      "yes_ask": 0.21,
+      "yes_bid_cents": 20,
+      "yes_ask_cents": 21,
+      "price": 0.21,
+      "decimal_odds": 4.76,
+      "implied_pct": 21.0,
+      "volume": 0,
+      "close_time": "2026-12-29T18:00:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 14.5
+    },
+    {
       "event_title": "Tampa Bay vs Atlanta: Spread",
       "market_title": "Atlanta wins by over 6.5 points",
       "ticker": "KXNFLSPREAD-26DEC27TBATL-ATL7",
@@ -9206,9 +9190,9 @@
       "event_title": "Jacksonville vs Dallas: Spread",
       "market_title": "Jacksonville wins by over 14.5 points",
       "ticker": "KXNFLSPREAD-26DEC27JACDAL-JAC15",
-      "yes_bid": 0.21,
+      "yes_bid": 0.2,
       "yes_ask": 0.22,
-      "yes_bid_cents": 21,
+      "yes_bid_cents": 20,
       "yes_ask_cents": 22,
       "price": 0.21,
       "decimal_odds": 4.76,
@@ -9267,20 +9251,20 @@
       "floor_strike": 3.5
     },
     {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 53.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-54",
-      "yes_bid": 0.2,
-      "yes_ask": 0.21,
-      "yes_bid_cents": 20,
-      "yes_ask_cents": 21,
-      "price": 0.21,
-      "decimal_odds": 4.76,
-      "implied_pct": 21.0,
+      "event_title": "Buffalo vs Denver: Spread",
+      "market_title": "Buffalo wins by over 13.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF14",
+      "yes_bid": 0.19,
+      "yes_ask": 0.2,
+      "yes_bid_cents": 19,
+      "yes_ask_cents": 20,
+      "price": 0.2,
+      "decimal_odds": 5.0,
+      "implied_pct": 20.0,
       "volume": 0,
       "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 53.5
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 13.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Spread",
@@ -9345,22 +9329,6 @@
       "close_time": "2026-12-29T18:00:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 4.5
-    },
-    {
-      "event_title": "Los Angeles C vs Miami: Spread",
-      "market_title": "Los Angeles C wins by over 14.5 points",
-      "ticker": "KXNFLSPREAD-26DEC27LACMIA-LAC15",
-      "yes_bid": 0.19,
-      "yes_ask": 0.21,
-      "yes_bid_cents": 19,
-      "yes_ask_cents": 21,
-      "price": 0.2,
-      "decimal_odds": 5.0,
-      "implied_pct": 20.0,
-      "volume": 0,
-      "close_time": "2026-12-29T18:00:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 14.5
     },
     {
       "event_title": "Tampa Bay vs Atlanta: Spread",
@@ -9555,6 +9523,22 @@
       "floor_strike": 14.5
     },
     {
+      "event_title": "Cincinnati vs Indianapolis: Spread",
+      "market_title": "Indianapolis wins by over 2.5 points",
+      "ticker": "KXNFLSPREAD-26DEC26CININD-IND3",
+      "yes_bid": 0.17,
+      "yes_ask": 0.19,
+      "yes_bid_cents": 17,
+      "yes_ask_cents": 19,
+      "price": 0.18,
+      "decimal_odds": 5.56,
+      "implied_pct": 18.0,
+      "volume": 0,
+      "close_time": "2026-12-28T21:30:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 2.5
+    },
+    {
       "event_title": "Arizona vs New Orleans: Spread",
       "market_title": "Arizona wins by over 3.5 points",
       "ticker": "KXNFLSPREAD-26DEC27ARINO-ARI4",
@@ -9729,22 +9713,6 @@
       "close_time": "2027-01-03T01:15:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 62.5
-    },
-    {
-      "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Buffalo wins by over 14.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF15",
-      "yes_bid": 0.17,
-      "yes_ask": 0.18,
-      "yes_bid_cents": 17,
-      "yes_ask_cents": 18,
-      "price": 0.17,
-      "decimal_odds": 5.88,
-      "implied_pct": 17.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 14.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Spread",
@@ -10132,8 +10100,8 @@
     },
     {
       "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Buffalo wins by over 16.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF17",
+      "market_title": "Buffalo wins by over 14.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF15",
       "yes_bid": 0.15,
       "yes_ask": 0.16,
       "yes_bid_cents": 15,
@@ -10144,7 +10112,7 @@
       "volume": 0,
       "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 16.5
+      "floor_strike": 14.5
     },
     {
       "event_title": "Cincinnati vs Indianapolis: Spread",
@@ -10215,9 +10183,9 @@
       "market_title": "Pittsburgh wins by over 9.5 points",
       "ticker": "KXNFLSPREAD-26DEC27CARPIT-PIT10",
       "yes_bid": 0.14,
-      "yes_ask": 0.15,
+      "yes_ask": 0.16,
       "yes_bid_cents": 14,
-      "yes_ask_cents": 15,
+      "yes_ask_cents": 16,
       "price": 0.15,
       "decimal_odds": 6.67,
       "implied_pct": 15.0,
@@ -10241,22 +10209,6 @@
       "close_time": "2026-12-29T18:00:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 9.5
-    },
-    {
-      "event_title": "Cleveland vs Baltimore: Spread",
-      "market_title": "Baltimore wins by over 16.5 points",
-      "ticker": "KXNFLSPREAD-26DEC27CLEBAL-BAL17",
-      "yes_bid": 0.13,
-      "yes_ask": 0.16,
-      "yes_bid_cents": 13,
-      "yes_ask_cents": 16,
-      "price": 0.15,
-      "decimal_odds": 6.67,
-      "implied_pct": 15.0,
-      "volume": 0,
-      "close_time": "2026-12-29T18:00:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 16.5
     },
     {
       "event_title": "Los Angeles C vs Miami: Spread",
@@ -10452,8 +10404,8 @@
     },
     {
       "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 56.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-57",
+      "market_title": "Over 53.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-54",
       "yes_bid": 0.14,
       "yes_ask": 0.15,
       "yes_bid_cents": 14,
@@ -10464,7 +10416,7 @@
       "volume": 0,
       "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 56.5
+      "floor_strike": 53.5
     },
     {
       "event_title": "Arizona vs New Orleans: Total Points",
@@ -10531,6 +10483,22 @@
       "floor_strike": 64.5
     },
     {
+      "event_title": "Buffalo vs Denver: Spread",
+      "market_title": "Denver wins by over 3.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-DEN4",
+      "yes_bid": 0.13,
+      "yes_ask": 0.14,
+      "yes_bid_cents": 13,
+      "yes_ask_cents": 14,
+      "price": 0.14,
+      "decimal_odds": 7.14,
+      "implied_pct": 14.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 3.5
+    },
+    {
       "event_title": "Los Angeles R vs Seattle: Spread",
       "market_title": "Seattle wins by over 17.5 points",
       "ticker": "KXNFLSPREAD-26DEC25LARSEA-SEA18",
@@ -10593,6 +10561,22 @@
       "close_time": "2026-12-29T18:00:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 5.5
+    },
+    {
+      "event_title": "Cleveland vs Baltimore: Spread",
+      "market_title": "Baltimore wins by over 16.5 points",
+      "ticker": "KXNFLSPREAD-26DEC27CLEBAL-BAL17",
+      "yes_bid": 0.13,
+      "yes_ask": 0.15,
+      "yes_bid_cents": 13,
+      "yes_ask_cents": 15,
+      "price": 0.14,
+      "decimal_odds": 7.14,
+      "implied_pct": 14.0,
+      "volume": 0,
+      "close_time": "2026-12-29T18:00:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 16.5
     },
     {
       "event_title": "Tampa Bay vs Atlanta: Spread",
@@ -10756,22 +10740,6 @@
     },
     {
       "event_title": "New England vs New York J: Spread",
-      "market_title": "New York J wins by over 16.5 points",
-      "ticker": "KXNFLSPREAD-26DEC27NENYJ-NYJ17",
-      "yes_bid": 0.12,
-      "yes_ask": 0.14,
-      "yes_bid_cents": 12,
-      "yes_ask_cents": 14,
-      "price": 0.13,
-      "decimal_odds": 7.69,
-      "implied_pct": 13.0,
-      "volume": 0,
-      "close_time": "2026-12-29T18:00:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 16.5
-    },
-    {
-      "event_title": "New England vs New York J: Spread",
       "market_title": "New England wins by over 10.5 points",
       "ticker": "KXNFLSPREAD-26DEC27NENYJ-NE11",
       "yes_bid": 0.12,
@@ -10788,8 +10756,8 @@
     },
     {
       "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Buffalo wins by over 17.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF18",
+      "market_title": "Buffalo wins by over 16.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF17",
       "yes_bid": 0.12,
       "yes_ask": 0.13,
       "yes_bid_cents": 12,
@@ -10800,7 +10768,7 @@
       "volume": 0,
       "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 17.5
+      "floor_strike": 16.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Spread",
@@ -10881,6 +10849,22 @@
       "close_time": "2026-12-29T18:00:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 7.5
+    },
+    {
+      "event_title": "New England vs New York J: Spread",
+      "market_title": "New York J wins by over 16.5 points",
+      "ticker": "KXNFLSPREAD-26DEC27NENYJ-NYJ17",
+      "yes_bid": 0.12,
+      "yes_ask": 0.13,
+      "yes_bid_cents": 12,
+      "yes_ask_cents": 13,
+      "price": 0.12,
+      "decimal_odds": 8.33,
+      "implied_pct": 12.0,
+      "volume": 0,
+      "close_time": "2026-12-29T18:00:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 16.5
     },
     {
       "event_title": "Tampa Bay vs Atlanta: Spread",
@@ -11043,6 +11027,22 @@
       "floor_strike": 69.5
     },
     {
+      "event_title": "Washington vs Minnesota: Total Points",
+      "market_title": "Over 58.5 points",
+      "ticker": "KXNFLTOTAL-26DEC26WASMIN-59",
+      "yes_bid": 0.11,
+      "yes_ask": 0.13,
+      "yes_bid_cents": 11,
+      "yes_ask_cents": 13,
+      "price": 0.12,
+      "decimal_odds": 8.33,
+      "implied_pct": 12.0,
+      "volume": 0,
+      "close_time": "2026-12-29T01:00:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 58.5
+    },
+    {
       "event_title": "New York G vs Detroit: Total Points",
       "market_title": "Over 67.5 points",
       "ticker": "KXNFLTOTAL-26DEC28NYGDET-68",
@@ -11060,8 +11060,8 @@
     },
     {
       "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Denver wins by over 4.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-DEN5",
+      "market_title": "Denver wins by over 5.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-DEN6",
       "yes_bid": 0.1,
       "yes_ask": 0.11,
       "yes_bid_cents": 10,
@@ -11072,12 +11072,12 @@
       "volume": 0,
       "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 4.5
+      "floor_strike": 5.5
     },
     {
       "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Denver wins by over 3.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-DEN4",
+      "market_title": "Denver wins by over 4.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-DEN5",
       "yes_bid": 0.11,
       "yes_ask": 0.12,
       "yes_bid_cents": 11,
@@ -11088,7 +11088,23 @@
       "volume": 0,
       "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 3.5
+      "floor_strike": 4.5
+    },
+    {
+      "event_title": "Buffalo vs Denver: Spread",
+      "market_title": "Buffalo wins by over 17.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF18",
+      "yes_bid": 0.1,
+      "yes_ask": 0.11,
+      "yes_bid_cents": 10,
+      "yes_ask_cents": 11,
+      "price": 0.11,
+      "decimal_odds": 9.09,
+      "implied_pct": 11.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 17.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Spread",
@@ -11283,20 +11299,20 @@
       "floor_strike": 9.5
     },
     {
-      "event_title": "Washington vs Minnesota: Total Points",
-      "market_title": "Over 58.5 points",
-      "ticker": "KXNFLTOTAL-26DEC26WASMIN-59",
-      "yes_bid": 0.11,
-      "yes_ask": 0.12,
-      "yes_bid_cents": 11,
-      "yes_ask_cents": 12,
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 56.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-57",
+      "yes_bid": 0.1,
+      "yes_ask": 0.11,
+      "yes_bid_cents": 10,
+      "yes_ask_cents": 11,
       "price": 0.11,
       "decimal_odds": 9.09,
       "implied_pct": 11.0,
       "volume": 0,
-      "close_time": "2026-12-29T01:00:00Z",
+      "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 58.5
+      "floor_strike": 56.5
     },
     {
       "event_title": "Carolina vs Pittsburgh: Total Points",
@@ -11351,9 +11367,9 @@
       "market_title": "Miami",
       "ticker": "KXNFLGAME-27JAN03BUFMIA-MIA",
       "yes_bid": 0.09,
-      "yes_ask": 0.1,
+      "yes_ask": 0.11,
       "yes_bid_cents": 9,
-      "yes_ask_cents": 10,
+      "yes_ask_cents": 11,
       "price": 0.1,
       "decimal_odds": 10.0,
       "implied_pct": 10.0,
@@ -11489,6 +11505,22 @@
       "close_time": "2027-01-03T01:15:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 68.5
+    },
+    {
+      "event_title": "Philadelphia vs San Francisco",
+      "market_title": "Philadelphia",
+      "ticker": "KXNFLGAME-27JAN03PHISF-PHI",
+      "yes_bid": 0.08,
+      "yes_ask": 0.1,
+      "yes_bid_cents": 8,
+      "yes_ask_cents": 10,
+      "price": 0.09,
+      "decimal_odds": 11.11,
+      "implied_pct": 9.0,
+      "volume": 0,
+      "close_time": "2027-01-06T01:20:00Z",
+      "series_ticker": "KXNFLGAME",
+      "floor_strike": null
     },
     {
       "event_title": "Arizona vs New Orleans: Spread",
@@ -11683,41 +11715,9 @@
       "floor_strike": 74.5
     },
     {
-      "event_title": "Philadelphia vs San Francisco",
-      "market_title": "Philadelphia",
-      "ticker": "KXNFLGAME-27JAN03PHISF-PHI",
-      "yes_bid": 0.08,
-      "yes_ask": 0.09,
-      "yes_bid_cents": 8,
-      "yes_ask_cents": 9,
-      "price": 0.08,
-      "decimal_odds": 12.5,
-      "implied_pct": 8.0,
-      "volume": 0,
-      "close_time": "2027-01-06T01:20:00Z",
-      "series_ticker": "KXNFLGAME",
-      "floor_strike": null
-    },
-    {
       "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Denver wins by over 5.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-DEN6",
-      "yes_bid": 0.08,
-      "yes_ask": 0.09,
-      "yes_bid_cents": 8,
-      "yes_ask_cents": 9,
-      "price": 0.08,
-      "decimal_odds": 12.5,
-      "implied_pct": 8.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 5.5
-    },
-    {
-      "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Buffalo wins by over 20.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF21",
+      "market_title": "Denver wins by over 6.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-DEN7",
       "yes_bid": 0.07,
       "yes_ask": 0.08,
       "yes_bid_cents": 7,
@@ -11728,7 +11728,7 @@
       "volume": 0,
       "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 20.5
+      "floor_strike": 6.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Spread",
@@ -12035,22 +12035,6 @@
       "floor_strike": 23.5
     },
     {
-      "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 59.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-60",
-      "yes_bid": 0.08,
-      "yes_ask": 0.09,
-      "yes_bid_cents": 8,
-      "yes_ask_cents": 9,
-      "price": 0.08,
-      "decimal_odds": 12.5,
-      "implied_pct": 8.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 59.5
-    },
-    {
       "event_title": "Carolina vs Pittsburgh: Total Points",
       "market_title": "Over 61.5 points",
       "ticker": "KXNFLTOTAL-26DEC27CARPIT-62",
@@ -12113,22 +12097,6 @@
       "close_time": "2026-12-31T01:15:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 70.5
-    },
-    {
-      "event_title": "Buffalo vs Denver: Spread",
-      "market_title": "Denver wins by over 6.5 points",
-      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-DEN7",
-      "yes_bid": 0.06,
-      "yes_ask": 0.07,
-      "yes_bid_cents": 6,
-      "yes_ask_cents": 7,
-      "price": 0.07,
-      "decimal_odds": 14.29,
-      "implied_pct": 7.0,
-      "volume": 0,
-      "close_time": "2026-12-27T21:30:00Z",
-      "series_ticker": "KXNFLSPREAD",
-      "floor_strike": 6.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Spread",
@@ -12371,6 +12339,22 @@
       "floor_strike": 71.5
     },
     {
+      "event_title": "Buffalo vs Denver: Spread",
+      "market_title": "Buffalo wins by over 20.5 points",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF21",
+      "yes_bid": 0.05,
+      "yes_ask": 0.06,
+      "yes_bid_cents": 5,
+      "yes_ask_cents": 6,
+      "price": 0.06,
+      "decimal_odds": 16.67,
+      "implied_pct": 6.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLSPREAD",
+      "floor_strike": 20.5
+    },
+    {
       "event_title": "Cincinnati vs Indianapolis: Spread",
       "market_title": "Indianapolis wins by over 9.5 points",
       "ticker": "KXNFLSPREAD-26DEC26CININD-IND10",
@@ -12468,8 +12452,8 @@
     },
     {
       "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 62.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-63",
+      "market_title": "Over 59.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-60",
       "yes_bid": 0.05,
       "yes_ask": 0.06,
       "yes_bid_cents": 5,
@@ -12480,7 +12464,7 @@
       "volume": 0,
       "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 62.5
+      "floor_strike": 59.5
     },
     {
       "event_title": "Washington vs Minnesota: Total Points",
@@ -12561,6 +12545,22 @@
       "close_time": "2026-12-29T18:00:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 63.5
+    },
+    {
+      "event_title": "San Francisco vs Kansas City: Total Points",
+      "market_title": "Over 69.5 points",
+      "ticker": "KXNFLTOTAL-26DEC27SFKC-70",
+      "yes_bid": 0.03,
+      "yes_ask": 0.08,
+      "yes_bid_cents": 3,
+      "yes_ask_cents": 8,
+      "price": 0.06,
+      "decimal_odds": 16.67,
+      "implied_pct": 6.0,
+      "volume": 0,
+      "close_time": "2026-12-29T21:25:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 69.5
     },
     {
       "event_title": "Cincinnati vs Indianapolis: Spread",
@@ -12646,10 +12646,10 @@
       "event_title": "Buffalo vs Denver: Spread",
       "market_title": "Denver wins by over 7.5 points",
       "ticker": "KXNFLSPREAD-26DEC25BUFDEN-DEN8",
-      "yes_bid": 0.03,
-      "yes_ask": 0.04,
-      "yes_bid_cents": 3,
-      "yes_ask_cents": 4,
+      "yes_bid": 0.04,
+      "yes_ask": 0.05,
+      "yes_bid_cents": 4,
+      "yes_ask_cents": 5,
       "price": 0.04,
       "decimal_odds": 25.0,
       "implied_pct": 4.0,
@@ -12804,8 +12804,8 @@
     },
     {
       "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 65.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-66",
+      "market_title": "Over 62.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-63",
       "yes_bid": 0.03,
       "yes_ask": 0.04,
       "yes_bid_cents": 3,
@@ -12816,7 +12816,7 @@
       "volume": 0,
       "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 65.5
+      "floor_strike": 62.5
     },
     {
       "event_title": "Los Angeles R vs Seattle: Total Points",
@@ -12833,22 +12833,6 @@
       "close_time": "2026-12-28T01:15:00Z",
       "series_ticker": "KXNFLTOTAL",
       "floor_strike": 61.5
-    },
-    {
-      "event_title": "San Francisco vs Kansas City: Total Points",
-      "market_title": "Over 69.5 points",
-      "ticker": "KXNFLTOTAL-26DEC27SFKC-70",
-      "yes_bid": 0.03,
-      "yes_ask": 0.06,
-      "yes_bid_cents": 3,
-      "yes_ask_cents": 6,
-      "price": 0.04,
-      "decimal_odds": 25.0,
-      "implied_pct": 4.0,
-      "volume": 0,
-      "close_time": "2026-12-29T21:25:00Z",
-      "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 69.5
     },
     {
       "event_title": "Buffalo vs Denver: Spread",
@@ -12884,8 +12868,8 @@
     },
     {
       "event_title": "Buffalo vs Denver: Total Points",
-      "market_title": "Over 68.5 points",
-      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-69",
+      "market_title": "Over 65.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-66",
       "yes_bid": 0.02,
       "yes_ask": 0.03,
       "yes_bid_cents": 2,
@@ -12896,7 +12880,7 @@
       "volume": 0,
       "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLTOTAL",
-      "floor_strike": 68.5
+      "floor_strike": 65.5
     },
     {
       "event_title": "Buffalo vs Denver: Spread",
@@ -12929,6 +12913,22 @@
       "close_time": "2026-12-27T21:30:00Z",
       "series_ticker": "KXNFLSPREAD",
       "floor_strike": 13.5
+    },
+    {
+      "event_title": "Buffalo vs Denver: Total Points",
+      "market_title": "Over 68.5 points",
+      "ticker": "KXNFLTOTAL-26DEC25BUFDEN-69",
+      "yes_bid": 0.01,
+      "yes_ask": 0.02,
+      "yes_bid_cents": 1,
+      "yes_ask_cents": 2,
+      "price": 0.01,
+      "decimal_odds": 100.0,
+      "implied_pct": 1.0,
+      "volume": 0,
+      "close_time": "2026-12-27T21:30:00Z",
+      "series_ticker": "KXNFLTOTAL",
+      "floor_strike": 68.5
     }
   ]
 }
