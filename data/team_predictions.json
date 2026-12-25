@@ -15479,8 +15479,15 @@
     "reason": "Real net-points-per-game model projects a -3.2-point margin and a 45.3 total. PHI is carrying real, meaningfully more Out/Doubtful designations than HOU this week -- a real health edge favoring HOU.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 13,
+      "away_score": 17,
+      "winner": "AWAY"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "HOU@PHI|team_spread|16": {
     "away_team": "HOU",
@@ -15501,8 +15508,15 @@
     "reason": "Real net-points-per-game model projects a -3.2-point margin and a 45.3 total. PHI is carrying real, meaningfully more Out/Doubtful designations than HOU this week -- a real health edge favoring HOU. FanDuel's real line is adjacent to the 7-point key number -- a single common scoring play flips who covers.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 13,
+      "away_score": 17,
+      "actual_margin": -4
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "HOU@PHI|team_total|16": {
     "away_team": "HOU",
@@ -15523,8 +15537,15 @@
     "reason": "Real net-points-per-game model projects a -3.2-point margin and a 45.3 total. PHI is carrying real, meaningfully more Out/Doubtful designations than HOU this week -- a real health edge favoring HOU.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 13,
+      "away_score": 17,
+      "actual_total": 30
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "GB@CHI|team_moneyline|16": {
     "away_team": "GB",

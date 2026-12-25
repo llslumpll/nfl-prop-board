@@ -4079,7 +4079,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-25 05:41 UTC",
+   "updated": "2026-12-25 05:57 UTC",
    "week": 16
   },
   "ml-3": {
@@ -4102,6 +4102,7 @@
      "kind": "ml",
      "label": "HOU to win",
      "price": -320,
+     "result": "hit",
      "team": "HOU"
     },
     {
@@ -4210,7 +4211,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-25 05:41 UTC",
+   "updated": "2026-12-25 05:57 UTC",
    "week": 16
   },
   "props-2": {
@@ -4219,9 +4220,11 @@
    "ev": -0.099,
    "family": "props",
    "good": false,
+   "graded": "2026-12-25 05:57 UTC",
    "id": "props-2",
    "legs": [
     {
+     "actual": 114,
      "call": "OVER",
      "chance": 0.548,
      "conf": 0.601,
@@ -4233,6 +4236,7 @@
      "n": 157,
      "player": "C.J. Stroud",
      "projected": 246.1,
+     "result": "miss",
      "stat": "passing_yards",
      "team": "HOU"
     },
@@ -4256,17 +4260,79 @@
    "name": "Safest props",
    "size": 2,
    "stake": 1.0,
-   "status": "pending",
+   "status": "miss",
+   "units": -1.0,
    "updated": "2026-12-25 01:01 UTC",
    "week": 16
   },
   "props-3": {
-   "chance": 0.1575,
+   "chance": 0.1598,
    "decimal": 6.0,
-   "ev": -0.055,
+   "ev": -0.041,
    "family": "props",
    "good": false,
    "id": "props-3",
+   "legs": [
+    {
+     "call": "OVER",
+     "chance": 0.544,
+     "conf": 0.685,
+     "game": "LA@SEA",
+     "kickoff": "2026-12-26T01:15:00+00:00",
+     "kind": "prop",
+     "label": "Matthew Stafford OVER 197.5 PASS YDS",
+     "line": 197.5,
+     "n": 158,
+     "player": "Matthew Stafford",
+     "projected": 231.2,
+     "stat": "passing_yards",
+     "team": "LA"
+    },
+    {
+     "call": "OVER",
+     "chance": 0.544,
+     "conf": 0.512,
+     "game": "BUF@DEN",
+     "kickoff": "2026-12-25T21:30:00+00:00",
+     "kind": "prop",
+     "label": "Bo Nix OVER 233.5 PASS YDS",
+     "line": 233.5,
+     "n": 158,
+     "player": "Bo Nix",
+     "projected": 235.6,
+     "stat": "passing_yards",
+     "team": "DEN"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.54,
+     "conf": 0.789,
+     "game": "CHI@GB",
+     "kickoff": "2026-12-25T18:00:00+00:00",
+     "kind": "prop",
+     "label": "Christian Watson UNDER 4.5 REC",
+     "line": 4.5,
+     "n": 202,
+     "player": "Christian Watson",
+     "projected": 3.2,
+     "stat": "receptions",
+     "team": "GB"
+    }
+   ],
+   "name": "Safest props",
+   "size": 3,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-25 05:57 UTC",
+   "week": 16
+  },
+  "props-4": {
+   "chance": 0.085,
+   "decimal": 10.0,
+   "ev": -0.15,
+   "family": "props",
+   "good": false,
+   "id": "props-4",
    "legs": [
     {
      "call": "UNDER",
@@ -4286,21 +4352,6 @@
     {
      "call": "UNDER",
      "chance": 0.54,
-     "conf": 0.789,
-     "game": "CHI@GB",
-     "kickoff": "2026-12-25T18:00:00+00:00",
-     "kind": "prop",
-     "label": "Christian Watson UNDER 4.5 REC",
-     "line": 4.5,
-     "n": 202,
-     "player": "Christian Watson",
-     "projected": 3.2,
-     "stat": "receptions",
-     "team": "GB"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.54,
      "conf": 0.624,
      "game": "BAL@CLE",
      "kickoff": "2026-12-27T18:00:00+00:00",
@@ -4312,37 +4363,6 @@
      "projected": 4.8,
      "stat": "receptions",
      "team": "BAL"
-    }
-   ],
-   "name": "Safest props",
-   "size": 3,
-   "stake": 0.5,
-   "status": "pending",
-   "updated": "2026-12-25 05:41 UTC",
-   "week": 16
-  },
-  "props-4": {
-   "chance": 0.085,
-   "decimal": 10.0,
-   "ev": -0.15,
-   "family": "props",
-   "good": false,
-   "id": "props-4",
-   "legs": [
-    {
-     "call": "UNDER",
-     "chance": 0.54,
-     "conf": 0.613,
-     "game": "BUF@DEN",
-     "kickoff": "2026-12-25T21:30:00+00:00",
-     "kind": "prop",
-     "label": "RJ Harvey UNDER 3.5 REC",
-     "line": 3.5,
-     "n": 202,
-     "player": "RJ Harvey",
-     "projected": 3.0,
-     "stat": "receptions",
-     "team": "DEN"
     },
     {
      "call": "UNDER",
@@ -4373,28 +4393,13 @@
      "projected": 3.7,
      "stat": "receptions",
      "team": "CHI"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.54,
-     "conf": 0.5,
-     "game": "LA@SEA",
-     "kickoff": "2026-12-26T01:15:00+00:00",
-     "kind": "prop",
-     "label": "Colby Parkinson UNDER 4 REC",
-     "line": 4.0,
-     "n": 202,
-     "player": "Colby Parkinson",
-     "projected": 2.3,
-     "stat": "receptions",
-     "team": "LA"
     }
    ],
    "name": "Safest props",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-25 05:41 UTC",
+   "updated": "2026-12-25 05:57 UTC",
    "week": 16
   },
   "td-1": {
@@ -4422,7 +4427,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-25 05:41 UTC",
+   "updated": "2026-12-25 05:57 UTC",
    "week": 16
   },
   "td-2": {
@@ -4462,7 +4467,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-25 05:41 UTC",
+   "updated": "2026-12-25 05:57 UTC",
    "week": 16
   },
   "td-3": {
@@ -4514,7 +4519,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-25 05:41 UTC",
+   "updated": "2026-12-25 05:57 UTC",
    "week": 16
   },
   "td-4": {
@@ -4578,7 +4583,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-25 05:41 UTC",
+   "updated": "2026-12-25 05:57 UTC",
    "week": 16
   }
  },
