@@ -1508,6 +1508,108 @@
   }
  },
  "16": {
+  "Davante Adams|LA": {
+   "opp": "SEA",
+   "out": "Davante Adams",
+   "plays": [
+    {
+     "bump": 188,
+     "call": "OVER",
+     "line": 75.5,
+     "moved": false,
+     "n_wo": 8,
+     "now": 75.5,
+     "player": "Blake Corum",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 37.2,
+     "without": 107.1
+    },
+    {
+     "bump": 178,
+     "call": "OVER",
+     "line": 31.5,
+     "moved": false,
+     "n_wo": 7,
+     "now": 31.5,
+     "player": "Colby Parkinson",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 11,
+     "without": 30.6
+    },
+    {
+     "bump": 130,
+     "call": "OVER",
+     "line": 4,
+     "moved": false,
+     "n_wo": 7,
+     "now": 4,
+     "player": "Colby Parkinson",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 1.8,
+     "without": 4.1
+    },
+    {
+     "bump": 53,
+     "call": "OVER",
+     "line": 42.5,
+     "n_wo": 8,
+     "player": "Konata Mumpfield",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 25.4,
+     "without": 38.8
+    },
+    {
+     "bump": 87,
+     "call": "OVER",
+     "line": 3.5,
+     "moved": false,
+     "n_wo": 8,
+     "now": 3.5,
+     "player": "Konata Mumpfield",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 1.6,
+     "without": 3
+    },
+    {
+     "bump": 155,
+     "call": "OVER",
+     "line": 9.5,
+     "n_wo": 6,
+     "player": "Tutu Atwell",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 10.3,
+     "without": 26.3
+    },
+    {
+     "bump": 1180,
+     "call": "OVER",
+     "line": 3.5,
+     "n_wo": 5,
+     "player": "Xavier Smith",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 0,
+     "without": 11.8
+    }
+   ],
+   "pos": "WR",
+   "seen": "2026-12-25 07:55 UTC",
+   "team": "LA",
+   "week": 16
+  },
   "Joe Milton III|PHI": {
    "opp": "HOU",
    "out": "Joe Milton III",
@@ -1649,6 +1751,102 @@
    "pos": "RB",
    "seen": "2026-12-24 16:04 UTC",
    "team": "PHI",
+   "week": 16
+  },
+  "Zach Charbonnet|SEA": {
+   "opp": "LA",
+   "out": "Zach Charbonnet",
+   "plays": [
+    {
+     "bump": 15,
+     "call": "OVER",
+     "line": 19.5,
+     "n_wo": 7,
+     "player": "AJ Barner",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 22.4,
+     "without": 25.7
+    },
+    {
+     "bump": 19,
+     "call": "OVER",
+     "line": 2.5,
+     "n_wo": 7,
+     "player": "AJ Barner",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 2.3,
+     "without": 2.7
+    },
+    {
+     "bump": 16,
+     "call": "OVER",
+     "line": 20.5,
+     "n_wo": 7,
+     "player": "Cooper Kupp",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 24.4,
+     "without": 28.4
+    },
+    {
+     "bump": 16,
+     "call": "OVER",
+     "line": 96.5,
+     "moved": false,
+     "n_wo": 7,
+     "now": 96.5,
+     "player": "Jaxon Smith-Njigba",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 106.6,
+     "without": 123.9
+    },
+    {
+     "bump": 38,
+     "call": "OVER",
+     "line": 6.5,
+     "n_wo": 7,
+     "player": "Jaxon Smith-Njigba",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 6,
+     "without": 8.3
+    },
+    {
+     "bump": 148,
+     "call": "OVER",
+     "line": 16.5,
+     "n_wo": 7,
+     "player": "Rashid Shaheed",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 9.4,
+     "without": 23.3
+    },
+    {
+     "bump": 18,
+     "call": "OVER",
+     "line": 4.5,
+     "n_wo": 4,
+     "player": "Tory Horton",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 14.2,
+     "without": 16.8
+    }
+   ],
+   "pos": "RB",
+   "seen": "2026-12-25 07:55 UTC",
+   "team": "SEA",
    "week": 16
   }
  },
