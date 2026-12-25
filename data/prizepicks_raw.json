@@ -97,7 +97,7 @@
       "receiving_yards": 55.5
     },
     "Jonah Coleman": {
-      "rushing_yards": 49.5,
+      "rushing_yards": 48.5,
       "receiving_yards": 10.5,
       "receptions": 1.5
     },
@@ -111,7 +111,7 @@
     },
     "RJ Harvey": {
       "receiving_yards": 33.5,
-      "rushing_yards": 21.5,
+      "rushing_yards": 20.5,
       "receptions": 4
     },
     "Courtland Sutton": {
@@ -134,7 +134,7 @@
       "receiving_yards": 9.5
     },
     "Adam Trautman": {
-      "receiving_yards": 7.5
+      "receiving_yards": 8.5
     },
     "Troy Franklin": {
       "receiving_yards": 6.5
@@ -188,7 +188,7 @@
       "receptions": 2.5
     },
     "Rashid Shaheed": {
-      "receiving_yards": 17.5
+      "receiving_yards": 16.5
     },
     "Tutu Atwell": {
       "receiving_yards": 9.5
@@ -330,10 +330,10 @@
     "Myles Price": {
       "receiving_yards": 13.5
     },
-    "Jaden Bradley": {
-      "receiving_yards": 8.5
-    },
     "Van Jefferson": {
+      "receiving_yards": 10.5
+    },
+    "Jaden Bradley": {
       "receiving_yards": 8.5
     },
     "Rachaad White": {
@@ -461,7 +461,7 @@
       "receiving_yards": 13.5
     },
     "Quentin Johnston": {
-      "receiving_yards": 44.5
+      "receiving_yards": 45.5
     },
     "Caleb Douglas": {
       "receiving_yards": 43.5,
@@ -478,7 +478,7 @@
       "receiving_yards": 20.5
     },
     "Charlie Kolar": {
-      "receiving_yards": 14.5
+      "receiving_yards": 15.5
     },
     "Kevin Coleman Jr.": {
       "receiving_yards": 13.5,
@@ -516,7 +516,7 @@
       "receptions": 3.5
     },
     "Jeremiyah Love": {
-      "rushing_yards": 37.5,
+      "rushing_yards": 36.5,
       "receiving_yards": 8.5,
       "receptions": 1.5
     },
@@ -540,12 +540,12 @@
     "Noah Fant": {
       "receiving_yards": 11.5
     },
+    "Alvin Kamara": {
+      "receiving_yards": 6.5,
+      "rushing_yards": 4.5
+    },
     "Elijah Higgins": {
       "receiving_yards": 5.5
-    },
-    "Alvin Kamara": {
-      "receiving_yards": 5.5,
-      "rushing_yards": 4.5
     },
     "Bryce Young": {
       "passing_yards": 230.5,
@@ -626,7 +626,7 @@
       "receptions": 1.5
     },
     "Harold Fannin Jr.": {
-      "receiving_yards": 52.5,
+      "receiving_yards": 51.5,
       "receptions": 5
     },
     "KC Concepcion Jr.": {
@@ -634,7 +634,7 @@
       "receptions": 4
     },
     "Quinshon Judkins": {
-      "rushing_yards": 37.5,
+      "rushing_yards": 38.5,
       "receiving_yards": 6.5
     },
     "Denzel Boston": {
@@ -708,11 +708,11 @@
       "receptions": 2.5
     },
     "Michael Mayer": {
-      "receiving_yards": 28.5,
+      "receiving_yards": 27.5,
       "receptions": 3
     },
     "Calvin Ridley": {
-      "receiving_yards": 27.5
+      "receiving_yards": 26.5
     },
     "Daniel Bellinger": {
       "receiving_yards": 11.5,
@@ -836,7 +836,8 @@
       "receiving_yards": 8.5
     },
     "KaVontae Turpin": {
-      "receiving_yards": 6.5
+      "receiving_yards": 6.5,
+      "rushing_yards": 0.5
     },
     "Jared Goff": {
       "passing_yards": 257.5,
@@ -877,19 +878,19 @@
       "receiving_yards": 7.5
     },
     "Darnell Mooney": {
-      "receiving_yards": 13.5
+      "receiving_yards": 14.5
     },
     "Jameis Winston": {
-      "rushing_yards": 2.5
+      "rushing_yards": 1.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8421,
-    "matched_props": 422,
-    "excluded_goblin_demon_lines": 6722,
+    "total_projections_returned": 8430,
+    "matched_props": 423,
+    "excluded_goblin_demon_lines": 6732,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -928,5 +929,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-25T06:21:25.107852+00:00"
+  "fetched_at": "2026-12-25T06:41:15.114094+00:00"
 }
