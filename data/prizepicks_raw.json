@@ -21,7 +21,7 @@
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 49.5,
-      "receiving_yards": 3.5
+      "receiving_yards": 2.5
     },
     "Jordan Mason": {
       "rushing_yards": 46.5,
@@ -37,7 +37,8 @@
     },
     "Aaron Jones Sr.": {
       "rushing_yards": 34.5,
-      "receiving_yards": 16.5
+      "receiving_yards": 16.5,
+      "receptions": 2.5
     },
     "Chig Okonkwo": {
       "receiving_yards": 32.5,
@@ -49,7 +50,7 @@
       "receptions": 1.5
     },
     "Myles Price": {
-      "receiving_yards": 13.5
+      "receiving_yards": 12.5
     },
     "Jaden Bradley": {
       "receiving_yards": 8.5
@@ -134,7 +135,7 @@
       "rushing_yards": 4.5
     },
     "Tommy DeVito": {
-      "passing_yards": 194.5,
+      "passing_yards": 195.5,
       "rushing_yards": 11.5
     },
     "Rhamondre Stevenson": {
@@ -152,17 +153,17 @@
     },
     "Breece Hall": {
       "rushing_yards": 40.5,
-      "receiving_yards": 15.5
+      "receiving_yards": 17.5
     },
     "Mack Hollins": {
-      "receiving_yards": 31.5
+      "receiving_yards": 33.5
+    },
+    "Hunter Henry": {
+      "receiving_yards": 31.5,
+      "receptions": 3
     },
     "Adonai Mitchell": {
       "receiving_yards": 31.5
-    },
-    "Hunter Henry": {
-      "receiving_yards": 30.5,
-      "receptions": 3
     },
     "Omar Cooper Jr.": {
       "receiving_yards": 27.5
@@ -175,15 +176,15 @@
       "receiving_yards": 24.5,
       "receptions": 2
     },
-    "Eli Raridon": {
+    "Kenyon Sadiq": {
       "receiving_yards": 23.5
     },
     "Mason Taylor": {
       "receiving_yards": 23.5,
       "receptions": 2.5
     },
-    "Kenyon Sadiq": {
-      "receiving_yards": 21.5
+    "Eli Raridon": {
+      "receiving_yards": 22.5
     },
     "Justin Herbert": {
       "passing_yards": 221.5,
@@ -674,9 +675,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6393,
-    "matched_props": 313,
-    "excluded_goblin_demon_lines": 5153,
+    "total_projections_returned": 6396,
+    "matched_props": 314,
+    "excluded_goblin_demon_lines": 5155,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -715,5 +716,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-26T22:41:02.870957+00:00"
+  "fetched_at": "2026-12-26T23:01:06.208607+00:00"
 }
