@@ -21,9 +21,8 @@
       "receiving_yards": 24.5
     },
     "Chase Brown": {
-      "rushing_yards": 54.5,
-      "receiving_yards": 20.5,
-      "receptions": 3.5
+      "rushing_yards": 53.5,
+      "receiving_yards": 19.5
     },
     "Tyler Warren": {
       "receiving_yards": 42.5
@@ -54,8 +53,7 @@
       "receiving_yards": 11.5
     },
     "Jack Endries": {
-      "receiving_yards": 10.5,
-      "receptions": 1.5
+      "receiving_yards": 10.5
     },
     "Drew Sample": {
       "receiving_yards": 8.5
@@ -78,7 +76,7 @@
       "rushing_yards": 28.5
     },
     "Justin Jefferson": {
-      "receiving_yards": 77.5,
+      "receiving_yards": 79.5,
       "receptions": 7
     },
     "Jacory Croskey-Merritt": {
@@ -95,20 +93,20 @@
     },
     "Jordan Mason": {
       "rushing_yards": 45.5,
+      "receiving_yards": 0.5,
       "receptions": 0.5
+    },
+    "Antonio Williams": {
+      "receiving_yards": 42.5,
+      "receptions": 4
     },
     "Stefon Diggs": {
       "receiving_yards": 41.5,
       "receptions": 4
     },
-    "Antonio Williams": {
-      "receiving_yards": 40.5,
-      "receptions": 4
-    },
     "Aaron Jones Sr.": {
       "rushing_yards": 35.5,
-      "receiving_yards": 16.5,
-      "receptions": 2.5
+      "receiving_yards": 16.5
     },
     "Chig Okonkwo": {
       "receiving_yards": 30.5,
@@ -120,7 +118,7 @@
       "receptions": 1.5
     },
     "Myles Price": {
-      "receiving_yards": 13.5
+      "receiving_yards": 12.5
     },
     "Van Jefferson": {
       "receiving_yards": 9.5
@@ -133,7 +131,8 @@
       "rushing_yards": 4.5
     },
     "Ben Yurosek": {
-      "receptions": 0.5
+      "receptions": 0.5,
+      "receiving_yards": 0.5
     },
     "Baker Mayfield": {
       "passing_yards": 213.5,
@@ -167,7 +166,7 @@
       "receptions": 3.5
     },
     "Zachariah Branch": {
-      "receiving_yards": 33.5,
+      "receiving_yards": 32.5,
       "receptions": 3.5
     },
     "Cade Otton": {
@@ -723,9 +722,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6770,
-    "matched_props": 338,
-    "excluded_goblin_demon_lines": 5468,
+    "total_projections_returned": 6768,
+    "matched_props": 337,
+    "excluded_goblin_demon_lines": 5466,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -764,5 +763,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-26T13:41:07.511926+00:00"
+  "fetched_at": "2026-12-26T14:01:09.290246+00:00"
 }
