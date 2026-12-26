@@ -15734,8 +15734,15 @@
     "reason": "Real net-points-per-game model projects a +3.6-point margin and a 41.1 total. SEA's real record over their last games is trending up relative to their season pace. SEA is carrying real, meaningfully more Out/Doubtful designations than LA this week -- a real health edge favoring LA.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 13,
+      "winner": "HOME"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "LA@SEA|team_spread|16": {
     "away_team": "LA",
@@ -15756,8 +15763,15 @@
     "reason": "Real net-points-per-game model projects a +3.6-point margin and a 41.1 total. SEA's real record over their last games is trending up relative to their season pace. SEA is carrying real, meaningfully more Out/Doubtful designations than LA this week -- a real health edge favoring LA.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 13,
+      "actual_margin": 7
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "LA@SEA|team_total|16": {
     "away_team": "LA",
@@ -15778,8 +15792,15 @@
     "reason": "Real net-points-per-game model projects a +3.6-point margin and a 41.1 total. SEA's real record over their last games is trending up relative to their season pace. SEA is carrying real, meaningfully more Out/Doubtful designations than LA this week -- a real health edge favoring LA.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 13,
+      "actual_total": 33
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "TB@ATL|team_moneyline|16": {
     "away_team": "TB",

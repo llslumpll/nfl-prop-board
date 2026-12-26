@@ -4079,7 +4079,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-26 15:21 UTC",
+   "updated": "2026-12-26 15:29 UTC",
    "week": 16
   },
   "ml-3": {
@@ -4163,6 +4163,7 @@
      "kind": "ml",
      "label": "SEA to win",
      "price": -205,
+     "result": "hit",
      "team": "SEA"
     },
     {
@@ -4273,9 +4274,11 @@
    "ev": -0.041,
    "family": "props",
    "good": false,
+   "graded": "2026-12-26 15:29 UTC",
    "id": "props-3",
    "legs": [
     {
+     "actual": 191,
      "call": "OVER",
      "chance": 0.544,
      "conf": 0.685,
@@ -4287,6 +4290,7 @@
      "n": 158,
      "player": "Matthew Stafford",
      "projected": 231.2,
+     "result": "miss",
      "stat": "passing_yards",
      "team": "LA"
     },
@@ -4329,7 +4333,8 @@
    "name": "Safest props",
    "size": 3,
    "stake": 0.5,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.5,
    "updated": "2026-12-25 17:41 UTC",
    "week": 16
   },
@@ -4439,7 +4444,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-26 15:21 UTC",
+   "updated": "2026-12-26 15:29 UTC",
    "week": 16
   },
   "td-2": {
@@ -4479,7 +4484,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-26 15:21 UTC",
+   "updated": "2026-12-26 15:29 UTC",
    "week": 16
   },
   "td-3": {

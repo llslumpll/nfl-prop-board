@@ -1508,11 +1508,117 @@
   }
  },
  "16": {
+  "Bijan Robinson|ATL": {
+   "opp": "TB",
+   "out": "Bijan Robinson",
+   "plays": [],
+   "pos": "RB",
+   "seen": "2026-12-26 15:29 UTC",
+   "team": "ATL",
+   "week": 16
+  },
+  "Bucky Irving|TB": {
+   "opp": "ATL",
+   "out": "Bucky Irving",
+   "plays": [
+    {
+     "bump": 105,
+     "call": "OVER",
+     "line": 15.5,
+     "n_wo": 1,
+     "player": "Baker Mayfield",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 15.6,
+     "without": 32
+    },
+    {
+     "bump": 241,
+     "call": "OVER",
+     "line": 26.5,
+     "n_wo": 1,
+     "player": "Jalen McMillan",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 7.3,
+     "without": 25
+    },
+    {
+     "bump": 100,
+     "call": "OVER",
+     "line": 2.5,
+     "n_wo": 1,
+     "player": "Jalen McMillan",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 1,
+     "without": 2
+    },
+    {
+     "bump": 700,
+     "call": "OVER",
+     "line": 10.5,
+     "n_wo": 1,
+     "player": "Josh Williams",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 0,
+     "without": 7
+    },
+    {
+     "bump": 123,
+     "call": "OVER",
+     "line": 19.5,
+     "n_wo": 1,
+     "player": "Josh Williams",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 15.7,
+     "without": 35
+    },
+    {
+     "bump": 300,
+     "call": "OVER",
+     "line": 2.5,
+     "n_wo": 1,
+     "player": "Josh Williams",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 1,
+     "without": 4
+    },
+    {
+     "bump": 615,
+     "call": "OVER",
+     "line": 75.5,
+     "moved": false,
+     "n_wo": 1,
+     "now": 75.5,
+     "player": "Sean Tucker",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 13,
+     "without": 93
+    }
+   ],
+   "pos": "RB",
+   "seen": "2026-12-26 15:29 UTC",
+   "team": "TB",
+   "week": 16
+  },
   "Davante Adams|LA": {
    "opp": "SEA",
    "out": "Davante Adams",
    "plays": [
     {
+     "actual": 56,
      "bump": 188,
      "call": "OVER",
      "line": 75.5,
@@ -1520,13 +1626,14 @@
      "n_wo": 8,
      "now": 74.5,
      "player": "Blake Corum",
-     "result": null,
+     "result": "miss",
      "short": "RUSH YDS",
      "stat": "rushing_yards",
      "with": 37.2,
      "without": 107.1
     },
     {
+     "actual": 30,
      "bump": 178,
      "call": "OVER",
      "line": 31.5,
@@ -1534,13 +1641,14 @@
      "n_wo": 7,
      "now": 30.5,
      "player": "Colby Parkinson",
-     "result": null,
+     "result": "miss",
      "short": "REC YDS",
      "stat": "receiving_yards",
      "with": 11,
      "without": 30.6
     },
     {
+     "actual": 4,
      "bump": 130,
      "call": "OVER",
      "line": 4,
@@ -1548,25 +1656,27 @@
      "n_wo": 7,
      "now": 4,
      "player": "Colby Parkinson",
-     "result": null,
+     "result": "void",
      "short": "REC",
      "stat": "receptions",
      "with": 1.8,
      "without": 4.1
     },
     {
+     "actual": 73,
      "bump": 53,
      "call": "OVER",
      "line": 42.5,
      "n_wo": 8,
      "player": "Konata Mumpfield",
-     "result": null,
+     "result": "hit",
      "short": "REC YDS",
      "stat": "receiving_yards",
      "with": 25.4,
      "without": 38.8
     },
     {
+     "actual": 6,
      "bump": 87,
      "call": "OVER",
      "line": 3.5,
@@ -1574,7 +1684,7 @@
      "n_wo": 8,
      "now": 3.5,
      "player": "Konata Mumpfield",
-     "result": null,
+     "result": "hit",
      "short": "REC",
      "stat": "receptions",
      "with": 1.6,
@@ -1608,6 +1718,117 @@
    "pos": "WR",
    "seen": "2026-12-25 07:55 UTC",
    "team": "LA",
+   "week": 16
+  },
+  "Drake London|ATL": {
+   "opp": "TB",
+   "out": "Drake London",
+   "plays": [],
+   "pos": "WR",
+   "seen": "2026-12-26 15:29 UTC",
+   "team": "ATL",
+   "week": 16
+  },
+  "Drake Maye|NE": {
+   "opp": "NYJ",
+   "out": "Drake Maye",
+   "plays": [
+    {
+     "bump": 166,
+     "call": "OVER",
+     "line": 22.5,
+     "moved": false,
+     "n_wo": 3,
+     "now": 22.5,
+     "player": "Eli Raridon",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 25.7,
+     "without": 68.3
+    },
+    {
+     "bump": 10,
+     "call": "OVER",
+     "line": 3,
+     "moved": false,
+     "n_wo": 4,
+     "now": 3,
+     "player": "Hunter Henry",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 3.4,
+     "without": 3.8
+    },
+    {
+     "bump": 96,
+     "call": "OVER",
+     "line": 69.5,
+     "moved": false,
+     "n_wo": 4,
+     "now": 69.5,
+     "player": "Rhamondre Stevenson",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 40.3,
+     "without": 79
+    },
+    {
+     "bump": 48,
+     "call": "OVER",
+     "line": 3,
+     "n_wo": 4,
+     "player": "Rhamondre Stevenson",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 2.7,
+     "without": 4
+    },
+    {
+     "bump": 14,
+     "call": "OVER",
+     "line": 2,
+     "n_wo": 3,
+     "player": "Romeo Doubs",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 2.3,
+     "without": 2.7
+    },
+    {
+     "bump": 395,
+     "call": "OVER",
+     "line": 193.5,
+     "moved": false,
+     "n_wo": 4,
+     "now": 193.5,
+     "player": "Tommy DeVito",
+     "result": null,
+     "short": "PASS YDS",
+     "stat": "passing_yards",
+     "with": 44,
+     "without": 217.8
+    },
+    {
+     "bump": 71,
+     "call": "OVER",
+     "line": 11.5,
+     "n_wo": 4,
+     "player": "Tommy DeVito",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 7,
+     "without": 12
+    }
+   ],
+   "pos": "QB",
+   "seen": "2026-12-26 15:29 UTC",
+   "team": "NE",
    "week": 16
   },
   "Joe Milton III|PHI": {
@@ -1753,6 +1974,128 @@
    "team": "PHI",
    "week": 16
   },
+  "TreVeyon Henderson|NE": {
+   "opp": "NYJ",
+   "out": "TreVeyon Henderson",
+   "plays": [
+    {
+     "bump": 18,
+     "call": "OVER",
+     "line": 26.5,
+     "n_wo": 8,
+     "player": "DeMario Douglas",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 39.3,
+     "without": 46.5
+    },
+    {
+     "bump": 16,
+     "call": "OVER",
+     "line": 22.5,
+     "moved": false,
+     "n_wo": 7,
+     "now": 22.5,
+     "player": "Eli Raridon",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 33.2,
+     "without": 38.6
+    },
+    {
+     "bump": 55,
+     "call": "OVER",
+     "line": 69.5,
+     "moved": false,
+     "n_wo": 8,
+     "now": 69.5,
+     "player": "Rhamondre Stevenson",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 39,
+     "without": 60.6
+    },
+    {
+     "bump": 40,
+     "call": "OVER",
+     "line": 3,
+     "n_wo": 8,
+     "player": "Rhamondre Stevenson",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 2.5,
+     "without": 3.5
+    }
+   ],
+   "pos": "RB",
+   "seen": "2026-12-26 15:29 UTC",
+   "team": "NE",
+   "week": 16
+  },
+  "Tyler Shough|NO": {
+   "opp": "ARI",
+   "out": "Tyler Shough",
+   "plays": [
+    {
+     "bump": 73,
+     "call": "OVER",
+     "line": 30.5,
+     "moved": false,
+     "n_wo": 3,
+     "now": 30.5,
+     "player": "Audric Estime",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 33,
+     "without": 57
+    },
+    {
+     "bump": 60,
+     "call": "OVER",
+     "line": 6.5,
+     "n_wo": 3,
+     "player": "Audric Estime",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 3.3,
+     "without": 5.3
+    },
+    {
+     "bump": 35,
+     "call": "OVER",
+     "line": 33.5,
+     "n_wo": 3,
+     "player": "Juwan Johnson",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 31.7,
+     "without": 42.7
+    },
+    {
+     "bump": 11,
+     "call": "OVER",
+     "line": 1.5,
+     "n_wo": 3,
+     "player": "Noah Fant",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 1.5,
+     "without": 1.7
+    }
+   ],
+   "pos": "QB",
+   "seen": "2026-12-26 15:29 UTC",
+   "team": "NO",
+   "week": 16
+  },
   "Zach Charbonnet|SEA": {
    "opp": "LA",
    "out": "Zach Charbonnet",
@@ -1794,6 +2137,7 @@
      "without": 28.4
     },
     {
+     "actual": 121,
      "bump": 16,
      "call": "OVER",
      "line": 96.5,
@@ -1801,7 +2145,7 @@
      "n_wo": 7,
      "now": 96.5,
      "player": "Jaxon Smith-Njigba",
-     "result": null,
+     "result": "hit",
      "short": "REC YDS",
      "stat": "receiving_yards",
      "with": 106.6,

@@ -1,7 +1,7 @@
 {
   "min_sample": 30,
   "dampen": 0.3,
-  "generated_at": "2026-12-26 15:20 UTC",
+  "generated_at": "2026-12-26 15:28 UTC",
   "bias": {
     "passing_yards": {
       "Career baseline (established veteran)": {
@@ -27,9 +27,9 @@
         "status": "active"
       },
       "Established (2026 sample)": {
-        "bias": 1.72,
-        "sample_size": 185,
-        "avg_raw_bias": 5.74,
+        "bias": 1.6,
+        "sample_size": 187,
+        "avg_raw_bias": 5.35,
         "status": "active"
       },
       "No data (rookie/unproven)": {
@@ -62,9 +62,9 @@
         "status": "active"
       },
       "Established (2026 sample)": {
-        "bias": 1.97,
-        "sample_size": 239,
-        "avg_raw_bias": 6.57,
+        "bias": 2.08,
+        "sample_size": 241,
+        "avg_raw_bias": 6.93,
         "status": "active"
       }
     },
@@ -92,9 +92,9 @@
         "status": "active"
       },
       "Established (2026 sample)": {
-        "bias": 1.19,
-        "sample_size": 291,
-        "avg_raw_bias": 3.98,
+        "bias": 1.3,
+        "sample_size": 294,
+        "avg_raw_bias": 4.32,
         "status": "active"
       }
     },
@@ -112,8 +112,8 @@
       },
       "Established (2026 sample)": {
         "bias": 0.04,
-        "sample_size": 245,
-        "avg_raw_bias": 0.13,
+        "sample_size": 248,
+        "avg_raw_bias": 0.14,
         "status": "active"
       }
     }
@@ -126,21 +126,21 @@
   },
   "confidence_shrink": {
     "passing_yards": {
-      "shrink_factor": 0.684,
-      "sample_size": 350,
-      "raw_shrink_factor": -0.055,
+      "shrink_factor": 0.682,
+      "sample_size": 352,
+      "raw_shrink_factor": -0.058,
       "status": "active"
     },
     "rushing_yards": {
       "shrink_factor": 0.655,
-      "sample_size": 383,
-      "raw_shrink_factor": -0.151,
+      "sample_size": 385,
+      "raw_shrink_factor": -0.15,
       "status": "active"
     },
     "receiving_yards": {
-      "shrink_factor": 0.785,
-      "sample_size": 444,
-      "raw_shrink_factor": 0.282,
+      "shrink_factor": 0.779,
+      "sample_size": 447,
+      "raw_shrink_factor": 0.262,
       "status": "active"
     },
     "receptions": {
