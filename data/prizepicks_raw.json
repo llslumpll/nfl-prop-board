@@ -17,8 +17,8 @@
       "receptions": 5
     },
     "Jonathan Taylor": {
-      "rushing_yards": 55.5,
-      "receiving_yards": 23.5
+      "rushing_yards": 56.5,
+      "receiving_yards": 24.5
     },
     "Chase Brown": {
       "rushing_yards": 53.5,
@@ -28,11 +28,11 @@
       "receiving_yards": 45.5
     },
     "Anthony Gould": {
-      "receiving_yards": 31.5,
+      "receiving_yards": 30.5,
       "receptions": 2.5
     },
     "Laquon Treadwell": {
-      "receiving_yards": 30.5,
+      "receiving_yards": 29.5,
       "receptions": 2.5
     },
     "Samaje Perine": {
@@ -65,7 +65,7 @@
       "receiving_yards": 6.5
     },
     "Deion Burks": {
-      "receiving_yards": 4.5,
+      "receiving_yards": 0.5,
       "receptions": 0.5
     },
     "Kirk Cousins": {
@@ -109,7 +109,7 @@
       "receiving_yards": 16.5
     },
     "Chig Okonkwo": {
-      "receiving_yards": 30.5,
+      "receiving_yards": 31.5,
       "receptions": 3.5
     },
     "Austin Ekeler": {
@@ -159,10 +159,10 @@
       "receptions": 3
     },
     "Ted Hurst III": {
-      "receiving_yards": 38.5
+      "receiving_yards": 40.5
     },
     "Emeka Egbuka": {
-      "receiving_yards": 37.5,
+      "receiving_yards": 38.5,
       "receptions": 3.5
     },
     "Zachariah Branch": {
@@ -198,7 +198,7 @@
       "receiving_yards": 7.5
     },
     "Tez Johnson": {
-      "receiving_yards": 7.5
+      "receiving_yards": 5.5
     },
     "Geno Smith": {
       "passing_yards": 212.5,
@@ -392,7 +392,7 @@
       "receptions": 3
     },
     "Tetairoa McMillan": {
-      "receiving_yards": 67.5,
+      "receiving_yards": 69.5,
       "receptions": 5.5
     },
     "Jaylen Warren": {
@@ -451,7 +451,7 @@
       "rushing_yards": 25.5
     },
     "Zay Flowers": {
-      "receiving_yards": 70.5,
+      "receiving_yards": 68.5,
       "receptions": 5.5
     },
     "Derrick Henry": {
@@ -471,13 +471,12 @@
       "rushing_yards": 40.5,
       "receiving_yards": 6.5
     },
+    "Ja'Kobi Lane": {
+      "receiving_yards": 39.5
+    },
     "Denzel Boston": {
       "receiving_yards": 36.5,
       "receptions": 3
-    },
-    "Ja'Kobi Lane": {
-      "receiving_yards": 35.5,
-      "receptions": 2.5
     },
     "Mark Andrews": {
       "receiving_yards": 23.5
@@ -505,7 +504,7 @@
       "receiving_yards": 9.5
     },
     "Cam Ward": {
-      "passing_yards": 230.5,
+      "passing_yards": 235.5,
       "rushing_yards": 14.5
     },
     "Fernando Mendoza": {
@@ -528,7 +527,7 @@
       "receiving_yards": 51.5
     },
     "Ashton Jeanty": {
-      "rushing_yards": 43.5,
+      "rushing_yards": 46.5,
       "receiving_yards": 35.5,
       "receptions": 4
     },
@@ -547,10 +546,11 @@
       "receiving_yards": 25.5
     },
     "Jack Bech": {
-      "receiving_yards": 20.5
+      "receiving_yards": 24.5
     },
     "Jalen Nailor": {
-      "receiving_yards": 18.5
+      "receiving_yards": 15.5,
+      "receptions": 1.5
     },
     "Daniel Bellinger": {
       "receiving_yards": 9.5
@@ -567,11 +567,11 @@
       "rushing_yards": 12.5
     },
     "Kenneth Walker III": {
-      "rushing_yards": 79.5,
+      "rushing_yards": 78.5,
       "receiving_yards": 16.5
     },
     "George Kittle": {
-      "receiving_yards": 65.5,
+      "receiving_yards": 64.5,
       "receptions": 5.5
     },
     "Travis Kelce": {
@@ -584,7 +584,7 @@
       "receptions": 4
     },
     "Keenan Allen": {
-      "receiving_yards": 44.5,
+      "receiving_yards": 42.5,
       "receptions": 4
     },
     "Rashee Rice": {
@@ -596,7 +596,7 @@
       "receptions": 3
     },
     "Jordan Watkins": {
-      "receiving_yards": 32.5
+      "receiving_yards": 31.5
     },
     "Kaelon Black": {
       "rushing_yards": 27.5,
@@ -738,9 +738,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6941,
+    "total_projections_returned": 6967,
     "matched_props": 343,
-    "excluded_goblin_demon_lines": 5580,
+    "excluded_goblin_demon_lines": 5596,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -779,5 +779,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-26T18:41:09.952916+00:00"
+  "fetched_at": "2026-12-26T19:01:26.552346+00:00"
 }
