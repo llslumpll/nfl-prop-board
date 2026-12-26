@@ -36,14 +36,15 @@
       "receptions": 2.5
     },
     "Samaje Perine": {
-      "rushing_yards": 25.5,
+      "rushing_yards": 24.5,
       "receiving_yards": 7.5
     },
     "Mike Gesicki": {
       "receiving_yards": 22.5
     },
     "Seth McGowan": {
-      "rushing_yards": 22.5
+      "rushing_yards": 22.5,
+      "receptions": 0.5
     },
     "Ashton Dulin": {
       "receiving_yards": 16.5
@@ -55,7 +56,7 @@
       "receiving_yards": 10.5
     },
     "Drew Sample": {
-      "receiving_yards": 8.5
+      "receiving_yards": 7.5
     },
     "Dohnte Meyers": {
       "receiving_yards": 7.5
@@ -64,7 +65,7 @@
       "receiving_yards": 6.5
     },
     "Deion Burks": {
-      "receiving_yards": 4.5
+      "receiving_yards": 3.5
     },
     "Kirk Cousins": {
       "passing_yards": 245.5,
@@ -165,7 +166,7 @@
       "receptions": 3.5
     },
     "Zachariah Branch": {
-      "receiving_yards": 32.5,
+      "receiving_yards": 31.5,
       "receptions": 3.5
     },
     "Cade Otton": {
@@ -283,8 +284,7 @@
       "receiving_yards": 43.5
     },
     "Chris Bell": {
-      "receiving_yards": 29.5,
-      "receptions": 2.5
+      "receiving_yards": 29.5
     },
     "Greg Dulcich": {
       "receiving_yards": 28.5
@@ -417,7 +417,7 @@
       "receiving_yards": 26.5
     },
     "Jonathon Brooks": {
-      "rushing_yards": 17.5,
+      "rushing_yards": 16.5,
       "receiving_yards": 2.5
     },
     "Mitchell Evans": {
@@ -513,7 +513,7 @@
       "receptions": 6
     },
     "Xavier Restrepo": {
-      "receiving_yards": 52.5
+      "receiving_yards": 51.5
     },
     "Elic Ayomanor": {
       "receiving_yards": 51.5
@@ -572,7 +572,7 @@
       "receptions": 4
     },
     "Keenan Allen": {
-      "receiving_yards": 43.5,
+      "receiving_yards": 44.5,
       "receptions": 4
     },
     "Rashee Rice": {
@@ -584,17 +584,16 @@
       "receptions": 3
     },
     "Jordan Watkins": {
-      "receiving_yards": 29.5,
-      "receptions": 2.5
+      "receiving_yards": 32.5
     },
     "Kaelon Black": {
       "rushing_yards": 27.5
     },
-    "Cyrus Allen": {
-      "receiving_yards": 17.5,
+    "Demarcus Robinson": {
+      "receiving_yards": 19.5,
       "receptions": 1.5
     },
-    "Demarcus Robinson": {
+    "Cyrus Allen": {
       "receiving_yards": 17.5,
       "receptions": 1.5
     },
@@ -722,9 +721,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6857,
-    "matched_props": 337,
-    "excluded_goblin_demon_lines": 5503,
+    "total_projections_returned": 6859,
+    "matched_props": 336,
+    "excluded_goblin_demon_lines": 5505,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -763,5 +762,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-26T15:41:05.417527+00:00"
+  "fetched_at": "2026-12-26T16:01:10.274487+00:00"
 }
