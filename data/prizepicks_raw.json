@@ -1,71 +1,5 @@
 {
   "props": {
-    "Joe Burrow": {
-      "passing_yards": 297.5,
-      "rushing_yards": 7.5
-    },
-    "Anthony Richardson Sr.": {
-      "passing_yards": 198.5,
-      "rushing_yards": 51.5
-    },
-    "Ja'Marr Chase": {
-      "receiving_yards": 98.5,
-      "receptions": 7.5
-    },
-    "Tee Higgins": {
-      "receiving_yards": 74.5,
-      "receptions": 5
-    },
-    "Jonathan Taylor": {
-      "rushing_yards": 57.5,
-      "receiving_yards": 24.5
-    },
-    "Samaje Perine": {
-      "rushing_yards": 55.5,
-      "receiving_yards": 23.5
-    },
-    "Tyler Warren": {
-      "receiving_yards": 45.5
-    },
-    "Anthony Gould": {
-      "receiving_yards": 31.5,
-      "receptions": 2.5
-    },
-    "Laquon Treadwell": {
-      "receiving_yards": 29.5,
-      "receptions": 2.5
-    },
-    "Mike Gesicki": {
-      "receiving_yards": 22.5
-    },
-    "Seth McGowan": {
-      "rushing_yards": 21.5
-    },
-    "Ashton Dulin": {
-      "receiving_yards": 15.5
-    },
-    "Tahj Brooks": {
-      "rushing_yards": 14.5,
-      "receiving_yards": 2.5
-    },
-    "Andrei Iosivas": {
-      "receiving_yards": 11.5
-    },
-    "Jack Endries": {
-      "receiving_yards": 9.5
-    },
-    "Colbie Young": {
-      "receiving_yards": 8.5
-    },
-    "Dohnte Meyers": {
-      "receiving_yards": 7.5
-    },
-    "Drew Sample": {
-      "receiving_yards": 6.5
-    },
-    "Deion Burks": {
-      "receiving_yards": 3.5
-    },
     "Kirk Cousins": {
       "passing_yards": 245.5,
       "rushing_yards": 0.5
@@ -200,7 +134,7 @@
       "rushing_yards": 4.5
     },
     "Tommy DeVito": {
-      "passing_yards": 195.5,
+      "passing_yards": 194.5,
       "rushing_yards": 11.5
     },
     "Rhamondre Stevenson": {
@@ -367,7 +301,7 @@
       "receiving_yards": 5.5
     },
     "Alvin Kamara": {
-      "receiving_yards": 4.5,
+      "receiving_yards": 5.5,
       "rushing_yards": 3.5
     },
     "Bryce Young": {
@@ -402,7 +336,7 @@
     },
     "Rico Dowdle": {
       "rushing_yards": 38.5,
-      "receiving_yards": 7.5,
+      "receiving_yards": 8.5,
       "receptions": 1.5
     },
     "Tommy Tremble": {
@@ -425,7 +359,7 @@
       "receiving_yards": 10.5
     },
     "Robert Tonyan": {
-      "receiving_yards": 6.5
+      "receiving_yards": 7.5
     },
     "Roman Wilson": {
       "receiving_yards": 5.5
@@ -513,10 +447,10 @@
       "receptions": 6
     },
     "Elic Ayomanor": {
-      "receiving_yards": 53.5
+      "receiving_yards": 52.5
     },
     "Xavier Restrepo": {
-      "receiving_yards": 52.5
+      "receiving_yards": 51.5
     },
     "Ashton Jeanty": {
       "rushing_yards": 43.5,
@@ -591,14 +525,13 @@
       "receiving_yards": 31.5
     },
     "Kaelon Black": {
-      "rushing_yards": 27.5,
-      "receptions": 0.5
-    },
-    "Cyrus Allen": {
-      "receiving_yards": 17.5,
-      "receptions": 1.5
+      "rushing_yards": 27.5
     },
     "Demarcus Robinson": {
+      "receiving_yards": 19.5,
+      "receptions": 1.5
+    },
+    "Cyrus Allen": {
       "receiving_yards": 17.5,
       "receptions": 1.5
     },
@@ -702,7 +635,7 @@
       "receptions": 6.5
     },
     "Jameson Williams": {
-      "receiving_yards": 68.5,
+      "receiving_yards": 67.5,
       "receptions": 4.5
     },
     "Malik Nabers": {
@@ -710,7 +643,8 @@
       "receptions": 5.5
     },
     "Isaiah Likely": {
-      "receiving_yards": 52.5
+      "receiving_yards": 52.5,
+      "receptions": 4.5
     },
     "Cam Skattebo": {
       "rushing_yards": 49.5,
@@ -718,7 +652,7 @@
       "receptions": 1.5
     },
     "Sam LaPorta": {
-      "receiving_yards": 47.5,
+      "receiving_yards": 46.5,
       "receptions": 4.5
     },
     "Malachi Fields": {
@@ -740,12 +674,11 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7025,
-    "matched_props": 341,
-    "excluded_goblin_demon_lines": 5658,
+    "total_projections_returned": 6371,
+    "matched_props": 313,
+    "excluded_goblin_demon_lines": 5133,
     "sample_stat_types_seen": [
       "anytime tds",
-      "anytime tds (combo)",
       "completion percentage",
       "completions in first 10 pass attempts",
       "consecutive pass completions",
@@ -759,7 +692,6 @@
       "halves with 25+ receiving yards",
       "halves with 25+ rush yards",
       "halves with 40+ receiving yards",
-      "halves with 50+ receiving yards",
       "int",
       "kicking points",
       "kicking points (combo)",
@@ -773,7 +705,9 @@
       "pass tds",
       "pass yards",
       "pass yards (combo)",
-      "pass+rush yds"
+      "pass+rush yds",
+      "passer rating",
+      "pat made (combo)"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -781,5 +715,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-26T21:21:07.015839+00:00"
+  "fetched_at": "2026-12-26T21:41:08.944499+00:00"
 }
