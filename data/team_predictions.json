@@ -15565,8 +15565,15 @@
     "reason": "Real net-points-per-game model projects a +5.3-point margin and a 47.6 total. CHI's real record over their last games is trending up relative to their season pace.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 21,
+      "away_score": 19,
+      "winner": "HOME"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "GB@CHI|team_spread|16": {
     "away_team": "GB",
@@ -15586,8 +15593,15 @@
     "reason": "Real net-points-per-game model projects a +5.3-point margin and a 47.6 total. CHI's real record over their last games is trending up relative to their season pace.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 21,
+      "away_score": 19,
+      "actual_margin": 2
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "GB@CHI|team_total|16": {
     "away_team": "GB",
@@ -15607,8 +15621,15 @@
     "reason": "Real net-points-per-game model projects a +5.3-point margin and a 47.6 total. CHI's real record over their last games is trending up relative to their season pace.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 21,
+      "away_score": 19,
+      "actual_total": 40
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "BUF@DEN|team_moneyline|16": {
     "away_team": "BUF",
@@ -15628,8 +15649,15 @@
     "reason": "Real net-points-per-game model projects a -1.0-point margin and a 47.9 total. BUF's real offensive EPA/play (+0.12) against DEN's real defensive EPA/play allowed (-0.02) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. BUF is carrying real, meaningfully more Out/Doubtful designations than DEN this week -- a real health edge favoring DEN.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 24,
+      "winner": "AWAY"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "BUF@DEN|team_spread|16": {
     "away_team": "BUF",
@@ -15649,8 +15677,15 @@
     "reason": "Real net-points-per-game model projects a -1.0-point margin and a 47.9 total. BUF's real offensive EPA/play (+0.12) against DEN's real defensive EPA/play allowed (-0.02) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. BUF is carrying real, meaningfully more Out/Doubtful designations than DEN this week -- a real health edge favoring DEN. FanDuel's real line is adjacent to the 3-point key number -- a single common scoring play flips who covers.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 24,
+      "actual_margin": -4
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "BUF@DEN|team_total|16": {
     "away_team": "BUF",
@@ -15670,8 +15705,15 @@
     "reason": "Real net-points-per-game model projects a -1.0-point margin and a 47.9 total. BUF's real offensive EPA/play (+0.12) against DEN's real defensive EPA/play allowed (-0.02) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. BUF is carrying real, meaningfully more Out/Doubtful designations than DEN this week -- a real health edge favoring DEN.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 20,
+      "away_score": 24,
+      "actual_total": 44
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "LA@SEA|team_moneyline|16": {
     "away_team": "LA",
