@@ -1,73 +1,5 @@
 {
   "props": {
-    "Sam Darnold": {
-      "passing_yards": 224.5,
-      "rushing_yards": 5.5
-    },
-    "Matthew Stafford": {
-      "passing_yards": 196.5,
-      "rushing_yards": 0.5
-    },
-    "Jaxon Smith-Njigba": {
-      "receiving_yards": 96.5,
-      "receptions": 7
-    },
-    "Blake Corum": {
-      "rushing_yards": 74.5,
-      "receiving_yards": 10.5
-    },
-    "Emanuel Wilson": {
-      "rushing_yards": 55.5,
-      "receiving_yards": 14.5,
-      "receptions": 2
-    },
-    "Konata Mumpfield": {
-      "receiving_yards": 42.5,
-      "receptions": 3.5
-    },
-    "Colby Parkinson": {
-      "receiving_yards": 30.5,
-      "receptions": 4
-    },
-    "Tyler Higbee": {
-      "receiving_yards": 27.5,
-      "receptions": 3
-    },
-    "Cooper Kupp": {
-      "receiving_yards": 22.5
-    },
-    "Kyren Williams": {
-      "rushing_yards": 20.5,
-      "receiving_yards": 15.5,
-      "receptions": 2.5
-    },
-    "Joe Mixon": {
-      "rushing_yards": 20.5,
-      "receiving_yards": 5.5
-    },
-    "Rashid Shaheed": {
-      "receiving_yards": 17.5
-    },
-    "AJ Barner": {
-      "receiving_yards": 16.5,
-      "receptions": 2.5
-    },
-    "Max Klare": {
-      "receiving_yards": 10.5
-    },
-    "Tutu Atwell": {
-      "receiving_yards": 8.5
-    },
-    "CJ Daniels": {
-      "receiving_yards": 6.5
-    },
-    "Tory Horton": {
-      "receiving_yards": 3.5,
-      "receptions": 0.5
-    },
-    "Xavier Smith": {
-      "receiving_yards": 2.5
-    },
     "Joe Burrow": {
       "passing_yards": 297.5,
       "rushing_yards": 7.5
@@ -788,9 +720,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7295,
-    "matched_props": 369,
-    "excluded_goblin_demon_lines": 5889,
+    "total_projections_returned": 6599,
+    "matched_props": 337,
+    "excluded_goblin_demon_lines": 5336,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -806,10 +738,7 @@
       "halves with 150+ pass yards",
       "halves with 25+ receiving yards",
       "halves with 25+ rush yards",
-      "halves with 40+ receiving yards",
-      "halves with 50+ receiving yards",
       "int",
-      "int (combo)",
       "kicking points",
       "kicking points (combo)",
       "last fg distance (combo)",
@@ -821,7 +750,10 @@
       "pass completions",
       "pass tds",
       "pass yards",
-      "pass yards (combo)"
+      "pass yards (combo)",
+      "pass+rush yds",
+      "pass+rush+rec tds",
+      "passer rating"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -829,5 +761,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-26T01:01:14.759839+00:00"
+  "fetched_at": "2026-12-26T01:21:06.894232+00:00"
 }
