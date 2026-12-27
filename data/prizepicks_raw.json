@@ -1,7 +1,7 @@
 {
   "props": {
     "Kirk Cousins": {
-      "passing_yards": 243.5,
+      "passing_yards": 244.5,
       "rushing_yards": 0.5
     },
     "Jayden Daniels": {
@@ -9,23 +9,19 @@
       "rushing_yards": 27.5
     },
     "Justin Jefferson": {
-      "receiving_yards": 81.5,
+      "receiving_yards": 80.5,
       "receptions": 7
     },
     "Jordan Addison": {
       "receiving_yards": 50.5,
       "receptions": 4
     },
-    "T.J. Hockenson": {
-      "receiving_yards": 49.5
-    },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 49.5,
       "receiving_yards": 3.5
     },
-    "Jordan Mason": {
-      "rushing_yards": 45.5,
-      "receiving_yards": 0.5
+    "T.J. Hockenson": {
+      "receiving_yards": 48.5
     },
     "Antonio Williams": {
       "receiving_yards": 42.5,
@@ -34,6 +30,10 @@
     "Stefon Diggs": {
       "receiving_yards": 41.5,
       "receptions": 4
+    },
+    "Jordan Mason": {
+      "rushing_yards": 41.5,
+      "receiving_yards": 0.5
     },
     "Aaron Jones Sr.": {
       "rushing_yards": 34.5,
@@ -421,13 +421,13 @@
       "receiving_yards": 36.5,
       "receptions": 3
     },
-    "Mark Andrews": {
-      "receiving_yards": 23.5
-    },
     "Justice Hill": {
-      "rushing_yards": 23.5,
+      "rushing_yards": 24.5,
       "receiving_yards": 17.5,
       "receptions": 2.5
+    },
+    "Mark Andrews": {
+      "receiving_yards": 23.5
     },
     "Dylan Sampson": {
       "receiving_yards": 19.5,
@@ -468,14 +468,14 @@
       "receptions": 6
     },
     "Elic Ayomanor": {
-      "receiving_yards": 53.5
+      "receiving_yards": 52.5
     },
     "Xavier Restrepo": {
       "receiving_yards": 51.5
     },
     "Ashton Jeanty": {
       "rushing_yards": 43.5,
-      "receiving_yards": 36.5,
+      "receiving_yards": 35.5,
       "receptions": 4
     },
     "Mike Washington Jr.": {
@@ -698,9 +698,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6480,
+    "total_projections_returned": 6507,
     "matched_props": 323,
-    "excluded_goblin_demon_lines": 5216,
+    "excluded_goblin_demon_lines": 5234,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -739,5 +739,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-27T00:41:16.931982+00:00"
+  "fetched_at": "2026-12-27T01:01:05.128934+00:00"
 }
