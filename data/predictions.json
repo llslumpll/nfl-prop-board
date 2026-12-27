@@ -66071,5 +66071,28 @@
     "actual": null,
     "hit": null,
     "graded_at": null
+  },
+  "Tyler Goodson|rushing_yards|16": {
+    "player": "Tyler Goodson",
+    "team": "DAL",
+    "opponent": "JAX",
+    "week": 16,
+    "stat": "rushing_yards",
+    "projected": 13.2,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 17.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -4.3,
+    "model_prob": 0.4046,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-27 21:41 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
