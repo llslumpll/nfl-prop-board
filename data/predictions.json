@@ -65911,5 +65911,73 @@
     "actual": null,
     "hit": null,
     "graded_at": null
+  },
+  "Ashton Jeanty|receiving_yards|16": {
+    "player": "Ashton Jeanty",
+    "team": "LV",
+    "opponent": "TEN",
+    "week": 16,
+    "stat": "receiving_yards",
+    "projected": 30.2,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 37.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -7.3,
+    "model_prob": 0.3581,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-27 18:05 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Malik Nabers|receiving_yards|16": {
+    "player": "Malik Nabers",
+    "team": "NYG",
+    "opponent": "DET",
+    "week": 16,
+    "stat": "receiving_yards",
+    "projected": 76.7,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 69.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 7.2,
+    "model_prob": 0.5686,
+    "signals": {
+      "injury_flagged": "Did Not Participate In Practice",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-27 18:05 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Tyrone Tracy Jr.|rushing_yards|16": {
+    "player": "Tyrone Tracy Jr.",
+    "team": "NYG",
+    "opponent": "DET",
+    "week": 16,
+    "stat": "rushing_yards",
+    "projected": 40.6,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 23.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 17.1,
+    "model_prob": 0.6837,
+    "signals": {
+      "injury_flagged": "Limited Participation in Practice"
+    },
+    "frozen_at": "2026-12-27 18:05 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
