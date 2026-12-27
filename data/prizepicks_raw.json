@@ -21,7 +21,7 @@
     },
     "Jacory Croskey-Merritt": {
       "rushing_yards": 49.5,
-      "receiving_yards": 2.5
+      "receiving_yards": 3.5
     },
     "Jordan Mason": {
       "rushing_yards": 45.5,
@@ -56,7 +56,7 @@
       "receiving_yards": 8.5
     },
     "Van Jefferson": {
-      "receiving_yards": 7.5
+      "receiving_yards": 8.5
     },
     "Rachaad White": {
       "receiving_yards": 5.5,
@@ -91,10 +91,10 @@
       "receptions": 4.5
     },
     "Ted Hurst III": {
-      "receiving_yards": 39.5
+      "receiving_yards": 40.5
     },
     "Emeka Egbuka": {
-      "receiving_yards": 35.5,
+      "receiving_yards": 36.5,
       "receptions": 3.5
     },
     "Zachariah Branch": {
@@ -118,7 +118,8 @@
       "receiving_yards": 11.5
     },
     "Chris Godwin Jr.": {
-      "receiving_yards": 10.5
+      "receiving_yards": 10.5,
+      "receptions": 1.5
     },
     "Khalil Herbert": {
       "rushing_yards": 9.5,
@@ -140,7 +141,7 @@
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 67.5,
-      "receiving_yards": 21.5,
+      "receiving_yards": 20.5,
       "receptions": 3
     },
     "Braelon Allen": {
@@ -179,12 +180,12 @@
       "receiving_yards": 24.5,
       "receptions": 2
     },
-    "Mason Taylor": {
-      "receiving_yards": 23.5,
-      "receptions": 2.5
-    },
     "Eli Raridon": {
       "receiving_yards": 22.5
+    },
+    "Mason Taylor": {
+      "receiving_yards": 21.5,
+      "receptions": 2.5
     },
     "Kenyon Sadiq": {
       "receiving_yards": 20.5
@@ -216,10 +217,10 @@
     "Quentin Johnston": {
       "receiving_yards": 39.5
     },
-    "Chris Bell": {
-      "receiving_yards": 28.5
-    },
     "Greg Dulcich": {
+      "receiving_yards": 29.5
+    },
+    "Chris Bell": {
       "receiving_yards": 28.5
     },
     "David Njoku": {
@@ -233,6 +234,9 @@
       "receiving_yards": 15.5,
       "receptions": 1.5
     },
+    "Derius Davis": {
+      "receiving_yards": 14.5
+    },
     "Kevin Coleman Jr.": {
       "receiving_yards": 13.5
     },
@@ -242,8 +246,17 @@
     "Kaytron Allen": {
       "rushing_yards": 7.5
     },
+    "Jalen Tolbert": {
+      "receiving_yards": 7.5
+    },
     "Oronde Gadsden II": {
       "receiving_yards": 6.5
+    },
+    "Will Kacmarek": {
+      "receiving_yards": 3.5
+    },
+    "KeAndre Lambert-Smith": {
+      "receptions": 0.5
     },
     "Spencer Rattler": {
       "passing_yards": 242.5,
@@ -296,7 +309,7 @@
       "receiving_yards": 5.5
     },
     "Simi Fehoko": {
-      "receiving_yards": 18.5
+      "receiving_yards": 17.5
     },
     "Noah Fant": {
       "receiving_yards": 11.5
@@ -326,7 +339,7 @@
       "receptions": 5.5
     },
     "Jaylen Warren": {
-      "rushing_yards": 52.5,
+      "rushing_yards": 54.5,
       "receiving_yards": 17.5,
       "receptions": 2.5
     },
@@ -340,7 +353,7 @@
     },
     "Rico Dowdle": {
       "rushing_yards": 38.5,
-      "receiving_yards": 7.5,
+      "receiving_yards": 8.5,
       "receptions": 1.5
     },
     "Tommy Tremble": {
@@ -390,11 +403,11 @@
       "receptions": 1.5
     },
     "Harold Fannin Jr.": {
-      "receiving_yards": 53.5,
+      "receiving_yards": 52.5,
       "receptions": 5
     },
     "KC Concepcion Jr.": {
-      "receiving_yards": 46.5,
+      "receiving_yards": 45.5,
       "receptions": 4
     },
     "Ja'Kobi Lane": {
@@ -409,7 +422,7 @@
       "receptions": 3
     },
     "Justice Hill": {
-      "rushing_yards": 25.5,
+      "rushing_yards": 24.5,
       "receiving_yards": 17.5,
       "receptions": 2.5
     },
@@ -644,7 +657,7 @@
       "receptions": 6.5
     },
     "Jameson Williams": {
-      "receiving_yards": 68.5,
+      "receiving_yards": 69.5,
       "receptions": 4.5
     },
     "Malik Nabers": {
@@ -660,7 +673,7 @@
       "receptions": 1.5
     },
     "Sam LaPorta": {
-      "receiving_yards": 46.5,
+      "receiving_yards": 47.5,
       "receptions": 4.5
     },
     "Malachi Fields": {
@@ -670,10 +683,10 @@
       "rushing_yards": 24.5,
       "receiving_yards": 7.5
     },
-    "Brock Wright": {
-      "receiving_yards": 4.5
-    },
     "Xavier Gipson": {
+      "receiving_yards": 3.5
+    },
+    "Brock Wright": {
       "receiving_yards": 3.5
     },
     "Jalin Hyatt": {
@@ -685,9 +698,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6428,
-    "matched_props": 318,
-    "excluded_goblin_demon_lines": 5181,
+    "total_projections_returned": 6480,
+    "matched_props": 323,
+    "excluded_goblin_demon_lines": 5223,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -726,5 +739,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-27T00:01:10.724106+00:00"
+  "fetched_at": "2026-12-27T00:18:06.790890+00:00"
 }
