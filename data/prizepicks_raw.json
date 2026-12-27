@@ -32,8 +32,7 @@
       "receiving_yards": 38.5
     },
     "Mike Washington Jr.": {
-      "rushing_yards": 37.5,
-      "receptions": 0.5
+      "rushing_yards": 37.5
     },
     "Gunnar Helm": {
       "receiving_yards": 36.5
@@ -42,7 +41,7 @@
       "receiving_yards": 27.5
     },
     "Jack Bech": {
-      "receiving_yards": 22.5
+      "receiving_yards": 23.5
     },
     "Jalen Nailor": {
       "receiving_yards": 15.5,
@@ -54,10 +53,6 @@
     },
     "Ian Thomas": {
       "receiving_yards": 6.5
-    },
-    "K.J. Osborn": {
-      "receptions": 0.5,
-      "receiving_yards": 0.5
     },
     "Brock Purdy": {
       "passing_yards": 255.5,
@@ -253,9 +248,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 2464,
-    "matched_props": 116,
-    "excluded_goblin_demon_lines": 1996,
+    "total_projections_returned": 2424,
+    "matched_props": 113,
+    "excluded_goblin_demon_lines": 1959,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -294,5 +289,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-27T18:38:12.530647+00:00"
+  "fetched_at": "2026-12-27T18:41:37.535320+00:00"
 }
