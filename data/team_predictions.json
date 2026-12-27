@@ -15953,8 +15953,15 @@
     "reason": "Real net-points-per-game model projects a -3.9-point margin and a 47.2 total. CIN's real offensive EPA/play (+0.10) against IND's real defensive EPA/play allowed (+0.02) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. IND is carrying real, meaningfully more Out/Doubtful designations than CIN this week -- a real health edge favoring CIN.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 23,
+      "away_score": 41,
+      "winner": "AWAY"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "CIN@IND|team_spread|16": {
     "away_team": "CIN",
@@ -15975,8 +15982,15 @@
     "reason": "Real net-points-per-game model projects a -3.9-point margin and a 47.2 total. CIN's real offensive EPA/play (+0.10) against IND's real defensive EPA/play allowed (+0.02) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. IND is carrying real, meaningfully more Out/Doubtful designations than CIN this week -- a real health edge favoring CIN.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 23,
+      "away_score": 41,
+      "actual_margin": -18
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "CIN@IND|team_total|16": {
     "away_team": "CIN",
@@ -15997,8 +16011,15 @@
     "reason": "Real net-points-per-game model projects a -3.9-point margin and a 47.2 total. CIN's real offensive EPA/play (+0.10) against IND's real defensive EPA/play allowed (+0.02) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. IND is carrying real, meaningfully more Out/Doubtful designations than CIN this week -- a real health edge favoring CIN.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 23,
+      "away_score": 41,
+      "actual_total": 64
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "LAC@MIA|team_moneyline|16": {
     "away_team": "LAC",
@@ -16088,8 +16109,15 @@
     "reason": "Real net-points-per-game model projects a +4.6-point margin and a 40.3 total. WAS's real offensive EPA/play (+0.00) against MIN's real defensive EPA/play allowed (-0.08) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. MIN enters with a real rest advantage (16 real days for MIN vs 13 for WAS). WAS's real record over their last games is trending up relative to their season pace.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 10,
+      "away_score": 17,
+      "winner": "AWAY"
+    },
+    "our_correct": false,
+    "market_correct": false
   },
   "WAS@MIN|team_spread|16": {
     "away_team": "WAS",
@@ -16113,8 +16141,15 @@
     "reason": "Real net-points-per-game model projects a +4.6-point margin and a 40.3 total. WAS's real offensive EPA/play (+0.00) against MIN's real defensive EPA/play allowed (-0.08) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. MIN enters with a real rest advantage (16 real days for MIN vs 13 for WAS). WAS's real record over their last games is trending up relative to their season pace.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 10,
+      "away_score": 17,
+      "actual_margin": -7
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "WAS@MIN|team_total|16": {
     "away_team": "WAS",
@@ -16138,8 +16173,15 @@
     "reason": "Real net-points-per-game model projects a +4.6-point margin and a 40.3 total. WAS's real offensive EPA/play (+0.00) against MIN's real defensive EPA/play allowed (-0.08) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. MIN enters with a real rest advantage (16 real days for MIN vs 13 for WAS). WAS's real record over their last games is trending up relative to their season pace.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 10,
+      "away_score": 17,
+      "actual_total": 27
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "ARI@NO|team_moneyline|16": {
     "away_team": "ARI",

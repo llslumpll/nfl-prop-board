@@ -4058,6 +4058,7 @@
      "kind": "ml",
      "label": "CIN to win",
      "price": -520,
+     "result": "hit",
      "team": "CIN"
     },
     {
@@ -4089,6 +4090,7 @@
    "ev": -0.103,
    "family": "ml",
    "good": false,
+   "graded": "2026-12-27 15:51 UTC",
    "id": "ml-3",
    "legs": [
     {
@@ -4133,6 +4135,7 @@
      "kind": "ml",
      "label": "MIN to win",
      "price": -335,
+     "result": "miss",
      "team": "MIN"
     }
    ],
@@ -4140,7 +4143,8 @@
    "name": "Moneyline",
    "size": 3,
    "stake": 0.5,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.5,
    "updated": "2026-12-25 01:01 UTC",
    "week": 16
   },
@@ -4445,7 +4449,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-27 15:41 UTC",
+   "updated": "2026-12-27 15:51 UTC",
    "week": 16
   },
   "td-2": {
@@ -4469,6 +4473,7 @@
      "team": "SF"
     },
     {
+     "actual": 1,
      "chance": 0.632,
      "decimal": 1.887,
      "game": "CIN@IND",
@@ -4478,6 +4483,7 @@
      "label": "Jonathan Taylor anytime TD",
      "player": "Jonathan Taylor",
      "price": 0.53,
+     "result": "hit",
      "team": "IND"
     }
    ],
@@ -4510,6 +4516,7 @@
      "team": "SF"
     },
     {
+     "actual": 1,
      "chance": 0.632,
      "decimal": 1.786,
      "game": "CIN@IND",
@@ -4519,6 +4526,7 @@
      "label": "Jonathan Taylor anytime TD",
      "player": "Jonathan Taylor",
      "price": 0.56,
+     "result": "hit",
      "team": "IND"
     },
     {
@@ -4564,6 +4572,7 @@
      "team": "SF"
     },
     {
+     "actual": 1,
      "chance": 0.632,
      "decimal": 1.786,
      "game": "CIN@IND",
@@ -4573,6 +4582,7 @@
      "label": "Jonathan Taylor anytime TD",
      "player": "Jonathan Taylor",
      "price": 0.56,
+     "result": "hit",
      "team": "IND"
     },
     {
