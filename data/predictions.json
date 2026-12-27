@@ -62855,9 +62855,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Xavier Restrepo|receiving_yards|16": {
     "player": "Xavier Restrepo",
@@ -62910,8 +62908,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "C.J. Stroud|passing_yards|16": {
@@ -63277,7 +63274,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Chuba Hubbard|rushing_yards|16": {
     "player": "Chuba Hubbard",
@@ -63799,7 +63798,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "Pat Bryant|receptions|17": {
