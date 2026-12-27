@@ -26,15 +26,15 @@
     },
     "Javonte Williams": {
       "rushing_yards": 53.5,
-      "receiving_yards": 12.5,
-      "receptions": 2.5
+      "receiving_yards": 12.5
     },
     "Jakobi Meyers": {
       "receiving_yards": 47.5,
       "receptions": 4
     },
     "J.K. Dobbins": {
-      "rushing_yards": 32.5
+      "rushing_yards": 32.5,
+      "receptions": 0.5
     },
     "Brenton Strange": {
       "receiving_yards": 29.5
@@ -49,7 +49,7 @@
     },
     "Tyler Goodson": {
       "rushing_yards": 17.5,
-      "receiving_yards": 4.5
+      "receiving_yards": 5.5
     },
     "Josh Cameron": {
       "receiving_yards": 16.5,
@@ -123,9 +123,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 1196,
+    "total_projections_returned": 1195,
     "matched_props": 54,
-    "excluded_goblin_demon_lines": 967,
+    "excluded_goblin_demon_lines": 966,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -164,5 +164,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-27T22:41:01.183839+00:00"
+  "fetched_at": "2026-12-27T23:00:54.991754+00:00"
 }
