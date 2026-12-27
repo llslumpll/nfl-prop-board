@@ -66006,5 +66006,70 @@
     "actual": null,
     "hit": null,
     "graded_at": null
+  },
+  "Jameson Williams|receiving_yards|16": {
+    "player": "Jameson Williams",
+    "team": "DET",
+    "opponent": "NYG",
+    "week": 16,
+    "stat": "receiving_yards",
+    "projected": 60.2,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 64.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -4.3,
+    "model_prob": 0.4583,
+    "signals": {},
+    "frozen_at": "2026-12-27 21:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Travis Kelce|receiving_yards|16": {
+    "player": "Travis Kelce",
+    "team": "KC",
+    "opponent": "SF",
+    "week": 16,
+    "stat": "receiving_yards",
+    "projected": 59.9,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 58.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 1.4,
+    "model_prob": 0.516,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-27 21:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Jahmyr Gibbs|rushing_yards|16": {
+    "player": "Jahmyr Gibbs",
+    "team": "DET",
+    "opponent": "NYG",
+    "week": 16,
+    "stat": "rushing_yards",
+    "projected": 90.5,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 105.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -15.0,
+    "model_prob": 0.3545,
+    "signals": {
+      "injury_flagged": "Limited Participation in Practice",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2026-12-27 21:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
