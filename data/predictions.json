@@ -63275,9 +63275,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Chuba Hubbard|rushing_yards|16": {
     "player": "Chuba Hubbard",
@@ -65864,5 +65862,30 @@
     "hit": null,
     "graded_at": null,
     "td_rule": "scoring"
+  },
+  "John Metchie III|receiving_yards|16": {
+    "player": "John Metchie III",
+    "team": "CAR",
+    "opponent": "PIT",
+    "week": 16,
+    "stat": "receiving_yards",
+    "projected": 21.8,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 8.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 13.3,
+    "model_prob": 0.7726,
+    "signals": {
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-27 16:41 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "highest_confidence"
+    ]
   }
 }
