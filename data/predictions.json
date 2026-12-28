@@ -63660,10 +63660,10 @@
     "stat": "receptions",
     "projected": 3.0,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 3.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -0.5,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Questionable",
@@ -63674,7 +63674,9 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "line_attached_at": "2026-12-28 22:41 UTC",
+    "line_attach_note": "Projection frozen 2026-12-25 05:57 UTC; this prizepicks line was first seen 2026-12-28 22:41 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Joe Milton III|any_td|17": {
     "player": "Joe Milton III",
@@ -64455,10 +64457,10 @@
     "stat": "receptions",
     "projected": 1.3,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 4.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -3.2,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Full Participation in Practice",
@@ -64468,7 +64470,13 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ],
+    "line_attached_at": "2026-12-28 22:41 UTC",
+    "line_attach_note": "Projection frozen 2026-12-26 15:29 UTC; this prizepicks line was first seen 2026-12-28 22:41 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Drew Lock|any_td|17": {
     "player": "Drew Lock",
@@ -65812,7 +65820,8 @@
     "graded_at": null,
     "td_rule": "scoring",
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "Kyler Murray|any_td|17": {
@@ -66434,7 +66443,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Matthew Golden|receiving_yards|17": {
     "player": "Matthew Golden",
@@ -66657,10 +66668,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Jacoby Brissett|passing_yards|17": {
     "player": "Jacoby Brissett",
@@ -66710,7 +66718,6 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
       "highest_confidence"
     ]
   },
@@ -66736,9 +66743,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Rashee Rice|receptions|17": {
     "player": "Rashee Rice",
@@ -66789,10 +66794,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Travis Kelce|receptions|17": {
     "player": "Travis Kelce",
@@ -66995,10 +66997,10 @@
     "stat": "receptions",
     "projected": 3.6,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 3.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 0.1,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Questionable",
@@ -67008,7 +67010,9 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "line_attached_at": "2026-12-28 22:41 UTC",
+    "line_attach_note": "Projection frozen 2026-12-28 20:26 UTC; this prizepicks line was first seen 2026-12-28 22:41 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Caleb Douglas|receptions|17": {
     "player": "Caleb Douglas",
@@ -67914,7 +67918,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence"
+      "highest_confidence",
+      "best_value"
     ]
   },
   "J.K. Dobbins|rushing_yards|17": {
@@ -67940,6 +67945,33 @@
     "graded_at": null,
     "best5_tags": [
       "best_value"
+    ]
+  },
+  "Konata Mumpfield|receiving_yards|17": {
+    "player": "Konata Mumpfield",
+    "team": "LA",
+    "opponent": "TB",
+    "week": 17,
+    "stat": "receiving_yards",
+    "projected": 16.0,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 47.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -31.5,
+    "model_prob": 0.01,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-28 22:41 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
     ]
   }
 }
