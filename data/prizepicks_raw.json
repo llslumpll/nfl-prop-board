@@ -41,15 +41,15 @@
       "rushing_yards": 23.5,
       "receiving_yards": 7.5
     },
+    "Jalin Hyatt": {
+      "receiving_yards": 3.5
+    },
     "Xavier Gipson": {
       "receiving_yards": 2.5
     },
     "Brock Wright": {
-      "receiving_yards": 1.5,
+      "receiving_yards": 0.5,
       "receptions": 0.5
-    },
-    "Jalin Hyatt": {
-      "receiving_yards": 0.5
     },
     "Joe Burrow": {
       "passing_yards": 286.5,
@@ -70,10 +70,12 @@
       "receptions": 4.5
     },
     "Derrick Henry": {
-      "rushing_yards": 53.5
+      "rushing_yards": 54.5,
+      "receiving_yards": 8.5,
+      "receptions": 1.5
     },
     "Chase Brown": {
-      "rushing_yards": 46.5,
+      "rushing_yards": 45.5,
       "receiving_yards": 18.5
     },
     "Ja'Kobi Lane": {
@@ -81,11 +83,12 @@
       "receptions": 3.5
     },
     "Samaje Perine": {
-      "rushing_yards": 35.5
+      "rushing_yards": 35.5,
+      "receiving_yards": 10.5
     },
     "Justice Hill": {
-      "rushing_yards": 32.5,
-      "receiving_yards": 15.5,
+      "rushing_yards": 33.5,
+      "receiving_yards": 14.5,
       "receptions": 2.5
     },
     "Mark Andrews": {
@@ -94,25 +97,35 @@
     "Mike Gesicki": {
       "receiving_yards": 23.5
     },
+    "Matt Hibner": {
+      "receiving_yards": 11.5
+    },
+    "Drew Sample": {
+      "receiving_yards": 11.5,
+      "receptions": 1.5
+    },
+    "Jack Endries": {
+      "receiving_yards": 8.5
+    },
     "Patrick Mahomes": {
-      "passing_yards": 241.5,
+      "passing_yards": 242.5,
       "rushing_yards": 9.5
     },
     "Justin Herbert": {
-      "passing_yards": 221.5,
+      "passing_yards": 222.5,
       "rushing_yards": 23.5
     },
     "Kenneth Walker III": {
-      "rushing_yards": 82.5,
+      "rushing_yards": 81.5,
       "receiving_yards": 15.5,
       "receptions": 2.5
     },
     "Omarion Hampton": {
-      "rushing_yards": 58.5,
+      "rushing_yards": 57.5,
       "receiving_yards": 8.5
     },
     "Travis Kelce": {
-      "receiving_yards": 56.5,
+      "receiving_yards": 57.5,
       "receptions": 4.5
     },
     "Ladd McConkey": {
@@ -191,7 +204,7 @@
       "rushing_yards": 15.5
     },
     "Bo Nix": {
-      "passing_yards": 234.5
+      "passing_yards": 230.5
     },
     "Tommy DeVito": {
       "passing_yards": 174.5
@@ -201,9 +214,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 1998,
-    "matched_props": 88,
-    "excluded_goblin_demon_lines": 1712,
+    "total_projections_returned": 2090,
+    "matched_props": 95,
+    "excluded_goblin_demon_lines": 1792,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -242,5 +255,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-28T16:40:58.254575+00:00"
+  "fetched_at": "2026-12-28T17:01:03.181200+00:00"
 }
