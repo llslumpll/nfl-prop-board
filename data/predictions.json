@@ -66258,5 +66258,28 @@
       "best_value",
       "highest_confidence"
     ]
+  },
+  "Drake Maye|passing_yards|16": {
+    "player": "Drake Maye",
+    "team": "NE",
+    "opponent": "NYJ",
+    "week": 16,
+    "stat": "passing_yards",
+    "projected": 0.0,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "injury_flagged": "Out",
+      "opponent_recent_form": "worse"
+    },
+    "frozen_at": "2026-12-28 17:20 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
   }
 }
