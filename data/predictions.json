@@ -66424,9 +66424,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Matthew Golden|receiving_yards|17": {
     "player": "Matthew Golden",
@@ -66911,7 +66909,6 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
       "highest_confidence"
     ]
   },
@@ -67886,6 +67883,56 @@
     "best5_tags": [
       "best_value",
       "highest_confidence"
+    ]
+  },
+  "Spencer Rattler|passing_yards|17": {
+    "player": "Spencer Rattler",
+    "team": "NO",
+    "opponent": "ATL",
+    "week": 17,
+    "stat": "passing_yards",
+    "projected": 197.2,
+    "tier_at_freeze": "Moderate 2026 sample",
+    "market_line": 238.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -41.3,
+    "model_prob": 0.2569,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-28 21:55 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "highest_confidence"
+    ]
+  },
+  "J.K. Dobbins|rushing_yards|17": {
+    "player": "J.K. Dobbins",
+    "team": "JAX",
+    "opponent": "WAS",
+    "week": 17,
+    "stat": "rushing_yards",
+    "projected": 60.8,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 35.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 25.3,
+    "model_prob": 0.7985,
+    "signals": {
+      "injury_flagged": "Did Not Participate In Practice"
+    },
+    "frozen_at": "2026-12-28 21:55 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
     ]
   }
 }
