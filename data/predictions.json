@@ -65770,10 +65770,7 @@
     "hit": null,
     "graded_at": null,
     "td_rule": "scoring",
-    "best5_tags": [
-      "best_value",
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Kyler Murray|any_td|17": {
     "player": "Kyler Murray",
@@ -65823,7 +65820,11 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "td_rule": "scoring"
+    "td_rule": "scoring",
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   },
   "Anthony Richardson|any_td|17": {
     "player": "Anthony Richardson",
