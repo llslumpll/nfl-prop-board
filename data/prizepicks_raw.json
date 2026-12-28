@@ -17,7 +17,7 @@
       "receptions": 6
     },
     "Jameson Williams": {
-      "receiving_yards": 68.5,
+      "receiving_yards": 71.5,
       "receptions": 4.5
     },
     "Amon-Ra St. Brown": {
@@ -45,16 +45,17 @@
       "receptions": 1.5
     },
     "Isaac TeSlaa": {
-      "receiving_yards": 22.5
+      "receiving_yards": 23.5
     },
     "Jalin Hyatt": {
       "receiving_yards": 3.5
     },
-    "Brock Wright": {
+    "Xavier Gipson": {
       "receiving_yards": 0.5,
       "receptions": 0.5
     },
-    "Xavier Gipson": {
+    "Brock Wright": {
+      "receiving_yards": 0.5,
       "receptions": 0.5
     },
     "Joe Burrow": {
@@ -72,7 +73,7 @@
       "receiving_yards": 75.5
     },
     "Tee Higgins": {
-      "receiving_yards": 65.5,
+      "receiving_yards": 66.5,
       "receptions": 4.5
     },
     "Derrick Henry": {
@@ -82,7 +83,7 @@
     },
     "Chase Brown": {
       "rushing_yards": 45.5,
-      "receiving_yards": 18.5
+      "receiving_yards": 17.5
     },
     "Ja'Kobi Lane": {
       "receiving_yards": 41.5,
@@ -95,7 +96,7 @@
     },
     "Samaje Perine": {
       "rushing_yards": 37.5,
-      "receiving_yards": 13.5
+      "receiving_yards": 12.5
     },
     "Mark Andrews": {
       "receiving_yards": 26.5
@@ -111,14 +112,14 @@
       "receiving_yards": 11.5
     },
     "Jack Endries": {
-      "receiving_yards": 8.5
+      "receiving_yards": 7.5
     },
     "Trevor Lawrence": {
-      "passing_yards": 229.5,
+      "passing_yards": 240.5,
       "rushing_yards": 10.5
     },
     "Jayden Daniels": {
-      "passing_yards": 199.5,
+      "passing_yards": 212.5,
       "rushing_yards": 29.5
     },
     "Parker Washington": {
@@ -223,7 +224,7 @@
       "rushing_yards": 4.5
     },
     "Sam Darnold": {
-      "passing_yards": 218.5,
+      "passing_yards": 219.5,
       "rushing_yards": 5.5
     },
     "Jaxon Smith-Njigba": {
@@ -264,6 +265,10 @@
       "passing_yards": 233.5,
       "rushing_yards": 0.5
     },
+    "Cade Klubnik": {
+      "passing_yards": 188.5,
+      "rushing_yards": 4.5
+    },
     "Justin Jefferson": {
       "receiving_yards": 78.5
     },
@@ -271,25 +276,43 @@
       "receiving_yards": 56.5
     },
     "Braelon Allen": {
-      "rushing_yards": 54.5
+      "rushing_yards": 54.5,
+      "receiving_yards": 5.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 48.5
+      "receiving_yards": 48.5,
+      "receptions": 4.5
     },
     "Jordan Addison": {
       "receiving_yards": 45.5
     },
     "Jordan Mason": {
-      "rushing_yards": 43.5
+      "rushing_yards": 43.5,
+      "receiving_yards": 1.5
     },
     "Breece Hall": {
-      "rushing_yards": 42.5
+      "rushing_yards": 42.5,
+      "receiving_yards": 12.5
     },
     "Aaron Jones Sr.": {
-      "rushing_yards": 39.5
+      "rushing_yards": 39.5,
+      "receiving_yards": 15.5,
+      "receptions": 2.5
     },
     "Omar Cooper Jr.": {
       "receiving_yards": 30.5
+    },
+    "Adonai Mitchell": {
+      "receiving_yards": 20.5
+    },
+    "Kenyon Sadiq": {
+      "receiving_yards": 15.5
+    },
+    "Mason Taylor": {
+      "receiving_yards": 15.5
+    },
+    "Isaiah Williams": {
+      "receiving_yards": 4.5
     },
     "Josh Allen": {
       "passing_yards": 242.5,
@@ -579,9 +602,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 3169,
-    "matched_props": 252,
-    "excluded_goblin_demon_lines": 2695,
+    "total_projections_returned": 3407,
+    "matched_props": 265,
+    "excluded_goblin_demon_lines": 2923,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -620,5 +643,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-28T21:21:07.852006+00:00"
+  "fetched_at": "2026-12-28T21:40:59.082086+00:00"
 }
