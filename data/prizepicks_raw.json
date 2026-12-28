@@ -13,7 +13,8 @@
       "receiving_yards": 34.5
     },
     "Malik Nabers": {
-      "receiving_yards": 74.5
+      "receiving_yards": 74.5,
+      "receptions": 6.5
     },
     "Amon-Ra St. Brown": {
       "receiving_yards": 67.5,
@@ -26,13 +27,12 @@
       "receiving_yards": 52.5
     },
     "Cam Skattebo": {
-      "rushing_yards": 49.5,
+      "rushing_yards": 45.5,
       "receiving_yards": 8.5,
       "receptions": 1.5
     },
     "Sam LaPorta": {
-      "receiving_yards": 45.5,
-      "receptions": 4.5
+      "receiving_yards": 43.5
     },
     "Malachi Fields": {
       "receiving_yards": 40.5
@@ -42,16 +42,16 @@
       "receiving_yards": 8.5
     },
     "Isaac TeSlaa": {
-      "receiving_yards": 22.5
+      "receiving_yards": 21.5
+    },
+    "Xavier Gipson": {
+      "receiving_yards": 4.5
     },
     "Jalin Hyatt": {
       "receiving_yards": 3.5
     },
-    "Xavier Gipson": {
-      "receiving_yards": 3.5
-    },
     "Brock Wright": {
-      "receiving_yards": 1.5,
+      "receiving_yards": 0.5,
       "receptions": 0.5
     },
     "Joe Burrow": {
@@ -59,8 +59,8 @@
       "rushing_yards": 6.5
     },
     "Jacoby Brissett": {
-      "passing_yards": 237.5,
-      "rushing_yards": 7.5
+      "passing_yards": 238.5,
+      "rushing_yards": 6.5
     },
     "Ja'Marr Chase": {
       "receiving_yards": 89.5
@@ -73,16 +73,16 @@
       "receptions": 4.5
     },
     "Derrick Henry": {
-      "rushing_yards": 53.5,
+      "rushing_yards": 51.5,
       "receiving_yards": 8.5,
       "receptions": 1.5
     },
     "Chase Brown": {
-      "rushing_yards": 45.5,
+      "rushing_yards": 46.5,
       "receiving_yards": 18.5
     },
     "Ja'Kobi Lane": {
-      "receiving_yards": 40.5,
+      "receiving_yards": 41.5,
       "receptions": 3.5
     },
     "Samaje Perine": {
@@ -90,12 +90,12 @@
       "receiving_yards": 10.5
     },
     "Justice Hill": {
-      "rushing_yards": 33.5,
-      "receiving_yards": 15.5,
+      "rushing_yards": 34.5,
+      "receiving_yards": 14.5,
       "receptions": 2.5
     },
     "Mark Andrews": {
-      "receiving_yards": 25.5
+      "receiving_yards": 26.5
     },
     "Mike Gesicki": {
       "receiving_yards": 23.5
@@ -110,15 +110,15 @@
       "receiving_yards": 8.5
     },
     "Patrick Mahomes": {
-      "passing_yards": 242.5,
+      "passing_yards": 240.5,
       "rushing_yards": 9.5
     },
     "Justin Herbert": {
-      "passing_yards": 222.5,
+      "passing_yards": 218.5,
       "rushing_yards": 23.5
     },
     "Kenneth Walker III": {
-      "rushing_yards": 81.5,
+      "rushing_yards": 83.5,
       "receiving_yards": 15.5,
       "receptions": 2.5
     },
@@ -127,31 +127,31 @@
       "receiving_yards": 8.5
     },
     "Travis Kelce": {
-      "receiving_yards": 57.5,
+      "receiving_yards": 56.5,
       "receptions": 4.5
     },
     "Ladd McConkey": {
-      "receiving_yards": 54.5,
+      "receiving_yards": 53.5,
       "receptions": 4.5
     },
     "Quentin Johnston": {
-      "receiving_yards": 46.5
+      "receiving_yards": 45.5
     },
     "Rashee Rice": {
       "receiving_yards": 42.5
     },
     "Josh Downs": {
-      "receiving_yards": 38.5
+      "receiving_yards": 36.5
     },
     "David Njoku": {
-      "receiving_yards": 24.5
+      "receiving_yards": 23.5
     },
     "Charlie Kolar": {
       "receiving_yards": 21.5,
       "receptions": 2.5
     },
     "Emmett Johnson": {
-      "rushing_yards": 14.5,
+      "rushing_yards": 16.5,
       "receiving_yards": 10.5
     },
     "Cyrus Allen": {
@@ -206,19 +206,19 @@
       "rushing_yards": 15.5
     },
     "Bo Nix": {
-      "passing_yards": 230.5
+      "passing_yards": 229.5
     },
     "Tommy DeVito": {
-      "passing_yards": 174.5
+      "passing_yards": 172.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 2103,
+    "total_projections_returned": 2102,
     "matched_props": 95,
-    "excluded_goblin_demon_lines": 1805,
+    "excluded_goblin_demon_lines": 1803,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -257,5 +257,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-28T17:20:53.342865+00:00"
+  "fetched_at": "2026-12-28T17:40:52.468963+00:00"
 }
