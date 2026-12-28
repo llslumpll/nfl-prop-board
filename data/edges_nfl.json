@@ -1071,6 +1071,7 @@
    "fair": 0.575,
    "first_ev": 0.0315,
    "first_seen": "2026-12-27 21:01 UTC",
+   "hit": false,
    "home": "KC",
    "kalshi": "YES SF at 52%",
    "kickoff": "2026-12-27T21:25:00+00:00",
@@ -1082,7 +1083,8 @@
    "model_agrees": true,
    "ref": "FanDuel -146/+124",
    "side": "SF ML",
-   "status": "pending",
+   "status": "graded",
+   "units": -1.0,
    "week": 16
   },
   "spread|ARI @ NO: ARI +6.5": {
@@ -1093,6 +1095,7 @@
    "fair": 0.5,
    "first_ev": 0.0259,
    "first_seen": "2026-12-27 02:01 UTC",
+   "hit": false,
    "home": "NO",
    "kalshi": "NO NO by over 6.5 at 47%",
    "kickoff": "2026-12-27T18:00:00+00:00",
@@ -1104,7 +1107,8 @@
    "model_agrees": true,
    "ref": "FanDuel ARI +6.5",
    "side": "ARI +6.5",
-   "status": "pending",
+   "status": "graded",
+   "units": -1.0,
    "week": 16
   },
   "spread|SF @ KC: SF -2.5": {
@@ -1115,6 +1119,7 @@
    "fair": 0.5,
    "first_ev": 0.0259,
    "first_seen": "2026-12-27 21:20 UTC",
+   "hit": false,
    "home": "KC",
    "kalshi": "YES SF by over 2.5 at 47%",
    "kickoff": "2026-12-27T21:25:00+00:00",
@@ -1125,7 +1130,8 @@
    "model_agrees": false,
    "ref": "FanDuel SF -2.5",
    "side": "SF -2.5",
-   "status": "pending",
+   "status": "graded",
+   "units": -1.0,
    "week": 16
   },
   "total|TB @ ATL: OVER 42.5": {
@@ -1136,6 +1142,7 @@
    "fair": 0.5116,
    "first_ev": 0.0284,
    "first_seen": "2026-12-25 21:01 UTC",
+   "hit": false,
    "home": "ATL",
    "kalshi": "YES over 42.5 at 47%",
    "kickoff": "2026-12-27T18:00:00+00:00",
@@ -1147,7 +1154,8 @@
    "model_agrees": true,
    "ref": "FanDuel 42.5 (-115/-105)",
    "side": "OVER 42.5",
-   "status": "pending",
+   "status": "graded",
+   "units": -1.0,
    "week": 16
   }
  }

@@ -1594,6 +1594,7 @@
      "without": 4
     },
     {
+     "actual": 125,
      "bump": 615,
      "call": "OVER",
      "line": 75.5,
@@ -1601,7 +1602,7 @@
      "n_wo": 1,
      "now": 77.5,
      "player": "Sean Tucker",
-     "result": null,
+     "result": "hit",
      "short": "RUSH YDS",
      "stat": "rushing_yards",
      "with": 13,
@@ -1734,6 +1735,7 @@
    "out": "Drake Maye",
    "plays": [
     {
+     "actual": null,
      "bump": 166,
      "call": "OVER",
      "line": 22.5,
@@ -1741,13 +1743,14 @@
      "n_wo": 3,
      "now": 23.5,
      "player": "Eli Raridon",
-     "result": null,
+     "result": "void",
      "short": "REC YDS",
      "stat": "receiving_yards",
      "with": 25.7,
      "without": 68.3
     },
     {
+     "actual": 2,
      "bump": 10,
      "call": "OVER",
      "line": 3,
@@ -1755,13 +1758,14 @@
      "n_wo": 4,
      "now": 2.5,
      "player": "Hunter Henry",
-     "result": null,
+     "result": "miss",
      "short": "REC",
      "stat": "receptions",
      "with": 3.4,
      "without": 3.8
     },
     {
+     "actual": 25,
      "bump": 96,
      "call": "OVER",
      "line": 69.5,
@@ -1769,7 +1773,7 @@
      "n_wo": 4,
      "now": 62.5,
      "player": "Rhamondre Stevenson",
-     "result": null,
+     "result": "miss",
      "short": "RUSH YDS",
      "stat": "rushing_yards",
      "with": 40.3,
@@ -1800,6 +1804,7 @@
      "without": 2.7
     },
     {
+     "actual": 49,
      "bump": 395,
      "call": "OVER",
      "line": 193.5,
@@ -1807,7 +1812,7 @@
      "n_wo": 4,
      "now": 174.5,
      "player": "Tommy DeVito",
-     "result": null,
+     "result": "miss",
      "short": "PASS YDS",
      "stat": "passing_yards",
      "with": 44,
@@ -1991,6 +1996,7 @@
      "without": 46.5
     },
     {
+     "actual": null,
      "bump": 16,
      "call": "OVER",
      "line": 22.5,
@@ -1998,13 +2004,14 @@
      "n_wo": 7,
      "now": 23.5,
      "player": "Eli Raridon",
-     "result": null,
+     "result": "void",
      "short": "REC YDS",
      "stat": "receiving_yards",
      "with": 33.2,
      "without": 38.6
     },
     {
+     "actual": 25,
      "bump": 55,
      "call": "OVER",
      "line": 69.5,
@@ -2012,7 +2019,7 @@
      "n_wo": 8,
      "now": 62.5,
      "player": "Rhamondre Stevenson",
-     "result": null,
+     "result": "miss",
      "short": "RUSH YDS",
      "stat": "rushing_yards",
      "with": 39,

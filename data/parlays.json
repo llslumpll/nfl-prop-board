@@ -4154,6 +4154,7 @@
    "ev": -0.235,
    "family": "ml",
    "good": false,
+   "graded": "2026-12-28 20:20 UTC",
    "id": "ml-4",
    "legs": [
     {
@@ -4183,6 +4184,7 @@
      "kind": "ml",
      "label": "JAX to win",
      "price": -215,
+     "result": "hit",
      "team": "JAX"
     },
     {
@@ -4197,6 +4199,7 @@
      "kind": "ml",
      "label": "TB to win",
      "price": -154,
+     "result": "hit",
      "team": "TB"
     },
     {
@@ -4211,14 +4214,17 @@
      "kind": "ml",
      "label": "NO to win",
      "price": -300,
+     "result": "hit",
      "team": "NO"
     }
    ],
    "locked": "2026-12-26 01:21 UTC",
    "name": "Moneyline",
+   "paid": 4.792,
    "size": 4,
    "stake": 0.25,
-   "status": "pending",
+   "status": "hit",
+   "units": 0.95,
    "updated": "2026-12-26 01:01 UTC",
    "week": 16
   },
@@ -4349,6 +4355,7 @@
    "ev": -0.15,
    "family": "props",
    "good": false,
+   "graded": "2026-12-28 20:20 UTC",
    "id": "props-4",
    "legs": [
     {
@@ -4369,6 +4376,7 @@
      "team": "DEN"
     },
     {
+     "actual": 5,
      "call": "UNDER",
      "chance": 0.54,
      "conf": 0.624,
@@ -4380,10 +4388,12 @@
      "n": 202,
      "player": "Zay Flowers",
      "projected": 4.8,
+     "result": "hit",
      "stat": "receptions",
      "team": "BAL"
     },
     {
+     "actual": 6,
      "call": "UNDER",
      "chance": 0.54,
      "conf": 0.5,
@@ -4395,6 +4405,7 @@
      "n": 202,
      "player": "Quentin Johnston",
      "projected": 2.9,
+     "result": "miss",
      "stat": "receptions",
      "team": "LAC"
     },
@@ -4420,7 +4431,8 @@
    "name": "Safest props",
    "size": 4,
    "stake": 0.25,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.25,
    "updated": "2026-12-25 17:41 UTC",
    "week": 16
   },
@@ -4430,9 +4442,11 @@
    "ev": 0.093,
    "family": "td",
    "good": true,
+   "graded": "2026-12-28 20:20 UTC",
    "id": "td-1",
    "legs": [
     {
+     "actual": 0,
      "chance": 0.667,
      "decimal": 1.639,
      "game": "KC@SF",
@@ -4442,6 +4456,7 @@
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
      "price": 0.61,
+     "result": "miss",
      "team": "SF"
     }
    ],
@@ -4449,7 +4464,8 @@
    "name": "Touchdowns",
    "size": 1,
    "stake": 0.5,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.5,
    "updated": "2026-12-27 21:21 UTC",
    "week": 16
   },
@@ -4459,9 +4475,11 @@
    "ev": 0.304,
    "family": "td",
    "good": true,
+   "graded": "2026-12-28 20:20 UTC",
    "id": "td-2",
    "legs": [
     {
+     "actual": 0,
      "chance": 0.667,
      "decimal": 1.639,
      "game": "KC@SF",
@@ -4471,6 +4489,7 @@
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
      "price": 0.61,
+     "result": "miss",
      "team": "SF"
     },
     {
@@ -4492,7 +4511,8 @@
    "name": "Touchdowns",
    "size": 2,
    "stake": 1.0,
-   "status": "pending",
+   "status": "miss",
+   "units": -1.0,
    "updated": "2026-12-26 21:21 UTC",
    "week": 16
   },
@@ -4502,9 +4522,11 @@
    "ev": 0.307,
    "family": "td",
    "good": true,
+   "graded": "2026-12-28 20:20 UTC",
    "id": "td-3",
    "legs": [
     {
+     "actual": 0,
      "chance": 0.667,
      "decimal": 1.639,
      "game": "KC@SF",
@@ -4514,6 +4536,7 @@
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
      "price": 0.61,
+     "result": "miss",
      "team": "SF"
     },
     {
@@ -4548,7 +4571,8 @@
    "name": "Touchdowns",
    "size": 3,
    "stake": 0.5,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.5,
    "updated": "2026-12-25 21:21 UTC",
    "week": 16
   },
@@ -4558,9 +4582,11 @@
    "ev": 0.52,
    "family": "td",
    "good": true,
+   "graded": "2026-12-28 20:20 UTC",
    "id": "td-4",
    "legs": [
     {
+     "actual": 0,
      "chance": 0.667,
      "decimal": 1.639,
      "game": "KC@SF",
@@ -4570,6 +4596,7 @@
      "label": "Christian McCaffrey anytime TD",
      "player": "Christian McCaffrey",
      "price": 0.61,
+     "result": "miss",
      "team": "SF"
     },
     {
@@ -4600,6 +4627,7 @@
      "team": "BUF"
     },
     {
+     "actual": 0,
      "chance": 0.593,
      "decimal": 1.961,
      "game": "BAL@CLE",
@@ -4609,6 +4637,7 @@
      "label": "Derrick Henry anytime TD",
      "player": "Derrick Henry",
      "price": 0.51,
+     "result": "miss",
      "team": "BAL"
     }
    ],
@@ -4616,7 +4645,8 @@
    "name": "Touchdowns",
    "size": 4,
    "stake": 0.25,
-   "status": "pending",
+   "status": "miss",
+   "units": -0.25,
    "updated": "2026-12-25 21:21 UTC",
    "week": 16
   }
