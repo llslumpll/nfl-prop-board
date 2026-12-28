@@ -64313,10 +64313,10 @@
     "stat": "receptions",
     "projected": 5.9,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 7.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -1.6,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Full Participation in Practice",
@@ -64326,7 +64326,13 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ],
+    "line_attached_at": "2026-12-28 15:01 UTC",
+    "line_attach_note": "Projection frozen 2026-12-26 15:29 UTC; this prizepicks line was first seen 2026-12-28 15:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Khalil Shakir|receptions|17": {
     "player": "Khalil Shakir",
@@ -66198,5 +66204,33 @@
     "actual": null,
     "hit": null,
     "graded_at": null
+  },
+  "Jaxon Smith-Njigba|receiving_yards|17": {
+    "player": "Jaxon Smith-Njigba",
+    "team": "SEA",
+    "opponent": "CAR",
+    "week": 17,
+    "stat": "receiving_yards",
+    "projected": 81.1,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 107.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -26.4,
+    "model_prob": 0.2794,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "worse",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2026-12-28 15:01 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   }
 }
