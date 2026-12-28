@@ -1,7 +1,7 @@
 {
   "props": {
     "Dak Prescott": {
-      "passing_yards": 263.5,
+      "passing_yards": 270.5,
       "rushing_yards": 12.5
     },
     "Trevor Lawrence": {
@@ -9,20 +9,20 @@
       "rushing_yards": 11.5
     },
     "CeeDee Lamb": {
-      "receiving_yards": 85.5,
+      "receiving_yards": 89.5,
       "receptions": 7
     },
     "Parker Washington": {
       "receiving_yards": 79.5,
       "receptions": 5
     },
+    "Bhayshul Tuten": {
+      "rushing_yards": 72.5,
+      "receiving_yards": 13.5
+    },
     "George Pickens": {
       "receiving_yards": 72.5,
       "receptions": 5.5
-    },
-    "Bhayshul Tuten": {
-      "rushing_yards": 69.5,
-      "receiving_yards": 13.5
     },
     "Javonte Williams": {
       "rushing_yards": 53.5,
@@ -37,7 +37,7 @@
       "receptions": 0.5
     },
     "Brenton Strange": {
-      "receiving_yards": 30.5
+      "receiving_yards": 29.5
     },
     "Ryan Flournoy": {
       "receiving_yards": 29.5,
@@ -124,9 +124,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 1224,
+    "total_projections_returned": 1225,
     "matched_props": 55,
-    "excluded_goblin_demon_lines": 990,
+    "excluded_goblin_demon_lines": 991,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -165,5 +165,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-28T00:40:52.270174+00:00"
+  "fetched_at": "2026-12-28T01:00:59.422238+00:00"
 }
