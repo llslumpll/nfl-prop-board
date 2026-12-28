@@ -63846,10 +63846,10 @@
     "stat": "receptions",
     "projected": 5.2,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 4.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 0.7,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Limited Participation in Practice"
@@ -63858,7 +63858,9 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "line_attached_at": "2026-12-28 21:01 UTC",
+    "line_attach_note": "Projection frozen 2026-12-26 01:57 UTC; this prizepicks line was first seen 2026-12-28 21:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Christian Watson|receptions|17": {
     "player": "Christian Watson",
@@ -66175,9 +66177,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Chase Brown|rushing_yards|17": {
     "player": "Chase Brown",
@@ -66423,7 +66423,6 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
       "highest_confidence"
     ]
   },
@@ -66676,8 +66675,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Eli Raridon|receiving_yards|17": {
@@ -66889,7 +66887,6 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
       "highest_confidence"
     ]
   },
@@ -67837,5 +67834,57 @@
     "graded_at": null,
     "market_prob": 12.0,
     "td_rule": "scoring"
+  },
+  "Kyle McCord|passing_yards|17": {
+    "player": "Kyle McCord",
+    "team": "MIA",
+    "opponent": "BUF",
+    "week": 17,
+    "stat": "passing_yards",
+    "projected": 226.0,
+    "tier_at_freeze": "Moderate 2026 sample",
+    "market_line": 170.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 55.5,
+    "model_prob": 0.7418,
+    "signals": {
+      "opponent_recent_form": "worse"
+    },
+    "frozen_at": "2026-12-28 21:01 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
+  },
+  "Ollie Gordon II|rushing_yards|17": {
+    "player": "Ollie Gordon II",
+    "team": "MIA",
+    "opponent": "BUF",
+    "week": 17,
+    "stat": "rushing_yards",
+    "projected": 22.6,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 48.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -25.9,
+    "model_prob": 0.0524,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-28 21:01 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   }
 }
