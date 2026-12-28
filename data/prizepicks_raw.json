@@ -65,7 +65,7 @@
       "receiving_yards": 89.5
     },
     "Zay Flowers": {
-      "receiving_yards": 74.5
+      "receiving_yards": 75.5
     },
     "Tee Higgins": {
       "receiving_yards": 65.5,
@@ -118,7 +118,7 @@
       "receiving_yards": 8.5
     },
     "Ladd McConkey": {
-      "receiving_yards": 54.5,
+      "receiving_yards": 53.5,
       "receptions": 4.5
     },
     "Quentin Johnston": {
@@ -155,18 +155,19 @@
       "passing_yards": 240.5
     },
     "Sam Darnold": {
-      "passing_yards": 222.5
+      "passing_yards": 221.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 1467,
+    "total_projections_returned": 1582,
     "matched_props": 71,
-    "excluded_goblin_demon_lines": 1267,
+    "excluded_goblin_demon_lines": 1377,
     "sample_stat_types_seen": [
       "anytime tds",
+      "anytime tds (combo)",
       "completion percentage",
       "completions in first 10 pass attempts",
       "consecutive pass completions",
@@ -194,8 +195,7 @@
       "punts (combo)",
       "punts inside 20",
       "quarters with 25+ pass yards",
-      "rec targets",
-      "receiving yards"
+      "rec targets"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -203,5 +203,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-28T14:20:50.871323+00:00"
+  "fetched_at": "2026-12-28T14:40:50.721306+00:00"
 }
