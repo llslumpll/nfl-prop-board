@@ -320,29 +320,31 @@
     },
     "Kyle McCord": {
       "passing_yards": 170.5,
-      "rushing_yards": 10.5
+      "rushing_yards": 11.5
     },
     "James Cook III": {
       "rushing_yards": 95.5,
-      "receiving_yards": 8.5
+      "receiving_yards": 8.5,
+      "receptions": 2.5
     },
     "DJ Moore": {
       "receiving_yards": 53.5,
       "receptions": 4.5
     },
-    "Ollie Gordon II": {
-      "rushing_yards": 48.5,
-      "receiving_yards": 14.5,
-      "receptions": 2.5
-    },
     "Khalil Shakir": {
       "receiving_yards": 47.5
+    },
+    "Ollie Gordon II": {
+      "rushing_yards": 47.5,
+      "receiving_yards": 14.5,
+      "receptions": 2.5
     },
     "Caleb Douglas": {
       "receiving_yards": 47.5
     },
     "Dalton Kincaid": {
-      "receiving_yards": 41.5
+      "receiving_yards": 41.5,
+      "receptions": 3.5
     },
     "Keon Coleman": {
       "receiving_yards": 29.5
@@ -351,11 +353,11 @@
       "receiving_yards": 26.5
     },
     "Greg Dulcich": {
-      "receiving_yards": 23.5
+      "receiving_yards": 24.5
     },
     "Ty Johnson": {
       "receiving_yards": 13.5,
-      "rushing_yards": 3.5
+      "rushing_yards": 0.5
     },
     "Kevin Coleman Jr.": {
       "receiving_yards": 11.5
@@ -619,31 +621,45 @@
       "rushing_yards": 12.5
     },
     "Matthew Golden": {
-      "receiving_yards": 76.5
+      "receiving_yards": 76.5,
+      "receptions": 4.5
     },
     "Christian Watson": {
       "receiving_yards": 73.5
     },
     "Josh Jacobs": {
-      "rushing_yards": 58.5
+      "rushing_yards": 58.5,
+      "receiving_yards": 17.5
     },
     "Nico Collins": {
       "receiving_yards": 55.5
+    },
+    "Woody Marks": {
+      "rushing_yards": 44.5,
+      "receiving_yards": 11.5
     },
     "Marvin Harrison Jr.": {
       "receiving_yards": 40.5
     },
     "Savion Williams": {
-      "receiving_yards": 39.5
+      "receiving_yards": 39.5,
+      "rushing_yards": 4.5,
+      "receptions": 3.5
+    },
+    "Jonnu Smith": {
+      "receiving_yards": 22.5
+    },
+    "Dalton Schultz": {
+      "receiving_yards": 21.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 3617,
-    "matched_props": 284,
-    "excluded_goblin_demon_lines": 3113,
+    "total_projections_returned": 3823,
+    "matched_props": 294,
+    "excluded_goblin_demon_lines": 3307,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -682,5 +698,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-28T21:55:04.694823+00:00"
+  "fetched_at": "2026-12-28T22:00:57.674088+00:00"
 }
