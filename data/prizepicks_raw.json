@@ -28,7 +28,7 @@
     },
     "Cam Skattebo": {
       "rushing_yards": 49.5,
-      "receiving_yards": 8.5,
+      "receiving_yards": 9.5,
       "receptions": 1.5
     },
     "Sam LaPorta": {
@@ -54,15 +54,15 @@
       "receptions": 0.5
     },
     "Joe Burrow": {
-      "passing_yards": 285.5,
+      "passing_yards": 286.5,
       "rushing_yards": 6.5
     },
     "Jacoby Brissett": {
       "passing_yards": 238.5,
-      "rushing_yards": 6.5
+      "rushing_yards": 7.5
     },
     "Ja'Marr Chase": {
-      "receiving_yards": 88.5
+      "receiving_yards": 89.5
     },
     "Zay Flowers": {
       "receiving_yards": 74.5
@@ -87,25 +87,25 @@
     },
     "Justice Hill": {
       "rushing_yards": 32.5,
-      "receiving_yards": 15.5,
+      "receiving_yards": 14.5,
       "receptions": 2.5
     },
     "Mark Andrews": {
-      "receiving_yards": 25.5
+      "receiving_yards": 26.5
     },
     "Mike Gesicki": {
-      "receiving_yards": 23.5
+      "receiving_yards": 22.5
     },
     "Patrick Mahomes": {
       "passing_yards": 242.5,
       "rushing_yards": 9.5
     },
     "Justin Herbert": {
-      "passing_yards": 218.5,
+      "passing_yards": 217.5,
       "rushing_yards": 23.5
     },
     "Kenneth Walker III": {
-      "rushing_yards": 83.5,
+      "rushing_yards": 82.5,
       "receiving_yards": 15.5,
       "receptions": 2.5
     },
@@ -118,7 +118,7 @@
       "receiving_yards": 8.5
     },
     "Ladd McConkey": {
-      "receiving_yards": 53.5,
+      "receiving_yards": 54.5,
       "receptions": 4.5
     },
     "Quentin Johnston": {
@@ -132,14 +132,14 @@
       "receiving_yards": 39.5
     },
     "David Njoku": {
-      "receiving_yards": 25.5
+      "receiving_yards": 23.5
     },
     "Charlie Kolar": {
       "receiving_yards": 21.5
     },
     "Emmett Johnson": {
       "rushing_yards": 15.5,
-      "receiving_yards": 11.5
+      "receiving_yards": 10.5
     },
     "Cyrus Allen": {
       "receiving_yards": 14.5
@@ -150,15 +150,21 @@
     },
     "Xavier Worthy": {
       "receiving_yards": 9.5
+    },
+    "Bryce Young": {
+      "passing_yards": 240.5
+    },
+    "Sam Darnold": {
+      "passing_yards": 222.5
     }
   },
   "error": null,
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 1393,
-    "matched_props": 69,
-    "excluded_goblin_demon_lines": 1194,
+    "total_projections_returned": 1467,
+    "matched_props": 71,
+    "excluded_goblin_demon_lines": 1267,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -197,5 +203,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-28T14:01:13.282728+00:00"
+  "fetched_at": "2026-12-28T14:20:50.871323+00:00"
 }
