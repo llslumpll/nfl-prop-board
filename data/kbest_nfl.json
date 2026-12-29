@@ -501,7 +501,7 @@
    ]
   },
   "17": {
-   "built": "2026-12-29 21:01 UTC",
+   "built": "2026-12-29 21:21 UTC",
    "legs": [
     {
      "ask": 0.68,
@@ -520,6 +520,25 @@
      "series": "KXNFLRECYDS",
      "stat": "recyd",
      "ticker": "KXNFLRECYDS-26DEC31BALCIN-CINJCHASE1-70",
+     "week": 17
+    },
+    {
+     "ask": 0.63,
+     "avg5": 47.4,
+     "bid": 0.59,
+     "edge": 0.0599,
+     "est": 0.6899,
+     "event": "KXNFLRSHYDS-26DEC31BALCIN",
+     "g": 15,
+     "game": "BALCIN",
+     "kickoff": "2027-01-01T01:15:00Z",
+     "l5": 0.4,
+     "player": "Samaje Perine",
+     "proj": 18.5,
+     "rung": 29.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-26DEC31BALCIN-CINSPERINE34-30",
      "week": 17
     },
     {
@@ -542,11 +561,11 @@
      "week": 17
     },
     {
-     "ask": 0.69,
+     "ask": 0.68,
      "avg5": 1,
-     "bid": 0.36,
+     "bid": 0.58,
      "edge": 0.0603,
-     "est": 0.7503,
+     "est": 0.7403,
      "event": "KXNFLTD-27JAN03NYGDAL",
      "g": 15,
      "game": "NYGDAL",
@@ -558,25 +577,6 @@
      "series": "KXNFLTD",
      "stat": "td",
      "ticker": "KXNFLTD-27JAN03NYGDAL-DALJWILLIAMS33-1",
-     "week": 17
-    },
-    {
-     "ask": 0.6,
-     "avg5": 0.6,
-     "bid": 0.5,
-     "edge": 0.0603,
-     "est": 0.6603,
-     "event": "KXNFLTD-27JAN03LARTB",
-     "g": 15,
-     "game": "LARTB",
-     "kickoff": "2027-01-03T18:00:00Z",
-     "l5": 0.6,
-     "player": "Blake Corum",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-27JAN03LARTB-LARBCORUM24-1",
      "week": 17
     },
     {
@@ -909,8 +909,8 @@
    "quote_est": 3.02
   },
   "17": {
-   "built": "2026-12-29 21:01 UTC",
-   "chance": 0.4069,
+   "built": "2026-12-29 21:21 UTC",
+   "chance": 0.4015,
    "legs": [
     {
      "ask": 0.68,
@@ -951,11 +951,11 @@
      "week": 17
     },
     {
-     "ask": 0.69,
+     "ask": 0.68,
      "avg5": 1,
-     "bid": 0.36,
+     "bid": 0.58,
      "edge": 0.0603,
-     "est": 0.7503,
+     "est": 0.7403,
      "event": "KXNFLTD-27JAN03NYGDAL",
      "g": 15,
      "game": "NYGDAL",
@@ -970,8 +970,8 @@
      "week": 17
     }
    ],
-   "pays_k": 3.28,
-   "quote_est": 3.0
+   "pays_k": 3.33,
+   "quote_est": 3.05
   }
  }
 }
