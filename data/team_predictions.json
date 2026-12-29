@@ -16799,8 +16799,15 @@
     "reason": "Real net-points-per-game model projects a +5.7-point margin and a 49.1 total. DET's real offensive EPA/play (+0.13) against NYG's real defensive EPA/play allowed (+0.03) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. DET is carrying real, meaningfully more Out/Doubtful designations than NYG this week -- a real health edge favoring NYG.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 17,
+      "away_score": 10,
+      "winner": "HOME"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "NYG@DET|team_spread|16": {
     "away_team": "NYG",
@@ -16821,8 +16828,15 @@
     "reason": "Real net-points-per-game model projects a +5.7-point margin and a 49.1 total. DET's real offensive EPA/play (+0.13) against NYG's real defensive EPA/play allowed (+0.03) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. DET is carrying real, meaningfully more Out/Doubtful designations than NYG this week -- a real health edge favoring NYG. FanDuel's real line is adjacent to the 7-point key number -- a single common scoring play flips who covers.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 17,
+      "away_score": 10,
+      "actual_margin": 7
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "NYG@DET|team_total|16": {
     "away_team": "NYG",
@@ -16843,8 +16857,15 @@
     "reason": "Real net-points-per-game model projects a +5.7-point margin and a 49.1 total. DET's real offensive EPA/play (+0.13) against NYG's real defensive EPA/play allowed (+0.03) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. DET is carrying real, meaningfully more Out/Doubtful designations than NYG this week -- a real health edge favoring NYG.",
     "frozen_at": "2026-12-16 06:49 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 17,
+      "away_score": 10,
+      "actual_total": 27
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "BAL@CIN|team_moneyline|17": {
     "away_team": "BAL",
