@@ -4697,7 +4697,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-29 18:01 UTC",
+   "updated": "2026-12-29 18:21 UTC",
    "week": 17
   },
   "ml-3": {
@@ -4755,7 +4755,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-29 18:01 UTC",
+   "updated": "2026-12-29 18:21 UTC",
    "week": 17
   },
   "ml-4": {
@@ -4827,7 +4827,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-29 18:01 UTC",
+   "updated": "2026-12-29 18:21 UTC",
    "week": 17
   },
   "props-2": {
@@ -4873,7 +4873,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-29 18:01 UTC",
+   "updated": "2026-12-29 18:21 UTC",
    "week": 17
   },
   "props-3": {
@@ -4934,7 +4934,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-29 18:01 UTC",
+   "updated": "2026-12-29 18:21 UTC",
    "week": 17
   },
   "props-4": {
@@ -5010,7 +5010,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-29 18:01 UTC",
+   "updated": "2026-12-29 18:21 UTC",
    "week": 17
   },
   "td-1": {
@@ -5038,13 +5038,13 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-29 18:01 UTC",
+   "updated": "2026-12-29 18:21 UTC",
    "week": 17
   },
   "td-2": {
-   "chance": 0.2983,
-   "decimal": 4.726,
-   "ev": 0.41,
+   "chance": 0.3516,
+   "decimal": 8.361,
+   "ev": 1.94,
    "family": "td",
    "good": true,
    "id": "td-2",
@@ -5062,29 +5062,29 @@
      "team": "BAL"
     },
     {
-     "chance": 0.503,
-     "decimal": 2.174,
-     "game": "BAL@CIN",
+     "chance": 0.593,
+     "decimal": 3.846,
+     "game": "LA@TB",
      "good": true,
-     "kickoff": "2027-01-01T01:15:00+00:00",
+     "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
-     "label": "Tee Higgins anytime TD",
-     "player": "Tee Higgins",
-     "price": 0.46,
-     "team": "CIN"
+     "label": "Kyren Williams anytime TD",
+     "player": "Kyren Williams",
+     "price": 0.26,
+     "team": "LA"
     }
    ],
    "name": "Touchdowns",
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-29 18:01 UTC",
+   "updated": "2026-12-29 18:21 UTC",
    "week": 17
   },
   "td-3": {
-   "chance": 0.1172,
-   "decimal": 13.13,
-   "ev": 0.539,
+   "chance": 0.1769,
+   "decimal": 18.177,
+   "ev": 2.215,
    "family": "td",
    "good": true,
    "id": "td-3",
@@ -5102,6 +5102,18 @@
      "team": "BAL"
     },
     {
+     "chance": 0.593,
+     "decimal": 3.846,
+     "game": "LA@TB",
+     "good": true,
+     "kickoff": "2027-01-03T18:00:00+00:00",
+     "kind": "td",
+     "label": "Kyren Williams anytime TD",
+     "player": "Kyren Williams",
+     "price": 0.26,
+     "team": "LA"
+    },
+    {
      "chance": 0.503,
      "decimal": 2.174,
      "game": "BAL@CIN",
@@ -5112,31 +5124,19 @@
      "player": "Tee Higgins",
      "price": 0.46,
      "team": "CIN"
-    },
-    {
-     "chance": 0.393,
-     "decimal": 2.778,
-     "game": "KC@LAC",
-     "good": true,
-     "kickoff": "2027-01-03T01:00:00+00:00",
-     "kind": "td",
-     "label": "Omarion Hampton anytime TD",
-     "player": "Omarion Hampton",
-     "price": 0.36,
-     "team": "LAC"
     }
    ],
    "name": "Touchdowns",
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-29 18:01 UTC",
+   "updated": "2026-12-29 18:21 UTC",
    "week": 17
   },
   "td-4": {
-   "chance": 0.0461,
-   "decimal": 57.087,
-   "ev": 1.63,
+   "chance": 0.089,
+   "decimal": 39.517,
+   "ev": 2.516,
    "family": "td",
    "good": true,
    "id": "td-4",
@@ -5154,6 +5154,18 @@
      "team": "BAL"
     },
     {
+     "chance": 0.593,
+     "decimal": 3.846,
+     "game": "LA@TB",
+     "good": true,
+     "kickoff": "2027-01-03T18:00:00+00:00",
+     "kind": "td",
+     "label": "Kyren Williams anytime TD",
+     "player": "Kyren Williams",
+     "price": 0.26,
+     "team": "LA"
+    },
+    {
      "chance": 0.503,
      "decimal": 2.174,
      "game": "BAL@CIN",
@@ -5166,35 +5178,23 @@
      "team": "CIN"
     },
     {
-     "chance": 0.393,
-     "decimal": 2.778,
-     "game": "KC@LAC",
+     "chance": 0.503,
+     "decimal": 2.174,
+     "game": "CAR@SEA",
      "good": true,
-     "kickoff": "2027-01-03T01:00:00+00:00",
+     "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
-     "label": "Omarion Hampton anytime TD",
-     "player": "Omarion Hampton",
-     "price": 0.36,
-     "team": "LAC"
-    },
-    {
-     "chance": 0.393,
-     "decimal": 4.348,
-     "game": "JAX@WAS",
-     "good": true,
-     "kickoff": "2027-01-02T21:30:00+00:00",
-     "kind": "td",
-     "label": "J.K. Dobbins anytime TD",
-     "player": "J.K. Dobbins",
-     "price": 0.23,
-     "team": "JAX"
+     "label": "Chuba Hubbard anytime TD",
+     "player": "Chuba Hubbard",
+     "price": 0.46,
+     "team": "CAR"
     }
    ],
    "name": "Touchdowns",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-29 18:01 UTC",
+   "updated": "2026-12-29 18:21 UTC",
    "week": 17
   }
  },
