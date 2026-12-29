@@ -501,7 +501,7 @@
    ]
   },
   "17": {
-   "built": "2026-12-29 18:30 UTC",
+   "built": "2026-12-29 18:41 UTC",
    "legs": [
     {
      "ask": 0.68,
@@ -542,25 +542,6 @@
      "week": 17
     },
     {
-     "ask": 0.69,
-     "avg5": 207.6,
-     "bid": 0.67,
-     "edge": 0.0439,
-     "est": 0.7339,
-     "event": "KXNFLPASSYDS-26DEC31BALCIN",
-     "g": 15,
-     "game": "BALCIN",
-     "kickoff": "2027-01-01T01:15:00Z",
-     "l5": 0.4,
-     "player": "Joe Burrow",
-     "proj": 285.9,
-     "rung": 249.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC31BALCIN-CINJBURROW9-250",
-     "week": 17
-    },
-    {
      "ask": 0.65,
      "avg5": 207.4,
      "bid": 0.55,
@@ -580,9 +561,28 @@
      "week": 17
     },
     {
+     "ask": 0.67,
+     "avg5": 48.4,
+     "bid": 0.41,
+     "edge": 0.0599,
+     "est": 0.7299,
+     "event": "KXNFLRSHYDS-27JAN03LARTB",
+     "g": 10,
+     "game": "LARTB",
+     "kickoff": "2027-01-03T18:00:00Z",
+     "l5": 0.4,
+     "player": "Sean Tucker",
+     "proj": 22.2,
+     "rung": 69.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-27JAN03LARTB-TBSTUCKER44-70",
+     "week": 17
+    },
+    {
      "ask": 0.74,
      "avg5": 117.8,
-     "bid": 0.45,
+     "bid": 0.47,
      "edge": 0.0473,
      "est": 0.7873,
      "event": "KXNFLRSHYDS-27JAN03LARTB",
@@ -909,8 +909,8 @@
    "quote_est": 3.02
   },
   "17": {
-   "built": "2026-12-29 18:30 UTC",
-   "chance": 0.3877,
+   "built": "2026-12-29 18:41 UTC",
+   "chance": 0.3895,
    "legs": [
     {
      "ask": 0.68,
@@ -932,65 +932,46 @@
      "week": 17
     },
     {
-     "ask": 0.58,
-     "avg5": 245.6,
-     "bid": 0.55,
-     "edge": 0.0646,
-     "est": 0.6446,
-     "event": "KXNFLPASSYDS-26DEC31BALCIN",
-     "g": 14,
-     "game": "BALCIN",
-     "kickoff": "2027-01-01T01:15:00Z",
-     "l5": 0.6,
-     "player": "Jacoby Brissett",
-     "proj": 195.6,
-     "rung": 224.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC31BALCIN-BALJBRISSETT7-225",
+     "ask": 0.67,
+     "avg5": 1.4,
+     "bid": 0.64,
+     "edge": 0.04,
+     "est": 0.71,
+     "event": "KXNFLTD-27JAN02KCLAC",
+     "g": 12,
+     "game": "KCLAC",
+     "kickoff": "2027-01-03T01:00:00Z",
+     "l5": 0.8,
+     "player": "Kenneth Walker III",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-27JAN02KCLAC-KCKWALKER9-1",
      "week": 17
     },
     {
-     "ask": 0.86,
-     "avg5": 65,
-     "bid": 0.78,
-     "edge": 0.0346,
-     "est": 0.8946,
-     "event": "KXNFLRSHYDS-27JAN02WASJAC",
-     "g": 13,
-     "game": "WASJAC",
-     "kickoff": "2027-01-02T21:30:00Z",
-     "l5": 1.0,
-     "player": "Bhayshul Tuten",
-     "proj": 32.2,
-     "rung": 24.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-27JAN02WASJAC-JACBTUTEN33-25",
-     "week": 17
-    },
-    {
-     "ask": 0.86,
-     "avg5": 76.4,
-     "bid": 0.54,
-     "edge": 0.0346,
-     "est": 0.8946,
-     "event": "KXNFLRSHYDS-27JAN03MINNYJ",
-     "g": 15,
-     "game": "MINNYJ",
+     "ask": 0.67,
+     "avg5": 48.4,
+     "bid": 0.41,
+     "edge": 0.0599,
+     "est": 0.7299,
+     "event": "KXNFLRSHYDS-27JAN03LARTB",
+     "g": 10,
+     "game": "LARTB",
      "kickoff": "2027-01-03T18:00:00Z",
-     "l5": 1.0,
-     "player": "Braelon Allen",
-     "proj": 31.2,
-     "rung": 29.5,
+     "l5": 0.4,
+     "player": "Sean Tucker",
+     "proj": 22.2,
+     "rung": 69.5,
      "series": "KXNFLRSHYDS",
      "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-27JAN03MINNYJ-NYJBALLEN0-30",
+     "ticker": "KXNFLRSHYDS-27JAN03LARTB-TBSTUCKER44-70",
      "week": 17
     }
    ],
-   "pays_k": 3.43,
-   "quote_est": 3.04
+   "pays_k": 3.28,
+   "quote_est": 3.0
   }
  }
 }
