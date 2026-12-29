@@ -501,7 +501,7 @@
    ]
   },
   "17": {
-   "built": "2026-12-29 20:41 UTC",
+   "built": "2026-12-29 21:00 UTC",
    "legs": [
     {
      "ask": 0.68,
@@ -523,25 +523,6 @@
      "week": 17
     },
     {
-     "ask": 0.63,
-     "avg5": 47.4,
-     "bid": 0.59,
-     "edge": 0.0599,
-     "est": 0.6899,
-     "event": "KXNFLRSHYDS-26DEC31BALCIN",
-     "g": 15,
-     "game": "BALCIN",
-     "kickoff": "2027-01-01T01:15:00Z",
-     "l5": 0.4,
-     "player": "Samaje Perine",
-     "proj": 18.5,
-     "rung": 29.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC31BALCIN-CINSPERINE34-30",
-     "week": 17
-    },
-    {
      "ask": 0.65,
      "avg5": 53.6,
      "bid": 0.55,
@@ -558,6 +539,25 @@
      "series": "KXNFLRECYDS",
      "stat": "recyd",
      "ticker": "KXNFLRECYDS-27JAN03MINNYJ-NYJOCOOPER11-20",
+     "week": 17
+    },
+    {
+     "ask": 0.69,
+     "avg5": 1,
+     "bid": 0.36,
+     "edge": 0.0603,
+     "est": 0.7503,
+     "event": "KXNFLTD-27JAN03NYGDAL",
+     "g": 15,
+     "game": "NYGDAL",
+     "kickoff": "2027-01-03T18:00:00Z",
+     "l5": 0.4,
+     "player": "Javonte Williams",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-27JAN03NYGDAL-DALJWILLIAMS33-1",
      "week": 17
     },
     {
@@ -909,8 +909,8 @@
    "quote_est": 3.02
   },
   "17": {
-   "built": "2026-12-29 20:41 UTC",
-   "chance": 0.398,
+   "built": "2026-12-29 21:00 UTC",
+   "chance": 0.4069,
    "legs": [
     {
      "ask": 0.68,
@@ -932,25 +932,6 @@
      "week": 17
     },
     {
-     "ask": 0.69,
-     "avg5": 207.6,
-     "bid": 0.66,
-     "edge": 0.0439,
-     "est": 0.7339,
-     "event": "KXNFLPASSYDS-26DEC31BALCIN",
-     "g": 15,
-     "game": "BALCIN",
-     "kickoff": "2027-01-01T01:15:00Z",
-     "l5": 0.4,
-     "player": "Joe Burrow",
-     "proj": 285.9,
-     "rung": 249.5,
-     "series": "KXNFLPASSYDS",
-     "stat": "passyd",
-     "ticker": "KXNFLPASSYDS-26DEC31BALCIN-CINJBURROW9-250",
-     "week": 17
-    },
-    {
      "ask": 0.65,
      "avg5": 53.6,
      "bid": 0.55,
@@ -967,6 +948,25 @@
      "series": "KXNFLRECYDS",
      "stat": "recyd",
      "ticker": "KXNFLRECYDS-27JAN03MINNYJ-NYJOCOOPER11-20",
+     "week": 17
+    },
+    {
+     "ask": 0.69,
+     "avg5": 1,
+     "bid": 0.36,
+     "edge": 0.0603,
+     "est": 0.7503,
+     "event": "KXNFLTD-27JAN03NYGDAL",
+     "g": 15,
+     "game": "NYGDAL",
+     "kickoff": "2027-01-03T18:00:00Z",
+     "l5": 0.4,
+     "player": "Javonte Williams",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-27JAN03NYGDAL-DALJWILLIAMS33-1",
      "week": 17
     }
    ],

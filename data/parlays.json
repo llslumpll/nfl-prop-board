@@ -4658,8 +4658,8 @@
  "17": {
   "ml-2": {
    "chance": 0.7983,
-   "decimal": 1.092,
-   "ev": -0.128,
+   "decimal": 1.104,
+   "ev": -0.119,
    "family": "ml",
    "good": false,
    "id": "ml-2",
@@ -4668,28 +4668,28 @@
      "away": "PHI",
      "call": "HOME",
      "chance": 0.896,
-     "decimal": 1.04,
+     "decimal": 1.045,
      "game": "PHI@SF",
      "good": false,
      "home": "SF",
      "kickoff": "2027-01-03T21:25:00+00:00",
      "kind": "ml",
      "label": "SF to win",
-     "price": -2500,
+     "price": -2200,
      "team": "SF"
     },
     {
      "away": "BUF",
      "call": "AWAY",
      "chance": 0.891,
-     "decimal": 1.05,
+     "decimal": 1.056,
      "game": "BUF@MIA",
      "good": false,
      "home": "MIA",
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "ml",
      "label": "BUF to win",
-     "price": -2000,
+     "price": -1800,
      "team": "BUF"
     }
    ],
@@ -4697,13 +4697,13 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-29 20:41 UTC",
+   "updated": "2026-12-29 21:00 UTC",
    "week": 17
   },
   "ml-3": {
    "chance": 0.4626,
-   "decimal": 1.953,
-   "ev": -0.096,
+   "decimal": 1.98,
+   "ev": -0.084,
    "family": "ml",
    "good": false,
    "id": "ml-3",
@@ -4712,42 +4712,42 @@
      "away": "KC",
      "call": "AWAY",
      "chance": 0.796,
-     "decimal": 1.256,
+     "decimal": 1.238,
      "game": "KC@LAC",
-     "good": true,
+     "good": false,
      "home": "LAC",
      "kickoff": "2027-01-03T01:00:00+00:00",
      "kind": "ml",
      "label": "KC to win",
-     "price": -390,
+     "price": -420,
      "team": "KC"
     },
     {
      "away": "WAS",
      "call": "HOME",
      "chance": 0.794,
-     "decimal": 1.278,
+     "decimal": 1.333,
      "game": "WAS@JAX",
      "good": true,
      "home": "JAX",
      "kickoff": "2027-01-02T21:30:00+00:00",
      "kind": "ml",
      "label": "JAX to win",
-     "price": -360,
+     "price": -300,
      "team": "JAX"
     },
     {
      "away": "BAL",
      "call": "HOME",
      "chance": 0.732,
-     "decimal": 1.217,
+     "decimal": 1.2,
      "game": "BAL@CIN",
      "good": false,
      "home": "CIN",
      "kickoff": "2027-01-01T01:15:00+00:00",
      "kind": "ml",
      "label": "CIN to win",
-     "price": -460,
+     "price": -500,
      "team": "CIN"
     }
    ],
@@ -4755,13 +4755,13 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-29 20:41 UTC",
+   "updated": "2026-12-29 21:00 UTC",
    "week": 17
   },
   "ml-4": {
    "chance": 0.1716,
-   "decimal": 4.833,
-   "ev": -0.17,
+   "decimal": 4.615,
+   "ev": -0.208,
    "family": "ml",
    "good": false,
    "id": "ml-4",
@@ -4770,56 +4770,56 @@
      "away": "IND",
      "call": "HOME",
      "chance": 0.692,
-     "decimal": 1.426,
+     "decimal": 1.385,
      "game": "IND@CLE",
      "good": false,
      "home": "CLE",
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "ml",
      "label": "CLE to win",
-     "price": -235,
+     "price": -260,
      "team": "CLE"
     },
     {
      "away": "HOU",
      "call": "HOME",
      "chance": 0.636,
-     "decimal": 1.532,
+     "decimal": 1.505,
      "game": "HOU@GB",
      "good": false,
      "home": "GB",
      "kickoff": "2027-01-05T01:15:00+00:00",
      "kind": "ml",
      "label": "GB to win",
-     "price": -188,
+     "price": -198,
      "team": "GB"
     },
     {
      "away": "DET",
      "call": "HOME",
      "chance": 0.625,
-     "decimal": 1.465,
+     "decimal": 1.476,
      "game": "DET@CHI",
      "good": false,
      "home": "CHI",
      "kickoff": "2027-01-03T21:25:00+00:00",
      "kind": "ml",
      "label": "CHI to win",
-     "price": -215,
+     "price": -210,
      "team": "CHI"
     },
     {
      "away": "LA",
      "call": "AWAY",
      "chance": 0.624,
-     "decimal": 1.51,
+     "decimal": 1.5,
      "game": "LA@TB",
      "good": false,
      "home": "TB",
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "ml",
      "label": "LA to win",
-     "price": -196,
+     "price": -200,
      "team": "LA"
     }
    ],
@@ -4827,7 +4827,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-29 20:41 UTC",
+   "updated": "2026-12-29 21:00 UTC",
    "week": 17
   },
   "props-2": {
@@ -4873,7 +4873,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-29 20:41 UTC",
+   "updated": "2026-12-29 21:00 UTC",
    "week": 17
   },
   "props-3": {
@@ -4934,7 +4934,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-29 20:41 UTC",
+   "updated": "2026-12-29 21:00 UTC",
    "week": 17
   },
   "props-4": {
@@ -5010,7 +5010,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-29 20:41 UTC",
+   "updated": "2026-12-29 21:00 UTC",
    "week": 17
   },
   "td-1": {
@@ -5038,7 +5038,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-29 20:41 UTC",
+   "updated": "2026-12-29 21:00 UTC",
    "week": 17
   },
   "td-2": {
@@ -5078,13 +5078,13 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-29 20:41 UTC",
+   "updated": "2026-12-29 21:00 UTC",
    "week": 17
   },
   "td-3": {
-   "chance": 0.1769,
-   "decimal": 14.77,
-   "ev": 1.613,
+   "chance": 0.1938,
+   "decimal": 21.23,
+   "ev": 3.113,
    "family": "td",
    "good": true,
    "id": "td-3",
@@ -5114,29 +5114,29 @@
      "team": "LA"
     },
     {
-     "chance": 0.503,
-     "decimal": 2.174,
-     "game": "BAL@CIN",
+     "chance": 0.551,
+     "decimal": 3.125,
+     "game": "DAL@NYG",
      "good": true,
-     "kickoff": "2027-01-01T01:15:00+00:00",
+     "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
-     "label": "Tee Higgins anytime TD",
-     "player": "Tee Higgins",
-     "price": 0.46,
-     "team": "CIN"
+     "label": "Cam Skattebo anytime TD",
+     "player": "Cam Skattebo",
+     "price": 0.32,
+     "team": "NYG"
     }
    ],
    "name": "Touchdowns",
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-29 20:41 UTC",
+   "updated": "2026-12-29 21:00 UTC",
    "week": 17
   },
   "td-4": {
-   "chance": 0.0695,
-   "decimal": 41.03,
-   "ev": 1.852,
+   "chance": 0.0975,
+   "decimal": 46.155,
+   "ev": 3.498,
    "family": "td",
    "good": true,
    "id": "td-4",
@@ -5166,6 +5166,18 @@
      "team": "LA"
     },
     {
+     "chance": 0.551,
+     "decimal": 3.125,
+     "game": "DAL@NYG",
+     "good": true,
+     "kickoff": "2027-01-03T18:00:00+00:00",
+     "kind": "td",
+     "label": "Cam Skattebo anytime TD",
+     "player": "Cam Skattebo",
+     "price": 0.32,
+     "team": "NYG"
+    },
+    {
      "chance": 0.503,
      "decimal": 2.174,
      "game": "BAL@CIN",
@@ -5176,25 +5188,13 @@
      "player": "Tee Higgins",
      "price": 0.46,
      "team": "CIN"
-    },
-    {
-     "chance": 0.393,
-     "decimal": 2.778,
-     "game": "KC@LAC",
-     "good": true,
-     "kickoff": "2027-01-03T01:00:00+00:00",
-     "kind": "td",
-     "label": "Omarion Hampton anytime TD",
-     "player": "Omarion Hampton",
-     "price": 0.36,
-     "team": "LAC"
     }
    ],
    "name": "Touchdowns",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-29 20:41 UTC",
+   "updated": "2026-12-29 21:00 UTC",
    "week": 17
   }
  },
