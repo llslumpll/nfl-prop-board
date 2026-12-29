@@ -4697,7 +4697,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-29 22:21 UTC",
+   "updated": "2026-12-29 22:41 UTC",
    "week": 17
   },
   "ml-3": {
@@ -4755,7 +4755,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-29 22:21 UTC",
+   "updated": "2026-12-29 22:41 UTC",
    "week": 17
   },
   "ml-4": {
@@ -4827,7 +4827,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-29 22:21 UTC",
+   "updated": "2026-12-29 22:41 UTC",
    "week": 17
   },
   "props-2": {
@@ -4873,7 +4873,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-29 22:21 UTC",
+   "updated": "2026-12-29 22:41 UTC",
    "week": 17
   },
   "props-3": {
@@ -4918,23 +4918,23 @@
      "call": "UNDER",
      "chance": 0.539,
      "conf": 0.5,
-     "game": "CAR@SEA",
-     "kickoff": "2027-01-03T18:00:00+00:00",
+     "game": "CHI@DET",
+     "kickoff": "2027-01-03T21:25:00+00:00",
      "kind": "prop",
-     "label": "Jaxon Smith-Njigba UNDER 7.5 REC",
-     "line": 7.5,
+     "label": "Luther Burden III UNDER 4 REC",
+     "line": 4.0,
      "n": 219,
-     "player": "Jaxon Smith-Njigba",
-     "projected": 5.9,
+     "player": "Luther Burden III",
+     "projected": 3.5,
      "stat": "receptions",
-     "team": "SEA"
+     "team": "CHI"
     }
    ],
    "name": "Safest props",
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-29 22:21 UTC",
+   "updated": "2026-12-29 22:41 UTC",
    "week": 17
   },
   "props-4": {
@@ -4979,6 +4979,21 @@
      "call": "UNDER",
      "chance": 0.539,
      "conf": 0.5,
+     "game": "CAR@SEA",
+     "kickoff": "2027-01-03T18:00:00+00:00",
+     "kind": "prop",
+     "label": "Jaxon Smith-Njigba UNDER 7.5 REC",
+     "line": 7.5,
+     "n": 219,
+     "player": "Jaxon Smith-Njigba",
+     "projected": 5.9,
+     "stat": "receptions",
+     "team": "SEA"
+    },
+    {
+     "call": "UNDER",
+     "chance": 0.539,
+     "conf": 0.5,
      "game": "LA@TB",
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "prop",
@@ -4989,28 +5004,13 @@
      "projected": 2.6,
      "stat": "receptions",
      "team": "LA"
-    },
-    {
-     "call": "UNDER",
-     "chance": 0.539,
-     "conf": 0.5,
-     "game": "CLE@IND",
-     "kickoff": "2027-01-03T18:00:00+00:00",
-     "kind": "prop",
-     "label": "Tyler Warren UNDER 4.5 REC",
-     "line": 4.5,
-     "n": 219,
-     "player": "Tyler Warren",
-     "projected": 4.3,
-     "stat": "receptions",
-     "team": "IND"
     }
    ],
    "name": "Safest props",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-29 22:21 UTC",
+   "updated": "2026-12-29 22:41 UTC",
    "week": 17
   },
   "td-1": {
@@ -5038,7 +5038,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-29 22:21 UTC",
+   "updated": "2026-12-29 22:41 UTC",
    "week": 17
   },
   "td-2": {
@@ -5078,13 +5078,13 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-29 22:21 UTC",
+   "updated": "2026-12-29 22:41 UTC",
    "week": 17
   },
   "td-3": {
    "chance": 0.1938,
-   "decimal": 17.419,
-   "ev": 2.375,
+   "decimal": 17.881,
+   "ev": 2.465,
    "family": "td",
    "good": true,
    "id": "td-3",
@@ -5115,14 +5115,14 @@
     },
     {
      "chance": 0.551,
-     "decimal": 2.564,
+     "decimal": 2.632,
      "game": "DAL@NYG",
      "good": true,
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
      "label": "Cam Skattebo anytime TD",
      "player": "Cam Skattebo",
-     "price": 0.39,
+     "price": 0.38,
      "team": "NYG"
     }
    ],
@@ -5130,13 +5130,13 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-29 22:21 UTC",
+   "updated": "2026-12-29 22:41 UTC",
    "week": 17
   },
   "td-4": {
    "chance": 0.0975,
-   "decimal": 37.869,
-   "ev": 2.691,
+   "decimal": 38.874,
+   "ev": 2.789,
    "family": "td",
    "good": true,
    "id": "td-4",
@@ -5167,14 +5167,14 @@
     },
     {
      "chance": 0.551,
-     "decimal": 2.564,
+     "decimal": 2.632,
      "game": "DAL@NYG",
      "good": true,
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
      "label": "Cam Skattebo anytime TD",
      "player": "Cam Skattebo",
-     "price": 0.39,
+     "price": 0.38,
      "team": "NYG"
     },
     {
@@ -5194,7 +5194,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-29 22:21 UTC",
+   "updated": "2026-12-29 22:41 UTC",
    "week": 17
   }
  },
