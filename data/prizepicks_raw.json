@@ -538,13 +538,24 @@
       "rushing_yards": 21.5
     },
     "Jahmyr Gibbs": {
-      "rushing_yards": 95.5
+      "rushing_yards": 95.5,
+      "receiving_yards": 30.5
+    },
+    "Amon-Ra St. Brown": {
+      "receiving_yards": 77.5,
+      "receptions": 6.5
     },
     "D'Andre Swift": {
-      "rushing_yards": 71.5
+      "rushing_yards": 71.5,
+      "receiving_yards": 19.5,
+      "receptions": 2.5
+    },
+    "Jameson Williams": {
+      "receiving_yards": 67.5
     },
     "Rome Odunze": {
-      "receiving_yards": 64.5
+      "receiving_yards": 64.5,
+      "receptions": 3.5
     },
     "Luther Burden III": {
       "receiving_yards": 50.5
@@ -552,8 +563,20 @@
     "Colston Loveland": {
       "receiving_yards": 38.5
     },
+    "Sam LaPorta": {
+      "receiving_yards": 36.5
+    },
+    "Kalif Raymond": {
+      "receiving_yards": 25.5
+    },
     "Salvon Ahmed": {
       "rushing_yards": 19.5
+    },
+    "Isaac TeSlaa": {
+      "receiving_yards": 13.5
+    },
+    "Sam Roush": {
+      "receiving_yards": 12.5
     },
     "Brock Purdy": {
       "passing_yards": 255.5,
@@ -599,14 +622,14 @@
       "receiving_yards": 56.5
     },
     "Jonah Coleman": {
-      "rushing_yards": 49.5,
+      "rushing_yards": 48.5,
       "receiving_yards": 11.5
     },
     "Jaylen Waddle": {
-      "receiving_yards": 38.5
+      "receiving_yards": 39.5
     },
     "RJ Harvey": {
-      "receiving_yards": 34.5,
+      "receiving_yards": 31.5,
       "rushing_yards": 20.5
     },
     "Hunter Henry": {
@@ -616,22 +639,22 @@
       "receiving_yards": 30.5
     },
     "Romeo Doubs": {
-      "receiving_yards": 22.5
+      "receiving_yards": 26.5
     },
     "Corey Kiner": {
       "rushing_yards": 21.5
     },
-    "Eli Raridon": {
-      "receiving_yards": 19.5
-    },
     "DeMario Douglas": {
       "receiving_yards": 18.5
     },
-    "Courtland Sutton": {
-      "receiving_yards": 11.5
+    "Eli Raridon": {
+      "receiving_yards": 17.5
     },
     "Evan Engram": {
-      "receiving_yards": 10.5
+      "receiving_yards": 12.5
+    },
+    "Courtland Sutton": {
+      "receiving_yards": 11.5
     },
     "Adam Trautman": {
       "receiving_yards": 8.5
@@ -645,14 +668,15 @@
       "rushing_yards": 11.5
     },
     "Christian Watson": {
-      "receiving_yards": 66.5
-    },
-    "Matthew Golden": {
-      "receiving_yards": 60.5
+      "receiving_yards": 66.5,
+      "receptions": 4.5
     },
     "Josh Jacobs": {
       "rushing_yards": 59.5,
       "receiving_yards": 17.5
+    },
+    "Matthew Golden": {
+      "receiving_yards": 58.5
     },
     "Nico Collins": {
       "receiving_yards": 53.5,
@@ -683,9 +707,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 4200,
-    "matched_props": 304,
-    "excluded_goblin_demon_lines": 3702,
+    "total_projections_returned": 4417,
+    "matched_props": 316,
+    "excluded_goblin_demon_lines": 3903,
     "sample_stat_types_seen": [
       "anytime tds",
       "completion percentage",
@@ -722,5 +746,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-29T12:41:04.319860+00:00"
+  "fetched_at": "2026-12-29T13:01:02.357809+00:00"
 }
