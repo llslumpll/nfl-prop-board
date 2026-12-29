@@ -134,3 +134,63 @@ All still DEAD END on history; OOS counts are far too small to say anything. Fav
 ### Next week
 Grade week 16: the 2000+ mile road underdogs, backup-QB first starts (CAR, TB), late-inactive teammate rungs. Re-run the Kalshi last-2-hour move test with weeks 12-16.
 Still untested: referee crews (2026 referee column blank), Kalshi passing rungs vs wind (needs a forecast source).
+
+## Dec 29, 2026: week 16 (OOS now weeks 14-16, 47 games)
+
+**Nothing CONFIRMED.** One new LEAD (Kalshi rungs that rose 3c+ in the last 2 hours: follow with YES). Referees and late-season bad teams: DEAD END.
+
+### Data notes
+- `kalshi_history_nfl.json` now has week 16 (5,886 rungs). Snapshots rebuilt with `kalshi_snaps.py` (2,559 snapshots, 6.6M quotes). Research run needs `pip install pyarrow polars`.
+- Beat-reporter posts through Dec 29 12:30 UTC (759 posts). nflverse still has no 2026 wind after week 4 and referees only for weeks 1-4, so wind and referee OOS can't be graded.
+- Week 16 favorites went 14-2 vs 10.3 expected (no-vig), which lifts every favorite-side number below.
+
+### 1. Trap factors, favorites, OOS weeks 14-16 (`grade_trap.py`, summary + 2-week blocks in `oos_wk16.py`)
+| Factor | OOS n | Won vs no-vig | vs paid | ROI | ATS | wk 14-15 / wk 16 |
+|---|---|---|---|---|---|---|
+| All favorites | 47 | 71.3% vs 66.6% (+4.7) | +2.0 | +3.4% | 22-23 | -4.8 / +23.1 |
+| Short rest | 6 | 66.7% vs 67.4% (-0.7) | -3.5 | -2.3% | 3-3 | -0.7 / none |
+| Opponent off bye | 4 | 75.0% vs 63.3% (+11.7) | +9.1 | +11.1% | 2-2 | +11.7 / none |
+| Letdown | 5 | 5-0 (+31.7) | +28.9 | +44.7% | 3-2 | +24.6 / +42.3 |
+| Lookahead | 20 | 70.0% vs 68.8% (+1.2) | -1.6 | -4.4% | 6-12 | -8.5 / +30.0 |
+| West coast 1 PM | 2 | 2-0 | | | 0-2 | |
+| Division road | 2 | 2-0 | | | 1-1 | |
+| 4+ win streak | 4 | 75.0% vs 73.0% (+2.0) | -1.0 | -8.3% | 2-2 | +20.3 / -52.9 |
+| Opponent off a 21+ loss | 6 | 6-0 (+24.3) | +21.2 | +28.7% | 2-4 | +22.0 / +29.0 |
+All still DEAD END on history (unchanged); OOS n too small. Re-checked with separate code from games.csv (47 games, 33.5 wins vs 31.3 expected).
+
+### 2. "WON / HITS above price" tags (`grade_pricetags.py`), points vs price paid, OOS weeks 14-16
+| Sample | History beat the price | History did not |
+|---|---|---|
+| Moneylines | 32.0% vs 45.3% (-13.3 +/-18.5, n 25) | 56.7% vs 54.6% (+2.2 +/-6.8, n 67) |
+| Kalshi sides | -1.4 +/-1.0 (n 5,528) | -0.9 +/-0.4 (n 24,352) |
+| Kalshi strict green tag | 59.6% vs 64.1% (-4.4 +/-9.1, n 57) | |
+- Verdict: **DEAD END** (third straight week). Bands that beat their price before still do no better, slightly worse.
+
+### 3. Beat-reporter timing (`grade_beat.py`, weeks 13-16)
+- Week 16: 21 QB/RB/WR/TE player-weeks with a pre-game OUT/inactive post; 8 also in `news.json`, reporters first in all 8, median 18.8 h earlier (mean 19.6 h).
+  All weeks 13-16: 75 player-weeks, 18 in news.json, reporters first in 15, median 19.0 h earlier (mean 22.3 h).
+- Teammates' rungs (10-90c) after the post, all weeks: +0.2c in 1 h, +0.2c in 4 h, +0.4c by kickoff (other teams +0.0c / +0.1c / +0.3c): priced.
+- Late posts (under 2 h to kickoff) watch item: week 16 had only 2 (Tank Dell, Kaleb Johnson), buy-teammates -11.7 (270 rungs). All weeks: 19 players,
+  teammates' rungs +0.6c in 1 h (others +0.0c), buy every teammate YES at the first ask after the post +3.2 (2,298 rungs) vs -6.8 (6,993 rungs) for earlier posts.
+  Still a watch item (19 players, correlated rungs), not a lead. Christmas-week Thursday/Friday games left few official-inactives posts.
+
+### 4. Earlier leads, OOS
+- **Favorite facing a backup QB's first start (weak LEAD):** first OOS games in week 16, both won and covered (CAR 16-6 at PIT, TB 26-9 at ATL; both 61% no-vig). OOS n 2.
+- **Road underdog traveling 2000+ miles (weak LEAD):** OOS n 1 (lost). No 2000+ mile road underdog in week 16.
+- **Wind 10+ mph unders (LEAD):** still ungradable (no 2026 wind data).
+
+### 5. New ideas (`ideas_wk16.py`, re-checked with separate code in `recheck_wk16.py`)
+- **Kalshi rung mid rose 3c+ from 2 h before kickoff to the last quote (<= 45 min before), buy YES at that last ask: LEAD.**
+  Weeks 12-14 +3.8 +/-9.7 (n 319, 36 games); weeks 15-16 +3.8 +/-9.3 (n 247, 31 games); all +3.8 (n 566), **+2.0 after Kalshi's taker fee**. By week -12.9, +6.2, +13.5, +8.9, +0.7;
+  2-week blocks -3.8, +11.7, +0.7, so NOT steady. Cheap rungs carry it (ask under 20c +8.7, n 115; 20-40c +6.1; 60c+ negative). The NO side of the same rungs is -5.1.
+  Correction: the week-14 run had weeks 12-14 at -0.2 (n 265); week 14 is now settled from Kalshi's own results and the snapshot rebuild is fuller (week 14: +7.3 -> +13.5).
+  Falls (3c+ down, either side) and 5c+ rises in weeks 12-14 (-0.9) don't hold: DEAD END. Only 5 weeks of snapshots; the 95% ranges include zero.
+- **Referee crews: DEAD END.** Walk-forward tags from all earlier seasons (ref with 32+ games): OVER refs (history 54%+ overs) +3.2 vs price (n 180, 2012-17) then -4.0 (n 264, 2018-25);
+  UNDER refs +0.9 then -3.0 (n 192 / 626); home-ATS refs -0.4 / -1.3; road-ATS refs -0.5 (n 333) then +2.1 (n 560). Refs' over rates are fairly stable between halves (corr +0.78, only 5 refs with 60+ games in both),
+  but the market prices it. 2026 OOS impossible (referees only for weeks 1-4).
+- **Late season (weeks 15+), bad teams (win% <= .35): DEAD END.** Favorite vs a bad team +3.8 vs paid (n 132) then -2.4 (n 158); the same in weeks 6-14 (+2.9 / -2.1), so not a late-season effect.
+  Bad underdog vs a .600+ team -10.1 / -2.0 (n 68 / 78). Bad home underdog -0.5 / -1.6. Bad-vs-bad favorite +20.3 / +8.3 but n 16 / 22 (too few; OOS 4-0).
+
+### Next week
+Grade week 17: Kalshi last-2-hour rises (new LEAD; watch the cheap-rung split and the fee), backup-QB first starts, 2000+ mile road underdogs, late inactives.
+Still untested: Kalshi passing rungs vs wind (needs a forecast source), short-week travel (Thursday after a road game), playoff-clinched teams resting starters (week 17-18).
