@@ -10,7 +10,7 @@
     },
     "Jahmyr Gibbs": {
       "rushing_yards": 104.5,
-      "receiving_yards": 33.5
+      "receiving_yards": 35.5
     },
     "Malik Nabers": {
       "receiving_yards": 74.5,
@@ -21,7 +21,7 @@
       "receptions": 6
     },
     "Jameson Williams": {
-      "receiving_yards": 63.5
+      "receiving_yards": 65.5
     },
     "Isaiah Likely": {
       "receiving_yards": 52.5
@@ -43,6 +43,13 @@
       "receiving_yards": 9.5,
       "receptions": 1.5
     },
+    "Sione Vaki": {
+      "rushing_yards": 18.5,
+      "receiving_yards": 3.5
+    },
+    "Cedrick Wilson Jr.": {
+      "receiving_yards": 13.5
+    },
     "Jalin Hyatt": {
       "receiving_yards": 3.5
     },
@@ -52,6 +59,10 @@
     "Tyler Conklin": {
       "receiving_yards": 0.5,
       "receptions": 0.5
+    },
+    "Theo Johnson": {
+      "receptions": 0.5,
+      "receiving_yards": 0.5
     },
     "Joe Burrow": {
       "passing_yards": 287.5,
@@ -707,9 +718,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 4280,
-    "matched_props": 320,
-    "excluded_goblin_demon_lines": 3728,
+    "total_projections_returned": 4303,
+    "matched_props": 325,
+    "excluded_goblin_demon_lines": 3746,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -748,5 +759,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-28T23:54:09.205438+00:00"
+  "fetched_at": "2026-12-29T00:00:58.204396+00:00"
 }
