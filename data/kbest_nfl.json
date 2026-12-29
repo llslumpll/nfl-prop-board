@@ -501,7 +501,7 @@
    ]
   },
   "17": {
-   "built": "2026-12-29 16:41 UTC",
+   "built": "2026-12-29 16:56 UTC",
    "legs": [
     {
      "ask": 0.63,
@@ -542,11 +542,11 @@
      "week": 17
     },
     {
-     "ask": 0.67,
+     "ask": 0.69,
      "avg5": 207.6,
-     "bid": 0.66,
+     "bid": 0.67,
      "edge": 0.0604,
-     "est": 0.7304,
+     "est": 0.7504,
      "event": "KXNFLPASSYDS-26DEC31BALCIN",
      "g": 15,
      "game": "BALCIN",
@@ -909,8 +909,8 @@
    "quote_est": 3.02
   },
   "17": {
-   "built": "2026-12-29 16:41 UTC",
-   "chance": 0.3901,
+   "built": "2026-12-29 16:56 UTC",
+   "chance": 0.3987,
    "legs": [
     {
      "ask": 0.68,
@@ -932,11 +932,11 @@
      "week": 17
     },
     {
-     "ask": 0.67,
+     "ask": 0.69,
      "avg5": 207.6,
-     "bid": 0.66,
+     "bid": 0.67,
      "edge": 0.0604,
-     "est": 0.7304,
+     "est": 0.7504,
      "event": "KXNFLPASSYDS-26DEC31BALCIN",
      "g": 15,
      "game": "BALCIN",
@@ -951,27 +951,27 @@
      "week": 17
     },
     {
-     "ask": 0.66,
-     "avg5": 1.4,
-     "bid": 0.64,
-     "edge": 0.0542,
-     "est": 0.7142,
-     "event": "KXNFLTD-27JAN02KCLAC",
-     "g": 12,
+     "ask": 0.65,
+     "avg5": 207.4,
+     "bid": 0.55,
+     "edge": 0.0604,
+     "est": 0.7104,
+     "event": "KXNFLPASSYDS-27JAN02KCLAC",
+     "g": 15,
      "game": "KCLAC",
      "kickoff": "2027-01-03T01:00:00Z",
-     "l5": 0.8,
-     "player": "Kenneth Walker III",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-27JAN02KCLAC-KCKWALKER9-1",
+     "l5": 0.4,
+     "player": "Patrick Mahomes",
+     "proj": 267.3,
+     "rung": 224.5,
+     "series": "KXNFLPASSYDS",
+     "stat": "passyd",
+     "ticker": "KXNFLPASSYDS-27JAN02KCLAC-KCPMAHOMES15-225",
      "week": 17
     }
    ],
-   "pays_k": 3.33,
-   "quote_est": 3.05
+   "pays_k": 3.28,
+   "quote_est": 3.0
   }
  }
 }
