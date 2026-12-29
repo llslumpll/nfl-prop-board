@@ -63924,10 +63924,10 @@
     "stat": "receptions",
     "projected": 3.5,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 4.0,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -0.5,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Full Participation in Practice"
@@ -63936,7 +63936,9 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "line_attached_at": "2026-12-29 22:21 UTC",
+    "line_attach_note": "Projection frozen 2026-12-26 01:57 UTC; this prizepicks line was first seen 2026-12-29 22:21 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Josh Allen|any_td|17": {
     "player": "Josh Allen",
@@ -65725,10 +65727,10 @@
     "stat": "receptions",
     "projected": 5.7,
     "tier_at_freeze": "Established (2026 sample)",
-    "market_line": null,
-    "market_source": null,
-    "call": null,
-    "edge": null,
+    "market_line": 7.0,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -1.3,
     "model_prob": null,
     "signals": {
       "injury_flagged": "Limited Participation in Practice"
@@ -65737,7 +65739,13 @@
     "graded": false,
     "actual": null,
     "hit": null,
-    "graded_at": null
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ],
+    "line_attached_at": "2026-12-29 22:21 UTC",
+    "line_attach_note": "Projection frozen 2026-12-27 15:51 UTC; this prizepicks line was first seen 2026-12-29 22:21 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
   "Pat Freiermuth|receptions|16": {
     "player": "Pat Freiermuth",
@@ -65809,8 +65817,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ],
     "line_attached_at": "2026-12-29 16:21 UTC",
     "line_attach_note": "Projection frozen 2026-12-27 15:51 UTC; this prizepicks line was first seen 2026-12-29 16:21 UTC, before kickoff. Call set from the frozen projection vs this line."
@@ -66483,7 +66490,8 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value"
+      "best_value",
+      "highest_confidence"
     ]
   },
   "Savion Williams|receiving_yards|17": {
@@ -66758,9 +66766,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Rashee Rice|receptions|17": {
     "player": "Rashee Rice",
@@ -66835,8 +66841,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Quentin Johnston|receptions|17": {
