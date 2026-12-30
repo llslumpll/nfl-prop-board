@@ -40,7 +40,7 @@
     },
     "Samaje Perine": {
       "rushing_yards": 35.5,
-      "receiving_yards": 10.5,
+      "receiving_yards": 9.5,
       "receptions": 2
     },
     "Mark Andrews": {
@@ -103,8 +103,7 @@
       "receptions": 0.5
     },
     "Chig Okonkwo": {
-      "receiving_yards": 31.5,
-      "receptions": 3.5
+      "receiving_yards": 31.5
     },
     "Austin Ekeler": {
       "rushing_yards": 14.5,
@@ -239,7 +238,7 @@
     },
     "Jordan Mason": {
       "rushing_yards": 44.5,
-      "receiving_yards": 1.5
+      "receiving_yards": 2.5
     },
     "Jordan Addison": {
       "receiving_yards": 41.5,
@@ -291,13 +290,14 @@
       "receiving_yards": 53.5,
       "receptions": 4.5
     },
+    "Caleb Douglas": {
+      "receiving_yards": 46.5,
+      "receptions": 4.5
+    },
     "Ollie Gordon II": {
       "rushing_yards": 44.5,
       "receiving_yards": 14.5,
       "receptions": 2.5
-    },
-    "Caleb Douglas": {
-      "receiving_yards": 44.5
     },
     "Dalton Kincaid": {
       "receiving_yards": 40.5,
@@ -310,7 +310,7 @@
       "receiving_yards": 25.5
     },
     "Greg Dulcich": {
-      "receiving_yards": 22.5
+      "receiving_yards": 24.5
     },
     "Ty Johnson": {
       "receiving_yards": 13.5,
@@ -424,8 +424,7 @@
       "receiving_yards": 22.5
     },
     "Chris Godwin Jr.": {
-      "receiving_yards": 18.5,
-      "receptions": 2.5
+      "receiving_yards": 18.5
     },
     "Josh Williams": {
       "receiving_yards": 13.5,
@@ -487,6 +486,12 @@
       "passing_yards": 217.5,
       "rushing_yards": 7.5
     },
+    "CeeDee Lamb": {
+      "receiving_yards": 89.5
+    },
+    "George Pickens": {
+      "receiving_yards": 89.5
+    },
     "Malik Nabers": {
       "receiving_yards": 73.5,
       "receptions": 6
@@ -508,8 +513,13 @@
       "rushing_yards": 41.5,
       "receiving_yards": 10.5
     },
+    "Malachi Fields": {
+      "receiving_yards": 28.5,
+      "receptions": 2.5
+    },
     "Tyler Goodson": {
-      "rushing_yards": 22.5
+      "rushing_yards": 22.5,
+      "receiving_yards": 2.5
     },
     "Spencer Rattler": {
       "passing_yards": 238.5,
@@ -528,7 +538,7 @@
       "receptions": 5.5
     },
     "Bijan Robinson": {
-      "rushing_yards": 72.5,
+      "rushing_yards": 71.5,
       "receiving_yards": 21.5,
       "receptions": 3.5
     },
@@ -598,7 +608,7 @@
       "receptions": 3.5
     },
     "Tre Tucker": {
-      "receiving_yards": 28.5
+      "receiving_yards": 29.5
     },
     "Reggie Virgil": {
       "receiving_yards": 28.5,
@@ -663,7 +673,7 @@
       "receiving_yards": 10.5
     },
     "Zavion Thomas": {
-      "receiving_yards": 8.5
+      "receiving_yards": 7.5
     },
     "Brock Purdy": {
       "passing_yards": 255.5,
@@ -700,7 +710,7 @@
     },
     "Tommy DeVito": {
       "passing_yards": 175.5,
-      "rushing_yards": 11.5
+      "rushing_yards": 10.5
     },
     "Rhamondre Stevenson": {
       "rushing_yards": 63.5,
@@ -817,9 +827,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 5982,
-    "matched_props": 392,
-    "excluded_goblin_demon_lines": 5018,
+    "total_projections_returned": 6080,
+    "matched_props": 396,
+    "excluded_goblin_demon_lines": 5105,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -858,5 +868,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-30T02:01:08.789260+00:00"
+  "fetched_at": "2026-12-30T02:21:03.515904+00:00"
 }
