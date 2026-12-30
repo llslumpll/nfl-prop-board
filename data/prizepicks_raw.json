@@ -330,22 +330,21 @@
       "passing_yards": 219.5,
       "rushing_yards": 20.5
     },
-    "Anthony Richardson Sr.": {
-      "passing_yards": 166.5,
-      "rushing_yards": 49.5
-    },
-    "Jonathan Taylor": {
-      "rushing_yards": 56.5,
-      "receiving_yards": 19.5,
-      "receptions": 3
-    },
     "Harold Fannin Jr.": {
       "receiving_yards": 56.5,
       "receptions": 5.5
     },
+    "Jonathan Taylor": {
+      "rushing_yards": 54.5,
+      "receiving_yards": 19.5,
+      "receptions": 3
+    },
     "Tyler Warren": {
       "receiving_yards": 51.5,
       "receptions": 4.5
+    },
+    "Anthony Richardson Sr.": {
+      "rushing_yards": 49.5
     },
     "Quinshon Judkins": {
       "rushing_yards": 44.5,
@@ -369,7 +368,7 @@
       "receptions": 2.5
     },
     "Laquon Treadwell": {
-      "receiving_yards": 21.5,
+      "receiving_yards": 22.5,
       "receptions": 2
     },
     "Seth McGowan": {
@@ -493,7 +492,7 @@
       "receiving_yards": 87.5
     },
     "Malik Nabers": {
-      "receiving_yards": 74.5,
+      "receiving_yards": 75.5,
       "receptions": 6
     },
     "Javonte Williams": {
@@ -694,7 +693,7 @@
     },
     "George Kittle": {
       "receiving_yards": 54.5,
-      "receptions": 4.5
+      "receptions": 4
     },
     "Kaelon Black": {
       "rushing_yards": 30.5,
@@ -829,9 +828,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6244,
-    "matched_props": 398,
-    "excluded_goblin_demon_lines": 5234,
+    "total_projections_returned": 6277,
+    "matched_props": 397,
+    "excluded_goblin_demon_lines": 5263,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -870,5 +869,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-30T10:01:12.546400+00:00"
+  "fetched_at": "2026-12-30T10:21:07.686547+00:00"
 }
