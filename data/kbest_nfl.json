@@ -501,7 +501,7 @@
    ]
   },
   "17": {
-   "built": "2026-12-30 05:41 UTC",
+   "built": "2026-12-30 06:01 UTC",
    "legs": [
     {
      "ask": 0.69,
@@ -542,30 +542,11 @@
      "week": 17
     },
     {
-     "ask": 0.6,
-     "avg5": 0.8,
-     "bid": 0.53,
-     "edge": 0.0603,
-     "est": 0.6603,
-     "event": "KXNFLTD-27JAN03BUFMIA",
-     "g": 15,
-     "game": "BUFMIA",
-     "kickoff": "2027-01-03T18:00:00Z",
-     "l5": 0.6,
-     "player": "James Cook III",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-27JAN03BUFMIA-BUFJCOOK4-1",
-     "week": 17
-    },
-    {
-     "ask": 0.68,
+     "ask": 0.67,
      "avg5": 1,
      "bid": 0.58,
      "edge": 0.0603,
-     "est": 0.7403,
+     "est": 0.7303,
      "event": "KXNFLTD-27JAN03NYGDAL",
      "g": 15,
      "game": "NYGDAL",
@@ -577,6 +558,25 @@
      "series": "KXNFLTD",
      "stat": "td",
      "ticker": "KXNFLTD-27JAN03NYGDAL-DALJWILLIAMS33-1",
+     "week": 17
+    },
+    {
+     "ask": 0.6,
+     "avg5": 48.4,
+     "bid": 0.51,
+     "edge": 0.0599,
+     "est": 0.6599,
+     "event": "KXNFLRSHYDS-27JAN03LARTB",
+     "g": 10,
+     "game": "LARTB",
+     "kickoff": "2027-01-03T18:00:00Z",
+     "l5": 0.4,
+     "player": "Sean Tucker",
+     "proj": 22.2,
+     "rung": 69.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-27JAN03LARTB-TBSTUCKER44-70",
      "week": 17
     },
     {
@@ -909,7 +909,7 @@
    "quote_est": 3.02
   },
   "17": {
-   "built": "2026-12-30 05:41 UTC",
+   "built": "2026-12-30 06:01 UTC",
    "chance": 0.3956,
    "legs": [
     {
