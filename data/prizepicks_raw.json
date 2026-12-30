@@ -5,7 +5,7 @@
       "rushing_yards": 6.5
     },
     "Jacoby Brissett": {
-      "passing_yards": 231.5,
+      "passing_yards": 230.5,
       "rushing_yards": 8.5
     },
     "Ja'Marr Chase": {
@@ -22,7 +22,8 @@
     },
     "Derrick Henry": {
       "rushing_yards": 48.5,
-      "receiving_yards": 7.5
+      "receiving_yards": 7.5,
+      "receptions": 1.5
     },
     "Ja'Kobi Lane": {
       "receiving_yards": 45.5,
@@ -74,14 +75,17 @@
       "receptions": 5
     },
     "Jacory Croskey-Merritt": {
-      "rushing_yards": 53.5
+      "rushing_yards": 53.5,
+      "receiving_yards": 4.5
     },
     "Antonio Williams": {
       "receiving_yards": 49.5,
       "receptions": 4.5
     },
     "Bhayshul Tuten": {
-      "rushing_yards": 48.5
+      "rushing_yards": 48.5,
+      "receiving_yards": 8.5,
+      "receptions": 1.5
     },
     "Jakobi Meyers": {
       "receiving_yards": 45.5,
@@ -95,13 +99,19 @@
       "receptions": 3
     },
     "J.K. Dobbins": {
-      "rushing_yards": 33.5
+      "rushing_yards": 33.5,
+      "receiving_yards": 0.5
     },
     "Chig Okonkwo": {
       "receiving_yards": 31.5
     },
     "Austin Ekeler": {
-      "rushing_yards": 14.5
+      "rushing_yards": 14.5,
+      "receiving_yards": 8.5,
+      "receptions": 1.5
+    },
+    "Rachaad White": {
+      "receiving_yards": 5.5
     },
     "Patrick Mahomes": {
       "passing_yards": 242.5,
@@ -205,7 +215,8 @@
       "receptions": 2
     },
     "Jonathon Brooks": {
-      "rushing_yards": 13.5
+      "rushing_yards": 13.5,
+      "receiving_yards": 2.5
     },
     "Kirk Cousins": {
       "passing_yards": 233.5,
@@ -227,7 +238,8 @@
       "receiving_yards": 46.5
     },
     "Jordan Mason": {
-      "rushing_yards": 44.5
+      "rushing_yards": 44.5,
+      "receiving_yards": 2.5
     },
     "Jordan Addison": {
       "receiving_yards": 41.5,
@@ -256,6 +268,9 @@
     "Mason Taylor": {
       "receiving_yards": 16.5,
       "receptions": 2
+    },
+    "Isaiah Williams": {
+      "receiving_yards": 3.5
     },
     "Josh Allen": {
       "passing_yards": 239.5,
@@ -418,10 +433,10 @@
       "receptions": 2
     },
     "Tutu Atwell": {
-      "receiving_yards": 13.5
+      "receiving_yards": 12.5
     },
     "Jalen McMillan": {
-      "receiving_yards": 12.5
+      "receiving_yards": 11.5
     },
     "Cam Ward": {
       "passing_yards": 211.5,
@@ -675,22 +690,23 @@
       "receiving_yards": 37.5,
       "receptions": 4
     },
-    "George Kittle": {
-      "receiving_yards": 55.5,
-      "receptions": 4.5
-    },
     "DeVonta Smith": {
       "receiving_yards": 54.5,
       "receptions": 4.5
     },
+    "George Kittle": {
+      "receiving_yards": 54.5,
+      "receptions": 4.5
+    },
     "Kaelon Black": {
-      "rushing_yards": 30.5
+      "rushing_yards": 30.5,
+      "receptions": 0.5
     },
     "Makai Lemon": {
       "receiving_yards": 29.5
     },
     "Dallas Goedert": {
-      "receiving_yards": 26.5
+      "receiving_yards": 25.5
     },
     "Bo Nix": {
       "passing_yards": 229.5,
@@ -710,7 +726,7 @@
       "receptions": 5
     },
     "Jonah Coleman": {
-      "rushing_yards": 50.5,
+      "rushing_yards": 46.5,
       "receiving_yards": 11.5
     },
     "Jaylen Waddle": {
@@ -733,6 +749,9 @@
       "receiving_yards": 25.5,
       "receptions": 2
     },
+    "Corey Kiner": {
+      "rushing_yards": 21.5
+    },
     "DeMario Douglas": {
       "receiving_yards": 20.5,
       "receptions": 2
@@ -746,6 +765,9 @@
     },
     "Courtland Sutton": {
       "receiving_yards": 11.5
+    },
+    "Adam Trautman": {
+      "receiving_yards": 8.5
     },
     "Jordan Love": {
       "passing_yards": 253.5,
@@ -809,9 +831,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6012,
-    "matched_props": 386,
-    "excluded_goblin_demon_lines": 5025,
+    "total_projections_returned": 6249,
+    "matched_props": 400,
+    "excluded_goblin_demon_lines": 5237,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -850,5 +872,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-30T07:21:03.699383+00:00"
+  "fetched_at": "2026-12-30T07:41:03.106324+00:00"
 }
