@@ -4658,8 +4658,8 @@
  "17": {
   "ml-2": {
    "chance": 0.7983,
-   "decimal": 1.104,
-   "ev": -0.119,
+   "decimal": 1.097,
+   "ev": -0.124,
    "family": "ml",
    "good": false,
    "id": "ml-2",
@@ -4682,14 +4682,14 @@
      "away": "BUF",
      "call": "AWAY",
      "chance": 0.891,
-     "decimal": 1.056,
+     "decimal": 1.05,
      "game": "BUF@MIA",
      "good": false,
      "home": "MIA",
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "ml",
      "label": "BUF to win",
-     "price": -1800,
+     "price": -2000,
      "team": "BUF"
     }
    ],
@@ -4697,13 +4697,13 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-30 20:21 UTC",
+   "updated": "2026-12-30 20:29 UTC",
    "week": 17
   },
   "ml-3": {
    "chance": 0.4626,
-   "decimal": 1.98,
-   "ev": -0.084,
+   "decimal": 1.882,
+   "ev": -0.129,
    "family": "ml",
    "good": false,
    "id": "ml-3",
@@ -4726,28 +4726,28 @@
      "away": "WAS",
      "call": "HOME",
      "chance": 0.794,
-     "decimal": 1.333,
+     "decimal": 1.323,
      "game": "WAS@JAX",
      "good": true,
      "home": "JAX",
      "kickoff": "2027-01-02T21:30:00+00:00",
      "kind": "ml",
      "label": "JAX to win",
-     "price": -300,
+     "price": -310,
      "team": "JAX"
     },
     {
      "away": "BAL",
      "call": "HOME",
      "chance": 0.732,
-     "decimal": 1.2,
+     "decimal": 1.149,
      "game": "BAL@CIN",
      "good": false,
      "home": "CIN",
      "kickoff": "2027-01-01T01:15:00+00:00",
      "kind": "ml",
      "label": "CIN to win",
-     "price": -500,
+     "price": -670,
      "team": "CIN"
     }
    ],
@@ -4755,13 +4755,13 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-30 20:21 UTC",
+   "updated": "2026-12-30 20:29 UTC",
    "week": 17
   },
   "ml-4": {
    "chance": 0.1716,
-   "decimal": 4.615,
-   "ev": -0.208,
+   "decimal": 4.289,
+   "ev": -0.264,
    "family": "ml",
    "good": false,
    "id": "ml-4",
@@ -4770,56 +4770,56 @@
      "away": "IND",
      "call": "HOME",
      "chance": 0.692,
-     "decimal": 1.385,
+     "decimal": 1.339,
      "game": "IND@CLE",
      "good": false,
      "home": "CLE",
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "ml",
      "label": "CLE to win",
-     "price": -260,
+     "price": -295,
      "team": "CLE"
     },
     {
      "away": "HOU",
      "call": "HOME",
      "chance": 0.636,
-     "decimal": 1.505,
+     "decimal": 1.5,
      "game": "HOU@GB",
      "good": false,
      "home": "GB",
      "kickoff": "2027-01-05T01:15:00+00:00",
      "kind": "ml",
      "label": "GB to win",
-     "price": -198,
+     "price": -200,
      "team": "GB"
     },
     {
      "away": "DET",
      "call": "HOME",
      "chance": 0.625,
-     "decimal": 1.476,
+     "decimal": 1.435,
      "game": "DET@CHI",
      "good": false,
      "home": "CHI",
      "kickoff": "2027-01-03T21:25:00+00:00",
      "kind": "ml",
      "label": "CHI to win",
-     "price": -210,
+     "price": -230,
      "team": "CHI"
     },
     {
      "away": "LA",
      "call": "AWAY",
      "chance": 0.624,
-     "decimal": 1.5,
+     "decimal": 1.488,
      "game": "LA@TB",
      "good": false,
      "home": "TB",
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "ml",
      "label": "LA to win",
-     "price": -200,
+     "price": -205,
      "team": "LA"
     }
    ],
@@ -4827,7 +4827,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-30 20:21 UTC",
+   "updated": "2026-12-30 20:29 UTC",
    "week": 17
   },
   "props-2": {
@@ -4873,7 +4873,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-30 20:21 UTC",
+   "updated": "2026-12-30 20:29 UTC",
    "week": 17
   },
   "props-3": {
@@ -4934,7 +4934,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-30 20:21 UTC",
+   "updated": "2026-12-30 20:29 UTC",
    "week": 17
   },
   "props-4": {
@@ -5010,7 +5010,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-30 20:21 UTC",
+   "updated": "2026-12-30 20:29 UTC",
    "week": 17
   },
   "td-1": {
@@ -5038,13 +5038,13 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-30 20:21 UTC",
+   "updated": "2026-12-30 20:29 UTC",
    "week": 17
   },
   "td-2": {
    "chance": 0.3748,
-   "decimal": 3.78,
-   "ev": 0.417,
+   "decimal": 3.851,
+   "ev": 0.443,
    "family": "td",
    "good": true,
    "id": "td-2",
@@ -5063,14 +5063,14 @@
     },
     {
      "chance": 0.593,
-     "decimal": 1.852,
+     "decimal": 1.887,
      "game": "BUF@MIA",
      "good": true,
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
      "label": "Josh Allen anytime TD",
      "player": "Josh Allen",
-     "price": 0.54,
+     "price": 0.53,
      "team": "BUF"
     }
    ],
@@ -5078,13 +5078,13 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-30 20:21 UTC",
+   "updated": "2026-12-30 20:29 UTC",
    "week": 17
   },
   "td-3": {
    "chance": 0.2222,
-   "decimal": 8.592,
-   "ev": 0.91,
+   "decimal": 8.754,
+   "ev": 0.946,
    "family": "td",
    "good": true,
    "id": "td-3",
@@ -5103,14 +5103,14 @@
     },
     {
      "chance": 0.593,
-     "decimal": 1.852,
+     "decimal": 1.887,
      "game": "BUF@MIA",
      "good": true,
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
      "label": "Josh Allen anytime TD",
      "player": "Josh Allen",
-     "price": 0.54,
+     "price": 0.53,
      "team": "BUF"
     },
     {
@@ -5130,13 +5130,13 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-30 20:21 UTC",
+   "updated": "2026-12-30 20:29 UTC",
    "week": 17
   },
   "td-4": {
    "chance": 0.1225,
-   "decimal": 22.029,
-   "ev": 1.698,
+   "decimal": 22.446,
+   "ev": 1.749,
    "family": "td",
    "good": true,
    "id": "td-4",
@@ -5155,14 +5155,14 @@
     },
     {
      "chance": 0.593,
-     "decimal": 1.852,
+     "decimal": 1.887,
      "game": "BUF@MIA",
      "good": true,
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
      "label": "Josh Allen anytime TD",
      "player": "Josh Allen",
-     "price": 0.54,
+     "price": 0.53,
      "team": "BUF"
     },
     {
@@ -5194,7 +5194,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-30 20:21 UTC",
+   "updated": "2026-12-30 20:29 UTC",
    "week": 17
   }
  },
