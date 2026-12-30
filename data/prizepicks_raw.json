@@ -91,13 +91,13 @@
     "Stefon Diggs": {
       "receiving_yards": 40.5
     },
+    "J.K. Dobbins": {
+      "rushing_yards": 34.5,
+      "receiving_yards": 0.5
+    },
     "Brenton Strange": {
       "receiving_yards": 34.5,
       "receptions": 3
-    },
-    "J.K. Dobbins": {
-      "rushing_yards": 33.5,
-      "receiving_yards": 0.5
     },
     "Chig Okonkwo": {
       "receiving_yards": 31.5
@@ -123,13 +123,13 @@
       "receiving_yards": 15.5,
       "receptions": 2.5
     },
-    "Travis Kelce": {
-      "receiving_yards": 57.5,
-      "receptions": 4.5
-    },
     "Omarion Hampton": {
       "rushing_yards": 56.5,
       "receiving_yards": 9.5
+    },
+    "Travis Kelce": {
+      "receiving_yards": 56.5,
+      "receptions": 4.5
     },
     "Ladd McConkey": {
       "receiving_yards": 55.5,
@@ -228,7 +228,7 @@
       "receiving_yards": 5.5
     },
     "Garrett Wilson": {
-      "receiving_yards": 52.5,
+      "receiving_yards": 51.5,
       "receptions": 4.5
     },
     "T.J. Hockenson": {
@@ -282,7 +282,8 @@
       "receiving_yards": 11.5
     },
     "Khalil Shakir": {
-      "receiving_yards": 57.5
+      "receiving_yards": 57.5,
+      "receptions": 5
     },
     "DJ Moore": {
       "receiving_yards": 53.5,
@@ -338,13 +339,14 @@
       "receptions": 3
     },
     "Tyler Warren": {
-      "receiving_yards": 51.5
+      "receiving_yards": 51.5,
+      "receptions": 5
     },
     "Anthony Richardson Sr.": {
       "rushing_yards": 49.5
     },
     "Quinshon Judkins": {
-      "rushing_yards": 44.5,
+      "rushing_yards": 49.5,
       "receiving_yards": 6.5
     },
     "KC Concepcion Jr.": {
@@ -355,7 +357,7 @@
       "receiving_yards": 40.5
     },
     "Dylan Sampson": {
-      "rushing_yards": 28.5,
+      "rushing_yards": 29.5,
       "receiving_yards": 19.5
     },
     "Anthony Gould": {
@@ -370,7 +372,7 @@
       "rushing_yards": 20.5
     },
     "Ashton Dulin": {
-      "receiving_yards": 14.5,
+      "receiving_yards": 15.5,
       "receptions": 1.5
     },
     "Jerry Jeudy": {
@@ -579,7 +581,7 @@
       "rushing_yards": 19.5
     },
     "Carson Beck": {
-      "passing_yards": 207.5,
+      "passing_yards": 208.5,
       "rushing_yards": 5.5
     },
     "Brock Bowers": {
@@ -828,9 +830,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 6458,
-    "matched_props": 395,
-    "excluded_goblin_demon_lines": 5405,
+    "total_projections_returned": 6490,
+    "matched_props": 397,
+    "excluded_goblin_demon_lines": 5417,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -869,5 +871,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-30T12:21:04.073147+00:00"
+  "fetched_at": "2026-12-30T12:41:07.747022+00:00"
 }
