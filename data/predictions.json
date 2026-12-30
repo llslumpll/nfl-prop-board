@@ -66688,8 +66688,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Jacoby Brissett|passing_yards|17": {
@@ -68158,9 +68157,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Isaiah Likely|receptions|17": {
     "player": "Isaiah Likely",
@@ -68382,5 +68379,32 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": []
+  },
+  "Brock Purdy|passing_yards|17": {
+    "player": "Brock Purdy",
+    "team": "SF",
+    "opponent": "PHI",
+    "week": 17,
+    "stat": "passing_yards",
+    "projected": 276.4,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 243.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 32.9,
+    "model_prob": 0.6844,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2026-12-30 18:01 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value",
+      "highest_confidence"
+    ]
   }
 }
