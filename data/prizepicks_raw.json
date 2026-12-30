@@ -21,7 +21,8 @@
       "receptions": 4.5
     },
     "Ja'Kobi Lane": {
-      "receiving_yards": 48.5
+      "receiving_yards": 48.5,
+      "receptions": 3.5
     },
     "Chase Brown": {
       "rushing_yards": 44.5,
@@ -52,7 +53,8 @@
       "receiving_yards": 15.5
     },
     "Matt Hibner": {
-      "receiving_yards": 13.5
+      "receiving_yards": 13.5,
+      "receptions": 1.5
     },
     "Andrei Iosivas": {
       "receiving_yards": 10.5
@@ -98,7 +100,8 @@
       "receiving_yards": 4.5
     },
     "Stefon Diggs": {
-      "receiving_yards": 44.5
+      "receiving_yards": 44.5,
+      "receptions": 4
     },
     "J.K. Dobbins": {
       "rushing_yards": 36.5,
@@ -155,7 +158,8 @@
       "receptions": 4
     },
     "Josh Downs": {
-      "receiving_yards": 36.5
+      "receiving_yards": 36.5,
+      "receptions": 3
     },
     "David Njoku": {
       "receiving_yards": 23.5,
@@ -169,7 +173,7 @@
     },
     "Emmett Johnson": {
       "rushing_yards": 16.5,
-      "receiving_yards": 9.5
+      "receiving_yards": 10.5
     },
     "Noah Gray": {
       "receiving_yards": 14.5,
@@ -318,11 +322,13 @@
       "receiving_yards": 27.5
     },
     "Greg Dulcich": {
-      "receiving_yards": 25.5
+      "receiving_yards": 25.5,
+      "receptions": 3
     },
     "Ty Johnson": {
       "receiving_yards": 13.5,
-      "rushing_yards": 2.5
+      "rushing_yards": 2.5,
+      "receptions": 2
     },
     "Kevin Coleman Jr.": {
       "receiving_yards": 11.5,
@@ -342,6 +348,10 @@
       "passing_yards": 217.5,
       "rushing_yards": 21.5
     },
+    "Anthony Richardson Sr.": {
+      "passing_yards": 174.5,
+      "rushing_yards": 45.5
+    },
     "Jonathan Taylor": {
       "rushing_yards": 50.5,
       "receiving_yards": 18.5,
@@ -359,9 +369,6 @@
       "receiving_yards": 47.5,
       "receptions": 5
     },
-    "Anthony Richardson Sr.": {
-      "rushing_yards": 45.5
-    },
     "Denzel Boston": {
       "receiving_yards": 40.5
     },
@@ -374,7 +381,7 @@
       "receiving_yards": 20.5
     },
     "Anthony Gould": {
-      "receiving_yards": 28.5,
+      "receiving_yards": 27.5,
       "receptions": 2.5
     },
     "Seth McGowan": {
@@ -659,7 +666,7 @@
       "rushing_yards": 21.5
     },
     "Jahmyr Gibbs": {
-      "rushing_yards": 92.5,
+      "rushing_yards": 90.5,
       "receiving_yards": 30.5
     },
     "Amon-Ra St. Brown": {
@@ -668,7 +675,7 @@
     },
     "D'Andre Swift": {
       "rushing_yards": 71.5,
-      "receiving_yards": 23.5
+      "receiving_yards": 22.5
     },
     "Jameson Williams": {
       "receiving_yards": 65.5
@@ -686,7 +693,7 @@
       "receptions": 4.5
     },
     "Sam LaPorta": {
-      "receiving_yards": 36.5
+      "receiving_yards": 35.5
     },
     "Kalif Raymond": {
       "receiving_yards": 26.5
@@ -695,10 +702,10 @@
       "rushing_yards": 18.5,
       "receiving_yards": 3.5
     },
-    "Sam Roush": {
-      "receiving_yards": 11.5
-    },
     "Isaac TeSlaa": {
+      "receiving_yards": 10.5
+    },
+    "Sam Roush": {
       "receiving_yards": 10.5
     },
     "Zavion Thomas": {
@@ -755,7 +762,7 @@
       "receptions": 3.5
     },
     "Jonah Coleman": {
-      "rushing_yards": 50.5,
+      "rushing_yards": 46.5,
       "receiving_yards": 11.5
     },
     "Jaylen Waddle": {
@@ -764,7 +771,7 @@
     },
     "RJ Harvey": {
       "receiving_yards": 34.5,
-      "rushing_yards": 20.5
+      "rushing_yards": 22.5
     },
     "Hunter Henry": {
       "receiving_yards": 31.5,
@@ -856,9 +863,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7063,
-    "matched_props": 401,
-    "excluded_goblin_demon_lines": 5845,
+    "total_projections_returned": 7087,
+    "matched_props": 408,
+    "excluded_goblin_demon_lines": 5830,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -897,5 +904,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-30T22:01:15.616485+00:00"
+  "fetched_at": "2026-12-30T22:21:01.578062+00:00"
 }
