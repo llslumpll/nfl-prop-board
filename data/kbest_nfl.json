@@ -501,14 +501,14 @@
    ]
   },
   "17": {
-   "built": "2026-12-30 13:41 UTC",
+   "built": "2026-12-30 14:01 UTC",
    "legs": [
     {
-     "ask": 0.69,
+     "ask": 0.68,
      "avg5": 83.6,
      "bid": 0.65,
      "edge": 0.0716,
-     "est": 0.7616,
+     "est": 0.7516,
      "event": "KXNFLRECYDS-26DEC31BALCIN",
      "g": 15,
      "game": "BALCIN",
@@ -561,11 +561,11 @@
      "week": 17
     },
     {
-     "ask": 0.65,
+     "ask": 0.64,
      "avg5": 1,
-     "bid": 0.62,
+     "bid": 0.61,
      "edge": 0.0603,
-     "est": 0.7103,
+     "est": 0.7003,
      "event": "KXNFLTD-27JAN03NYGDAL",
      "g": 15,
      "game": "NYGDAL",
@@ -909,53 +909,34 @@
    "quote_est": 3.02
   },
   "17": {
-   "built": "2026-12-30 13:41 UTC",
-   "chance": 0.4005,
+   "built": "2026-12-30 14:01 UTC",
+   "chance": 0.3917,
    "legs": [
     {
-     "ask": 0.69,
-     "avg5": 83.6,
-     "bid": 0.65,
+     "ask": 0.63,
+     "avg5": 53.6,
+     "bid": 0.54,
      "edge": 0.0716,
-     "est": 0.7616,
-     "event": "KXNFLRECYDS-26DEC31BALCIN",
-     "g": 15,
-     "game": "BALCIN",
-     "kickoff": "2027-01-01T01:15:00Z",
-     "l5": 0.6,
-     "player": "Ja'Marr Chase",
-     "proj": 98.8,
-     "rung": 69.5,
-     "series": "KXNFLRECYDS",
-     "stat": "recyd",
-     "ticker": "KXNFLRECYDS-26DEC31BALCIN-CINJCHASE1-70",
-     "week": 17
-    },
-    {
-     "ask": 0.68,
-     "avg5": 0.8,
-     "bid": 0.67,
-     "edge": 0.0603,
-     "est": 0.7403,
-     "event": "KXNFLTD-27JAN03BUFMIA",
-     "g": 15,
-     "game": "BUFMIA",
+     "est": 0.7016,
+     "event": "KXNFLRECYDS-27JAN03MINNYJ",
+     "g": 7,
+     "game": "MINNYJ",
      "kickoff": "2027-01-03T18:00:00Z",
      "l5": 0.6,
-     "player": "James Cook III",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-27JAN03BUFMIA-BUFJCOOK4-1",
+     "player": "Omar Cooper Jr.",
+     "proj": 46.0,
+     "rung": 19.5,
+     "series": "KXNFLRECYDS",
+     "stat": "recyd",
+     "ticker": "KXNFLRECYDS-27JAN03MINNYJ-NYJOCOOPER11-20",
      "week": 17
     },
     {
-     "ask": 0.65,
+     "ask": 0.64,
      "avg5": 1,
-     "bid": 0.62,
+     "bid": 0.61,
      "edge": 0.0603,
-     "est": 0.7103,
+     "est": 0.7003,
      "event": "KXNFLTD-27JAN03NYGDAL",
      "g": 15,
      "game": "NYGDAL",
@@ -968,10 +949,29 @@
      "stat": "td",
      "ticker": "KXNFLTD-27JAN03NYGDAL-DALJWILLIAMS33-1",
      "week": 17
+    },
+    {
+     "ask": 0.75,
+     "avg5": 117.8,
+     "bid": 0.67,
+     "edge": 0.0473,
+     "est": 0.7973,
+     "event": "KXNFLRSHYDS-27JAN03LARTB",
+     "g": 15,
+     "game": "LARTB",
+     "kickoff": "2027-01-03T18:00:00Z",
+     "l5": 0.8,
+     "player": "Blake Corum",
+     "proj": 40.3,
+     "rung": 59.5,
+     "series": "KXNFLRSHYDS",
+     "stat": "rushyd",
+     "ticker": "KXNFLRSHYDS-27JAN03LARTB-LARBCORUM24-60",
+     "week": 17
     }
    ],
-   "pays_k": 3.28,
-   "quote_est": 3.0
+   "pays_k": 3.31,
+   "quote_est": 3.03
   }
  }
 }
