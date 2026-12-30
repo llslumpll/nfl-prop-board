@@ -4697,7 +4697,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-30 00:21 UTC",
+   "updated": "2026-12-30 00:41 UTC",
    "week": 17
   },
   "ml-3": {
@@ -4755,7 +4755,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-30 00:21 UTC",
+   "updated": "2026-12-30 00:41 UTC",
    "week": 17
   },
   "ml-4": {
@@ -4827,7 +4827,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-30 00:21 UTC",
+   "updated": "2026-12-30 00:41 UTC",
    "week": 17
   },
   "props-2": {
@@ -4873,7 +4873,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-30 00:21 UTC",
+   "updated": "2026-12-30 00:41 UTC",
    "week": 17
   },
   "props-3": {
@@ -4934,7 +4934,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-30 00:21 UTC",
+   "updated": "2026-12-30 00:41 UTC",
    "week": 17
   },
   "props-4": {
@@ -5010,95 +5010,107 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-30 00:21 UTC",
+   "updated": "2026-12-30 00:41 UTC",
    "week": 17
   },
   "td-1": {
-   "chance": 0.632,
-   "decimal": 2.381,
-   "ev": 0.505,
+   "chance": 0.667,
+   "decimal": 1.667,
+   "ev": 0.112,
    "family": "td",
    "good": true,
    "id": "td-1",
    "legs": [
     {
-     "chance": 0.632,
-     "decimal": 2.381,
-     "game": "CLE@IND",
+     "chance": 0.667,
+     "decimal": 1.667,
+     "game": "PHI@SF",
      "good": true,
-     "kickoff": "2027-01-03T18:00:00+00:00",
+     "kickoff": "2027-01-03T21:25:00+00:00",
      "kind": "td",
-     "label": "Jonathan Taylor anytime TD",
-     "player": "Jonathan Taylor",
-     "price": 0.42,
-     "team": "IND"
+     "label": "Christian McCaffrey anytime TD",
+     "player": "Christian McCaffrey",
+     "price": 0.6,
+     "team": "SF"
     }
    ],
    "name": "Touchdowns",
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-30 00:21 UTC",
+   "updated": "2026-12-30 00:41 UTC",
    "week": 17
   },
   "td-2": {
-   "chance": 0.3748,
-   "decimal": 5.291,
-   "ev": 0.983,
+   "chance": 0.4215,
+   "decimal": 4.388,
+   "ev": 0.85,
    "family": "td",
    "good": true,
    "id": "td-2",
    "legs": [
     {
+     "chance": 0.667,
+     "decimal": 1.667,
+     "game": "PHI@SF",
+     "good": true,
+     "kickoff": "2027-01-03T21:25:00+00:00",
+     "kind": "td",
+     "label": "Christian McCaffrey anytime TD",
+     "player": "Christian McCaffrey",
+     "price": 0.6,
+     "team": "SF"
+    },
+    {
      "chance": 0.632,
-     "decimal": 2.381,
+     "decimal": 2.632,
      "game": "CLE@IND",
      "good": true,
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
      "label": "Jonathan Taylor anytime TD",
      "player": "Jonathan Taylor",
-     "price": 0.42,
+     "price": 0.38,
      "team": "IND"
-    },
-    {
-     "chance": 0.593,
-     "decimal": 2.222,
-     "game": "BAL@CIN",
-     "good": true,
-     "kickoff": "2027-01-01T01:15:00+00:00",
-     "kind": "td",
-     "label": "Derrick Henry anytime TD",
-     "player": "Derrick Henry",
-     "price": 0.45,
-     "team": "BAL"
     }
    ],
    "name": "Touchdowns",
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-30 00:21 UTC",
+   "updated": "2026-12-30 00:41 UTC",
    "week": 17
   },
   "td-3": {
-   "chance": 0.2222,
-   "decimal": 16.533,
-   "ev": 2.674,
+   "chance": 0.25,
+   "decimal": 9.749,
+   "ev": 1.437,
    "family": "td",
    "good": true,
    "id": "td-3",
    "legs": [
     {
+     "chance": 0.667,
+     "decimal": 1.667,
+     "game": "PHI@SF",
+     "good": true,
+     "kickoff": "2027-01-03T21:25:00+00:00",
+     "kind": "td",
+     "label": "Christian McCaffrey anytime TD",
+     "player": "Christian McCaffrey",
+     "price": 0.6,
+     "team": "SF"
+    },
+    {
      "chance": 0.632,
-     "decimal": 2.381,
+     "decimal": 2.632,
      "game": "CLE@IND",
      "good": true,
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
      "label": "Jonathan Taylor anytime TD",
      "player": "Jonathan Taylor",
-     "price": 0.42,
+     "price": 0.38,
      "team": "IND"
     },
     {
@@ -5112,45 +5124,45 @@
      "player": "Derrick Henry",
      "price": 0.45,
      "team": "BAL"
-    },
-    {
-     "chance": 0.593,
-     "decimal": 3.125,
-     "game": "LA@TB",
-     "good": true,
-     "kickoff": "2027-01-03T18:00:00+00:00",
-     "kind": "td",
-     "label": "Kyren Williams anytime TD",
-     "player": "Kyren Williams",
-     "price": 0.32,
-     "team": "LA"
     }
    ],
    "name": "Touchdowns",
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-30 00:21 UTC",
+   "updated": "2026-12-30 00:41 UTC",
    "week": 17
   },
   "td-4": {
-   "chance": 0.1225,
-   "decimal": 43.515,
-   "ev": 4.329,
+   "chance": 0.1482,
+   "decimal": 30.466,
+   "ev": 3.516,
    "family": "td",
    "good": true,
    "id": "td-4",
    "legs": [
     {
+     "chance": 0.667,
+     "decimal": 1.667,
+     "game": "PHI@SF",
+     "good": true,
+     "kickoff": "2027-01-03T21:25:00+00:00",
+     "kind": "td",
+     "label": "Christian McCaffrey anytime TD",
+     "player": "Christian McCaffrey",
+     "price": 0.6,
+     "team": "SF"
+    },
+    {
      "chance": 0.632,
-     "decimal": 2.381,
+     "decimal": 2.632,
      "game": "CLE@IND",
      "good": true,
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
      "label": "Jonathan Taylor anytime TD",
      "player": "Jonathan Taylor",
-     "price": 0.42,
+     "price": 0.38,
      "team": "IND"
     },
     {
@@ -5176,25 +5188,13 @@
      "player": "Kyren Williams",
      "price": 0.32,
      "team": "LA"
-    },
-    {
-     "chance": 0.551,
-     "decimal": 2.632,
-     "game": "DAL@NYG",
-     "good": true,
-     "kickoff": "2027-01-03T18:00:00+00:00",
-     "kind": "td",
-     "label": "Cam Skattebo anytime TD",
-     "player": "Cam Skattebo",
-     "price": 0.38,
-     "team": "NYG"
     }
    ],
    "name": "Touchdowns",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-30 00:21 UTC",
+   "updated": "2026-12-30 00:41 UTC",
    "week": 17
   }
  },
