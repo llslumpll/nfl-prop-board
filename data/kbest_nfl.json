@@ -501,7 +501,7 @@
    ]
   },
   "17": {
-   "built": "2026-12-30 00:01 UTC",
+   "built": "2026-12-30 00:21 UTC",
    "legs": [
     {
      "ask": 0.68,
@@ -520,25 +520,6 @@
      "series": "KXNFLRECYDS",
      "stat": "recyd",
      "ticker": "KXNFLRECYDS-26DEC31BALCIN-CINJCHASE1-70",
-     "week": 17
-    },
-    {
-     "ask": 0.61,
-     "avg5": 47.4,
-     "bid": 0.59,
-     "edge": 0.0599,
-     "est": 0.6699,
-     "event": "KXNFLRSHYDS-26DEC31BALCIN",
-     "g": 15,
-     "game": "BALCIN",
-     "kickoff": "2027-01-01T01:15:00Z",
-     "l5": 0.4,
-     "player": "Samaje Perine",
-     "proj": 18.5,
-     "rung": 29.5,
-     "series": "KXNFLRSHYDS",
-     "stat": "rushyd",
-     "ticker": "KXNFLRSHYDS-26DEC31BALCIN-CINSPERINE34-30",
      "week": 17
     },
     {
@@ -561,9 +542,28 @@
      "week": 17
     },
     {
+     "ask": 0.62,
+     "avg5": 0.8,
+     "bid": 0.22,
+     "edge": 0.0603,
+     "est": 0.6803,
+     "event": "KXNFLTD-27JAN03INDCLE",
+     "g": 15,
+     "game": "INDCLE",
+     "kickoff": "2027-01-03T18:00:00Z",
+     "l5": 0.6,
+     "player": "Jonathan Taylor",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-27JAN03INDCLE-INDJTAYLOR28-1",
+     "week": 17
+    },
+    {
      "ask": 0.64,
      "avg5": 1,
-     "bid": 0.57,
+     "bid": 0.56,
      "edge": 0.0603,
      "est": 0.7003,
      "event": "KXNFLTD-27JAN03NYGDAL",
@@ -909,7 +909,7 @@
    "quote_est": 3.02
   },
   "17": {
-   "built": "2026-12-30 00:01 UTC",
+   "built": "2026-12-30 00:21 UTC",
    "chance": 0.3917,
    "legs": [
     {
@@ -934,7 +934,7 @@
     {
      "ask": 0.64,
      "avg5": 1,
-     "bid": 0.57,
+     "bid": 0.56,
      "edge": 0.0603,
      "est": 0.7003,
      "event": "KXNFLTD-27JAN03NYGDAL",

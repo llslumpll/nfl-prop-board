@@ -66490,8 +66490,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ]
   },
   "Savion Williams|receiving_yards|17": {
@@ -66766,7 +66765,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Rashee Rice|receptions|17": {
     "player": "Rashee Rice",
@@ -67952,8 +67953,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "J.K. Dobbins|rushing_yards|17": {
@@ -68317,5 +68317,30 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": []
+  },
+  "Dak Prescott|passing_yards|17": {
+    "player": "Dak Prescott",
+    "team": "DAL",
+    "opponent": "NYG",
+    "week": 17,
+    "stat": "passing_yards",
+    "projected": 286.4,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 255.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 30.9,
+    "model_prob": 0.6526,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2026-12-30 00:21 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "best5_tags": [
+      "best_value"
+    ]
   }
 }

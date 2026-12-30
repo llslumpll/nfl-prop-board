@@ -4697,7 +4697,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-30 00:01 UTC",
+   "updated": "2026-12-30 00:21 UTC",
    "week": 17
   },
   "ml-3": {
@@ -4755,7 +4755,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-30 00:01 UTC",
+   "updated": "2026-12-30 00:21 UTC",
    "week": 17
   },
   "ml-4": {
@@ -4827,7 +4827,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-30 00:01 UTC",
+   "updated": "2026-12-30 00:21 UTC",
    "week": 17
   },
   "props-2": {
@@ -4873,7 +4873,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-30 00:01 UTC",
+   "updated": "2026-12-30 00:21 UTC",
    "week": 17
   },
   "props-3": {
@@ -4934,7 +4934,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-30 00:01 UTC",
+   "updated": "2026-12-30 00:21 UTC",
    "week": 17
   },
   "props-4": {
@@ -5010,45 +5010,57 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-30 00:01 UTC",
+   "updated": "2026-12-30 00:21 UTC",
    "week": 17
   },
   "td-1": {
-   "chance": 0.593,
-   "decimal": 2.222,
-   "ev": 0.318,
+   "chance": 0.632,
+   "decimal": 2.381,
+   "ev": 0.505,
    "family": "td",
    "good": true,
    "id": "td-1",
    "legs": [
     {
-     "chance": 0.593,
-     "decimal": 2.222,
-     "game": "BAL@CIN",
+     "chance": 0.632,
+     "decimal": 2.381,
+     "game": "CLE@IND",
      "good": true,
-     "kickoff": "2027-01-01T01:15:00+00:00",
+     "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
-     "label": "Derrick Henry anytime TD",
-     "player": "Derrick Henry",
-     "price": 0.45,
-     "team": "BAL"
+     "label": "Jonathan Taylor anytime TD",
+     "player": "Jonathan Taylor",
+     "price": 0.42,
+     "team": "IND"
     }
    ],
    "name": "Touchdowns",
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-30 00:01 UTC",
+   "updated": "2026-12-30 00:21 UTC",
    "week": 17
   },
   "td-2": {
-   "chance": 0.3516,
-   "decimal": 6.944,
-   "ev": 1.442,
+   "chance": 0.3748,
+   "decimal": 5.291,
+   "ev": 0.983,
    "family": "td",
    "good": true,
    "id": "td-2",
    "legs": [
+    {
+     "chance": 0.632,
+     "decimal": 2.381,
+     "game": "CLE@IND",
+     "good": true,
+     "kickoff": "2027-01-03T18:00:00+00:00",
+     "kind": "td",
+     "label": "Jonathan Taylor anytime TD",
+     "player": "Jonathan Taylor",
+     "price": 0.42,
+     "team": "IND"
+    },
     {
      "chance": 0.593,
      "decimal": 2.222,
@@ -5060,35 +5072,35 @@
      "player": "Derrick Henry",
      "price": 0.45,
      "team": "BAL"
-    },
-    {
-     "chance": 0.593,
-     "decimal": 3.125,
-     "game": "LA@TB",
-     "good": true,
-     "kickoff": "2027-01-03T18:00:00+00:00",
-     "kind": "td",
-     "label": "Kyren Williams anytime TD",
-     "player": "Kyren Williams",
-     "price": 0.32,
-     "team": "LA"
     }
    ],
    "name": "Touchdowns",
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-30 00:01 UTC",
+   "updated": "2026-12-30 00:21 UTC",
    "week": 17
   },
   "td-3": {
-   "chance": 0.1938,
-   "decimal": 18.276,
-   "ev": 2.541,
+   "chance": 0.2222,
+   "decimal": 16.533,
+   "ev": 2.674,
    "family": "td",
    "good": true,
    "id": "td-3",
    "legs": [
+    {
+     "chance": 0.632,
+     "decimal": 2.381,
+     "game": "CLE@IND",
+     "good": true,
+     "kickoff": "2027-01-03T18:00:00+00:00",
+     "kind": "td",
+     "label": "Jonathan Taylor anytime TD",
+     "player": "Jonathan Taylor",
+     "price": 0.42,
+     "team": "IND"
+    },
     {
      "chance": 0.593,
      "decimal": 2.222,
@@ -5112,35 +5124,35 @@
      "player": "Kyren Williams",
      "price": 0.32,
      "team": "LA"
-    },
-    {
-     "chance": 0.551,
-     "decimal": 2.632,
-     "game": "DAL@NYG",
-     "good": true,
-     "kickoff": "2027-01-03T18:00:00+00:00",
-     "kind": "td",
-     "label": "Cam Skattebo anytime TD",
-     "player": "Cam Skattebo",
-     "price": 0.38,
-     "team": "NYG"
     }
    ],
    "name": "Touchdowns",
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-30 00:01 UTC",
+   "updated": "2026-12-30 00:21 UTC",
    "week": 17
   },
   "td-4": {
-   "chance": 0.0975,
-   "decimal": 39.732,
-   "ev": 2.872,
+   "chance": 0.1225,
+   "decimal": 43.515,
+   "ev": 4.329,
    "family": "td",
    "good": true,
    "id": "td-4",
    "legs": [
+    {
+     "chance": 0.632,
+     "decimal": 2.381,
+     "game": "CLE@IND",
+     "good": true,
+     "kickoff": "2027-01-03T18:00:00+00:00",
+     "kind": "td",
+     "label": "Jonathan Taylor anytime TD",
+     "player": "Jonathan Taylor",
+     "price": 0.42,
+     "team": "IND"
+    },
     {
      "chance": 0.593,
      "decimal": 2.222,
@@ -5176,25 +5188,13 @@
      "player": "Cam Skattebo",
      "price": 0.38,
      "team": "NYG"
-    },
-    {
-     "chance": 0.503,
-     "decimal": 2.174,
-     "game": "BAL@CIN",
-     "good": true,
-     "kickoff": "2027-01-01T01:15:00+00:00",
-     "kind": "td",
-     "label": "Tee Higgins anytime TD",
-     "player": "Tee Higgins",
-     "price": 0.46,
-     "team": "CIN"
     }
    ],
    "name": "Touchdowns",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-30 00:01 UTC",
+   "updated": "2026-12-30 00:21 UTC",
    "week": 17
   }
  },
