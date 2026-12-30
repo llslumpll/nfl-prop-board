@@ -100,7 +100,7 @@
       "receiving_yards": 4.5
     },
     "Stefon Diggs": {
-      "receiving_yards": 44.5,
+      "receiving_yards": 42.5,
       "receptions": 4
     },
     "J.K. Dobbins": {
@@ -378,7 +378,8 @@
     },
     "Dylan Sampson": {
       "rushing_yards": 31.5,
-      "receiving_yards": 20.5
+      "receiving_yards": 20.5,
+      "receptions": 3
     },
     "Anthony Gould": {
       "receiving_yards": 27.5,
@@ -472,11 +473,12 @@
       "receiving_yards": 62.5
     },
     "Jaylen Warren": {
-      "rushing_yards": 57.5,
+      "rushing_yards": 58.5,
       "receiving_yards": 14.5
     },
     "DK Metcalf": {
-      "receiving_yards": 49.5
+      "receiving_yards": 49.5,
+      "receptions": 4
     },
     "Germie Bernard": {
       "receiving_yards": 31.5,
@@ -528,7 +530,7 @@
       "receptions": 5
     },
     "Cam Skattebo": {
-      "rushing_yards": 48.5,
+      "rushing_yards": 49.5,
       "receiving_yards": 6.5
     },
     "Tyrone Tracy Jr.": {
@@ -552,7 +554,7 @@
       "rushing_yards": 7.5
     },
     "Drake London": {
-      "receiving_yards": 73.5,
+      "receiving_yards": 72.5,
       "receptions": 5.5
     },
     "Bijan Robinson": {
@@ -614,10 +616,11 @@
     },
     "Carson Beck": {
       "passing_yards": 208.5,
-      "rushing_yards": 6.5
+      "rushing_yards": 5.5
     },
     "Brock Bowers": {
-      "receiving_yards": 86.5
+      "receiving_yards": 86.5,
+      "receptions": 7
     },
     "Trey McBride": {
       "receiving_yards": 60.5,
@@ -625,7 +628,8 @@
     },
     "Jeremiyah Love": {
       "rushing_yards": 57.5,
-      "receiving_yards": 10.5
+      "receiving_yards": 10.5,
+      "receptions": 2
     },
     "Harrison Wallace III": {
       "receiving_yards": 50.5,
@@ -636,7 +640,8 @@
       "receiving_yards": 5.5
     },
     "Ashton Jeanty": {
-      "receiving_yards": 33.5
+      "receiving_yards": 33.5,
+      "receptions": 3.5
     },
     "Tre Tucker": {
       "receiving_yards": 28.5
@@ -646,7 +651,7 @@
       "receptions": 3
     },
     "Jack Bech": {
-      "receiving_yards": 21.5
+      "receiving_yards": 20.5
     },
     "Simi Fehoko": {
       "receiving_yards": 19.5
@@ -667,7 +672,8 @@
     },
     "Jahmyr Gibbs": {
       "rushing_yards": 90.5,
-      "receiving_yards": 30.5
+      "receiving_yards": 30.5,
+      "receptions": 4
     },
     "Amon-Ra St. Brown": {
       "receiving_yards": 77.5,
@@ -717,7 +723,7 @@
     },
     "Tanner McKee": {
       "passing_yards": 150.5,
-      "rushing_yards": 4.5
+      "rushing_yards": 5.5
     },
     "Christian McCaffrey": {
       "rushing_yards": 64.5,
@@ -734,7 +740,6 @@
     },
     "Kaelon Black": {
       "rushing_yards": 36.5,
-      "receptions": 0.5,
       "receiving_yards": 0.5
     },
     "Makai Lemon": {
@@ -742,7 +747,8 @@
       "receptions": 3.5
     },
     "Dallas Goedert": {
-      "receiving_yards": 26.5
+      "receiving_yards": 26.5,
+      "receptions": 3
     },
     "Bo Nix": {
       "passing_yards": 233.5,
@@ -839,7 +845,8 @@
       "receptions": 3.5
     },
     "Marvin Harrison Jr.": {
-      "receiving_yards": 36.5
+      "receiving_yards": 36.5,
+      "receptions": 3.5
     },
     "Xavier Hutchinson": {
       "receiving_yards": 30.5,
@@ -849,10 +856,12 @@
       "receiving_yards": 26.5
     },
     "Dalton Schultz": {
-      "receiving_yards": 20.5
+      "receiving_yards": 20.5,
+      "receptions": 2.5
     },
     "Jonnu Smith": {
-      "receiving_yards": 20.5
+      "receiving_yards": 20.5,
+      "receptions": 2.5
     },
     "Chris Brooks": {
       "receiving_yards": 8.5,
@@ -863,14 +872,15 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7087,
-    "matched_props": 408,
-    "excluded_goblin_demon_lines": 5830,
+    "total_projections_returned": 7103,
+    "matched_props": 417,
+    "excluded_goblin_demon_lines": 5829,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
       "completion percentage",
       "completions in first 10 pass attempts",
+      "consecutive pass completions",
       "fantasy score",
       "fg made",
       "fg made (combo)",
@@ -895,8 +905,7 @@
       "punt touchbacks (combo)",
       "punts",
       "punts (combo)",
-      "punts inside 20",
-      "quarters with 1+ kicking point"
+      "punts inside 20"
     ],
     "sample_odds_types_seen": [
       "demon",
@@ -904,5 +913,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-30T22:21:01.578062+00:00"
+  "fetched_at": "2026-12-30T22:41:01.699287+00:00"
 }
