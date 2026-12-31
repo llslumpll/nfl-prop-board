@@ -4697,7 +4697,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-31 10:21 UTC",
+   "updated": "2026-12-31 10:41 UTC",
    "week": 17
   },
   "ml-3": {
@@ -4755,7 +4755,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-31 10:21 UTC",
+   "updated": "2026-12-31 10:41 UTC",
    "week": 17
   },
   "ml-4": {
@@ -4827,7 +4827,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-31 10:21 UTC",
+   "updated": "2026-12-31 10:41 UTC",
    "week": 17
   },
   "props-2": {
@@ -4873,7 +4873,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-31 10:21 UTC",
+   "updated": "2026-12-31 10:41 UTC",
    "week": 17
   },
   "props-3": {
@@ -4934,7 +4934,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-31 10:21 UTC",
+   "updated": "2026-12-31 10:41 UTC",
    "week": 17
   },
   "props-4": {
@@ -5010,107 +5010,55 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-31 10:21 UTC",
+   "updated": "2026-12-31 10:41 UTC",
    "week": 17
   },
   "td-1": {
-   "chance": 0.667,
-   "decimal": 1.562,
-   "ev": 0.042,
+   "chance": 0.632,
+   "decimal": 2.128,
+   "ev": 0.345,
    "family": "td",
    "good": true,
    "id": "td-1",
    "legs": [
     {
-     "chance": 0.667,
-     "decimal": 1.562,
-     "game": "CHI@DET",
+     "chance": 0.632,
+     "decimal": 2.128,
+     "game": "CLE@IND",
      "good": true,
-     "kickoff": "2027-01-03T21:25:00+00:00",
+     "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
-     "label": "Jahmyr Gibbs anytime TD",
-     "player": "Jahmyr Gibbs",
-     "price": 0.64,
-     "team": "DET"
+     "label": "Jonathan Taylor anytime TD",
+     "player": "Jonathan Taylor",
+     "price": 0.47,
+     "team": "IND"
     }
    ],
    "name": "Touchdowns",
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2026-12-31 10:21 UTC",
+   "updated": "2026-12-31 10:41 UTC",
    "week": 17
   },
   "td-2": {
-   "chance": 0.4215,
-   "decimal": 3.254,
-   "ev": 0.372,
+   "chance": 0.3748,
+   "decimal": 4.092,
+   "ev": 0.534,
    "family": "td",
    "good": true,
    "id": "td-2",
    "legs": [
     {
-     "chance": 0.667,
-     "decimal": 1.562,
-     "game": "CHI@DET",
-     "good": true,
-     "kickoff": "2027-01-03T21:25:00+00:00",
-     "kind": "td",
-     "label": "Jahmyr Gibbs anytime TD",
-     "player": "Jahmyr Gibbs",
-     "price": 0.64,
-     "team": "DET"
-    },
-    {
      "chance": 0.632,
-     "decimal": 2.083,
+     "decimal": 2.128,
      "game": "CLE@IND",
      "good": true,
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
      "label": "Jonathan Taylor anytime TD",
      "player": "Jonathan Taylor",
-     "price": 0.48,
-     "team": "IND"
-    }
-   ],
-   "name": "Touchdowns",
-   "size": 2,
-   "stake": 1.0,
-   "status": "pending",
-   "updated": "2026-12-31 10:21 UTC",
-   "week": 17
-  },
-  "td-3": {
-   "chance": 0.25,
-   "decimal": 6.257,
-   "ev": 0.564,
-   "family": "td",
-   "good": true,
-   "id": "td-3",
-   "legs": [
-    {
-     "chance": 0.667,
-     "decimal": 1.562,
-     "game": "CHI@DET",
-     "good": true,
-     "kickoff": "2027-01-03T21:25:00+00:00",
-     "kind": "td",
-     "label": "Jahmyr Gibbs anytime TD",
-     "player": "Jahmyr Gibbs",
-     "price": 0.64,
-     "team": "DET"
-    },
-    {
-     "chance": 0.632,
-     "decimal": 2.083,
-     "game": "CLE@IND",
-     "good": true,
-     "kickoff": "2027-01-03T18:00:00+00:00",
-     "kind": "td",
-     "label": "Jonathan Taylor anytime TD",
-     "player": "Jonathan Taylor",
-     "price": 0.48,
+     "price": 0.47,
      "team": "IND"
     },
     {
@@ -5127,42 +5075,30 @@
     }
    ],
    "name": "Touchdowns",
-   "size": 3,
-   "stake": 0.5,
+   "size": 2,
+   "stake": 1.0,
    "status": "pending",
-   "updated": "2026-12-31 10:21 UTC",
+   "updated": "2026-12-31 10:41 UTC",
    "week": 17
   },
-  "td-4": {
-   "chance": 0.1482,
-   "decimal": 14.553,
-   "ev": 1.157,
+  "td-3": {
+   "chance": 0.2222,
+   "decimal": 9.518,
+   "ev": 1.115,
    "family": "td",
    "good": true,
-   "id": "td-4",
+   "id": "td-3",
    "legs": [
     {
-     "chance": 0.667,
-     "decimal": 1.562,
-     "game": "CHI@DET",
-     "good": true,
-     "kickoff": "2027-01-03T21:25:00+00:00",
-     "kind": "td",
-     "label": "Jahmyr Gibbs anytime TD",
-     "player": "Jahmyr Gibbs",
-     "price": 0.64,
-     "team": "DET"
-    },
-    {
      "chance": 0.632,
-     "decimal": 2.083,
+     "decimal": 2.128,
      "game": "CLE@IND",
      "good": true,
      "kickoff": "2027-01-03T18:00:00+00:00",
      "kind": "td",
      "label": "Jonathan Taylor anytime TD",
      "player": "Jonathan Taylor",
-     "price": 0.48,
+     "price": 0.47,
      "team": "IND"
     },
     {
@@ -5191,10 +5127,74 @@
     }
    ],
    "name": "Touchdowns",
+   "size": 3,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2026-12-31 10:41 UTC",
+   "week": 17
+  },
+  "td-4": {
+   "chance": 0.1225,
+   "decimal": 22.14,
+   "ev": 1.711,
+   "family": "td",
+   "good": true,
+   "id": "td-4",
+   "legs": [
+    {
+     "chance": 0.632,
+     "decimal": 2.128,
+     "game": "CLE@IND",
+     "good": true,
+     "kickoff": "2027-01-03T18:00:00+00:00",
+     "kind": "td",
+     "label": "Jonathan Taylor anytime TD",
+     "player": "Jonathan Taylor",
+     "price": 0.47,
+     "team": "IND"
+    },
+    {
+     "chance": 0.593,
+     "decimal": 1.923,
+     "game": "BUF@MIA",
+     "good": true,
+     "kickoff": "2027-01-03T18:00:00+00:00",
+     "kind": "td",
+     "label": "Josh Allen anytime TD",
+     "player": "Josh Allen",
+     "price": 0.52,
+     "team": "BUF"
+    },
+    {
+     "chance": 0.593,
+     "decimal": 2.326,
+     "game": "BAL@CIN",
+     "good": true,
+     "kickoff": "2027-01-01T01:15:00+00:00",
+     "kind": "td",
+     "label": "Derrick Henry anytime TD",
+     "player": "Derrick Henry",
+     "price": 0.43,
+     "team": "BAL"
+    },
+    {
+     "chance": 0.551,
+     "decimal": 2.326,
+     "game": "DAL@NYG",
+     "good": true,
+     "kickoff": "2027-01-03T18:00:00+00:00",
+     "kind": "td",
+     "label": "Cam Skattebo anytime TD",
+     "player": "Cam Skattebo",
+     "price": 0.43,
+     "team": "NYG"
+    }
+   ],
+   "name": "Touchdowns",
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2026-12-31 10:21 UTC",
+   "updated": "2026-12-31 10:41 UTC",
    "week": 17
   }
  },
