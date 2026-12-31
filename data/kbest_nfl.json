@@ -501,7 +501,7 @@
    ]
   },
   "17": {
-   "built": "2026-12-31 03:01 UTC",
+   "built": "2026-12-31 03:21 UTC",
    "legs": [
     {
      "ask": 0.67,
@@ -542,11 +542,11 @@
      "week": 17
     },
     {
-     "ask": 0.62,
+     "ask": 0.63,
      "avg5": 0.6,
-     "bid": 0.55,
+     "bid": 0.54,
      "edge": 0.0603,
-     "est": 0.6803,
+     "est": 0.6903,
      "event": "KXNFLTD-27JAN03NOATL",
      "g": 14,
      "game": "NOATL",
@@ -580,11 +580,11 @@
      "week": 17
     },
     {
-     "ask": 0.68,
+     "ask": 0.67,
      "avg5": 2,
      "bid": 0.61,
      "edge": 0.0664,
-     "est": 0.7464,
+     "est": 0.7364,
      "event": "KXNFLTD-27JAN03DETCHI",
      "g": 14,
      "game": "DETCHI",
@@ -909,34 +909,53 @@
    "quote_est": 3.02
   },
   "17": {
-   "built": "2026-12-31 03:01 UTC",
-   "chance": 0.3929,
+   "built": "2026-12-31 03:21 UTC",
+   "chance": 0.4043,
    "legs": [
     {
-     "ask": 0.63,
-     "avg5": 53.6,
-     "bid": 0.54,
+     "ask": 0.67,
+     "avg5": 83.6,
+     "bid": 0.65,
      "edge": 0.0716,
-     "est": 0.7016,
-     "event": "KXNFLRECYDS-27JAN03MINNYJ",
-     "g": 7,
-     "game": "MINNYJ",
-     "kickoff": "2027-01-03T18:00:00Z",
+     "est": 0.7416,
+     "event": "KXNFLRECYDS-26DEC31BALCIN",
+     "g": 15,
+     "game": "BALCIN",
+     "kickoff": "2027-01-01T01:15:00Z",
      "l5": 0.6,
-     "player": "Omar Cooper Jr.",
-     "proj": 46.0,
-     "rung": 19.5,
+     "player": "Ja'Marr Chase",
+     "proj": 98.8,
+     "rung": 69.5,
      "series": "KXNFLRECYDS",
      "stat": "recyd",
-     "ticker": "KXNFLRECYDS-27JAN03MINNYJ-NYJOCOOPER11-20",
+     "ticker": "KXNFLRECYDS-26DEC31BALCIN-CINJCHASE1-70",
      "week": 17
     },
     {
      "ask": 0.68,
+     "avg5": 0.8,
+     "bid": 0.65,
+     "edge": 0.0603,
+     "est": 0.7403,
+     "event": "KXNFLTD-27JAN03BUFMIA",
+     "g": 15,
+     "game": "BUFMIA",
+     "kickoff": "2027-01-03T18:00:00Z",
+     "l5": 0.6,
+     "player": "James Cook III",
+     "proj": null,
+     "rung": 0.5,
+     "series": "KXNFLTD",
+     "stat": "td",
+     "ticker": "KXNFLTD-27JAN03BUFMIA-BUFJCOOK4-1",
+     "week": 17
+    },
+    {
+     "ask": 0.67,
      "avg5": 2,
      "bid": 0.61,
      "edge": 0.0664,
-     "est": 0.7464,
+     "est": 0.7364,
      "event": "KXNFLTD-27JAN03DETCHI",
      "g": 14,
      "game": "DETCHI",
@@ -949,29 +968,10 @@
      "stat": "td",
      "ticker": "KXNFLTD-27JAN03DETCHI-DETJGIBBS0-1",
      "week": 17
-    },
-    {
-     "ask": 0.69,
-     "avg5": 0.6,
-     "bid": 0.66,
-     "edge": 0.0603,
-     "est": 0.7503,
-     "event": "KXNFLTD-27JAN03PHISF",
-     "g": 15,
-     "game": "PHISF",
-     "kickoff": "2027-01-03T21:25:00Z",
-     "l5": 0.6,
-     "player": "Christian McCaffrey",
-     "proj": null,
-     "rung": 0.5,
-     "series": "KXNFLTD",
-     "stat": "td",
-     "ticker": "KXNFLTD-27JAN03PHISF-SFCMCCAFFREY23-1",
-     "week": 17
     }
    ],
-   "pays_k": 3.38,
-   "quote_est": 3.1
+   "pays_k": 3.28,
+   "quote_est": 3.0
   }
  }
 }
