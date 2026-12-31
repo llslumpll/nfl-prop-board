@@ -9,7 +9,7 @@
       "rushing_yards": 8.5
     },
     "Ja'Marr Chase": {
-      "receiving_yards": 87.5,
+      "receiving_yards": 85.5,
       "receptions": 7
     },
     "Zay Flowers": {
@@ -17,7 +17,7 @@
       "receptions": 6
     },
     "Tee Higgins": {
-      "receiving_yards": 69.5,
+      "receiving_yards": 68.5,
       "receptions": 4.5
     },
     "Ja'Kobi Lane": {
@@ -68,14 +68,15 @@
     "Drew Sample": {
       "receiving_yards": 7.5
     },
-    "Dohnte Meyers": {
-      "receiving_yards": 7.5
-    },
     "Josh Cuevas": {
       "receiving_yards": 7.5
     },
+    "Dohnte Meyers": {
+      "receiving_yards": 6.5
+    },
     "Elijah Sarratt": {
-      "receiving_yards": 2.5
+      "receiving_yards": 2.5,
+      "receptions": 0.5
     },
     "Trevor Lawrence": {
       "passing_yards": 233.5,
@@ -255,14 +256,14 @@
     },
     "Braelon Allen": {
       "rushing_yards": 53.5,
-      "receiving_yards": 5.5
+      "receiving_yards": 6.5
     },
     "Garrett Wilson": {
       "receiving_yards": 53.5,
       "receptions": 4.5
     },
     "T.J. Hockenson": {
-      "receiving_yards": 46.5
+      "receiving_yards": 45.5
     },
     "Jordan Mason": {
       "rushing_yards": 44.5,
@@ -686,7 +687,7 @@
       "rushing_yards": 1.5
     },
     "Jahmyr Gibbs": {
-      "rushing_yards": 91.5,
+      "rushing_yards": 90.5,
       "receiving_yards": 30.5,
       "receptions": 4
     },
@@ -717,7 +718,7 @@
       "receiving_yards": 35.5
     },
     "Kalif Raymond": {
-      "receiving_yards": 25.5
+      "receiving_yards": 26.5
     },
     "Salvon Ahmed": {
       "rushing_yards": 18.5,
@@ -730,7 +731,7 @@
       "receiving_yards": 10.5
     },
     "Zavion Thomas": {
-      "receiving_yards": 5.5
+      "receiving_yards": 6.5
     },
     "Brock Purdy": {
       "passing_yards": 249.5,
@@ -755,11 +756,10 @@
     },
     "Kaelon Black": {
       "rushing_yards": 36.5,
-      "receiving_yards": 0.5
+      "receiving_yards": 1.5
     },
     "Makai Lemon": {
-      "receiving_yards": 29.5,
-      "receptions": 3.5
+      "receiving_yards": 29.5
     },
     "Dallas Goedert": {
       "receiving_yards": 26.5,
@@ -882,9 +882,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7644,
+    "total_projections_returned": 7659,
     "matched_props": 413,
-    "excluded_goblin_demon_lines": 6128,
+    "excluded_goblin_demon_lines": 6137,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -923,5 +923,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-31T19:41:01.768988+00:00"
+  "fetched_at": "2026-12-31T20:01:05.296229+00:00"
 }
