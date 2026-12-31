@@ -346,7 +346,7 @@
     },
     "Shedeur Sanders": {
       "passing_yards": 217.5,
-      "rushing_yards": 22.5
+      "rushing_yards": 21.5
     },
     "Anthony Richardson Sr.": {
       "passing_yards": 174.5,
@@ -375,21 +375,21 @@
       "receiving_yards": 40.5,
       "receptions": 3.5
     },
-    "Anthony Gould": {
-      "receiving_yards": 32.5,
-      "receptions": 2.5
-    },
     "Dylan Sampson": {
       "rushing_yards": 31.5,
       "receiving_yards": 21.5,
       "receptions": 3
     },
-    "Laquon Treadwell": {
-      "receiving_yards": 21.5,
-      "receptions": 2
+    "Anthony Gould": {
+      "receiving_yards": 31.5,
+      "receptions": 2.5
     },
     "Seth McGowan": {
       "rushing_yards": 20.5
+    },
+    "Laquon Treadwell": {
+      "receiving_yards": 20.5,
+      "receptions": 2
     },
     "Ashton Dulin": {
       "receiving_yards": 15.5,
@@ -874,9 +874,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7451,
+    "total_projections_returned": 7452,
     "matched_props": 413,
-    "excluded_goblin_demon_lines": 5966,
+    "excluded_goblin_demon_lines": 5967,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -915,5 +915,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-31T10:01:11.799690+00:00"
+  "fetched_at": "2026-12-31T10:21:02.529227+00:00"
 }
