@@ -30,7 +30,7 @@
       "receptions": 3
     },
     "Derrick Henry": {
-      "rushing_yards": 43.5,
+      "rushing_yards": 42.5,
       "receiving_yards": 8.5
     },
     "Justice Hill": {
@@ -39,21 +39,21 @@
     },
     "Samaje Perine": {
       "rushing_yards": 34.5,
-      "receiving_yards": 7.5
+      "receiving_yards": 8.5
     },
     "Mark Andrews": {
       "receiving_yards": 27.5,
       "receptions": 3
     },
     "Mike Gesicki": {
-      "receiving_yards": 18.5,
+      "receiving_yards": 17.5,
       "receptions": 2
     },
     "Erick All Jr.": {
       "receiving_yards": 15.5
     },
     "Matt Hibner": {
-      "receiving_yards": 13.5,
+      "receiving_yards": 14.5,
       "receptions": 1.5
     },
     "Andrei Iosivas": {
@@ -69,7 +69,8 @@
       "receiving_yards": 7.5
     },
     "Elijah Sarratt": {
-      "receiving_yards": 3.5
+      "receiving_yards": 2.5,
+      "receptions": 0.5
     },
     "Trevor Lawrence": {
       "passing_yards": 234.5,
@@ -105,6 +106,7 @@
     },
     "J.K. Dobbins": {
       "rushing_yards": 36.5,
+      "receiving_yards": 0.5,
       "receptions": 0.5
     },
     "Brenton Strange": {
@@ -332,11 +334,11 @@
       "receiving_yards": 12.5,
       "receptions": 1.5
     },
+    "Ray Davis": {
+      "rushing_yards": 12.5
+    },
     "Dawson Knox": {
       "receiving_yards": 10.5
-    },
-    "Ray Davis": {
-      "rushing_yards": 10.5
     },
     "Will Kacmarek": {
       "receiving_yards": 1.5,
@@ -398,7 +400,7 @@
       "receptions": 1.5
     },
     "Raheim Sanders": {
-      "rushing_yards": 7.5
+      "rushing_yards": 6.5
     },
     "Matthew Stafford": {
       "passing_yards": 218.5
@@ -547,7 +549,7 @@
       "rushing_yards": 15.5
     },
     "Daniel Jones": {
-      "passing_yards": 220.5,
+      "passing_yards": 222.5,
       "rushing_yards": 7.5
     },
     "Drake London": {
@@ -589,15 +591,14 @@
       "receiving_yards": 30.5,
       "receptions": 3
     },
-    "Zachariah Branch": {
-      "receiving_yards": 25.5,
-      "receptions": 2.5
-    },
     "Devaughn Vele": {
       "receiving_yards": 24.5
     },
+    "Zachariah Branch": {
+      "receiving_yards": 24.5
+    },
     "Brian Robinson Jr.": {
-      "rushing_yards": 23.5,
+      "rushing_yards": 22.5,
       "receiving_yards": 3.5
     },
     "Noah Fant": {
@@ -870,9 +871,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7272,
-    "matched_props": 413,
-    "excluded_goblin_demon_lines": 5850,
+    "total_projections_returned": 7278,
+    "matched_props": 414,
+    "excluded_goblin_demon_lines": 5854,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -911,5 +912,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2026-12-31T00:21:05.163750+00:00"
+  "fetched_at": "2026-12-31T00:41:04.288339+00:00"
 }
