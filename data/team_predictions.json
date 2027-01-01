@@ -16981,7 +16981,7 @@
     "week": 17,
     "market": "team_spread",
     "our_call": "AWAY",
-    "our_value": 1.01,
+    "our_value": -3.42,
     "market_line": -1.5,
     "market_source": "fanduel",
     "signals": {
@@ -16994,7 +16994,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": 1.01,
+    "pts_call": "AWAY",
+    "spread_model": "epa"
   },
   "NO@ATL|team_total|17": {
     "away_team": "NO",
@@ -17046,7 +17049,7 @@
     "week": 17,
     "market": "team_spread",
     "our_call": "HOME",
-    "our_value": -0.88,
+    "our_value": -0.36,
     "market_line": 3.5,
     "market_source": "fanduel",
     "signals": {
@@ -17061,7 +17064,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": -0.88,
+    "pts_call": "HOME",
+    "spread_model": "epa"
   },
   "SEA@CAR|team_total|17": {
     "away_team": "SEA",
@@ -17113,8 +17119,8 @@
     "home_team": "CLE",
     "week": 17,
     "market": "team_spread",
-    "our_call": "AWAY",
-    "our_value": 3.83,
+    "our_call": "HOME",
+    "our_value": 8.52,
     "market_line": -5.5,
     "market_source": "fanduel",
     "signals": {
@@ -17128,7 +17134,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": 3.83,
+    "pts_call": "AWAY",
+    "spread_model": "epa"
   },
   "IND@CLE|team_total|17": {
     "away_team": "IND",
@@ -17180,7 +17189,7 @@
     "week": 17,
     "market": "team_spread",
     "our_call": "AWAY",
-    "our_value": 1.98,
+    "our_value": 1.68,
     "market_line": -2.5,
     "market_source": "fanduel",
     "signals": {
@@ -17194,7 +17203,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": 1.98,
+    "pts_call": "AWAY",
+    "spread_model": "epa"
   },
   "NYG@DAL|team_total|17": {
     "away_team": "NYG",
@@ -17245,7 +17257,7 @@
     "week": 17,
     "market": "team_spread",
     "our_call": "HOME",
-    "our_value": 7.62,
+    "our_value": 12.3,
     "market_line": -7.5,
     "market_source": "fanduel",
     "signals": {
@@ -17258,7 +17270,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": 7.62,
+    "pts_call": "HOME",
+    "spread_model": "epa"
   },
   "WAS@JAX|team_total|17": {
     "away_team": "WAS",
@@ -17311,8 +17326,8 @@
     "home_team": "LAC",
     "week": 17,
     "market": "team_spread",
-    "our_call": "HOME",
-    "our_value": -5.95,
+    "our_call": "AWAY",
+    "our_value": -17.64,
     "market_line": 8.5,
     "market_source": "fanduel",
     "signals": {
@@ -17329,7 +17344,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": -5.95,
+    "pts_call": "HOME",
+    "spread_model": "epa"
   },
   "KC@LAC|team_total|17": {
     "away_team": "KC",
@@ -17382,7 +17400,7 @@
     "week": 17,
     "market": "team_spread",
     "our_call": "HOME",
-    "our_value": -8.1,
+    "our_value": -15.3,
     "market_line": 16.5,
     "market_source": "fanduel",
     "signals": {
@@ -17394,7 +17412,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": -8.1,
+    "pts_call": "HOME",
+    "spread_model": "epa"
   },
   "BUF@MIA|team_total|17": {
     "away_team": "BUF",
@@ -17443,7 +17464,7 @@
     "week": 17,
     "market": "team_spread",
     "our_call": "HOME",
-    "our_value": 0.73,
+    "our_value": -0.36,
     "market_line": 3.5,
     "market_source": "fanduel",
     "signals": {
@@ -17456,7 +17477,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": 0.73,
+    "pts_call": "HOME",
+    "spread_model": "epa"
   },
   "DEN@NE|team_total|17": {
     "away_team": "DEN",
@@ -17507,7 +17531,7 @@
     "week": 17,
     "market": "team_spread",
     "our_call": "HOME",
-    "our_value": -0.95,
+    "our_value": 2.34,
     "market_line": 3.5,
     "market_source": "fanduel",
     "signals": {
@@ -17521,7 +17545,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": -0.95,
+    "pts_call": "HOME",
+    "spread_model": "epa"
   },
   "MIN@NYJ|team_total|17": {
     "away_team": "MIN",
@@ -17574,7 +17601,7 @@
     "week": 17,
     "market": "team_spread",
     "our_call": "HOME",
-    "our_value": -0.56,
+    "our_value": -2.52,
     "market_line": 4.5,
     "market_source": "fanduel",
     "signals": {
@@ -17589,7 +17616,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": -0.56,
+    "pts_call": "HOME",
+    "spread_model": "epa"
   },
   "LA@TB|team_total|17": {
     "away_team": "LA",
@@ -17642,7 +17672,7 @@
     "week": 17,
     "market": "team_spread",
     "our_call": "AWAY",
-    "our_value": -2.62,
+    "our_value": -5.1,
     "market_line": 1.5,
     "market_source": "fanduel",
     "signals": {
@@ -17656,7 +17686,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": -2.62,
+    "pts_call": "AWAY",
+    "spread_model": "epa"
   },
   "PIT@TEN|team_total|17": {
     "away_team": "PIT",
@@ -17704,8 +17737,8 @@
     "home_team": "ARI",
     "week": 17,
     "market": "team_spread",
-    "our_call": "HOME",
-    "our_value": -1.38,
+    "our_call": "AWAY",
+    "our_value": -3.18,
     "market_line": 3.0,
     "market_source": "fanduel",
     "signals": {
@@ -17716,7 +17749,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": -1.38,
+    "pts_call": "HOME",
+    "spread_model": "epa"
   },
   "LV@ARI|team_total|17": {
     "away_team": "LV",
@@ -17766,7 +17802,7 @@
     "week": 17,
     "market": "team_spread",
     "our_call": "AWAY",
-    "our_value": 1.98,
+    "our_value": 0.66,
     "market_line": -3.5,
     "market_source": "fanduel",
     "signals": {
@@ -17781,7 +17817,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": 1.98,
+    "pts_call": "AWAY",
+    "spread_model": "epa"
   },
   "DET@CHI|team_total|17": {
     "away_team": "DET",
@@ -17833,8 +17872,8 @@
     "home_team": "SF",
     "week": 17,
     "market": "team_spread",
-    "our_call": "AWAY",
-    "our_value": 10.84,
+    "our_call": "HOME",
+    "our_value": 23.76,
     "market_line": -15.5,
     "market_source": "fanduel",
     "signals": {
@@ -17848,7 +17887,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": 10.84,
+    "pts_call": "AWAY",
+    "spread_model": "epa"
   },
   "PHI@SF|team_total|17": {
     "away_team": "PHI",
@@ -17900,7 +17942,7 @@
     "week": 17,
     "market": "team_spread",
     "our_call": "AWAY",
-    "our_value": 1.62,
+    "our_value": 3.3,
     "market_line": -4.5,
     "market_source": "fanduel",
     "signals": {
@@ -17914,7 +17956,10 @@
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
     "graded": false,
-    "rule": "2026-11-06"
+    "rule": "2026-11-06",
+    "pts_margin": 1.62,
+    "pts_call": "AWAY",
+    "spread_model": "epa"
   },
   "HOU@GB|team_total|17": {
     "away_team": "HOU",
