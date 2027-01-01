@@ -1,7 +1,7 @@
 {
   "props": {
     "Trevor Lawrence": {
-      "passing_yards": 231.5,
+      "passing_yards": 233.5,
       "rushing_yards": 12.5
     },
     "Jayden Daniels": {
@@ -37,7 +37,7 @@
       "receptions": 0.5
     },
     "Brenton Strange": {
-      "receiving_yards": 33.5,
+      "receiving_yards": 34.5,
       "receptions": 3
     },
     "Chig Okonkwo": {
@@ -64,7 +64,7 @@
       "receiving_yards": 7.5
     },
     "Travis Hunter": {
-      "receiving_yards": 6.5
+      "receiving_yards": 7.5
     },
     "Rachaad White": {
       "receiving_yards": 4.5
@@ -155,7 +155,7 @@
       "receptions": 3
     },
     "Zach Charbonnet": {
-      "rushing_yards": 67.5,
+      "rushing_yards": 68.5,
       "receiving_yards": 12.5,
       "receptions": 2
     },
@@ -259,7 +259,7 @@
       "rushing_yards": 6.5
     },
     "James Cook III": {
-      "rushing_yards": 87.5,
+      "rushing_yards": 86.5,
       "receiving_yards": 9.5,
       "receptions": 1.5
     },
@@ -293,9 +293,12 @@
     "Ray Davis": {
       "rushing_yards": 12.5
     },
+    "Tyrell Shavers": {
+      "receiving_yards": 8.5
+    },
     "Will Kacmarek": {
-      "receptions": 0.5,
-      "receiving_yards": 0.5
+      "receiving_yards": 1.5,
+      "receptions": 0.5
     },
     "Shedeur Sanders": {
       "passing_yards": 217.5,
@@ -380,10 +383,10 @@
     "Ted Hurst III": {
       "receiving_yards": 31.5
     },
-    "Colby Parkinson": {
-      "receiving_yards": 29.5
-    },
     "Tyler Higbee": {
+      "receiving_yards": 27.5
+    },
+    "Colby Parkinson": {
       "receiving_yards": 27.5
     },
     "Cade Otton": {
@@ -420,8 +423,8 @@
       "receiving_yards": 18.5
     },
     "Jaylen Warren": {
-      "rushing_yards": 52.5,
-      "receiving_yards": 13.5
+      "rushing_yards": 53.5,
+      "receiving_yards": 14.5
     },
     "DK Metcalf": {
       "receiving_yards": 49.5
@@ -487,7 +490,7 @@
       "receptions": 2
     },
     "Cam Skattebo": {
-      "rushing_yards": 55.5,
+      "rushing_yards": 51.5,
       "receiving_yards": 6.5
     },
     "Ryan Flournoy": {
@@ -495,11 +498,11 @@
       "receptions": 4.5
     },
     "Tyrone Tracy Jr.": {
-      "rushing_yards": 39.5,
+      "rushing_yards": 41.5,
       "receiving_yards": 10.5
     },
     "Brevyn Spann-Ford": {
-      "receiving_yards": 29.5
+      "receiving_yards": 31.5
     },
     "Malachi Fields": {
       "receiving_yards": 26.5
@@ -620,14 +623,14 @@
       "receiving_yards": 14.5,
       "receptions": 1.5
     },
-    "Jalen Nailor": {
-      "receiving_yards": 13.5
-    },
     "Simi Fehoko": {
       "receiving_yards": 13.5
     },
+    "Jalen Nailor": {
+      "receiving_yards": 12.5
+    },
     "Elijah Higgins": {
-      "receiving_yards": 2.5
+      "receiving_yards": 3.5
     },
     "Caleb Williams": {
       "passing_yards": 252.5,
@@ -674,7 +677,7 @@
     },
     "Salvon Ahmed": {
       "rushing_yards": 17.5,
-      "receiving_yards": 3.5
+      "receiving_yards": 4.5
     },
     "Sam Roush": {
       "receiving_yards": 10.5
@@ -855,9 +858,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7767,
-    "matched_props": 396,
-    "excluded_goblin_demon_lines": 6185,
+    "total_projections_returned": 7790,
+    "matched_props": 397,
+    "excluded_goblin_demon_lines": 6206,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -896,5 +899,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2027-01-01T18:41:01.555033+00:00"
+  "fetched_at": "2027-01-01T19:01:04.500966+00:00"
 }
