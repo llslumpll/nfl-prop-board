@@ -48,7 +48,7 @@ def save_team_predictions(preds: dict) -> None:
 def freeze_team_prediction(
     away_team: str, home_team: str, week: int, market: str,
     our_call: str, our_value: float, market_line: float | None,
-    market_source: str | None, signals: dict, reason: str | None = None,
+    market_source: str | None, signals: dict, reason: str | None = None, extra: dict | None = None,
 ) -> bool:
     """
     Freezes ONE real prediction for (away@home, market, week) if it
@@ -76,6 +76,8 @@ def freeze_team_prediction(
         "frozen_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "result": None, "graded": False, "rule": "2026-11-06",
     }
+    if extra:
+        preds[key].update(extra)
     save_team_predictions(preds)
     return True
 
@@ -98,6 +100,28 @@ def apply_rule_fix(is_started, ml_model_w: float) -> int:
             p["our_value"] = round(ml_model_w * p["our_value"] + (1 - ml_model_w) * p["market_line"], 1)
             p["our_call"] = "HOME" if p["our_value"] >= 50 else "AWAY"
         p["rule"] = "2026-11-06"
+        n += 1
+    if n:
+        save_team_predictions(preds)
+    return n
+
+
+def apply_spread_epa(is_started, project) -> int:
+    """Jan 1 2027, before kickoff only: open spread picks made with the points model are re-decided with the
+    EPA spread margin (project(home, away) -> dataio.project_matchup). The old margin is kept as pts_margin so
+    both can be graded side by side. Started or graded games are never touched; each record is marked once."""
+    preds = load_team_predictions()
+    n = 0
+    for p in preds.values():
+        if p["market"] != "team_spread" or p.get("graded") or p.get("spread_model") or p.get("market_line") is None \
+                or is_started(p):
+            continue
+        proj = project(p["home_team"], p["away_team"])
+        p["pts_margin"] = p["our_value"]
+        p["pts_call"] = p["our_call"]
+        p["our_value"] = proj["spread_margin"]
+        p["our_call"] = "HOME" if p["our_value"] + p["market_line"] > 0 else "AWAY"
+        p["spread_model"] = proj["spread_model"]
         n += 1
     if n:
         save_team_predictions(preds)
@@ -158,6 +182,8 @@ def grade_all(real_schedule) -> dict:
             our_correct = (p["our_call"] == actual_side) if p["market_line"] is not None else None
             market_correct = None  # the market has no "call" of its own to grade against itself
             p["actual_result"] = {"home_score": home_score, "away_score": away_score, "actual_margin": actual_margin}
+            if p.get("pts_call") and p["market_line"] is not None:  # the old points model, graded alongside (Jan 1 2027)
+                p["pts_correct"] = p["pts_call"] == actual_side
         elif market == "team_total":
             actual_total = home_score + away_score
             actual_side = "OVER" if actual_total > (p["market_line"] or 0) else "UNDER"

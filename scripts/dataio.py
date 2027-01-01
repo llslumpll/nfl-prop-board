@@ -2845,6 +2845,7 @@ def player_history_vs_opponent(player_name: str, stat_col: str, opponent: str) -
 
 HOME_EDGE_POINTS = 1.8   # reasoned estimate of real NFL home-field advantage in points; not fit to this site's own data yet
 MARGIN_TO_PROB_SCALE = 12.5  # logistic scale: how many points of projected margin ~= a 76%/24% split
+SPREAD_EPA_SCALE = 60.0  # points of margin per 1.0 EPA/play of net (offense minus defense-allowed) edge; Jan 1 2027
 TEAM_DAMPEN = 0.5        # this season's own scoring stats already ARE a real, direct signal (unlike a derived factor), so dampened less aggressively than matchup/pace factors
 
 _team_scoring_cache: dict[str, dict] = {}
@@ -2916,6 +2917,19 @@ def team_power_rating(team: str) -> dict:
     }
 
 
+def team_epa_rating(team: str) -> float | None:
+    """Net EPA/play (offense minus defense allowed), dampened toward 0 over the first 8 games like
+    team_power_rating. None when the play-by-play has no plays for the team."""
+    try:
+        prof = team_epa_profile(team)
+    except Exception:  # noqa: BLE001 (play-by-play unavailable: fall back to the points model)
+        return None
+    if prof["off_epa"] is None or prof["def_epa"] is None:
+        return None
+    games = team_scoring_profile(team)["games"]
+    return (prof["off_epa"] - prof["def_epa"]) * min(1.0, games / 8)
+
+
 def margin_to_win_prob(margin: float) -> float:
     """Real logistic transform from a projected point margin to a win
     probability -- standard technique (same family as Elo's expected-
@@ -2939,6 +2953,12 @@ def project_matchup(home_team: str, away_team: str) -> dict:
 
     projected_margin = round((home_rating["rating"] - away_rating["rating"]) + HOME_EDGE_POINTS, 2)
     home_win_prob = margin_to_win_prob(projected_margin)
+    # Spread side (Jan 1 2027): net EPA/play instead of net points per game. Replayed week by week on the
+    # graded weeks 4-16 with only earlier games: EPA 103/189 (54.5%; 54% weeks 4-10, 55% weeks 11-16) vs the
+    # points model 95/189 (50.3%). Replays overstated NBA picks before, so this is tracked, not trusted yet.
+    home_er, away_er = team_epa_rating(home_team), team_epa_rating(away_team)
+    spread_margin = (round(SPREAD_EPA_SCALE * (home_er - away_er) + HOME_EDGE_POINTS, 2)
+                     if home_er is not None and away_er is not None else projected_margin)
 
     home_prof = team_scoring_profile(home_team)
     away_prof = team_scoring_profile(away_team)
@@ -2957,6 +2977,7 @@ def project_matchup(home_team: str, away_team: str) -> dict:
         "home_win_prob": round(home_win_prob * 100, 1),
         "away_win_prob": round((1 - home_win_prob) * 100, 1),
         "projected_margin": projected_margin,
+        "spread_margin": spread_margin, "spread_model": "epa" if home_er is not None and away_er is not None else "points",
         "projected_home_score": round((projected_total + projected_margin) / 2, 1),
         "projected_away_score": round((projected_total - projected_margin) / 2, 1),
         "projected_total": projected_total,

@@ -366,14 +366,18 @@ def build(oddsapi_mode: str | None = None):
                 # FIXED Nov 6 2026: the call used to ignore the line (HOME whenever we had the home team winning,
                 # even when it was giving 11.5). Home covers when margin + home spread > 0, so we take HOME when
                 # our projected margin beats the spread. Re-checked on the graded weeks: 37/72 vs 30/74.
-                our_call = "HOME" if proj["projected_margin"] + odds["spread"]["home_point"] > 0 else "AWAY"
-                spread_reason = reason
+                # Jan 1 2027: the side comes from the EPA spread margin (dataio.project_matchup docstring).
+                our_call = "HOME" if proj["spread_margin"] + odds["spread"]["home_point"] > 0 else "AWAY"
+                spread_reason = (f"EPA/play spread model projects a {proj['spread_margin']:+.1f}-point home margin "
+                                 f"(points model: {proj['projected_margin']:+.1f}). {reason}")
                 key_note = dataio.spread_key_number_flag(odds["spread"]["home_point"])
                 if key_note:
                     spread_reason = f"{reason} FanDuel's real line is {key_note}."
                 if team_predictions.freeze_team_prediction(
-                    away, home, week, "team_spread", our_call, proj["projected_margin"],
+                    away, home, week, "team_spread", our_call, proj["spread_margin"],
                     odds["spread"]["home_point"], "fanduel", signals, reason=spread_reason,
+                    extra={"pts_margin": proj["projected_margin"], "spread_model": proj["spread_model"],
+                           "pts_call": "HOME" if proj["projected_margin"] + odds["spread"]["home_point"] > 0 else "AWAY"},
                 ):
                     frozen += 1
 
@@ -395,6 +399,7 @@ def build(oddsapi_mode: str | None = None):
             ko = line_attach._kickoff_utc(p["home_team"], p["week"], _sched_fix)
             return ko is None or _now_fix >= ko
         print(f"Game-pick rule fix: {team_predictions.apply_rule_fix(_started, ML_MODEL_W)} open pick(s) re-decided")
+        print(f"Spread EPA switch: {team_predictions.apply_spread_epa(_started, dataio.project_matchup)} open spread pick(s) re-decided")
     except Exception as e:  # noqa: BLE001
         print(f"Game-pick rule fix failed: {e}")
     print(f"Froze {n_team_frozen} new team-market prediction(s) this build "
