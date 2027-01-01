@@ -16886,8 +16886,15 @@
     "reason": "Real net-points-per-game model projects a +6.0-point margin and a 48.9 total. CIN's real offensive EPA/play (+0.10) against BAL's real defensive EPA/play allowed (+0.02) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. CIN's real record over their last games is trending down relative to their season pace. BAL's real record over their last games is trending down relative to their season pace. BAL is carrying real, meaningfully more Out/Doubtful designations than CIN this week -- a real health edge favoring CIN.",
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 37,
+      "away_score": 30,
+      "winner": "HOME"
+    },
+    "our_correct": true,
+    "market_correct": true
   },
   "BAL@CIN|team_spread|17": {
     "away_team": "BAL",
@@ -16908,8 +16915,15 @@
     "reason": "Real net-points-per-game model projects a +6.0-point margin and a 48.9 total. CIN's real offensive EPA/play (+0.10) against BAL's real defensive EPA/play allowed (+0.02) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. CIN's real record over their last games is trending down relative to their season pace. BAL's real record over their last games is trending down relative to their season pace. BAL is carrying real, meaningfully more Out/Doubtful designations than CIN this week -- a real health edge favoring CIN. FanDuel's real line is exactly on the 7-point key number -- one of the two most common real NFL margins.",
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 37,
+      "away_score": 30,
+      "actual_margin": 7
+    },
+    "our_correct": true,
+    "market_correct": null
   },
   "BAL@CIN|team_total|17": {
     "away_team": "BAL",
@@ -16930,8 +16944,15 @@
     "reason": "Real net-points-per-game model projects a +6.0-point margin and a 48.9 total. CIN's real offensive EPA/play (+0.10) against BAL's real defensive EPA/play allowed (+0.02) is the strongest real signal here -- EPA/play is widely regarded as the single best real indicator of team strength, since it isolates real execution quality from raw yardage that garbage time or a soft prevent defense can inflate. CIN's real record over their last games is trending down relative to their season pace. BAL's real record over their last games is trending down relative to their season pace. BAL is carrying real, meaningfully more Out/Doubtful designations than CIN this week -- a real health edge favoring CIN.",
     "frozen_at": "2026-12-22 20:04 UTC",
     "result": null,
-    "graded": false,
-    "rule": "2026-11-06"
+    "graded": true,
+    "rule": "2026-11-06",
+    "actual_result": {
+      "home_score": 37,
+      "away_score": 30,
+      "actual_total": 67
+    },
+    "our_correct": false,
+    "market_correct": null
   },
   "NO@ATL|team_moneyline|17": {
     "away_team": "NO",

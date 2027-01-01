@@ -4697,7 +4697,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2027-01-01 17:03 UTC",
+   "updated": "2027-01-01 17:04 UTC",
    "week": 17
   },
   "ml-3": {
@@ -4748,6 +4748,7 @@
      "kind": "ml",
      "label": "CIN to win",
      "price": -700,
+     "result": "hit",
      "team": "CIN"
     }
    ],
@@ -4828,7 +4829,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2027-01-01 17:03 UTC",
+   "updated": "2027-01-01 17:04 UTC",
    "week": 17
   },
   "props-2": {
@@ -4874,7 +4875,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2027-01-01 17:03 UTC",
+   "updated": "2027-01-01 17:04 UTC",
    "week": 17
   },
   "props-3": {
@@ -4935,7 +4936,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2027-01-01 17:03 UTC",
+   "updated": "2027-01-01 17:04 UTC",
    "week": 17
   },
   "props-4": {
@@ -5011,7 +5012,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2027-01-01 17:03 UTC",
+   "updated": "2027-01-01 17:04 UTC",
    "week": 17
   },
   "td-1": {
@@ -5039,7 +5040,7 @@
    "size": 1,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2027-01-01 17:03 UTC",
+   "updated": "2027-01-01 17:04 UTC",
    "week": 17
   },
   "td-2": {
@@ -5079,7 +5080,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2027-01-01 17:03 UTC",
+   "updated": "2027-01-01 17:04 UTC",
    "week": 17
   },
   "td-3": {
@@ -5115,6 +5116,7 @@
      "team": "BUF"
     },
     {
+     "actual": 2,
      "chance": 0.593,
      "decimal": 2.174,
      "game": "BAL@CIN",
@@ -5124,6 +5126,7 @@
      "label": "Derrick Henry anytime TD",
      "player": "Derrick Henry",
      "price": 0.46,
+     "result": "hit",
      "team": "BAL"
     }
    ],
@@ -5168,6 +5171,7 @@
      "team": "BUF"
     },
     {
+     "actual": 2,
      "chance": 0.593,
      "decimal": 2.174,
      "game": "BAL@CIN",
@@ -5177,6 +5181,7 @@
      "label": "Derrick Henry anytime TD",
      "player": "Derrick Henry",
      "price": 0.46,
+     "result": "hit",
      "team": "BAL"
     },
     {

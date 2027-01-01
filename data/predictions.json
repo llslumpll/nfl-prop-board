@@ -64361,8 +64361,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "best_value",
-      "highest_confidence"
+      "best_value"
     ],
     "line_attached_at": "2026-12-28 15:01 UTC",
     "line_attach_note": "Projection frozen 2026-12-26 15:29 UTC; this prizepicks line was first seen 2026-12-28 15:01 UTC, before kickoff. Call set from the frozen projection vs this line."
@@ -65843,10 +65842,10 @@
       "xtd_debt": "negative"
     },
     "frozen_at": "2026-12-27 15:51 UTC",
-    "graded": false,
-    "actual": null,
+    "graded": true,
+    "actual": 0,
     "hit": null,
-    "graded_at": null,
+    "graded_at": "2027-01-01 17:04 UTC",
     "td_rule": "scoring",
     "best5_tags": []
   },
@@ -65894,10 +65893,10 @@
       "red_zone_rush_share_high": true
     },
     "frozen_at": "2026-12-27 15:51 UTC",
-    "graded": false,
-    "actual": null,
+    "graded": true,
+    "actual": 0,
     "hit": null,
-    "graded_at": null,
+    "graded_at": "2027-01-01 17:04 UTC",
     "td_rule": "scoring",
     "best5_tags": [
       "best_value",
@@ -65942,11 +65941,12 @@
     "model_prob": null,
     "signals": {},
     "frozen_at": "2026-12-27 15:51 UTC",
-    "graded": false,
+    "graded": true,
     "actual": null,
     "hit": null,
-    "graded_at": null,
-    "td_rule": "scoring"
+    "graded_at": "2027-01-01 17:04 UTC",
+    "td_rule": "scoring",
+    "void": "did not play"
   },
   "John Metchie III|receiving_yards|16": {
     "player": "John Metchie III",
@@ -66219,10 +66219,10 @@
       "usage_trend": "up"
     },
     "frozen_at": "2026-12-28 04:01 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null,
+    "graded": true,
+    "actual": 22,
+    "hit": true,
+    "graded_at": "2027-01-01 17:04 UTC",
     "best5_tags": []
   },
   "Chase Brown|rushing_yards|17": {
@@ -66243,10 +66243,10 @@
       "opponent_recent_form": "better"
     },
     "frozen_at": "2026-12-28 04:01 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null,
+    "graded": true,
+    "actual": 12,
+    "hit": false,
+    "graded_at": "2027-01-01 17:04 UTC",
     "best5_tags": []
   },
   "Drew Allar|passing_yards|16": {
@@ -66689,8 +66689,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Jacoby Brissett|passing_yards|17": {
@@ -66711,10 +66710,10 @@
       "opponent_recent_form": "worse"
     },
     "frozen_at": "2026-12-28 20:26 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null,
+    "graded": true,
+    "actual": 328,
+    "hit": false,
+    "graded_at": "2027-01-01 17:04 UTC",
     "best5_tags": [
       "best_value"
     ]
@@ -66740,9 +66739,7 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": [
-      "highest_confidence"
-    ]
+    "best5_tags": []
   },
   "Omar Cooper Jr.|receiving_yards|17": {
     "player": "Omar Cooper Jr.",
@@ -66965,7 +66962,9 @@
     "graded_at": null,
     "line_attached_at": "2026-12-30 21:41 UTC",
     "line_attach_note": "Projection frozen 2026-12-28 20:26 UTC; this prizepicks line was first seen 2026-12-30 21:41 UTC, before kickoff. Call set from the frozen projection vs this line.",
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
   },
   "Brock Bowers|receptions|17": {
     "player": "Brock Bowers",
@@ -68065,10 +68064,10 @@
       "opponent_recent_form": "worse"
     },
     "frozen_at": "2026-12-29 14:07 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null
+    "graded": true,
+    "actual": 109,
+    "hit": true,
+    "graded_at": "2027-01-01 17:04 UTC"
   },
   "Zay Flowers|receiving_yards|17": {
     "player": "Zay Flowers",
@@ -68088,10 +68087,10 @@
       "opponent_recent_form": "worse"
     },
     "frozen_at": "2026-12-29 14:07 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null
+    "graded": true,
+    "actual": 120,
+    "hit": false,
+    "graded_at": "2027-01-01 17:04 UTC"
   },
   "Joe Burrow|passing_yards|17": {
     "player": "Joe Burrow",
@@ -68110,10 +68109,10 @@
       "injury_flagged": "Limited Participation in Practice"
     },
     "frozen_at": "2026-12-29 14:07 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null
+    "graded": true,
+    "actual": 410,
+    "hit": true,
+    "graded_at": "2027-01-01 17:04 UTC"
   },
   "Ja'Marr Chase|receiving_yards|17": {
     "player": "Ja'Marr Chase",
@@ -68133,10 +68132,10 @@
       "target_share_trend": "down"
     },
     "frozen_at": "2026-12-29 14:07 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null
+    "graded": true,
+    "actual": 185,
+    "hit": true,
+    "graded_at": "2027-01-01 17:04 UTC"
   },
   "Patrick Mahomes|passing_yards|17": {
     "player": "Patrick Mahomes",
@@ -68233,10 +68232,10 @@
       "injury_flagged": "Full Participation in Practice"
     },
     "frozen_at": "2026-12-29 14:07 UTC",
-    "graded": false,
-    "actual": null,
-    "hit": null,
-    "graded_at": null,
+    "graded": true,
+    "actual": 2,
+    "hit": false,
+    "graded_at": "2027-01-01 17:04 UTC",
     "line_attached_at": "2026-12-29 22:01 UTC",
     "line_attach_note": "Projection frozen 2026-12-29 14:07 UTC; this prizepicks line was first seen 2026-12-29 22:01 UTC, before kickoff. Call set from the frozen projection vs this line."
   },
@@ -68316,7 +68315,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "Tank Dell|receiving_yards|17": {
     "player": "Tank Dell",
@@ -68342,7 +68343,9 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "best_value"
+    ]
   },
   "Dak Prescott|passing_yards|17": {
     "player": "Dak Prescott",
@@ -68390,8 +68393,7 @@
     "hit": null,
     "graded_at": null,
     "best5_tags": [
-      "highest_confidence",
-      "best_value"
+      "highest_confidence"
     ]
   },
   "Brock Purdy|passing_yards|17": {
@@ -68460,6 +68462,382 @@
     "actual": null,
     "hit": null,
     "graded_at": null,
-    "best5_tags": []
+    "best5_tags": [
+      "highest_confidence"
+    ]
+  },
+  "Jacory Croskey-Merritt|rushing_yards|17": {
+    "player": "Jacory Croskey-Merritt",
+    "team": "WAS",
+    "opponent": "JAX",
+    "week": 17,
+    "stat": "rushing_yards",
+    "projected": 41.0,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 46.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -5.5,
+    "model_prob": 0.4305,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "opponent_recent_form": "better",
+      "usage_trend": "up"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Stefon Diggs|receiving_yards|17": {
+    "player": "Stefon Diggs",
+    "team": "WAS",
+    "opponent": "JAX",
+    "week": 17,
+    "stat": "receiving_yards",
+    "projected": 50.5,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 44.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 6.0,
+    "model_prob": 0.5662,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "target_share_trend": "down"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Trevor Lawrence|passing_yards|17": {
+    "player": "Trevor Lawrence",
+    "team": "JAX",
+    "opponent": "WAS",
+    "week": 17,
+    "stat": "passing_yards",
+    "projected": 250.2,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 233.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 16.7,
+    "model_prob": 0.6076,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Parker Washington|receiving_yards|17": {
+    "player": "Parker Washington",
+    "team": "JAX",
+    "opponent": "WAS",
+    "week": 17,
+    "stat": "receiving_yards",
+    "projected": 47.5,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 72.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -25.0,
+    "model_prob": 0.2525,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Kenneth Walker III|rushing_yards|17": {
+    "player": "Kenneth Walker III",
+    "team": "KC",
+    "opponent": "LAC",
+    "week": 17,
+    "stat": "rushing_yards",
+    "projected": 74.8,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 87.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -12.7,
+    "model_prob": 0.3359,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Rashee Rice|receiving_yards|17": {
+    "player": "Rashee Rice",
+    "team": "KC",
+    "opponent": "LAC",
+    "week": 17,
+    "stat": "receiving_yards",
+    "projected": 66.0,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 48.5,
+    "market_source": "prizepicks",
+    "call": "OVER",
+    "edge": 17.5,
+    "model_prob": 0.6911,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "opponent_recent_form": "worse",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Omarion Hampton|rushing_yards|17": {
+    "player": "Omarion Hampton",
+    "team": "LAC",
+    "opponent": "KC",
+    "week": 17,
+    "stat": "rushing_yards",
+    "projected": 51.5,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 54.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -3.0,
+    "model_prob": 0.4665,
+    "signals": {
+      "opponent_recent_form": "better"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Ladd McConkey|receiving_yards|17": {
+    "player": "Ladd McConkey",
+    "team": "LAC",
+    "opponent": "KC",
+    "week": 17,
+    "stat": "receiving_yards",
+    "projected": 51.4,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": 56.5,
+    "market_source": "prizepicks",
+    "call": "UNDER",
+    "edge": -5.1,
+    "model_prob": 0.4483,
+    "signals": {
+      "injury_flagged": "Questionable",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Ja'Marr Chase|receptions|18": {
+    "player": "Ja'Marr Chase",
+    "team": "CIN",
+    "opponent": "CLE",
+    "week": 18,
+    "stat": "receptions",
+    "projected": 7.2,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "usage_trend": "up",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Tee Higgins|receptions|18": {
+    "player": "Tee Higgins",
+    "team": "CIN",
+    "opponent": "CLE",
+    "week": 18,
+    "stat": "receptions",
+    "projected": 4.6,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "usage_trend": "up",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Zay Flowers|receptions|18": {
+    "player": "Zay Flowers",
+    "team": "BAL",
+    "opponent": "PIT",
+    "week": 18,
+    "stat": "receptions",
+    "projected": 4.9,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Justice Hill|receptions|18": {
+    "player": "Justice Hill",
+    "team": "BAL",
+    "opponent": "PIT",
+    "week": 18,
+    "stat": "receptions",
+    "projected": 2.4,
+    "tier_at_freeze": "Established (2026 sample)",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "target_share_trend": "up"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null
+  },
+  "Joe Burrow|any_td|18": {
+    "player": "Joe Burrow",
+    "team": "CIN",
+    "opponent": "CLE",
+    "week": 18,
+    "stat": "any_td",
+    "projected": 0.1,
+    "tier_at_freeze": "Building 2026 sample",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "red_zone_rush_share_high": true,
+      "xtd_debt": "negative"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "td_rule": "scoring"
+  },
+  "Ja'Marr Chase|any_td|18": {
+    "player": "Ja'Marr Chase",
+    "team": "CIN",
+    "opponent": "CLE",
+    "week": 18,
+    "stat": "any_td",
+    "projected": 0.7,
+    "tier_at_freeze": "Building 2026 sample",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "usage_trend": "up",
+      "target_share_trend": "up",
+      "injury_flagged": "Full Participation in Practice",
+      "red_zone_target_share_high": true,
+      "xtd_debt": "negative"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "td_rule": "scoring"
+  },
+  "Derrick Henry|any_td|18": {
+    "player": "Derrick Henry",
+    "team": "BAL",
+    "opponent": "PIT",
+    "week": 18,
+    "stat": "any_td",
+    "projected": 0.9,
+    "tier_at_freeze": "Building 2026 sample",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {
+      "injury_flagged": "Full Participation in Practice",
+      "red_zone_rush_share_high": true,
+      "goal_line_rush_share_high": true,
+      "xtd_debt": "negative"
+    },
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "td_rule": "scoring"
+  },
+  "Tanner Hudson|any_td|18": {
+    "player": "Tanner Hudson",
+    "team": "CIN",
+    "opponent": "CLE",
+    "week": 18,
+    "stat": "any_td",
+    "projected": 0.1,
+    "tier_at_freeze": "Building 2026 sample",
+    "market_line": null,
+    "market_source": null,
+    "call": null,
+    "edge": null,
+    "model_prob": null,
+    "signals": {},
+    "frozen_at": "2027-01-01 17:04 UTC",
+    "graded": false,
+    "actual": null,
+    "hit": null,
+    "graded_at": null,
+    "td_rule": "scoring"
   }
 }
