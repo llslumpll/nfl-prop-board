@@ -228,11 +228,11 @@
       "rushing_yards": 21.5
     },
     "Kyle McCord": {
-      "passing_yards": 181.5,
+      "passing_yards": 180.5,
       "rushing_yards": 6.5
     },
     "James Cook III": {
-      "rushing_yards": 89.5,
+      "rushing_yards": 88.5,
       "receiving_yards": 11.5,
       "receptions": 1.5
     },
@@ -497,6 +497,10 @@
       "passing_yards": 218.5,
       "rushing_yards": 6.5
     },
+    "Drake London": {
+      "receiving_yards": 72.5,
+      "receptions": 5.5
+    },
     "Bijan Robinson": {
       "rushing_yards": 72.5,
       "receiving_yards": 22.5,
@@ -506,13 +510,9 @@
       "receiving_yards": 70.5,
       "receptions": 5.5
     },
-    "Drake London": {
-      "receiving_yards": 70.5,
-      "receptions": 5.5
-    },
     "Travis Etienne Jr.": {
       "rushing_yards": 42.5,
-      "receiving_yards": 10.5,
+      "receiving_yards": 11.5,
       "receptions": 2
     },
     "Jordyn Tyson": {
@@ -521,7 +521,7 @@
     },
     "Audric Estime": {
       "rushing_yards": 38.5,
-      "receiving_yards": 7.5
+      "receiving_yards": 6.5
     },
     "Kyle Pitts Sr.": {
       "receiving_yards": 31.5,
@@ -545,7 +545,7 @@
       "receiving_yards": 20.5
     },
     "Noah Fant": {
-      "receiving_yards": 7.5
+      "receiving_yards": 8.5
     },
     "Alvin Kamara": {
       "receiving_yards": 4.5,
@@ -636,7 +636,7 @@
     },
     "Colston Loveland": {
       "receiving_yards": 47.5,
-      "receptions": 4.5
+      "receptions": 4
     },
     "Sam LaPorta": {
       "receiving_yards": 35.5
@@ -658,7 +658,7 @@
       "receiving_yards": 6.5
     },
     "Brock Purdy": {
-      "passing_yards": 246.5,
+      "passing_yards": 247.5,
       "rushing_yards": 14.5
     },
     "Tanner McKee": {
@@ -818,9 +818,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7153,
+    "total_projections_returned": 7149,
     "matched_props": 383,
-    "excluded_goblin_demon_lines": 5651,
+    "excluded_goblin_demon_lines": 5649,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -859,5 +859,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2027-01-01T05:01:08.749578+00:00"
+  "fetched_at": "2027-01-01T05:21:01.088869+00:00"
 }
