@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "call": "moneylines[bookmakers]",
-      "requests_remaining": 485,
-      "requests_used": 15,
-      "requests_last": 3,
-      "logged_at": "2026-11-05 20:55 UTC"
-    },
-    {
       "call": "events (free)",
       "requests_remaining": 485,
       "requests_used": 15,
@@ -1399,6 +1392,13 @@
       "requests_used": 394,
       "requests_last": 4,
       "logged_at": "2026-12-31 20:47 UTC"
+    },
+    {
+      "call": "moneylines[bookmakers]",
+      "requests_remaining": 497,
+      "requests_used": 3,
+      "requests_last": 3,
+      "logged_at": "2027-01-01 21:03 UTC"
     }
   ]
 }
