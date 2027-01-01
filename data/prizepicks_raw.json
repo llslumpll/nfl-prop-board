@@ -134,17 +134,12 @@
       "rushing_yards": 4.5
     },
     "Sam Darnold": {
-      "passing_yards": 221.5,
+      "passing_yards": 222.5,
       "rushing_yards": 5.5
     },
     "Jaxon Smith-Njigba": {
       "receiving_yards": 108.5,
       "receptions": 7.5
-    },
-    "Chuba Hubbard": {
-      "rushing_yards": 70.5,
-      "receiving_yards": 17.5,
-      "receptions": 3
     },
     "Tetairoa McMillan": {
       "receiving_yards": 69.5,
@@ -154,6 +149,11 @@
       "rushing_yards": 69.5,
       "receiving_yards": 12.5,
       "receptions": 2
+    },
+    "Chuba Hubbard": {
+      "rushing_yards": 69.5,
+      "receiving_yards": 17.5,
+      "receptions": 3
     },
     "Jalen Coker": {
       "receiving_yards": 42.5,
@@ -474,6 +474,10 @@
       "passing_yards": 226.5,
       "rushing_yards": 9.5
     },
+    "George Pickens": {
+      "receiving_yards": 89.5,
+      "receptions": 6.5
+    },
     "Malik Nabers": {
       "receiving_yards": 76.5,
       "receptions": 6
@@ -491,19 +495,25 @@
       "rushing_yards": 52.5,
       "receiving_yards": 6.5
     },
+    "Ryan Flournoy": {
+      "receiving_yards": 48.5
+    },
     "Tyrone Tracy Jr.": {
       "rushing_yards": 40.5,
       "receiving_yards": 10.5
     },
     "Malachi Fields": {
-      "receiving_yards": 24.5
+      "receiving_yards": 26.5
+    },
+    "KaVontae Turpin": {
+      "receiving_yards": 23.5
     },
     "Tyler Goodson": {
       "rushing_yards": 22.5,
-      "receiving_yards": 2.5
+      "receiving_yards": 3.5
     },
     "Darnell Mooney": {
-      "receiving_yards": 12.5
+      "receiving_yards": 14.5
     },
     "Spencer Rattler": {
       "passing_yards": 238.5,
@@ -840,9 +850,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 7585,
-    "matched_props": 393,
-    "excluded_goblin_demon_lines": 6007,
+    "total_projections_returned": 7612,
+    "matched_props": 397,
+    "excluded_goblin_demon_lines": 6031,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -881,5 +891,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2027-01-01T17:01:09.074958+00:00"
+  "fetched_at": "2027-01-01T17:02:46.225406+00:00"
 }
