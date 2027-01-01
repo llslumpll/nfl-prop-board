@@ -4697,7 +4697,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2027-01-01 08:41 UTC",
+   "updated": "2027-01-01 08:58 UTC",
    "week": 17
   },
   "ml-3": {
@@ -4828,7 +4828,7 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2027-01-01 08:41 UTC",
+   "updated": "2027-01-01 08:58 UTC",
    "week": 17
   },
   "props-2": {
@@ -4874,7 +4874,7 @@
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2027-01-01 08:41 UTC",
+   "updated": "2027-01-01 08:58 UTC",
    "week": 17
   },
   "props-3": {
@@ -4935,7 +4935,7 @@
    "size": 3,
    "stake": 0.5,
    "status": "pending",
-   "updated": "2027-01-01 08:41 UTC",
+   "updated": "2027-01-01 08:58 UTC",
    "week": 17
   },
   "props-4": {
@@ -5011,57 +5011,17 @@
    "size": 4,
    "stake": 0.25,
    "status": "pending",
-   "updated": "2027-01-01 08:41 UTC",
+   "updated": "2027-01-01 08:58 UTC",
    "week": 17
   },
   "td-1": {
-   "chance": 0.667,
-   "decimal": 1.562,
-   "ev": 0.042,
+   "chance": 0.632,
+   "decimal": 2.128,
+   "ev": 0.345,
    "family": "td",
    "good": true,
    "id": "td-1",
    "legs": [
-    {
-     "chance": 0.667,
-     "decimal": 1.562,
-     "game": "CHI@DET",
-     "good": true,
-     "kickoff": "2027-01-03T21:25:00+00:00",
-     "kind": "td",
-     "label": "Jahmyr Gibbs anytime TD",
-     "player": "Jahmyr Gibbs",
-     "price": 0.64,
-     "team": "DET"
-    }
-   ],
-   "name": "Touchdowns",
-   "size": 1,
-   "stake": 0.5,
-   "status": "pending",
-   "updated": "2027-01-01 08:41 UTC",
-   "week": 17
-  },
-  "td-2": {
-   "chance": 0.4215,
-   "decimal": 3.324,
-   "ev": 0.401,
-   "family": "td",
-   "good": true,
-   "id": "td-2",
-   "legs": [
-    {
-     "chance": 0.667,
-     "decimal": 1.562,
-     "game": "CHI@DET",
-     "good": true,
-     "kickoff": "2027-01-03T21:25:00+00:00",
-     "kind": "td",
-     "label": "Jahmyr Gibbs anytime TD",
-     "player": "Jahmyr Gibbs",
-     "price": 0.64,
-     "team": "DET"
-    },
     {
      "chance": 0.632,
      "decimal": 2.128,
@@ -5076,10 +5036,50 @@
     }
    ],
    "name": "Touchdowns",
+   "size": 1,
+   "stake": 0.5,
+   "status": "pending",
+   "updated": "2027-01-01 08:58 UTC",
+   "week": 17
+  },
+  "td-2": {
+   "chance": 0.3748,
+   "decimal": 4.092,
+   "ev": 0.534,
+   "family": "td",
+   "good": true,
+   "id": "td-2",
+   "legs": [
+    {
+     "chance": 0.632,
+     "decimal": 2.128,
+     "game": "CLE@IND",
+     "good": true,
+     "kickoff": "2027-01-03T18:00:00+00:00",
+     "kind": "td",
+     "label": "Jonathan Taylor anytime TD",
+     "player": "Jonathan Taylor",
+     "price": 0.47,
+     "team": "IND"
+    },
+    {
+     "chance": 0.593,
+     "decimal": 1.923,
+     "game": "BUF@MIA",
+     "good": true,
+     "kickoff": "2027-01-03T18:00:00+00:00",
+     "kind": "td",
+     "label": "Josh Allen anytime TD",
+     "player": "Josh Allen",
+     "price": 0.52,
+     "team": "BUF"
+    }
+   ],
+   "name": "Touchdowns",
    "size": 2,
    "stake": 1.0,
    "status": "pending",
-   "updated": "2027-01-01 08:41 UTC",
+   "updated": "2027-01-01 08:58 UTC",
    "week": 17
   },
   "td-3": {
