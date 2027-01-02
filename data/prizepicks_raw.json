@@ -44,7 +44,7 @@
       "receiving_yards": 29.5
     },
     "Josh Cameron": {
-      "receiving_yards": 24.5
+      "receiving_yards": 23.5
     },
     "Austin Ekeler": {
       "rushing_yards": 13.5,
@@ -133,7 +133,7 @@
     },
     "Keaton Mitchell": {
       "rushing_yards": 5.5,
-      "receiving_yards": 0.5
+      "receiving_yards": 1.5
     },
     "Bryce Young": {
       "passing_yards": 233.5,
@@ -225,7 +225,7 @@
     },
     "Breece Hall": {
       "rushing_yards": 37.5,
-      "receiving_yards": 14.5,
+      "receiving_yards": 13.5,
       "receptions": 2
     },
     "Aaron Jones Sr.": {
@@ -391,7 +391,7 @@
       "receptions": 3.5
     },
     "Tyler Higbee": {
-      "receiving_yards": 28.5,
+      "receiving_yards": 27.5,
       "receptions": 2.5
     },
     "Cade Otton": {
@@ -481,7 +481,7 @@
       "receiving_yards": 5.5
     },
     "Max Hurleman": {
-      "receiving_yards": 2.5
+      "receiving_yards": 3.5
     },
     "Dak Prescott": {
       "passing_yards": 255.5,
@@ -561,7 +561,7 @@
     },
     "Travis Etienne Jr.": {
       "rushing_yards": 44.5,
-      "receiving_yards": 12.5,
+      "receiving_yards": 11.5,
       "receptions": 2
     },
     "Jordyn Tyson": {
@@ -648,9 +648,6 @@
     "Simi Fehoko": {
       "receiving_yards": 13.5
     },
-    "Elijah Higgins": {
-      "receiving_yards": 3.5
-    },
     "Caleb Williams": {
       "passing_yards": 252.5,
       "rushing_yards": 21.5
@@ -661,7 +658,7 @@
     },
     "Jahmyr Gibbs": {
       "rushing_yards": 85.5,
-      "receiving_yards": 30.5,
+      "receiving_yards": 29.5,
       "receptions": 4
     },
     "Amon-Ra St. Brown": {
@@ -670,7 +667,7 @@
     },
     "D'Andre Swift": {
       "rushing_yards": 71.5,
-      "receiving_yards": 21.5
+      "receiving_yards": 22.5
     },
     "Jameson Williams": {
       "receiving_yards": 64.5,
@@ -728,7 +725,7 @@
       "receptions": 5
     },
     "Demarcus Robinson": {
-      "receiving_yards": 43.5
+      "receiving_yards": 44.5
     },
     "Makai Lemon": {
       "receiving_yards": 35.5,
@@ -765,7 +762,8 @@
       "receiving_yards": 9.5
     },
     "Zach Ertz": {
-      "receiving_yards": 7.5
+      "receiving_yards": 7.5,
+      "receptions": 1.5
     },
     "Bo Nix": {
       "passing_yards": 220.5,
@@ -890,9 +888,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8602,
+    "total_projections_returned": 8603,
     "matched_props": 417,
-    "excluded_goblin_demon_lines": 6862,
+    "excluded_goblin_demon_lines": 6863,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -931,5 +929,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2027-01-02T06:20:59.249170+00:00"
+  "fetched_at": "2027-01-02T06:40:54.463650+00:00"
 }
