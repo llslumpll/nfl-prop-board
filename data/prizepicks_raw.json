@@ -54,11 +54,11 @@
     "Van Jefferson": {
       "receiving_yards": 8.5
     },
-    "Chris Rodriguez Jr.": {
-      "rushing_yards": 7.5
-    },
     "Ben Sinnott": {
       "receiving_yards": 7.5
+    },
+    "Chris Rodriguez Jr.": {
+      "rushing_yards": 6.5
     },
     "Nate Boerkircher": {
       "receiving_yards": 6.5
@@ -82,7 +82,7 @@
       "rushing_yards": 23.5
     },
     "Kenneth Walker III": {
-      "rushing_yards": 83.5,
+      "rushing_yards": 85.5,
       "receiving_yards": 15.5,
       "receptions": 2.5
     },
@@ -689,7 +689,7 @@
       "receptions": 4
     },
     "Sam LaPorta": {
-      "receiving_yards": 36.5
+      "receiving_yards": 35.5
     },
     "Kalif Raymond": {
       "receiving_yards": 22.5,
@@ -786,7 +786,7 @@
     },
     "Jonah Coleman": {
       "rushing_yards": 45.5,
-      "receiving_yards": 10.5
+      "receiving_yards": 11.5
     },
     "Jaylen Waddle": {
       "receiving_yards": 38.5,
@@ -830,7 +830,7 @@
       "receiving_yards": 5.5
     },
     "Kyle Williams": {
-      "receiving_yards": 0.5
+      "receiving_yards": 1.5
     },
     "Jordan Love": {
       "passing_yards": 253.5,
@@ -890,9 +890,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8596,
+    "total_projections_returned": 8599,
     "matched_props": 417,
-    "excluded_goblin_demon_lines": 6860,
+    "excluded_goblin_demon_lines": 6862,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -931,5 +931,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2027-01-02T05:21:01.512405+00:00"
+  "fetched_at": "2027-01-02T05:41:14.087317+00:00"
 }
