@@ -2201,7 +2201,592 @@
    "week": 16
   }
  },
- "17": {},
+ "17": {
+  "Bucky Irving|TB": {
+   "opp": "LA",
+   "out": "Bucky Irving",
+   "plays": [
+    {
+     "bump": 54,
+     "call": "OVER",
+     "line": 14.5,
+     "n_wo": 2,
+     "player": "Baker Mayfield",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 15.6,
+     "without": 24
+    },
+    {
+     "bump": 30,
+     "call": "OVER",
+     "line": 34.5,
+     "moved": false,
+     "n_wo": 2,
+     "now": 34.5,
+     "player": "Emeka Egbuka",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 42.4,
+     "without": 55
+    },
+    {
+     "bump": 241,
+     "call": "OVER",
+     "line": 11.5,
+     "n_wo": 1,
+     "player": "Jalen McMillan",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 7.3,
+     "without": 25
+    },
+    {
+     "bump": 600,
+     "call": "OVER",
+     "line": 9.5,
+     "n_wo": 2,
+     "player": "Josh Williams",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 0,
+     "without": 6
+    },
+    {
+     "bump": 12,
+     "call": "OVER",
+     "line": 12.5,
+     "n_wo": 2,
+     "player": "Josh Williams",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 15.7,
+     "without": 17.5
+    },
+    {
+     "bump": 100,
+     "call": "OVER",
+     "line": 2,
+     "n_wo": 2,
+     "player": "Josh Williams",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 1,
+     "without": 2
+    },
+    {
+     "bump": 738,
+     "call": "OVER",
+     "line": 69.5,
+     "moved": false,
+     "n_wo": 2,
+     "now": 69.5,
+     "player": "Sean Tucker",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 13,
+     "without": 109
+    },
+    {
+     "bump": 78,
+     "call": "OVER",
+     "line": 8.5,
+     "n_wo": 2,
+     "player": "Sean Tucker",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 1.1,
+     "without": 2
+    },
+    {
+     "bump": 26,
+     "call": "OVER",
+     "line": 31.5,
+     "n_wo": 2,
+     "player": "Ted Hurst III",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 31.8,
+     "without": 40
+    }
+   ],
+   "pos": "RB",
+   "seen": "2027-01-02 15:58 UTC",
+   "team": "TB",
+   "week": 17
+  },
+  "Christian McCaffrey|SF": {
+   "opp": "PHI",
+   "out": "Christian McCaffrey",
+   "plays": [],
+   "pos": "RB",
+   "seen": "2027-01-02 15:58 UTC",
+   "team": "SF",
+   "week": 17
+  },
+  "Davante Adams|LA": {
+   "opp": "TB",
+   "out": "Davante Adams",
+   "plays": [
+    {
+     "bump": 173,
+     "call": "OVER",
+     "line": 85.5,
+     "moved": false,
+     "n_wo": 9,
+     "now": 85.5,
+     "player": "Blake Corum",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 37.2,
+     "without": 101.4
+    },
+    {
+     "bump": 177,
+     "call": "OVER",
+     "line": 29.5,
+     "n_wo": 8,
+     "player": "Colby Parkinson",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 11,
+     "without": 30.5
+    },
+    {
+     "bump": 129,
+     "call": "OVER",
+     "line": 3.5,
+     "n_wo": 8,
+     "player": "Colby Parkinson",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 1.8,
+     "without": 4.1
+    },
+    {
+     "bump": 68,
+     "call": "OVER",
+     "line": 51.5,
+     "moved": false,
+     "n_wo": 9,
+     "now": 51.5,
+     "player": "Konata Mumpfield",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 25.4,
+     "without": 42.6
+    },
+    {
+     "bump": 108,
+     "call": "OVER",
+     "line": 4.5,
+     "moved": false,
+     "n_wo": 9,
+     "now": 4.5,
+     "player": "Konata Mumpfield",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 1.6,
+     "without": 3.3
+    },
+    {
+     "bump": 139,
+     "call": "OVER",
+     "line": 12.5,
+     "n_wo": 7,
+     "player": "Tutu Atwell",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 10.3,
+     "without": 24.7
+    }
+   ],
+   "pos": "WR",
+   "seen": "2027-01-02 15:58 UTC",
+   "team": "LA",
+   "week": 17
+  },
+  "DeVonta Smith|PHI": {
+   "opp": "SF",
+   "out": "DeVonta Smith",
+   "plays": [
+    {
+     "bump": 88,
+     "call": "OVER",
+     "line": 3.5,
+     "n_wo": 4,
+     "player": "Dallas Goedert",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 2.7,
+     "without": 5
+    },
+    {
+     "bump": 89,
+     "call": "OVER",
+     "line": 25.5,
+     "n_wo": 5,
+     "player": "Darius Cooper",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 17.5,
+     "without": 33
+    },
+    {
+     "bump": 28,
+     "call": "OVER",
+     "line": 6.5,
+     "n_wo": 3,
+     "player": "Eli Stowers",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 13.8,
+     "without": 17.7
+    },
+    {
+     "bump": 84,
+     "call": "OVER",
+     "line": 36.5,
+     "n_wo": 5,
+     "player": "Makai Lemon",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 27.7,
+     "without": 51
+    },
+    {
+     "bump": 74,
+     "call": "OVER",
+     "line": 4,
+     "n_wo": 5,
+     "player": "Makai Lemon",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 3.1,
+     "without": 5.4
+    },
+    {
+     "bump": 168,
+     "call": "OVER",
+     "line": 35.5,
+     "moved": false,
+     "n_wo": 1,
+     "now": 35.5,
+     "player": "Tank Bigsby",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 20.5,
+     "without": 55
+    },
+    {
+     "bump": 33,
+     "call": "OVER",
+     "line": 2.5,
+     "n_wo": 1,
+     "player": "Tank Bigsby",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": -0.3,
+     "without": 0
+    },
+    {
+     "bump": 112,
+     "call": "OVER",
+     "line": 153.5,
+     "n_wo": 2,
+     "player": "Tanner McKee",
+     "result": null,
+     "short": "PASS YDS",
+     "stat": "passing_yards",
+     "with": 100,
+     "without": 211.5
+    },
+    {
+     "bump": 108,
+     "call": "OVER",
+     "line": 5.5,
+     "n_wo": 2,
+     "player": "Tanner McKee",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 6.2,
+     "without": 13
+    }
+   ],
+   "pos": "WR",
+   "seen": "2027-01-02 15:58 UTC",
+   "team": "PHI",
+   "week": 17
+  },
+  "Drake Maye|NE": {
+   "opp": "DEN",
+   "out": "Drake Maye",
+   "plays": [
+    {
+     "bump": 166,
+     "call": "OVER",
+     "line": 18.5,
+     "moved": false,
+     "n_wo": 3,
+     "now": 18.5,
+     "player": "Eli Raridon",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 25.7,
+     "without": 68.3
+    },
+    {
+     "bump": 69,
+     "call": "OVER",
+     "line": 57.5,
+     "n_wo": 5,
+     "player": "Rhamondre Stevenson",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 40.3,
+     "without": 68.2
+    },
+    {
+     "bump": 48,
+     "call": "OVER",
+     "line": 3.5,
+     "n_wo": 5,
+     "player": "Rhamondre Stevenson",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 2.7,
+     "without": 4
+    },
+    {
+     "bump": 318,
+     "call": "OVER",
+     "line": 177.5,
+     "n_wo": 5,
+     "player": "Tommy DeVito",
+     "result": null,
+     "short": "PASS YDS",
+     "stat": "passing_yards",
+     "with": 44,
+     "without": 184
+    },
+    {
+     "bump": 37,
+     "call": "OVER",
+     "line": 10.5,
+     "n_wo": 5,
+     "player": "Tommy DeVito",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 7,
+     "without": 9.6
+    }
+   ],
+   "pos": "QB",
+   "seen": "2027-01-02 15:58 UTC",
+   "team": "NE",
+   "week": 17
+  },
+  "J.J. McCarthy|NYG": {
+   "opp": "DAL",
+   "out": "J.J. McCarthy",
+   "plays": [
+    {
+     "bump": 40,
+     "call": "OVER",
+     "line": 6.5,
+     "n_wo": 4,
+     "player": "Cam Skattebo",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 12,
+     "without": 16.8
+    },
+    {
+     "bump": 16,
+     "call": "OVER",
+     "line": 12.5,
+     "n_wo": 4,
+     "player": "Darnell Mooney",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 20.4,
+     "without": 23.8
+    },
+    {
+     "bump": 205,
+     "call": "OVER",
+     "line": 226.5,
+     "n_wo": 3,
+     "player": "Jameis Winston",
+     "result": null,
+     "short": "PASS YDS",
+     "stat": "passing_yards",
+     "with": 52.3,
+     "without": 159.7
+    }
+   ],
+   "pos": "QB",
+   "seen": "2027-01-02 15:58 UTC",
+   "team": "NYG",
+   "week": 17
+  },
+  "Kyle Monangai|CHI": {
+   "opp": "DET",
+   "out": "Kyle Monangai",
+   "plays": [
+    {
+     "bump": 20,
+     "call": "OVER",
+     "line": 252.5,
+     "n_wo": 4,
+     "player": "Caleb Williams",
+     "result": null,
+     "short": "PASS YDS",
+     "stat": "passing_yards",
+     "with": 237.5,
+     "without": 284.8
+    },
+    {
+     "bump": 159,
+     "call": "OVER",
+     "line": 52.5,
+     "n_wo": 5,
+     "player": "Colston Loveland",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 21,
+     "without": 54.4
+    },
+    {
+     "bump": 102,
+     "call": "OVER",
+     "line": 4.5,
+     "n_wo": 5,
+     "player": "Colston Loveland",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 2.6,
+     "without": 5.2
+    },
+    {
+     "bump": 76,
+     "call": "OVER",
+     "line": 48.5,
+     "n_wo": 5,
+     "player": "Luther Burden III",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 48.3,
+     "without": 85
+    },
+    {
+     "bump": 50,
+     "call": "OVER",
+     "line": 4,
+     "n_wo": 5,
+     "player": "Luther Burden III",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 4,
+     "without": 6
+    }
+   ],
+   "pos": "RB",
+   "seen": "2027-01-02 15:58 UTC",
+   "team": "CHI",
+   "week": 17
+  },
+  "Mike Washington Jr.|LV": {
+   "opp": "ARI",
+   "out": "Mike Washington Jr.",
+   "plays": [],
+   "pos": "RB",
+   "seen": "2027-01-02 15:58 UTC",
+   "team": "LV",
+   "week": 17
+  },
+  "TreVeyon Henderson|NE": {
+   "opp": "DEN",
+   "out": "TreVeyon Henderson",
+   "plays": [
+    {
+     "bump": 16,
+     "call": "OVER",
+     "line": 18.5,
+     "moved": false,
+     "n_wo": 7,
+     "now": 18.5,
+     "player": "Eli Raridon",
+     "result": null,
+     "short": "REC YDS",
+     "stat": "receiving_yards",
+     "with": 33.2,
+     "without": 38.6
+    },
+    {
+     "bump": 45,
+     "call": "OVER",
+     "line": 57.5,
+     "n_wo": 9,
+     "player": "Rhamondre Stevenson",
+     "result": null,
+     "short": "RUSH YDS",
+     "stat": "rushing_yards",
+     "with": 39,
+     "without": 56.7
+    },
+    {
+     "bump": 42,
+     "call": "OVER",
+     "line": 3.5,
+     "n_wo": 9,
+     "player": "Rhamondre Stevenson",
+     "result": null,
+     "short": "REC",
+     "stat": "receptions",
+     "with": 2.5,
+     "without": 3.6
+    }
+   ],
+   "pos": "RB",
+   "seen": "2027-01-02 15:58 UTC",
+   "team": "NE",
+   "week": 17
+  }
+ },
  "9": {
   "Brian Robinson|ATL": {
    "opp": "CIN",
