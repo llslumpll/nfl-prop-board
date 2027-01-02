@@ -66,6 +66,7 @@
       "receiving_yards": 6.5
     },
     "Rachaad White": {
+      "rushing_yards": 6.5,
       "receiving_yards": 4.5
     },
     "Travis Hunter": {
@@ -75,7 +76,7 @@
       "receiving_yards": 2.5
     },
     "Patrick Mahomes": {
-      "passing_yards": 248.5,
+      "passing_yards": 247.5,
       "rushing_yards": 9.5
     },
     "Justin Herbert": {
@@ -377,7 +378,7 @@
       "receiving_yards": 8.5
     },
     "Konata Mumpfield": {
-      "receiving_yards": 51.5,
+      "receiving_yards": 52.5,
       "receptions": 4.5
     },
     "Emeka Egbuka": {
@@ -451,7 +452,7 @@
       "receptions": 5
     },
     "Calvin Ridley": {
-      "receiving_yards": 37.5,
+      "receiving_yards": 36.5,
       "receptions": 3
     },
     "Germie Bernard": {
@@ -666,7 +667,7 @@
       "receptions": 4
     },
     "Amon-Ra St. Brown": {
-      "receiving_yards": 75.5,
+      "receiving_yards": 78.5,
       "receptions": 6.5
     },
     "D'Andre Swift": {
@@ -674,7 +675,7 @@
       "receiving_yards": 22.5
     },
     "Jameson Williams": {
-      "receiving_yards": 64.5,
+      "receiving_yards": 65.5,
       "receptions": 4
     },
     "Rome Odunze": {
@@ -894,9 +895,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8702,
-    "matched_props": 419,
-    "excluded_goblin_demon_lines": 6940,
+    "total_projections_returned": 8709,
+    "matched_props": 420,
+    "excluded_goblin_demon_lines": 6946,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -935,5 +936,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2027-01-02T15:21:01.890333+00:00"
+  "fetched_at": "2027-01-02T15:41:13.599070+00:00"
 }
