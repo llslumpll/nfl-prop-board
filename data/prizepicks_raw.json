@@ -22,7 +22,7 @@
       "receptions": 1.5
     },
     "Jakobi Meyers": {
-      "receiving_yards": 46.5,
+      "receiving_yards": 45.5,
       "receptions": 4
     },
     "Stefon Diggs": {
@@ -45,7 +45,7 @@
       "receiving_yards": 29.5
     },
     "Josh Cameron": {
-      "receiving_yards": 23.5
+      "receiving_yards": 24.5
     },
     "Austin Ekeler": {
       "rushing_yards": 13.5,
@@ -71,7 +71,8 @@
       "receiving_yards": 4.5
     },
     "Jauan Jennings": {
-      "receiving_yards": 3.5
+      "receiving_yards": 3.5,
+      "receptions": 0.5
     },
     "Patrick Mahomes": {
       "passing_yards": 247.5,
@@ -251,7 +252,7 @@
     },
     "Josh Allen": {
       "passing_yards": 234.5,
-      "rushing_yards": 21.5
+      "rushing_yards": 20.5
     },
     "Kyle McCord": {
       "passing_yards": 180.5,
@@ -273,12 +274,12 @@
       "rushing_yards": 46.5,
       "receiving_yards": 17.5
     },
+    "Greg Dulcich": {
+      "receiving_yards": 27.5,
+      "receptions": 3
+    },
     "Chris Bell": {
       "receiving_yards": 27.5
-    },
-    "Greg Dulcich": {
-      "receiving_yards": 24.5,
-      "receptions": 3
     },
     "Ty Johnson": {
       "receiving_yards": 15.5,
@@ -736,7 +737,7 @@
       "receiving_yards": 4.5
     },
     "Dallas Goedert": {
-      "receiving_yards": 31.5,
+      "receiving_yards": 30.5,
       "receptions": 3.5
     },
     "Darius Cooper": {
@@ -806,7 +807,7 @@
       "receiving_yards": 25.5
     },
     "Corey Kiner": {
-      "rushing_yards": 21.5
+      "rushing_yards": 22.5
     },
     "DeMario Douglas": {
       "receiving_yards": 19.5,
@@ -888,9 +889,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8616,
-    "matched_props": 417,
-    "excluded_goblin_demon_lines": 6877,
+    "total_projections_returned": 8615,
+    "matched_props": 418,
+    "excluded_goblin_demon_lines": 6875,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -929,5 +930,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2027-01-02T12:21:01.044388+00:00"
+  "fetched_at": "2027-01-02T12:41:01.025717+00:00"
 }
