@@ -68,15 +68,11 @@
       "rushing_yards": 6.5,
       "receiving_yards": 4.5
     },
-    "Travis Hunter": {
-      "receiving_yards": 4.5
-    },
     "Jauan Jennings": {
-      "receiving_yards": 2.5,
-      "receptions": 0.5
+      "receiving_yards": 2.5
     },
     "Patrick Mahomes": {
-      "passing_yards": 248.5,
+      "passing_yards": 247.5,
       "rushing_yards": 9.5
     },
     "Justin Herbert": {
@@ -98,7 +94,7 @@
     },
     "Omarion Hampton": {
       "rushing_yards": 52.5,
-      "receiving_yards": 8.5
+      "receiving_yards": 9.5
     },
     "Rashee Rice": {
       "receiving_yards": 48.5,
@@ -306,7 +302,7 @@
     },
     "Shedeur Sanders": {
       "passing_yards": 215.5,
-      "rushing_yards": 21.5
+      "rushing_yards": 22.5
     },
     "Anthony Richardson Sr.": {
       "passing_yards": 174.5,
@@ -668,15 +664,15 @@
       "receptions": 4
     },
     "Amon-Ra St. Brown": {
-      "receiving_yards": 78.5,
+      "receiving_yards": 75.5,
       "receptions": 6.5
     },
     "D'Andre Swift": {
       "rushing_yards": 71.5,
-      "receiving_yards": 22.5
+      "receiving_yards": 21.5
     },
     "Jameson Williams": {
-      "receiving_yards": 64.5,
+      "receiving_yards": 65.5,
       "receptions": 4
     },
     "Rome Odunze": {
@@ -775,7 +771,7 @@
       "receiving_yards": 7.5
     },
     "Bo Nix": {
-      "passing_yards": 224.5,
+      "passing_yards": 220.5,
       "rushing_yards": 7.5
     },
     "Tommy DeVito": {
@@ -792,7 +788,7 @@
       "receptions": 3.5
     },
     "Jonah Coleman": {
-      "rushing_yards": 45.5,
+      "rushing_yards": 44.5,
       "receiving_yards": 10.5
     },
     "Jaylen Waddle": {
@@ -815,7 +811,7 @@
       "receiving_yards": 24.5
     },
     "Corey Kiner": {
-      "rushing_yards": 21.5
+      "rushing_yards": 22.5
     },
     "DeMario Douglas": {
       "receiving_yards": 19.5,
@@ -835,9 +831,6 @@
     },
     "Adam Trautman": {
       "receiving_yards": 5.5
-    },
-    "Kyle Williams": {
-      "receiving_yards": 1.5
     },
     "Jordan Love": {
       "passing_yards": 253.5,
@@ -896,9 +889,9 @@
   "diagnostics": {
     "total_leagues": 143,
     "nfl_league_id": "9",
-    "total_projections_returned": 8718,
-    "matched_props": 421,
-    "excluded_goblin_demon_lines": 6953,
+    "total_projections_returned": 8734,
+    "matched_props": 418,
+    "excluded_goblin_demon_lines": 6956,
     "sample_stat_types_seen": [
       "anytime tds",
       "anytime tds (combo)",
@@ -937,5 +930,5 @@
       "standard"
     ]
   },
-  "fetched_at": "2027-01-02T16:01:12.041978+00:00"
+  "fetched_at": "2027-01-02T16:20:58.943131+00:00"
 }
